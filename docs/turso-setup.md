@@ -9,3 +9,5 @@ Setup: run `node --env-file=.dev.vars.turso --import tsx scripts/turso-setup.ts`
 The adapter uses parameterized SQL, atomic ordered write batches and per-invocation clients. It does not automatically retry writes or silently fall back to another database. Database tokens stay server-side. No private data is put into the public edge cache.
 
 Validation: 78 tests, production build and Wrangler dry-run passed, including real libSQL rollback, JSON-based intelligence persistence, deduplication, leases and idempotent setup. Free-tier allowances remain finite; cache and query improvements are retained. No paid plan enabled.
+
+Refresh policy: publisher feeds and browser polling run every 12 hours. Pages read persisted data without waiting for provider requests. A minute-based eligibility tick dispatches due six-source batches back to back through an authenticated self service binding, avoiding minute-long gaps and protecting each Turso invocation's subrequest budget. Unavailable/restricted providers are reported honestly; initial provider network requests cannot be instantaneous. Older archive pages advance on the same 12-hour cadence.

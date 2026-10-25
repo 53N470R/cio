@@ -5,7 +5,7 @@
     "url": "https://www.mediaoffice.abudhabi/en/economy/rss/",
     "website": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Abu Dhabi economy announcements, including institutional activity when published. Headline and short feed excerpt with attribution; not a direct sovereign-fund feed.",
     "publisherId": "abu-dhabi-media-office",
     "discoveryUrl": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
@@ -17,7 +17,7 @@
     "url": "https://www.mediaoffice.abudhabi/en/energy/rss/",
     "website": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official energy-sector announcements. Retain attributed headline and short feed excerpt only.",
     "publisherId": "abu-dhabi-media-office",
     "discoveryUrl": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
@@ -29,7 +29,7 @@
     "url": "https://rbi.org.in/pressreleases_rss.xml",
     "website": "https://www.rbi.org.in/Scripts/rss.aspx",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Indian central-bank releases; policy and financial-system context, not a comprehensive investment-deal feed.",
     "publisherId": "reserve-bank-of-india",
     "discoveryUrl": "https://www.rbi.org.in/Scripts/rss.aspx",
@@ -41,7 +41,7 @@
     "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
     "website": "https://www.nseindia.com/static/rss-feed",
     "reliability": "official",
-    "intervalSeconds": 300,
+    "intervalSeconds": 43200,
     "timezoneOffset": "+05:30",
     "contentPolicy": "Public issuer filings distributed by the exchange. Store feed metadata/excerpts and link to original filing; issuer assertions are not independently verified. Unzoned broadcast times are IST.",
     "publisherId": "national-stock-exchange-india",
@@ -54,7 +54,7 @@
     "url": "https://www.business-standard.com/rss/content/press-releases-ani-22304.rss",
     "website": "https://www.business-standard.com/rss-feeds/listing",
     "reliability": "issuer_release",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Publicly syndicated ANI issuer releases, not independent publisher verification. Headlines and bounded RSS excerpts only; no full articles or paywall requests.",
     "publisherId": "business-standard",
     "discoveryUrl": "https://www.business-standard.com/rss-feeds/listing",
@@ -66,7 +66,7 @@
     "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
     "website": "https://www.prnewswire.com/rss/",
     "reliability": "issuer_release",
-    "intervalSeconds": 300,
+    "intervalSeconds": 43200,
     "contentPolicy": "Headline and feed-supplied excerpt only; issuer statements are not independently verified.",
     "publisherId": "pr-newswire",
     "discoveryUrl": "https://www.prnewswire.com/rss/",
@@ -78,7 +78,7 @@
     "url": "https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss",
     "website": "https://www.prnewswire.com/rss/",
     "reliability": "issuer_release",
-    "intervalSeconds": 300,
+    "intervalSeconds": 43200,
     "contentPolicy": "Public issuer release headlines and brief feed excerpts; transaction status remains source-asserted.",
     "publisherId": "pr-newswire",
     "discoveryUrl": "https://www.prnewswire.com/rss/",
@@ -90,7 +90,7 @@
     "url": "https://www.federalreserve.gov/feeds/press_all.xml",
     "website": "https://www.federalreserve.gov/feeds/feeds.htm",
     "reliability": "official",
-    "intervalSeconds": 300,
+    "intervalSeconds": 43200,
     "contentPolicy": "Public official press releases; retain headline and short excerpt with attribution.",
     "publisherId": "federal-reserve-board",
     "discoveryUrl": "https://www.federalreserve.gov/feeds/feeds.htm",
@@ -102,7 +102,7 @@
     "url": "https://www.ecb.europa.eu/rss/press.html",
     "website": "https://www.ecb.europa.eu/home/html/rss.en.html",
     "reliability": "official",
-    "intervalSeconds": 300,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official RSS headline and short excerpt; original release remains canonical.",
     "publisherId": "european-central-bank",
     "discoveryUrl": "https://www.ecb.europa.eu/home/html/rss.en.html",
@@ -117,7 +117,7 @@
     "discoveryUrl": "https://www.bankofcanada.ca/rss-feeds/",
     "verifiedAt": "2026-10-25T06:29:14.189Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -129,7 +129,7 @@
     "discoveryUrl": "https://www.bankofengland.co.uk/rss",
     "verifiedAt": "2026-10-25T06:29:14.280Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -141,7 +141,7 @@
     "discoveryUrl": "https://www.norges-bank.no/en/rss-feeds/",
     "verifiedAt": "2026-10-25T06:29:14.433Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -153,7 +153,7 @@
     "discoveryUrl": "https://www.boj.or.jp/en/tips.htm",
     "verifiedAt": "2026-10-25T06:29:14.516Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -165,7 +165,7 @@
     "discoveryUrl": "https://www.wto.org/english/res_e/webcas_e/rss_e.htm",
     "verifiedAt": "2026-10-25T06:29:14.591Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -177,7 +177,7 @@
     "discoveryUrl": "https://www.bis.org/rss",
     "verifiedAt": "2026-10-25T06:29:14.664Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -189,7 +189,7 @@
     "discoveryUrl": "https://www.eia.gov/tools/rssfeeds/",
     "verifiedAt": "2026-10-25T06:29:15.127Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -201,7 +201,7 @@
     "discoveryUrl": "https://www.eib.org/en/infocentre/rss/index.htm",
     "verifiedAt": "2026-10-25T06:29:15.215Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -213,7 +213,7 @@
     "discoveryUrl": "https://www.centralbank.ie/fns/rss-feeds",
     "verifiedAt": "2026-10-25T06:29:15.545Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -225,7 +225,7 @@
     "discoveryUrl": "https://www.occ.gov/rss/index-rss.html",
     "verifiedAt": "2026-10-25T06:29:16.028Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -237,7 +237,7 @@
     "discoveryUrl": "https://www.adb.org/rss",
     "verifiedAt": "2026-10-25T06:29:16.240Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -249,7 +249,7 @@
     "discoveryUrl": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
     "verifiedAt": "2026-10-25T06:29:16.361Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -261,7 +261,7 @@
     "discoveryUrl": "https://www.bea.gov/rss",
     "verifiedAt": "2026-10-25T06:29:16.505Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -273,7 +273,7 @@
     "discoveryUrl": "https://www.bundesbank.de/en/homepage/rss",
     "verifiedAt": "2026-10-25T06:29:16.755Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -285,7 +285,7 @@
     "discoveryUrl": "https://www.cnb.cz/en/general/rss/index.html",
     "verifiedAt": "2026-10-25T06:29:16.952Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -297,7 +297,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/hm-treasury",
     "verifiedAt": "2026-10-25T06:29:17.022Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official HM Treasury announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -310,7 +310,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
     "verifiedAt": "2026-10-25T06:29:17.070Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Competition and Markets Authority announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -323,7 +323,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/department-for-business-and-trade",
     "verifiedAt": "2026-10-25T06:29:17.074Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Department for Business and Trade announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -336,7 +336,7 @@
     "discoveryUrl": "https://www.bmz.de/en/services/rss-feeds",
     "verifiedAt": "2026-10-25T06:29:17.192Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -348,7 +348,7 @@
     "discoveryUrl": "https://www.bok.or.kr/static/view/eng/popup/rss_popup.html",
     "verifiedAt": "2026-10-25T06:29:17.437Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -360,7 +360,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/uk-export-finance",
     "verifiedAt": "2026-10-25T06:29:17.548Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Export Finance announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -373,7 +373,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero",
     "verifiedAt": "2026-10-25T06:29:17.644Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Department for Energy Security and Net Zero announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -386,7 +386,7 @@
     "discoveryUrl": "https://www.riksbank.se/en-gb/press-and-published/subscribe-via-rss/",
     "verifiedAt": "2026-10-25T06:29:17.877Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -398,7 +398,7 @@
     "discoveryUrl": "https://www.eba.europa.eu/",
     "verifiedAt": "2026-10-25T06:29:18.081Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -410,7 +410,7 @@
     "discoveryUrl": "https://www.fsb.org/feed/",
     "verifiedAt": "2026-10-25T06:29:18.515Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -422,7 +422,7 @@
     "discoveryUrl": "https://www.cbs.nl/nl-nl/rss-feeds",
     "verifiedAt": "2026-10-25T06:29:18.634Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -434,7 +434,7 @@
     "discoveryUrl": "https://www.destatis.de/DE/Service/RSS/RSS_Einfuehrung/_inhalt.html",
     "verifiedAt": "2026-10-25T06:29:18.751Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -446,7 +446,7 @@
     "discoveryUrl": "https://www.ssb.no/diverse/rss",
     "verifiedAt": "2026-10-25T06:29:19.009Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -458,7 +458,7 @@
     "discoveryUrl": "https://www.cbr.ru/development/RSS/",
     "verifiedAt": "2026-10-25T06:29:19.393Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -470,7 +470,7 @@
     "discoveryUrl": "https://www.frbsf.org/subscriptions/",
     "verifiedAt": "2026-10-25T06:29:19.616Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -482,7 +482,7 @@
     "discoveryUrl": "https://www.sars.gov.za/about/rss-feeds/",
     "verifiedAt": "2026-10-25T06:29:19.774Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -494,7 +494,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/companies-house",
     "verifiedAt": "2026-10-25T06:29:20.199Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Companies House announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -507,7 +507,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/hm-revenue-customs",
     "verifiedAt": "2026-10-25T06:29:20.244Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official HM Revenue and Customs announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -520,7 +520,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology",
     "verifiedAt": "2026-10-25T06:29:20.289Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Department for Science Innovation and Technology announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -533,7 +533,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/insolvency-service",
     "verifiedAt": "2026-10-25T06:29:20.333Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Insolvency Service announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -546,7 +546,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs",
     "verifiedAt": "2026-10-25T06:29:20.541Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Department for Environment Food and Rural Affairs announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -559,7 +559,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/department-for-transport",
     "verifiedAt": "2026-10-25T06:29:20.756Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Department for Transport announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -572,7 +572,7 @@
     "discoveryUrl": "https://www.atlantafed.org/RSS",
     "verifiedAt": "2026-10-25T06:29:20.760Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -584,7 +584,7 @@
     "discoveryUrl": "https://www.dallasfed.org/rss.htm",
     "verifiedAt": "2026-10-25T06:29:20.916Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
   },
   {
@@ -596,7 +596,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-and-local-government",
     "verifiedAt": "2026-10-25T06:29:20.935Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Ministry of Housing Communities and Local Government announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -609,7 +609,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/department-for-work-pensions",
     "verifiedAt": "2026-10-25T06:29:20.960Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Department for Work and Pensions announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -622,7 +622,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/uk-atomic-energy-authority",
     "verifiedAt": "2026-10-25T06:29:21.036Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Atomic Energy Authority announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -635,7 +635,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/national-infrastructure-and-service-transformation-authority",
     "verifiedAt": "2026-10-25T06:29:21.470Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official National Infrastructure and Service Transformation Authority announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -648,7 +648,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/uk-space-agency",
     "verifiedAt": "2026-10-25T06:29:14.365Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -661,7 +661,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/intellectual-property-office",
     "verifiedAt": "2026-10-25T06:29:14.350Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -674,7 +674,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/office-of-rail-and-road",
     "verifiedAt": "2026-10-25T06:29:14.373Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -687,7 +687,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/uk-research-and-innovation",
     "verifiedAt": "2026-10-25T06:29:14.552Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -700,7 +700,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/the-water-services-regulation-authority",
     "verifiedAt": "2026-10-25T06:29:14.713Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -713,7 +713,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/office-for-national-statistics",
     "verifiedAt": "2026-10-25T06:29:14.852Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -726,7 +726,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/nuclear-decommissioning-authority",
     "verifiedAt": "2026-10-25T06:29:15.079Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -739,7 +739,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/planning-inspectorate",
     "verifiedAt": "2026-10-25T06:29:15.455Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -752,7 +752,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/environment-agency",
     "verifiedAt": "2026-10-25T06:29:15.457Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -765,7 +765,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/government-property-agency",
     "verifiedAt": "2026-10-25T06:29:15.587Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -778,7 +778,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/government-actuarys-department",
     "verifiedAt": "2026-10-25T06:29:15.894Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -791,7 +791,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/homes-england",
     "verifiedAt": "2026-10-25T06:29:15.917Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -804,7 +804,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/national-highways",
     "verifiedAt": "2026-10-25T06:29:16.130Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -817,7 +817,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/building-digital-uk",
     "verifiedAt": "2026-10-25T06:29:16.222Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -830,7 +830,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/uk-debt-management-office",
     "verifiedAt": "2026-10-25T06:29:16.346Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -843,7 +843,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/north-sea-transition-authority",
     "verifiedAt": "2026-10-25T06:29:16.425Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -856,7 +856,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/office-for-budget-responsibility",
     "verifiedAt": "2026-10-25T06:29:16.866Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -869,7 +869,7 @@
     "discoveryUrl": "https://www.gov.uk/government/organisations/department-for-the-economy-northern-ireland",
     "verifiedAt": "2026-10-25T06:29:17.206Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials.",
     "termsUrl": "https://www.gov.uk/help/terms-conditions"
   },
@@ -882,7 +882,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:46.801Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -895,7 +895,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:46.831Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -908,7 +908,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:47.270Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -921,7 +921,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:47.304Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -934,7 +934,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:47.359Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -947,7 +947,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:47.689Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -960,7 +960,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:47.732Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -973,7 +973,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:47.866Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -986,7 +986,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.300Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -999,7 +999,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.308Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1012,7 +1012,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.373Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1025,7 +1025,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.616Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1038,7 +1038,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.627Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1051,7 +1051,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.728Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1064,7 +1064,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.904Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1077,7 +1077,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.955Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1090,7 +1090,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:48.983Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1103,7 +1103,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:49.532Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1116,7 +1116,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:49.628Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1129,7 +1129,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:49.933Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1142,7 +1142,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:49.955Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1155,7 +1155,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:49.967Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1168,7 +1168,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:50.126Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1181,7 +1181,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:50.192Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1194,7 +1194,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:50.394Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1207,7 +1207,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:50.518Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1220,7 +1220,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:50.553Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1233,7 +1233,7 @@
     "discoveryUrl": "https://www.canada.ca/en/news/subscribe-emails.html",
     "verifiedAt": "2026-10-25T06:30:50.705Z",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution.",
     "termsUrl": "https://www.canada.ca/en/transparency/terms.html"
   },
@@ -1246,7 +1246,7 @@
     "discoveryUrl": "https://techcrunch.com/",
     "verifiedAt": "2026-10-25T06:29:14.234Z",
     "reliability": "editorial",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Editorial startup, venture capital and technology reporting. RSS-provided headline and excerpt only, attributed and linked to TechCrunch; no inserted advertising, article scraping, images or full articles. Feed content remains source wording.",
     "termsUrl": "https://techcrunch.com/rss-terms-of-use/"
   },
@@ -1259,7 +1259,7 @@
     "discoveryUrl": "https://esgnews.com/",
     "verifiedAt": "2026-10-25T06:29:14.254Z",
     "reliability": "editorial",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "contentPolicy": "Editorial sustainability, energy and investment news. Free browser-based display of RSS headlines and up to 140 characters of feed teaser, attributed and linked to ESG News. No paid service, commercial gain, images, full articles or rewritten source content.",
     "termsUrl": "https://esgnews.com/copyright/",
     "excerptMaxCharacters": 140
@@ -1273,7 +1273,7 @@
     "discoveryUrl": "https://abernathygroupfamilyoffice.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1292,7 +1292,7 @@
     "discoveryUrl": "https://www.crestfos.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 240,
     "contentPolicy": "Publisher permits copying with attribution; retain attributed headline, publication date, link and a brief excerpt only, never full article bodies.",
     "contextDomains": [
@@ -1312,7 +1312,7 @@
     "discoveryUrl": "https://pittcomanagement.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1335,7 +1335,7 @@
     "discoveryUrl": "https://www.rafflesgroup.co/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1351,7 +1351,7 @@
     "discoveryUrl": "https://www.tollesonwealth.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1367,7 +1367,7 @@
     "discoveryUrl": "https://www.htgf.de/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1387,7 +1387,7 @@
     "discoveryUrl": "https://versionone.vc/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1406,7 +1406,7 @@
     "discoveryUrl": "https://peak.capital/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1422,7 +1422,7 @@
     "discoveryUrl": "https://www.panache.vc/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1438,7 +1438,7 @@
     "discoveryUrl": "https://keensight.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "official",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "contextDomains": [
@@ -1457,7 +1457,7 @@
     "discoveryUrl": "https://www.newmountaincapital.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "editorial",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
     "history": {
@@ -1473,7 +1473,7 @@
     "discoveryUrl": "https://www.solarpowerworldonline.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "editorial",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
   },
@@ -1486,7 +1486,7 @@
     "discoveryUrl": "https://www.vccafe.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "editorial",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
   },
@@ -1499,7 +1499,7 @@
     "discoveryUrl": "https://www.therecursive.com/",
     "verifiedAt": "2026-10-25",
     "reliability": "editorial",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
   },
@@ -1512,7 +1512,7 @@
     "discoveryUrl": "https://www.thestack.technology/",
     "verifiedAt": "2026-10-25",
     "reliability": "editorial",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
   },
@@ -1525,7 +1525,7 @@
     "discoveryUrl": "https://businesscloud.co.uk/",
     "verifiedAt": "2026-10-25",
     "reliability": "editorial",
-    "intervalSeconds": 600,
+    "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
   }

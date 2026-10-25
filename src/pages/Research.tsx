@@ -505,18 +505,11 @@ export function SourcesPage() {
           <Panel title="Coverage & methodology">
             <div className="prose">
               <p>
-                Every minute, the central Worker checks which providers are
-                eligible for fetching. {query.data.length} feeds represent{" "}
-                {new Set(query.data.map((s) => s.publisherId ?? s.id)).size}{" "}
-                distinct publishers or institutions. Up to{" "}
-                {INGESTION_POLICY.sourcesPerRun} feeds are checked per minute in
-                batches of {INGESTION_POLICY.concurrency}, so an initial sweep
-                takes at least{" "}
-                {Math.ceil(query.data.length / INGESTION_POLICY.sourcesPerRun)}{" "}
-                minutes. Successful feeds retain their five- or ten-minute
-                minimum intervals. Publishing delays, outages and failure
-                backoff can extend this. Conditional requests reduce repeat
-                downloads. The active interface refreshes every 60 seconds.
+                All {query.data.length} configured sources are listed
+                immediately. News is served from stored records. Feeds refresh
+                every 12 hours; the scheduler checks eligibility internally and
+                processes due batches back to back. Provider failures remain
+                visible.
               </p>
               <p>
                 Coverage is an observed sample of central banks, regulators,

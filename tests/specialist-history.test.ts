@@ -112,25 +112,25 @@ test("history resumes only after successful persistence, completes, then refresh
   await ingest(
     { DB: db } as Env,
     async () => new Response("blocked", { status: 403 }),
-    "2026-10-25T12:02:00Z",
+    "2026-10-26T00:02:00Z",
   );
   assert.equal(
     (await store.sourceHealth()).find((s) => s.id === source.id)?.historyPage,
     1,
   );
-  await ingest({ DB: db } as Env, fetcher, "2026-10-25T13:00:00Z");
+  await ingest({ DB: db } as Env, fetcher, "2026-10-27T01:00:00Z");
   assert.equal(
     (await store.sourceHealth()).find((s) => s.id === source.id)?.historyPage,
     1,
   );
-  await ingest({ DB: db } as Env, fetcher, "2026-10-25T13:02:00Z");
+  await ingest({ DB: db } as Env, fetcher, "2026-10-27T13:02:00Z");
   const completed = (await store.sourceHealth()).find(
     (s) => s.id === source.id,
   )!;
   assert.equal(completed.historyComplete, true);
   assert.equal(completed.lastPublished, "2026-10-24T00:00:00.000Z");
   await store.initializeSources();
-  await ingest({ DB: db } as Env, fetcher, "2026-10-25T14:00:00Z");
+  await ingest({ DB: db } as Env, fetcher, "2026-10-28T02:00:00Z");
   assert.deepEqual(pageRequests, [1, 1, 2, 1]);
 });
 

@@ -228,7 +228,7 @@ export function Shell() {
               : sources.data?.length
                 ? `${healthy}/${sources.data.length} sources available`
                 : "Checking sources"}
-            <span className="strip-divider">|</span>60s screen refresh
+            <span className="strip-divider">|</span>12h refresh
           </span>
           <button
             onClick={() => refresh.mutate()}
@@ -334,8 +334,8 @@ export function MarketStrip() {
   const query = (currency: string) => ({
     queryKey: ["market-strip", currency],
     queryFn: () => api<MarketSeries>(`/market?currency=${currency}`),
-    staleTime: 3600000,
-    refetchInterval: 3600000,
+    staleTime: 43_200_000,
+    refetchInterval: 43_200_000,
   });
   const usd = useQuery(query("USD")),
     inr = useQuery(query("INR"));

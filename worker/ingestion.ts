@@ -36,6 +36,7 @@ export async function ingest(
   env: Env,
   fetcher: FetcherFn = fetch,
   at = new Date().toISOString(),
+  sourceLimit: number = INGESTION_POLICY.sourcesPerRun,
 ) {
   const started = Date.now();
   const clock = () =>
@@ -43,7 +44,13 @@ export async function ingest(
   const db = databaseFor(env);
   const store = new Store(db);
   const owner = crypto.randomUUID();
-  const result = { newEvents: 0, newArticles: 0, failures: 0, skipped: false };
+  const result = {
+    newEvents: 0,
+    newArticles: 0,
+    failures: 0,
+    skipped: false,
+    checked: 0,
+  };
   if (!(await store.acquireLease(owner, at)))
     return { ...result, skipped: true };
   const renew = async () => {
@@ -65,7 +72,8 @@ export async function ingest(
           health.get(b.id)?.nextFetch ?? "",
         ),
       )
-      .slice(0, INGESTION_POLICY.sourcesPerRun);
+      .slice(0, sourceLimit);
+    result.checked = due.length;
 
     const fetchSource = async (
       source: SourceDefinition,
@@ -205,7 +213,7 @@ export async function ingest(
           const backoff = Math.max(
             fetched.retryAfterSeconds,
             Math.min(
-              3600,
+              7 * 86400,
               source.intervalSeconds * 2 ** Math.min(previous.failures + 1, 4),
             ),
           );
@@ -254,11 +262,7 @@ export async function ingest(
                 fetched.attemptedAt,
                 fetched.checkedAt,
                 new Date(
-                  Date.parse(fetched.checkedAt) +
-                    (source.history && !fetched.historyComplete
-                      ? 60
-                      : source.intervalSeconds) *
-                      1000,
+                  Date.parse(fetched.checkedAt) + source.intervalSeconds * 1000,
                 ).toISOString(),
                 fetched.articles.length,
                 previous.etag,

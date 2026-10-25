@@ -1,3 +1,4 @@
+import { sweepSources, validIngestionSignature } from "./sweep";
 import { databaseFor } from "./database";
 import type { Env } from "../shared/types";
 import { Hono } from "hono";
@@ -65,6 +66,19 @@ async function body<T extends z.ZodType>(
     throw new Error("INVALID_BODY");
   }
 }
+app.post("/internal/ingest", async (c) => {
+  const secret = c.env.TURSO_AUTH_TOKEN;
+  if (
+    !secret ||
+    !(await validIngestionSignature(
+      secret,
+      c.req.header("X-CIO-Time") ?? "",
+      c.req.header("X-CIO-Signature") ?? "",
+    ))
+  )
+    return c.json({ error: "Not found" }, 404);
+  return c.json(await ingest(c.env, fetch, new Date().toISOString(), 6));
+});
 app.use("*", async (c, next) => {
   await next();
   c.res = new Response(c.res.body, c.res);
@@ -455,6 +469,6 @@ app.onError((err, c) => {
 export default {
   fetch: app.fetch,
   scheduled(_controller: ScheduledController, env: Env, ctx: ExecutionContext) {
-    ctx.waitUntil(ingest(env).then(() => undefined));
+    ctx.waitUntil(sweepSources(env).then(() => undefined));
   },
 };

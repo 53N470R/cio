@@ -303,7 +303,15 @@ export class Store {
       lastAttempt: s.last_attempt,
       lastSuccess: s.last_success,
       lastPublished: s.last_published,
-      nextFetch: s.next_fetch,
+      nextFetch: s.last_attempt
+        ? new Date(
+            Math.max(
+              Date.parse(s.next_fetch ?? s.last_attempt),
+              Date.parse(s.last_attempt) +
+                JSON.parse(s.definition).intervalSeconds * 1000,
+            ),
+          ).toISOString()
+        : s.next_fetch,
       failures: s.failures,
       lastError: s.last_error,
       itemCount: s.item_count,

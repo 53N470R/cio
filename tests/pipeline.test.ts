@@ -132,7 +132,7 @@ test("real ingestion persists classified records, throttles duplicate cycles and
       new Date(
         Date.parse("2026-10-16T02:00:00.000Z") +
           (Math.ceil(SOURCES.length / INGESTION_POLICY.sourcesPerRun) +
-            15 +
+            24 * 60 +
             i) *
             60_000,
       ).toISOString(),

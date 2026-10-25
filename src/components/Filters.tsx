@@ -12,7 +12,7 @@ export function useFilters(
     : "30";
   const [clock, setClock] = useState(Date.now);
   useEffect(() => {
-    const timer = setInterval(() => setClock(Date.now()), 60_000);
+    const timer = setInterval(() => setClock(Date.now()), 43_200_000);
     return () => clearInterval(timer);
   }, []);
   const from =
