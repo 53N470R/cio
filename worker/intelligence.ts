@@ -65,6 +65,7 @@ export async function parseFeed(
     name: string;
     timezoneOffset?: string;
     excerptMaxCharacters?: number;
+    directHeadlineLink?: boolean;
   },
   at: string,
 ): Promise<Article[]> {
@@ -103,6 +104,16 @@ export async function parseFeed(
             350,
           );
           if (!url || !headline) return null;
+          if (
+            source.directHeadlineLink &&
+            plainText(
+              typeof item.title === "object"
+                ? item.title?.["#text"]
+                : item.title,
+              10000,
+            ).length > 350
+          )
+            return null;
           const rawDate =
             item.pubDate ?? item.published ?? item.updated ?? item["dc:date"];
           const explicitZone = /Z$|[+-]\d{2}:?\d{2}$|\b(?:GMT|UTC)\b/i.test(
@@ -130,6 +141,7 @@ export async function parseFeed(
             .replace(/[^\p{L}\p{N}]+/gu, " ")
             .trim();
           return {
+            directHeadlineLink: source.directHeadlineLink || undefined,
             id: await stableId(url),
             rawPublishedAt: rawDate ? String(rawDate) : undefined,
             clusterId: await stableId(normalizedTitle),

@@ -226,7 +226,7 @@ export function Shell() {
             {sources.isError
               ? "Source status unavailable — database request failed"
               : sources.data?.length
-                ? `${healthy}/${sources.data.length} sources available`
+                ? `${healthy}/${sources.data.length} feeds available`
                 : "Checking sources"}
             <span className="strip-divider">|</span>12h refresh
           </span>
@@ -306,7 +306,14 @@ export function Shell() {
                 <p role="alert">{search.error.message}</p>
               ) : search.data?.items.length ? (
                 search.data.items.map((e) => (
-                  <button key={e.id} onClick={() => navigate(`/event/${e.id}`)}>
+                  <button
+                    key={e.id}
+                    onClick={() =>
+                      e.directHeadlineLink
+                        ? window.location.assign(e.url)
+                        : navigate(`/event/${e.id}`)
+                    }
+                  >
                     <span>
                       {e.headline}
                       <small>

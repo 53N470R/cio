@@ -381,7 +381,13 @@ export function BriefPage() {
                   <ol className="brief-links">
                     {section.events.map((e) => (
                       <li key={e.id}>
-                        <Link to={`/event/${e.id}`}>{e.headline}</Link>
+                        <Link
+                          to={e.directHeadlineLink ? e.url : `/event/${e.id}`}
+                          target={e.directHeadlineLink ? "_blank" : undefined}
+                          rel={e.directHeadlineLink ? "noreferrer" : undefined}
+                        >
+                          {e.headline}
+                        </Link>
                         <a href={e.url} target="_blank" rel="noreferrer">
                           {e.sourceName}
                           <ArrowUpRight size={11} />
@@ -505,11 +511,13 @@ export function SourcesPage() {
           <Panel title="Coverage & methodology">
             <div className="prose">
               <p>
-                All {query.data.length} configured sources are listed
-                immediately. News is served from stored records. Feeds refresh
-                every 12 hours; the scheduler checks eligibility internally and
-                processes due batches back to back. Provider failures remain
-                visible.
+                All {query.data.length} configured feed endpoints from{" "}
+                {new Set(query.data.map((s) => s.publisherId)).size} publishers
+                are listed immediately. News is served from stored records.
+                Feeds refresh every 12 hours; the scheduler checks eligibility
+                internally and processes due batches back to back, with a
+                maximum of 180 feeds per scheduler tick. A full initial sweep
+                can span several minutes. Provider failures remain visible.
               </p>
               <p>
                 Coverage is an observed sample of central banks, regulators,

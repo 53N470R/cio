@@ -30,3 +30,15 @@ These are findings about inspected surfaces, not proof that an institution has n
 [EIA daily Cushing WTI history](https://www.eia.gov/dnav/pet/hist/RWTCd.htm) returned HTTP 200 and the actual published daily table. A local parser verification produced 497 observations for the two-year window beginning 2024-10-16, through 2026-10-14. The adapter checks dataset headings, weekly calendar rows and numeric observations; source-format changes fail closed to a stale cached series. Missing days are absent. It uses a public government dataset without API credentials. Brent was not added because one reliable oil series satisfies this increment.
 
 Cross-source matching is deliberately conservative and deterministic. It does not merge generic infrastructure plans, mismatched currency/value, distinct explicit funding rounds, or announcement/completion milestones. Existing historical duplicate rows are not automatically rewritten; ambiguous or out-of-window coverage can still remain separate. Matching provenance is stored on each remapped article.
+
+### 636-feed expansion — 25 October 2026
+
+The catalogue now has exactly **636 unique HTTPS feed endpoints from 263 distinct publishers/institutions**. It retains the existing 116 entries and adds 520 verified endpoints. Multiple topic feeds from one organization count as one publisher. UK public bodies are identified individually as institutions.
+
+See [dated endpoint evidence](2026-10-25-636-feeds.json) for discovery URLs, successful HTTP status, bounded response size, parsed dated-item counts and article-URL-set fingerprints. Exact duplicate article sets among the additions were excluded. Partial overlap is expected; canonical article URLs and transaction clustering prevent double counting. Verification does not guarantee future availability, and configured feeds are not displayed as healthy until production checks them.
+
+Coverage adds institutional announcements, central-bank publications and economic indicators, sector announcements, and attributed issuer-release headlines from PR.com, PR Newswire and Pressat. Government and issuer announcements are not independent confirmation of an investment. No account-only feeds, full article scraping, bypasses, AI classification or synthetic events were added. Retired Newswire endpoints, blocked GlobeNewswire responses, account-gated EIN feeds, and RSS uses incompatible with publisher restrictions were excluded.
+
+PR.com additions retain headline text, publisher attribution and functional headline links directly to the original release, as its [RSS terms](https://www.pr.com/terms-of-use) require. No excerpts or images are retained for these additions. Government metadata links retain attribution; the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) applies where indicated by the issuing body.
+
+News remains served from stored records. Every source has a minimum 12-hour refresh interval. The internal minutely eligibility check dispatches at most 30 successive six-feed batches, so an initial 636-feed sweep needs at least four ticks plus network time; failures and backoff can extend it.

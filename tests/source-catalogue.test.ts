@@ -81,20 +81,33 @@ test("new catalogue entries match successful dated production-parser evidence", 
       "utf8",
     ),
   );
-  for (const source of SOURCES.slice(9)) {
-    const specialist = JSON.parse(
-      await readFile(
-        new URL(
-          "../docs/source-evidence/2026-10-25-specialists.json",
-          import.meta.url,
-        ),
-        "utf8",
+  const specialist = JSON.parse(
+    await readFile(
+      new URL(
+        "../docs/source-evidence/2026-10-25-specialists.json",
+        import.meta.url,
       ),
-    );
-    const check = [
+      "utf8",
+    ),
+  );
+  const expanded = JSON.parse(
+    await readFile(
+      new URL(
+        "../docs/source-evidence/2026-10-25-636-feeds.json",
+        import.meta.url,
+      ),
+      "utf8",
+    ),
+  );
+  const checks = new Map(
+    [
       ...evidence.verifiedSources,
       ...specialist.verifiedSources,
-    ].find((x: any) => x.id === source.id);
+      ...expanded.verifiedSources,
+    ].map((x: any) => [x.id, x]),
+  );
+  for (const source of SOURCES.slice(9)) {
+    const check: any = checks.get(source.id);
     assert.ok(check, source.id);
     assert.equal(check.url, source.url);
     assert.equal(check.publisherId, source.publisherId);
@@ -102,4 +115,54 @@ test("new catalogue entries match successful dated production-parser evidence", 
     assert.ok(check.usableItems > 0 && check.datedItems > 0, source.id);
     assert.ok(check.bytes <= 1_500_000);
   }
+});
+test("expanded catalogue contains exactly 636 distinct endpoints and counts publishers separately", () => {
+  assert.equal(SOURCES.length, 636);
+  assert.equal(new Set(SOURCES.map((s) => s.url)).size, 636);
+  assert.ok(new Set(SOURCES.map((s) => s.publisherId)).size < SOURCES.length);
+});
+
+test("headline-only syndication preserves attribution and directs readers to the publisher", async () => {
+  const { parseFeed, extractEvent } = await import("../worker/intelligence");
+  const [article] = await parseFeed(
+    `<rss><channel><item><title>Example Capital invests USD 5 million in Atlas</title><link>https://example.org/deal</link><pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate><description>Licensed body must not be retained.</description></item></channel></rss>`,
+    {
+      id: "licensed",
+      name: "Original Publisher",
+      directHeadlineLink: true,
+      excerptMaxCharacters: 0,
+    },
+    "2026-10-25T00:00:00.000Z",
+  );
+  assert.equal(article.summary, "");
+  assert.equal(article.directHeadlineLink, true);
+  assert.equal(article.sourceName, "Original Publisher");
+  assert.equal(extractEvent(article)?.directHeadlineLink, true);
+  assert.equal(article.url, "https://example.org/deal");
+  const longHeadline = await parseFeed(
+    `<rss><channel><item><title>${"x".repeat(351)}</title><link>https://example.org/long</link></item></channel></rss>`,
+    { id: "licensed", name: "Original Publisher", directHeadlineLink: true },
+    "2026-10-25T00:00:00.000Z",
+  );
+  assert.equal(longHeadline.length, 0);
+});
+
+test("overlapping topic feeds cannot count one article as multiple investments", async () => {
+  const { parseFeed, extractEvent } = await import("../worker/intelligence");
+  const store = new Store(testDatabase());
+  await store.initializeSources();
+  const xml = `<rss><channel><item><title>Mubadala commits USD 2 billion to AI infrastructure</title><link>https://example.org/one-transaction</link><pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate></item></channel></rss>`;
+  for (const source of SOURCES.slice(0, 2)) {
+    const [article] = await parseFeed(xml, source, "2026-10-25T00:00:00.000Z");
+    await store.saveArticle(article, extractEvent(article));
+  }
+  assert.equal((await store.statistics({})).eventCount, 1);
+  assert.equal(
+    (
+      await store.db
+        .prepare("SELECT COUNT(*) count FROM articles")
+        .first<{ count: number }>()
+    )?.count,
+    1,
+  );
 });

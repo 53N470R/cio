@@ -365,11 +365,12 @@ export class Store {
         events: list.items
           .filter((e) => domains.some((d) => e.domains.includes(d)))
           .slice(0, 5)
-          .map(({ id, headline, sourceName, url }) => ({
+          .map(({ id, headline, sourceName, url, directHeadlineLink }) => ({
             id,
             headline,
             sourceName,
             url,
+            directHeadlineLink,
           })),
       })),
       questions: [

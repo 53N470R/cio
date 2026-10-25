@@ -102,8 +102,8 @@ export function DashboardPage() {
             <Radio size={12} />
             <span>
               Observed sample from {dashboard.data.sources.length} configured
-              sources. Publication and retrieval delays apply. Counts reflect
-              the selected period.
+              feeds. Publication and retrieval delays apply. Counts reflect the
+              selected period.
             </span>
             <Link to="/sources">
               Coverage & methodology <ArrowUpRight size={12} />

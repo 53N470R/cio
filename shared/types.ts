@@ -16,6 +16,7 @@ export interface Evidence {
   reason?: string;
 }
 export interface Article {
+  directHeadlineLink?: boolean;
   clusterMatch?: {
     method: "transaction_identity";
     originalClusterId: string;
@@ -60,6 +61,7 @@ export interface EventRecord extends InvestmentEvent {
 export interface SourceDefinition {
   history?: { endpoint: string; pathPrefix?: string; linkOrigins?: string[] };
   contextDomains?: string[];
+  directHeadlineLink?: boolean;
   publisherId: string;
   discoveryUrl: string;
   verifiedAt: string;
@@ -187,7 +189,13 @@ export interface Notification {
 }
 export interface BriefSection {
   title: string;
-  events: { id: string; headline: string; sourceName: string; url: string }[];
+  events: {
+    id: string;
+    headline: string;
+    sourceName: string;
+    url: string;
+    directHeadlineLink?: boolean;
+  }[];
 }
 export interface DailyBrief {
   date: string;

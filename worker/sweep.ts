@@ -44,7 +44,7 @@ export async function sweepSources(env: Env) {
   if (!env.SELF || !env.TURSO_AUTH_TOKEN) return ingest(env);
   // Separate invocations keep each batch inside the free Worker's subrequest
   // budget. The coordinator advances immediately, without minute-long gaps.
-  for (let i = 0; i <= Math.ceil(SOURCES.length / 6); i++) {
+  for (let i = 0; i < Math.min(30, Math.ceil(SOURCES.length / 6) + 1); i++) {
     const time = String(Date.now());
     const response = await env.SELF.fetch(
       new Request("https://cio.internal/internal/ingest", {

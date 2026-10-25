@@ -137,7 +137,12 @@ export function EventItem({
           </time>
           {event.watched && <span className="watch-label">WATCHED</span>}
         </div>
-        <Link className="event-headline" to={`/event/${event.id}`}>
+        <Link
+          className="event-headline"
+          to={event.directHeadlineLink ? event.url : `/event/${event.id}`}
+          target={event.directHeadlineLink ? "_blank" : undefined}
+          rel={event.directHeadlineLink ? "noreferrer" : undefined}
+        >
           {event.headline}
         </Link>
         <p className="event-excerpt">
