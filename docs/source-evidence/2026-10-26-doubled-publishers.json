@@ -45326,7 +45326,13 @@
         }
       ],
       "id": "feed-mondovisione-com-d2e82bddc3",
-      "publisherId": "publisher-mondovisione-com-9361e9719b"
+      "publisherId": "publisher-mondovisione-com-9361e9719b",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:00.386Z",
+        "lastSuccess": null,
+        "failures": 1,
+        "lastError": "Feed request or processing failed"
+      }
     },
     {
       "name": "NewsBTC",
@@ -45360,7 +45366,13 @@
         }
       ],
       "id": "feed-newsbtc-com-32d91f8580",
-      "publisherId": "publisher-newsbtc-com-9b21ecfabd"
+      "publisherId": "publisher-newsbtc-com-9b21ecfabd",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:00.386Z",
+        "lastSuccess": "2026-10-25T21:28:00.432Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "News Makers",
@@ -45394,7 +45406,13 @@
         }
       ],
       "id": "feed-newsmakers-pk-12f973dcef",
-      "publisherId": "publisher-newsmakers-pk-0553651e02"
+      "publisherId": "publisher-newsmakers-pk-0553651e02",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:00.386Z",
+        "lastSuccess": "2026-10-25T21:28:04.082Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "NewsNation",
@@ -45428,7 +45446,13 @@
         }
       ],
       "id": "feed-newsnationnow-com-63d5a18378",
-      "publisherId": "publisher-newsnationnow-com-20e1fe52ef"
+      "publisherId": "publisher-newsnationnow-com-20e1fe52ef",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:00.386Z",
+        "lastSuccess": "2026-10-25T21:28:01.013Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Newsworthy.ai Recent News",
@@ -45462,7 +45486,13 @@
         }
       ],
       "id": "feed-newsworthy-ai-6a8ee576a6",
-      "publisherId": "publisher-newsworthy-ai-ec401ce732"
+      "publisherId": "publisher-newsworthy-ai-ec401ce732",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:27.786Z",
+        "lastSuccess": "2026-10-25T21:28:29.762Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "newyorkupstate.com",
@@ -45496,7 +45526,13 @@
         }
       ],
       "id": "feed-newyorkupstate-com-78aab3f273",
-      "publisherId": "publisher-newyorkupstate-com-1da2afcb0c"
+      "publisherId": "publisher-newyorkupstate-com-1da2afcb0c",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:27.786Z",
+        "lastSuccess": "2026-10-25T21:28:29.145Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "OpenAI News",
@@ -45530,7 +45566,13 @@
         }
       ],
       "id": "feed-openai-com-bea4293d5e",
-      "publisherId": "publisher-openai-com-bb438e1309"
+      "publisherId": "publisher-openai-com-bb438e1309",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:36.390Z",
+        "lastSuccess": "2026-10-25T21:28:36.465Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Payday Report",
@@ -45564,7 +45606,13 @@
         }
       ],
       "id": "feed-paydayreport-com-d34d184705",
-      "publisherId": "publisher-paydayreport-com-d76be8e26a"
+      "publisherId": "publisher-paydayreport-com-d76be8e26a",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:36.390Z",
+        "lastSuccess": "2026-10-25T21:28:36.660Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Local Government Chronicle (LGC)",
@@ -45598,7 +45646,13 @@
         }
       ],
       "id": "feed-lgcplus-com-a23408ef90",
-      "publisherId": "publisher-lgcplus-com-316631d66b"
+      "publisherId": "publisher-lgcplus-com-316631d66b",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:36.390Z",
+        "lastSuccess": "2026-10-25T21:28:37.383Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "MAVEN'S NOTEBOOK | California Water News Central",
@@ -45632,7 +45686,13 @@
         }
       ],
       "id": "feed-mavensnotebook-com-c4293f2faa",
-      "publisherId": "publisher-mavensnotebook-com-331e59b8f5"
+      "publisherId": "publisher-mavensnotebook-com-331e59b8f5",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:36.390Z",
+        "lastSuccess": "2026-10-25T21:28:39.020Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Mediagazer",
@@ -45666,7 +45726,13 @@
         }
       ],
       "id": "feed-mediagazer-com-d255ecd1eb",
-      "publisherId": "publisher-mediagazer-com-ca6e8cd913"
+      "publisherId": "publisher-mediagazer-com-ca6e8cd913",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:43.270Z",
+        "lastSuccess": "2026-10-25T21:28:44.300Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Michigan Tech News and Stories",
@@ -45700,7 +45766,13 @@
         }
       ],
       "id": "feed-mtu-edu-c3234f1213",
-      "publisherId": "publisher-mtu-edu-895cfc9505"
+      "publisherId": "publisher-mtu-edu-895cfc9505",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:43.270Z",
+        "lastSuccess": "2026-10-25T21:28:44.451Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Steinbach News",
@@ -45734,7 +45806,13 @@
         }
       ],
       "id": "feed-mysteinbach-ca-ba7445db21",
-      "publisherId": "publisher-mysteinbach-ca-b9b8c3ffc5"
+      "publisherId": "publisher-mysteinbach-ca-b9b8c3ffc5",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:50.804Z",
+        "lastSuccess": "2026-10-25T21:28:52.943Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Naija02",
@@ -45773,7 +45851,13 @@
         }
       ],
       "id": "feed-naija02-ng-e0911ea06d",
-      "publisherId": "publisher-naija02-ng-e85f20fd23"
+      "publisherId": "publisher-naija02-ng-e85f20fd23",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:50.804Z",
+        "lastSuccess": "2026-10-25T21:28:51.794Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "News Panorama",
@@ -45807,7 +45891,13 @@
         }
       ],
       "id": "feed-newspanorama-com-ng-1f2a7f38e1",
-      "publisherId": "publisher-newspanorama-com-ng-cf31973448"
+      "publisherId": "publisher-newspanorama-com-ng-cf31973448",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:50.804Z",
+        "lastSuccess": "2026-10-25T21:28:53.399Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Nigeria Startup News",
@@ -45841,7 +45931,13 @@
         }
       ],
       "id": "feed-nigeriastartupact-ng-7ed9feaa81",
-      "publisherId": "publisher-nigeriastartupact-ng-3b18ad3279"
+      "publisherId": "publisher-nigeriastartupact-ng-3b18ad3279",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:50.804Z",
+        "lastSuccess": "2026-10-25T21:28:51.813Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "www.northwestgeorgianews.com - RSS Results in rome/news/local of type article",
@@ -45875,7 +45971,13 @@
         }
       ],
       "id": "feed-northwestgeorgianews-com-23b6da2afe",
-      "publisherId": "publisher-northwestgeorgianews-com-6e29b2ad13"
+      "publisherId": "publisher-northwestgeorgianews-com-6e29b2ad13",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:56.400Z",
+        "lastSuccess": null,
+        "failures": 1,
+        "lastError": "Feed request or processing failed"
+      }
     },
     {
       "name": "NoTricksZone",
@@ -45909,7 +46011,13 @@
         }
       ],
       "id": "feed-notrickszone-com-734958a378",
-      "publisherId": "publisher-notrickszone-com-83d12aaed8"
+      "publisherId": "publisher-notrickszone-com-83d12aaed8",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:28:56.400Z",
+        "lastSuccess": "2026-10-25T21:28:58.821Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "NSF News",
@@ -45943,7 +46051,13 @@
         }
       ],
       "id": "feed-nsf-gov-9816183432",
-      "publisherId": "publisher-nsf-gov-fb9da68a31"
+      "publisherId": "publisher-nsf-gov-fb9da68a31",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:03.828Z",
+        "lastSuccess": "2026-10-25T21:29:04.538Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Oil & Gas 360",
@@ -45977,7 +46091,13 @@
         }
       ],
       "id": "feed-oilandgas360-com-caafcc7a73",
-      "publisherId": "publisher-oilandgas360-com-b8269a9e54"
+      "publisherId": "publisher-oilandgas360-com-b8269a9e54",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:03.828Z",
+        "lastSuccess": "2026-10-25T21:29:03.922Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Organiser",
@@ -46011,7 +46131,13 @@
         }
       ],
       "id": "feed-organiser-org-43e1d1ff68",
-      "publisherId": "publisher-organiser-org-44eb19c90f"
+      "publisherId": "publisher-organiser-org-44eb19c90f",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:03.828Z",
+        "lastSuccess": "2026-10-25T21:29:04.128Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Packaging Dive - Latest News",
@@ -46045,7 +46171,13 @@
         }
       ],
       "id": "feed-packagingdive-com-eb8b9180f3",
-      "publisherId": "publisher-packagingdive-com-c1242d3a10"
+      "publisherId": "publisher-packagingdive-com-c1242d3a10",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:03.828Z",
+        "lastSuccess": "2026-10-25T21:29:03.905Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Planning, Building & Construction Today",
@@ -46079,7 +46211,13 @@
         }
       ],
       "id": "feed-pbctoday-co-uk-c9814ddb10",
-      "publisherId": "publisher-pbctoday-co-uk-27c8733e3a"
+      "publisherId": "publisher-pbctoday-co-uk-27c8733e3a",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:08.187Z",
+        "lastSuccess": "2026-10-25T21:29:09.918Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Pakistan construction and quarry",
@@ -46118,7 +46256,13 @@
         }
       ],
       "id": "feed-pcq-com-pk-5d63061eb7",
-      "publisherId": "publisher-pcq-com-pk-3cf9287b86"
+      "publisherId": "publisher-pcq-com-pk-3cf9287b86",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:08.187Z",
+        "lastSuccess": "2026-10-25T21:29:08.512Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Perham Focus | Perham, Minnesota",
@@ -46152,7 +46296,13 @@
         }
       ],
       "id": "feed-perhamfocus-com-5c3777d4f2",
-      "publisherId": "publisher-perhamfocus-com-6c8e3a8d32"
+      "publisherId": "publisher-perhamfocus-com-6c8e3a8d32",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:15.334Z",
+        "lastSuccess": "2026-10-25T21:29:17.088Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "lehighvalleylive.com",
@@ -46186,7 +46336,13 @@
         }
       ],
       "id": "feed-lehighvalleylive-com-bc875fd7d8",
-      "publisherId": "publisher-lehighvalleylive-com-0db1c5ded2"
+      "publisherId": "publisher-lehighvalleylive-com-0db1c5ded2",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:15.334Z",
+        "lastSuccess": "2026-10-25T21:29:16.465Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "The Lever",
@@ -46220,7 +46376,13 @@
         }
       ],
       "id": "feed-levernews-com-44ab46db09",
-      "publisherId": "publisher-levernews-com-b7769aa4d6"
+      "publisherId": "publisher-levernews-com-b7769aa4d6",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:15.334Z",
+        "lastSuccess": "2026-10-25T21:29:15.732Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Lichfield Live for local, independent news, sport and what's on",
@@ -46259,7 +46421,13 @@
         }
       ],
       "id": "feed-lichfieldlive-co-uk-cd7409cfe8",
-      "publisherId": "publisher-lichfieldlive-co-uk-ea2dec0156"
+      "publisherId": "publisher-lichfieldlive-co-uk-ea2dec0156",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:15.334Z",
+        "lastSuccess": "2026-10-25T21:29:15.802Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "LION Publishers",
@@ -46293,7 +46461,13 @@
         }
       ],
       "id": "feed-lionpublishers-com-32947b41ba",
-      "publisherId": "publisher-lionpublishers-com-3d5dbb7527"
+      "publisherId": "publisher-lionpublishers-com-3d5dbb7527",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:20.659Z",
+        "lastSuccess": "2026-10-25T21:29:22.184Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Live Action News",
@@ -46332,7 +46506,13 @@
         }
       ],
       "id": "feed-liveaction-org-92041c1c8c",
-      "publisherId": "publisher-liveaction-org-974cf40cb0"
+      "publisherId": "publisher-liveaction-org-974cf40cb0",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:20.659Z",
+        "lastSuccess": "2026-10-25T21:29:22.182Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Lobangsiah.Sg",
@@ -46366,7 +46546,13 @@
         }
       ],
       "id": "feed-lobangsiah-sg-8226e8f53f",
-      "publisherId": "publisher-lobangsiah-sg-e55ace22a4"
+      "publisherId": "publisher-lobangsiah-sg-e55ace22a4",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:28.401Z",
+        "lastSuccess": "2026-10-25T21:29:29.846Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "LOOKOUT",
@@ -46400,7 +46586,13 @@
         }
       ],
       "id": "feed-lookoutnews-org-bce20e76c5",
-      "publisherId": "publisher-lookoutnews-org-16efaa2b26"
+      "publisherId": "publisher-lookoutnews-org-16efaa2b26",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:28.401Z",
+        "lastSuccess": "2026-10-25T21:29:28.919Z",
+        "failures": 0,
+        "lastError": null
+      }
     },
     {
       "name": "Lowyat.NET",
@@ -46434,7 +46626,81 @@
         }
       ],
       "id": "feed-lowyat-net-91b11ea4f9",
-      "publisherId": "publisher-lowyat-net-6a56287a27"
+      "publisherId": "publisher-lowyat-net-6a56287a27",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T21:29:28.401Z",
+        "lastSuccess": "2026-10-25T21:29:28.896Z",
+        "failures": 0,
+        "lastError": null
+      }
+    },
+    {
+      "name": "The Mac Observer",
+      "url": "https://www.macobserver.com/feed/",
+      "website": "https://www.macobserver.com/",
+      "discoveryCollection": "https://github.com/tfederman/fountain-of-rss",
+      "publisherDomain": "macobserver.com",
+      "language": "en-US",
+      "country": "",
+      "priority": 1,
+      "feedTitle": "The Mac Observer",
+      "checkedAt": "2026-10-25T20:32:57.785Z",
+      "status": 200,
+      "bytes": 78629,
+      "usableItems": 40,
+      "datedItems": 40,
+      "businessItems": 3,
+      "latest": "2026-10-25T15:03:10.000Z",
+      "fingerprint": "08ac22e7029c407c8cbf6431570b2b11a766a0712db927a02eeeb2d44a7a3c74",
+      "redirects": [],
+      "headlines": [
+        {
+          "headline": "Apple Investigates A Fix For The Narrow Safari Layout On iPhone Duo",
+          "url": "https://www.macobserver.com/news/apple-investigates-a-fix-for-the-narrow-safari-layout-on-iphone-duo/",
+          "publishedAt": "2026-10-25T01:49:21.000Z"
+        },
+        {
+          "headline": "Apple Passes NVIDIA in Market Value on iPhone Duo Launch Day",
+          "url": "https://www.macobserver.com/news/apple-passes-nvidia-in-market-value-on-iphone-duo-launch-day/",
+          "publishedAt": "2026-10-23T16:54:02.000Z"
+        }
+      ],
+      "id": "feed-macobserver-com-5efaa1813d",
+      "publisherId": "publisher-macobserver-com-d38d1b462b"
+    },
+    {
+      "name": "Manufacturing Dive - Latest News",
+      "url": "https://www.manufacturingdive.com/feeds/news/",
+      "website": "https://www.manufacturingdive.com/news/",
+      "discoveryCollection": "https://github.com/tfederman/fountain-of-rss",
+      "publisherDomain": "manufacturingdive.com",
+      "language": "en-us",
+      "country": "",
+      "priority": 1,
+      "feedTitle": "Manufacturing Dive - Latest News",
+      "checkedAt": "2026-10-25T20:33:06.473Z",
+      "status": 200,
+      "bytes": 10291,
+      "usableItems": 10,
+      "datedItems": 10,
+      "businessItems": 3,
+      "latest": "2026-10-23T16:42:00.000Z",
+      "fingerprint": "acd5719143c76fddf74dc8fdd226039facb9b3364c4c8849aaf867c99651ee9b",
+      "redirects": [],
+      "headlines": [
+        {
+          "headline": "US Steel to invest nearly $3B in hot strip mill near Pittsburgh",
+          "url": "https://www.manufacturingdive.com/news/us-steel-invest-3b-hot-strip-mill-near-pittsburgh-edgar-thomson/833835/",
+          "publishedAt": "2026-10-23T16:42:00.000Z"
+        },
+        {
+          "headline": "Trump signs infrastructure manufacturing law; Eli Lilly, BAE expand",
+          "url": "https://www.manufacturingdive.com/news/trump-signs-critical-infrastructure-manufacturing-feasibility-act-lilly-bae-systems/833768/",
+          "publishedAt": "2026-10-22T15:15:00.000Z"
+        }
+      ],
+      "id": "feed-manufacturingdive-com-bcd7a1f444",
+      "publisherId": "publisher-manufacturingdive-com-aba6d239a6"
     }
   ],
   "retiredSources": [
@@ -46510,8 +46776,8 @@
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-provided public RSS/Atom headline metadata with original attribution and links. Headlines only; no article bodies, images, paywall access or full-text scraping. Feed reachability is separate from runtime availability."
       },
-      "replacementSourceId": "feed-mondovisione-com-d2e82bddc3",
-      "replacementPublisherId": "publisher-mondovisione-com-9361e9719b"
+      "replacementSourceId": "feed-macobserver-com-5efaa1813d",
+      "replacementPublisherId": "publisher-macobserver-com-d38d1b462b"
     },
     {
       "id": "feed-insidermonkey-com-193a6866ab",
@@ -47110,8 +47376,8 @@
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-provided public RSS/Atom headline metadata with original attribution and links. Headlines only; no article bodies, images, paywall access or full-text scraping. Feed reachability is separate from runtime availability."
       },
-      "replacementSourceId": "feed-mondovisione-com-d2e82bddc3",
-      "replacementPublisherId": "publisher-mondovisione-com-9361e9719b"
+      "replacementSourceId": "feed-macobserver-com-5efaa1813d",
+      "replacementPublisherId": "publisher-macobserver-com-d38d1b462b"
     },
     {
       "id": "feed-myfoxzone-com-ac68ab7691",
@@ -47510,8 +47776,8 @@
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-provided public RSS/Atom headline metadata with original attribution and links. Headlines only; no article bodies, images, paywall access or full-text scraping. Feed reachability is separate from runtime availability."
       },
-      "replacementSourceId": "feed-northwestgeorgianews-com-23b6da2afe",
-      "replacementPublisherId": "publisher-northwestgeorgianews-com-6e29b2ad13"
+      "replacementSourceId": "feed-manufacturingdive-com-bcd7a1f444",
+      "replacementPublisherId": "publisher-manufacturingdive-com-aba6d239a6"
     },
     {
       "id": "feed-helpnetsecurity-com-194da7a503",
@@ -47912,6 +48178,56 @@
       },
       "replacementSourceId": "feed-lowyat-net-91b11ea4f9",
       "replacementPublisherId": "publisher-lowyat-net-6a56287a27"
+    },
+    {
+      "id": "feed-mondovisione-com-d2e82bddc3",
+      "publisherId": "publisher-mondovisione-com-9361e9719b",
+      "name": "News Articles",
+      "url": "https://mondovisione.com/media-and-resources/news/rss",
+      "observedAt": "2026-10-25T21:28:00.386Z",
+      "observedError": "Feed request or processing failed",
+      "reason": "The verified public feed failed from Cloudflare. No bypass or fabricated availability; replaced with an independently verified publisher. Historical records and this source definition are retained.",
+      "definition": {
+        "id": "feed-mondovisione-com-d2e82bddc3",
+        "publisherId": "publisher-mondovisione-com-9361e9719b",
+        "name": "News Articles",
+        "url": "https://mondovisione.com/media-and-resources/news/rss",
+        "website": "https://www.mondovisione.com/media-and-resources/news/",
+        "discoveryUrl": "https://github.com/rumca-js/awesome-database-feeds",
+        "verifiedAt": "2026-10-25T20:33:34.638Z",
+        "reliability": "editorial",
+        "intervalSeconds": 43200,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "contentPolicy": "Publisher-provided public RSS/Atom headline metadata with original attribution and links. Headlines only; no article bodies, images, paywall access or full-text scraping. Feed reachability is separate from runtime availability."
+      },
+      "replacementSourceId": "feed-macobserver-com-5efaa1813d",
+      "replacementPublisherId": "publisher-macobserver-com-d38d1b462b"
+    },
+    {
+      "id": "feed-northwestgeorgianews-com-23b6da2afe",
+      "publisherId": "publisher-northwestgeorgianews-com-6e29b2ad13",
+      "name": "www.northwestgeorgianews.com - RSS Results in rome/news/local of type article",
+      "url": "https://www.northwestgeorgianews.com/search/?f=rss&t=article&c=rome/news/local&l=50&s=start_time&sd=desc",
+      "observedAt": "2026-10-25T21:28:56.400Z",
+      "observedError": "Feed request or processing failed",
+      "reason": "The verified public feed failed from Cloudflare. No bypass or fabricated availability; replaced with an independently verified publisher. Historical records and this source definition are retained.",
+      "definition": {
+        "id": "feed-northwestgeorgianews-com-23b6da2afe",
+        "publisherId": "publisher-northwestgeorgianews-com-6e29b2ad13",
+        "name": "www.northwestgeorgianews.com - RSS Results in rome/news/local of type article",
+        "url": "https://www.northwestgeorgianews.com/search/?f=rss&t=article&c=rome/news/local&l=50&s=start_time&sd=desc",
+        "website": "https://www.northwestgeorgianews.com/search/?f=rss&t=article&c=rome/news/local&l=50&s=start_time&sd=desc",
+        "discoveryUrl": "https://github.com/tfederman/fountain-of-rss",
+        "verifiedAt": "2026-10-25T20:34:35.713Z",
+        "reliability": "editorial",
+        "intervalSeconds": 43200,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "contentPolicy": "Publisher-provided public RSS/Atom headline metadata with original attribution and links. Headlines only; no article bodies, images, paywall access or full-text scraping. Feed reachability is separate from runtime availability."
+      },
+      "replacementSourceId": "feed-manufacturingdive-com-bcd7a1f444",
+      "replacementPublisherId": "publisher-manufacturingdive-com-aba6d239a6"
     }
   ]
 }
