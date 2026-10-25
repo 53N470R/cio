@@ -132,3 +132,22 @@ test("production configuration schedules currency updates independently every da
   assert.ok(config.triggers.crons.includes("0 18 * * *"));
   assert.ok(config.triggers.crons.includes("* * * * *"));
 });
+
+test("HTTP 200 empty feeds cannot be marked available", async () => {
+  const { ingest } = await import("../worker/ingestion");
+  const db = testDatabase();
+  const result = await ingest(
+    { DB: db } as import("../shared/types").Env,
+    async () =>
+      new Response("<rss><channel><title>Empty feed</title></channel></rss>"),
+    "2026-10-26T00:00:00Z",
+    1,
+  );
+  assert.equal(result.failures, 1);
+  const health = (await new Store(db).sourceHealth()).find(
+    (s) => s.lastAttempt,
+  )!;
+  assert.equal(health.lastSuccess, null);
+  assert.equal(health.failures, 1);
+  assert.match(health.lastError!, /no usable feed items/);
+});

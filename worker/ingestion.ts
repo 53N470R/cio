@@ -138,6 +138,8 @@ export async function ingest(
           fetched.articles = source.history
             ? await parseHistory(body, source, clock())
             : await parseFeed(body, source, clock());
+          if (!source.history && !fetched.articles.length)
+            throw new Error("Provider response contains no usable feed items");
           if (source.history) {
             const pages = Number(response.headers.get("X-WP-TotalPages"));
             if (!Number.isSafeInteger(pages) || pages < 1 || pages > 10000)
