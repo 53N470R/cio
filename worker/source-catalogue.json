@@ -1,7 +1,7 @@
 [
   {
     "id": "admo-economy",
-    "name": "Abu Dhabi Media Office · Economy",
+    "name": "Abu Dhabi Media Office \u00b7 Economy",
     "url": "https://www.mediaoffice.abudhabi/en/economy/rss/",
     "website": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
     "reliability": "official",
@@ -13,7 +13,7 @@
   },
   {
     "id": "admo-energy",
-    "name": "Abu Dhabi Media Office · Energy",
+    "name": "Abu Dhabi Media Office \u00b7 Energy",
     "url": "https://www.mediaoffice.abudhabi/en/energy/rss/",
     "website": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
     "reliability": "official",
@@ -25,7 +25,7 @@
   },
   {
     "id": "rbi-press",
-    "name": "Reserve Bank of India · Press Releases",
+    "name": "Reserve Bank of India \u00b7 Press Releases",
     "url": "https://rbi.org.in/pressreleases_rss.xml",
     "website": "https://www.rbi.org.in/Scripts/rss.aspx",
     "reliability": "official",
@@ -37,7 +37,7 @@
   },
   {
     "id": "nse-announcements",
-    "name": "NSE India · Corporate Announcements",
+    "name": "NSE India \u00b7 Corporate Announcements",
     "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
     "website": "https://www.nseindia.com/static/rss-feed",
     "reliability": "official",
@@ -50,7 +50,7 @@
   },
   {
     "id": "business-standard-releases",
-    "name": "Business Standard · ANI Press Releases",
+    "name": "Business Standard \u00b7 ANI Press Releases",
     "url": "https://www.business-standard.com/rss/content/press-releases-ani-22304.rss",
     "website": "https://www.business-standard.com/rss-feeds/listing",
     "reliability": "issuer_release",
@@ -62,7 +62,7 @@
   },
   {
     "id": "prnewswire",
-    "name": "PR Newswire · Financial Services",
+    "name": "PR Newswire \u00b7 Financial Services",
     "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
     "website": "https://www.prnewswire.com/rss/",
     "reliability": "issuer_release",
@@ -74,7 +74,7 @@
   },
   {
     "id": "prnewswire-deals",
-    "name": "PR Newswire · Mergers & Acquisitions",
+    "name": "PR Newswire \u00b7 Mergers & Acquisitions",
     "url": "https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss",
     "website": "https://www.prnewswire.com/rss/",
     "reliability": "issuer_release",
@@ -1263,5 +1263,270 @@
     "contentPolicy": "Editorial sustainability, energy and investment news. Free browser-based display of RSS headlines and up to 140 characters of feed teaser, attributed and linked to ESG News. No paid service, commercial gain, images, full articles or rewritten source content.",
     "termsUrl": "https://esgnews.com/copyright/",
     "excerptMaxCharacters": 140
+  },
+  {
+    "id": "abernathy-family-office",
+    "name": "The Abernathy Group II Family Office",
+    "publisherId": "abernathy-family-office",
+    "url": "https://abernathygroupfamilyoffice.com/feed/",
+    "website": "https://abernathygroupfamilyoffice.com/",
+    "discoveryUrl": "https://abernathygroupfamilyoffice.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "family-offices"
+    ],
+    "history": {
+      "endpoint": "https://abernathygroupfamilyoffice.com/wp-json/wp/v2/posts"
+    }
+  },
+  {
+    "id": "crestbridge-fiduciary",
+    "name": "Crestbridge Fiduciary Limited",
+    "publisherId": "crestbridge-fiduciary",
+    "url": "https://www.crestfos.com/feed/",
+    "website": "https://www.crestfos.com/",
+    "discoveryUrl": "https://www.crestfos.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 240,
+    "contentPolicy": "Publisher permits copying with attribution; retain attributed headline, publication date, link and a brief excerpt only, never full article bodies.",
+    "contextDomains": [
+      "family-offices"
+    ],
+    "history": {
+      "endpoint": "https://www.crestfos.com/wp-json/wp/v2/posts"
+    },
+    "termsUrl": "https://www.crestfos.com/copyright-notice/"
+  },
+  {
+    "id": "pittco-management",
+    "name": "Pittco Management",
+    "publisherId": "pittco-management",
+    "url": "https://pittcomanagement.com/feed/",
+    "website": "https://pittcomanagement.com/",
+    "discoveryUrl": "https://pittcomanagement.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "family-offices"
+    ],
+    "history": {
+      "endpoint": "https://pittcomanagement.com/wp-json/wp/v2/posts",
+      "linkOrigins": [
+        "https://www.prnewswire.com",
+        "https://www.businesswire.com"
+      ]
+    }
+  },
+  {
+    "id": "raffles-family-office",
+    "name": "Raffles Family Office",
+    "publisherId": "raffles-family-office",
+    "url": "https://www.rafflesgroup.co/feed/",
+    "website": "https://www.rafflesgroup.co/",
+    "discoveryUrl": "https://www.rafflesgroup.co/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "family-offices"
+    ]
+  },
+  {
+    "id": "tolleson-wealth",
+    "name": "Tolleson Wealth Management",
+    "publisherId": "tolleson-wealth",
+    "url": "https://www.tollesonwealth.com/feed/",
+    "website": "https://www.tollesonwealth.com/",
+    "discoveryUrl": "https://www.tollesonwealth.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "family-offices"
+    ]
+  },
+  {
+    "id": "htgf",
+    "name": "High-Tech Gr\u00fcnderfonds",
+    "publisherId": "htgf",
+    "url": "https://www.htgf.de/en/feed/",
+    "website": "https://www.htgf.de/",
+    "discoveryUrl": "https://www.htgf.de/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "venture-capital"
+    ],
+    "history": {
+      "endpoint": "https://www.htgf.de/wp-json/wp/v2/posts",
+      "pathPrefix": "/en/"
+    }
+  },
+  {
+    "id": "version-one",
+    "name": "Version One Ventures",
+    "publisherId": "version-one",
+    "url": "https://versionone.vc/feed/",
+    "website": "https://versionone.vc/",
+    "discoveryUrl": "https://versionone.vc/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "venture-capital"
+    ],
+    "history": {
+      "endpoint": "https://versionone.vc/wp-json/wp/v2/posts"
+    }
+  },
+  {
+    "id": "peak-capital",
+    "name": "Peak Capital",
+    "publisherId": "peak-capital",
+    "url": "https://peak.capital/feed/",
+    "website": "https://peak.capital/",
+    "discoveryUrl": "https://peak.capital/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "venture-capital"
+    ]
+  },
+  {
+    "id": "panache-ventures",
+    "name": "Panache Ventures",
+    "publisherId": "panache-ventures",
+    "url": "https://www.panache.vc/blog-feed.xml",
+    "website": "https://www.panache.vc/",
+    "discoveryUrl": "https://www.panache.vc/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "venture-capital"
+    ]
+  },
+  {
+    "id": "keensight-capital",
+    "name": "Keensight Capital",
+    "publisherId": "keensight-capital",
+    "url": "https://keensight.com/feed/",
+    "website": "https://keensight.com/",
+    "discoveryUrl": "https://keensight.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "official",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "contextDomains": [
+      "private-equity"
+    ],
+    "history": {
+      "endpoint": "https://keensight.com/wp-json/wp/v2/posts"
+    }
+  },
+  {
+    "id": "new-mountain-capital",
+    "name": "New Mountain Capital",
+    "publisherId": "new-mountain-capital",
+    "url": "https://www.newmountaincapital.com/feed/",
+    "website": "https://www.newmountaincapital.com/",
+    "discoveryUrl": "https://www.newmountaincapital.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "editorial",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred.",
+    "history": {
+      "endpoint": "https://www.newmountaincapital.com/wp-json/wp/v2/posts"
+    }
+  },
+  {
+    "id": "solar-power-world",
+    "name": "Solar Power World",
+    "publisherId": "solar-power-world",
+    "url": "https://www.solarpowerworldonline.com/feed/",
+    "website": "https://www.solarpowerworldonline.com/",
+    "discoveryUrl": "https://www.solarpowerworldonline.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "editorial",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+  },
+  {
+    "id": "vc-cafe",
+    "name": "VC Cafe",
+    "publisherId": "vc-cafe",
+    "url": "https://www.vccafe.com/feed/",
+    "website": "https://www.vccafe.com/",
+    "discoveryUrl": "https://www.vccafe.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "editorial",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+  },
+  {
+    "id": "the-recursive",
+    "name": "The Recursive",
+    "publisherId": "the-recursive",
+    "url": "https://www.therecursive.com/rss/",
+    "website": "https://www.therecursive.com/",
+    "discoveryUrl": "https://www.therecursive.com/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "editorial",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+  },
+  {
+    "id": "the-stack",
+    "name": "The Stack",
+    "publisherId": "the-stack",
+    "url": "https://www.thestack.technology/rss/",
+    "website": "https://www.thestack.technology/",
+    "discoveryUrl": "https://www.thestack.technology/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "editorial",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+  },
+  {
+    "id": "businesscloud",
+    "name": "BusinessCloud",
+    "publisherId": "businesscloud",
+    "url": "https://businesscloud.co.uk/feed/",
+    "website": "https://businesscloud.co.uk/",
+    "discoveryUrl": "https://businesscloud.co.uk/",
+    "verifiedAt": "2026-10-25",
+    "reliability": "editorial",
+    "intervalSeconds": 600,
+    "excerptMaxCharacters": 0,
+    "contentPolicy": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
   }
 ]

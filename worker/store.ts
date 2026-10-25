@@ -36,6 +36,7 @@ function filterSql(f: Filters, user = ""): { sql: string; args: any[] } {
     );
     args.push(f.q);
   }
+  if (f.datedOnly) parts.push("e.published_at IS NOT NULL");
   if (f.from) {
     parts.push("COALESCE(e.published_at,e.detected_at)>=?");
     args.push(f.from);
@@ -287,8 +288,17 @@ export class Store {
     return !!r.meta.changes;
   }
   async sourceHealth(): Promise<SourceHealth[]> {
-    return (await this.rows("SELECT * FROM sources ORDER BY id")).map((s) => ({
+    return (
+      await this.rows(`SELECT s.*,
+      COALESCE((SELECT MAX(CAST(substr(r.id,length('history:'||s.id||':')+1) AS INTEGER)) FROM ingestion_runs r WHERE r.id >= 'history:'||s.id||':' AND r.id < 'history:'||s.id||';' AND r.id GLOB 'history:'||s.id||':[0-9]*' AND r.completed_at IS NOT NULL),0) AS history_page,
+      (SELECT MAX(r.completed_at) FROM ingestion_runs r WHERE r.id >= 'history:'||s.id||':' AND r.id < 'history:'||s.id||';' AND r.id GLOB 'history:'||s.id||':[0-9]*') AS history_last_success,
+      EXISTS(SELECT 1 FROM ingestion_runs r WHERE r.id='history:'||s.id||':complete' AND r.completed_at IS NOT NULL) AS history_complete
+      FROM sources s ORDER BY s.id`)
+    ).map((s) => ({
       ...JSON.parse(s.definition),
+      historyPage: s.history_page,
+      historyLastSuccess: s.history_last_success,
+      historyComplete: !!s.history_complete,
       lastAttempt: s.last_attempt,
       lastSuccess: s.last_success,
       lastPublished: s.last_published,

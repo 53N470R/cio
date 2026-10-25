@@ -2,14 +2,12 @@ import { useSearchParams } from "react-router-dom";
 import { Filter } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { Filters } from "../../shared/types";
-export function useFilters(): [
-  Filters,
-  (key: string, value: string) => void,
-  string,
-] {
+export function useFilters(
+  defaultPeriod = "30",
+): [Filters, (key: string, value: string) => void, string] {
   const [p, set] = useSearchParams();
-  const rawPeriod = p.get("period") ?? "30";
-  const period = ["1", "7", "30", "90", "custom"].includes(rawPeriod)
+  const rawPeriod = p.get("period") ?? defaultPeriod;
+  const period = ["1", "7", "30", "90", "all", "custom"].includes(rawPeriod)
     ? rawPeriod
     : "30";
   const [clock, setClock] = useState(Date.now);
@@ -18,15 +16,18 @@ export function useFilters(): [
     return () => clearInterval(timer);
   }, []);
   const from =
-    period === "custom"
-      ? (p.get("from") ?? undefined)
-      : new Date(clock - Number(period) * 864e5).toISOString();
+    period === "all"
+      ? undefined
+      : period === "custom"
+        ? (p.get("from") ?? undefined)
+        : new Date(clock - Number(period) * 864e5).toISOString();
   const to =
     period === "custom" && p.get("to")
       ? `${p.get("to")}T23:59:59.999Z`
       : undefined;
   return [
     {
+      datedOnly: period === "all" || undefined,
       q: p.get("q") ?? undefined,
       from: from?.length === 10 ? `${from}T00:00:00.000Z` : from,
       to,
@@ -69,6 +70,7 @@ export function FiltersBar({
           ["7", "7D"],
           ["30", "30D"],
           ["90", "90D"],
+          ["all", "All history"],
           ["custom", "Custom"],
         ].map(([v, label]) => (
           <button

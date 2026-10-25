@@ -1,3 +1,5 @@
+Current specialist expansion: **116 feeds / 114 distinct publishers or institutions**. See [specialist endpoint evidence](2026-10-25-specialists.json) and [coverage targets, rights exclusions and production quota incident](2026-10-25-coverage-status.md). Seven public metadata collections add resumable dated history. The initial 116-source sweep requires about eight scheduled invocations when the database allowance is available; historical pagination continues in bounded background checks.
+
 # Source verification — 25 October 2026
 
 The [expansion audit](2026-10-25-expansion.json) records the expanded **100-feed / 98-institution-or-publisher** catalogue. All 91 new feeds returned HTTP 200 and usable dated articles through the production parser during this session. The nine original feeds retain their IDs and history; their latest recheck is recorded separately in the audit. Discovery links point to publisher-owned RSS directories or advertised HTML alternate-feed links. Canonical HTTPS URLs are configured directly; no redirect bypass or restricted-page scraper was added.

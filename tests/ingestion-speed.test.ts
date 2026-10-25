@@ -63,10 +63,10 @@ test("a full fast invocation ingests sixteen distinct forty-item feeds below fif
   assert.equal(result.failures, 0);
 });
 
-test("all hundred feeds receive an initial check within seven scheduled invocations", async () => {
+test("all configured feeds receive an initial check within a bounded scheduled rotation", async () => {
   const db = testDatabase();
   const seen = new Set<string>();
-  for (let minute = 0; minute < 7; minute++) {
+  for (let minute = 0; minute < Math.ceil(SOURCES.length / 16); minute++) {
     await ingest(
       { DB: db } as Env,
       async (input) => {

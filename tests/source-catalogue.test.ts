@@ -82,7 +82,19 @@ test("new catalogue entries match successful dated production-parser evidence", 
     ),
   );
   for (const source of SOURCES.slice(9)) {
-    const check = evidence.verifiedSources.find((x: any) => x.id === source.id);
+    const specialist = JSON.parse(
+      await readFile(
+        new URL(
+          "../docs/source-evidence/2026-10-25-specialists.json",
+          import.meta.url,
+        ),
+        "utf8",
+      ),
+    );
+    const check = [
+      ...evidence.verifiedSources,
+      ...specialist.verifiedSources,
+    ].find((x: any) => x.id === source.id);
     assert.ok(check, source.id);
     assert.equal(check.url, source.url);
     assert.equal(check.publisherId, source.publisherId);

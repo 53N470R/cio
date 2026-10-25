@@ -58,6 +58,8 @@ export interface EventRecord extends InvestmentEvent {
   unread?: boolean;
 }
 export interface SourceDefinition {
+  history?: { endpoint: string; pathPrefix?: string; linkOrigins?: string[] };
+  contextDomains?: string[];
   publisherId: string;
   discoveryUrl: string;
   verifiedAt: string;
@@ -73,6 +75,9 @@ export interface SourceDefinition {
   contentPolicy: string;
 }
 export interface SourceHealth extends SourceDefinition {
+  historyLastSuccess?: string | null;
+  historyPage?: number;
+  historyComplete?: boolean;
   lastModified: string | null;
   lastAttempt: string | null;
   lastSuccess: string | null;
@@ -112,6 +117,7 @@ export interface Statistics {
   activity: { date: string; count: number }[];
 }
 export interface Filters {
+  datedOnly?: boolean;
   domain?: string;
   q?: string;
   from?: string;

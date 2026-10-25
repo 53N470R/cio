@@ -223,9 +223,11 @@ export function Shell() {
         <div className="system-strip">
           <span>
             <span className={`status-light ${healthy ? "" : "warning"}`} />
-            {sources.data?.length
-              ? `${healthy}/${sources.data.length} sources available`
-              : "Checking sources"}
+            {sources.isError
+              ? "Source status unavailable — database request failed"
+              : sources.data?.length
+                ? `${healthy}/${sources.data.length} sources available`
+                : "Checking sources"}
             <span className="strip-divider">|</span>60s screen refresh
           </span>
           <button

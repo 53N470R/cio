@@ -70,19 +70,22 @@ export const classificationRules: [string, RegExp][] = [
     "gcc",
     /\b(saudi|uae|united arab emirates|abu dhabi|dubai|qatar|kuwait|bahrain|oman|gcc|adia|mubadala|adq|pif)\b/i,
   ],
-  ["family-offices", /\bfamily offic(?:e|es)\b/i],
+  ["family-offices", /\bfamily(?: investment)? offic(?:e|es)\b/i],
   [
     "sovereign-wealth",
     /\b(sovereign wealth|sovereign fund|adia|mubadala|adq|public investment fund|qatar investment authority|gic|temasek)\b/i,
   ],
-  ["private-equity", /\b(private equity|buyout|buy-out|leveraged buyout)\b/i],
+  [
+    "private-equity",
+    /\b(private equity|growth equity|growth buyout|buyout|buy-out|leveraged buyout)\b/i,
+  ],
   [
     "venture-capital",
-    /\b(venture capital|series [a-f]|seed round|funding round|startup|start-up)\b/i,
+    /\b(venture capital|series [a-f]|pre seed|seed funding|seed round|venture financing|funding round|startup|start up)\b/i,
   ],
   [
     "private-credit",
-    /\b(private credit|direct lending|debt financing|credit fund|senior secured|loan facility)\b/i,
+    /\b(private credit|private debt|unitranche|direct lending|debt financing|credit fund|senior secured|loan facility)\b/i,
   ],
   [
     "oil-gas",

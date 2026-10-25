@@ -10,10 +10,15 @@ export async function persistRecords(
 ) {
   const existing = await db
     .prepare(
-      "SELECT id,cluster_id FROM articles WHERE id IN (SELECT json_extract(value,'$.id') FROM json_each(?))",
+      "SELECT a.id,a.cluster_id,e.id event_id,(SELECT json_group_array(domain) FROM event_domains WHERE event_id=a.cluster_id) domains FROM articles a LEFT JOIN events e ON e.id=a.cluster_id WHERE a.id IN (SELECT json_extract(value,'$.id') FROM json_each(?))",
     )
     .bind(JSON.stringify(articles.map((a) => ({ id: a.id }))))
-    .all<{ id: string; cluster_id: string }>();
+    .all<{
+      id: string;
+      cluster_id: string;
+      event_id: string | null;
+      domains: string;
+    }>();
   const canonicalClusters = new Map(
     existing.results.map((a) => [a.id, a.cluster_id]),
   );
@@ -36,6 +41,22 @@ export async function persistRecords(
     id: remap.get(e.id) ?? e.id,
     clusterId: remap.get(e.clusterId) ?? e.clusterId,
   }));
+  // Repeated non-conditional feeds usually contain the same URLs. They need
+  // neither candidate-window scans nor another multi-table insert transaction.
+  const existingArticles = new Map(existing.results.map((a) => [a.id, a]));
+  articles = articles.filter((a) => {
+    const known = existingArticles.get(a.id);
+    if (!known) return true;
+    const domains = new Set(JSON.parse(known.domains ?? "[]") as string[]);
+    return events.some(
+      (event) =>
+        event.id === a.clusterId &&
+        (!known.event_id || event.domains.some((d) => !domains.has(d))),
+    );
+  });
+  if (!articles.length) return { articles: 0, events: 0 };
+  const incomingClusters = new Set(articles.map((a) => a.clusterId));
+  events = events.filter((e) => incomingClusters.has(e.id));
   // Exact URL/title identities take precedence. Additional matches require explicit
   // named counterparties, compatible amounts/status and a narrow publication window.
   const dates = events
@@ -90,7 +111,12 @@ export async function persistRecords(
     clusterId: matched.get(event.clusterId) ?? event.clusterId,
   }));
   const newNotifications = JSON.stringify(
-    events.filter((e) => !existingIds.has(e.id)),
+    events.filter(
+      (e) =>
+        !existingIds.has(e.id) &&
+        (!e.publishedAt ||
+          Date.parse(e.publishedAt) >= Date.parse(e.fetchedAt) - 30 * 864e5),
+    ),
   );
   const a = JSON.stringify(articles),
     e = JSON.stringify(events),
@@ -134,6 +160,11 @@ export async function persistRecords(
     db
       .prepare(
         "INSERT OR IGNORE INTO event_domains(event_id,domain) SELECT json_extract(e.value,'$.id'),d.value FROM json_each(?) e,json_each(e.value,'$.domains') d",
+      )
+      .bind(e),
+    db
+      .prepare(
+        "UPDATE events SET record=json_set(record,'$.domains',json((SELECT json_group_array(domain) FROM event_domains WHERE event_id=events.id))) WHERE id IN (SELECT json_extract(value,'$.id') FROM json_each(?))",
       )
       .bind(e),
     db

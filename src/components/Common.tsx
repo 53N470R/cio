@@ -214,7 +214,12 @@ export function StatCards({ stats }: { stats: Statistics }) {
         <small>Reviewed against cited evidence</small>
       </div>
       <div>
-        <span className="metric-label">Awaiting review</span>
+        <span
+          className="metric-label"
+          title="An extracted amount, currency, investor role or completion claim is uncertain. Check the cited source before including it in capital totals."
+        >
+          Awaiting review
+        </span>
         <strong className={stats.reviewCount ? "gold" : ""}>
           {stats.reviewCount.toLocaleString()}
         </strong>

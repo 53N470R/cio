@@ -11,6 +11,7 @@ const app = new Hono<{
   Variables: { userId: string; store: Store };
 }>();
 const filterSchema = z.object({
+  datedOnly: z.enum(["true", "false"]).optional(),
   domain: z.string().max(60).optional(),
   q: z.string().max(200).optional(),
   from: z.iso.datetime().optional(),
@@ -30,6 +31,7 @@ const filters = (query: Record<string, string>): Filters => {
   if (r.from && r.to && r.from > r.to) throw new Error("INVALID_RANGE");
   return {
     ...r,
+    datedOnly: r.datedOnly === "true",
     bookmarked: r.bookmarked === "true",
     watched: r.watched === "true",
     unread: r.unread === "true",
@@ -175,6 +177,44 @@ app.use("*", async (c, next) => {
     }
   }
   await next();
+});
+// Only the anonymous, read-only research surface may share edge responses.
+// Keep browser caching disabled; this short internal cache reduces D1 reads.
+app.use("/api/*", async (c, next) => {
+  const cache =
+    typeof caches !== "undefined"
+      ? (caches as CacheStorage & { default: Cache }).default
+      : undefined;
+  if (
+    !cache ||
+    c.env.AUTH_MODE !== "public" ||
+    c.req.method !== "GET" ||
+    !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|market|brief)$/.test(
+      c.req.path,
+    )
+  )
+    return next();
+  const url = new URL(c.req.url);
+  url.searchParams.sort();
+  url.searchParams.set("_cio_edge_cache", "public-research-v1");
+  const key = new Request(url.toString());
+  try {
+    const hit = await cache.match(key);
+    if (hit) return new Response(hit.body, hit);
+  } catch {
+    /* Cache availability must not prevent database access. */
+  }
+  await next();
+  if (c.res.status === 200) {
+    const copy = new Response(c.res.clone().body, c.res);
+    copy.headers.set("Cache-Control", "public, max-age=60");
+    copy.headers.delete("Set-Cookie");
+    try {
+      await cache.put(key, copy);
+    } catch {
+      /* Optional edge cache. */
+    }
+  }
 });
 app.get("/api/dashboard", async (c) => {
   const store = c.get("store"),
@@ -377,6 +417,29 @@ app.onError((err, c) => {
       { error: "Invalid input. Check the submitted fields and date range." },
       400,
     );
+  const quotaError = [
+    err.message,
+    err.cause instanceof Error ? err.cause.message : "",
+  ].join(" ");
+  if (
+    /D1.*(?:free tier daily|daily row (?:read|write) limit)/i.test(quotaError)
+  ) {
+    const reset = new Date();
+    reset.setUTCHours(24, 0, 0, 0);
+    c.header(
+      "Retry-After",
+      String(Math.max(1, Math.ceil((reset.getTime() - Date.now()) / 1000))),
+    );
+    return c.json(
+      {
+        code: "D1_DAILY_QUOTA",
+        error:
+          "Cloudflare's free daily database allowance is exhausted. Research updates resume after 00:00 UTC (05:30 IST). Existing records have not been deleted.",
+        retryAt: reset.toISOString(),
+      },
+      503,
+    );
+  }
   console.error("Atlas request failed", { path: c.req.path, type: err.name });
   return c.json(
     { error: "Request failed. Check database migrations and system health." },

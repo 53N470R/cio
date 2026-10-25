@@ -1,4 +1,6 @@
 import { XMLParser, XMLValidator } from "fast-xml-parser";
+import { SOURCES } from "./providers";
+import familyOfficeAliases from "./family-office-aliases.json";
 import { classificationRules } from "../shared/domains";
 import type {
   Article,
@@ -194,9 +196,40 @@ export interface ExtractionAdapter {
 }
 export function extractEvent(article: Article): InvestmentEvent | null {
   const text = `${article.headline}. ${article.summary}`;
+  const normalized = text
+    .normalize("NFKC")
+    .replace(/[\p{Pd}_]+/gu, " ")
+    .replace(/\s+/g, " ");
   const domains = classificationRules
-    .filter(([, r]) => r.test(text))
+    .filter(([, r]) => r.test(normalized))
     .map(([id]) => id);
+  const folded = ` ${normalized
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim()} `;
+  if (
+    familyOfficeAliases.some(({ aliases }) =>
+      aliases.some((alias) =>
+        folded.includes(
+          ` ${alias
+            .toLowerCase()
+            .replace(/[^\p{L}\p{N}]+/gu, " ")
+            .trim()} `,
+        ),
+      ),
+    )
+  )
+    domains.push("family-offices");
+  // Verified publisher focus supplies context only for investment research and
+  // substantive market developments, never generic hiring or awards stories.
+  const source = SOURCES.find((s) => s.id === article.sourceId);
+  if (
+    /\b(invest(?:ment|ments|s|ed|ing|or|ors)?|fund(?:s|ing|raising)?|financ(?:e|ing)|capital|portfolio|acquir(?:es?|ed|ing)|acquisition|exit|buyout|market|credit|debt|equity|outlook|economic|interest rates?)\b/i.test(
+      normalized,
+    )
+  ) {
+    for (const domain of source?.contextDomains ?? []) domains.push(domain);
+  }
   if (article.sourceId.startsWith("admo-")) domains.push("gcc");
   if (article.sourceId === "rbi-press") domains.push("macro");
   if (article.sourceId === "nse-announcements") domains.push("public-markets");

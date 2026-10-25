@@ -13,9 +13,12 @@ import {
 } from "./providers";
 import { Store } from "./store";
 import { extractEvent, parseFeed } from "./intelligence";
+import { historyUrl, parseHistory } from "./history";
 import { persistRecords } from "./persistence";
 
 type FetchedSource = {
+  historyPage?: number;
+  historyComplete?: boolean;
   source: SourceDefinition;
   previous: SourceHealth;
   articles: Article[];
@@ -85,10 +88,23 @@ export async function ingest(
           Accept:
             "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9",
         };
-        if (previous.etag) headers["If-None-Match"] = previous.etag;
-        if (previous.lastModified)
+        const page = source.history
+          ? previous.historyComplete ||
+            (previous.historyPage &&
+              previous.lastSuccess === previous.historyLastSuccess)
+            ? 1
+            : (previous.historyPage ?? 0) + 1
+          : undefined;
+        if (source.history) headers.Accept = "application/json";
+        if (!source.history && previous.etag)
+          headers["If-None-Match"] = previous.etag;
+        if (!source.history && previous.lastModified)
           headers["If-Modified-Since"] = previous.lastModified;
-        const response = await fetchBounded(source.url, { headers }, fetcher);
+        const response = await fetchBounded(
+          source.history ? historyUrl(source, page!) : source.url,
+          { headers },
+          fetcher,
+        );
         fetched.status = response.status;
         const retryAfter = response.headers.get("retry-after");
         if (retryAfter) {
@@ -108,11 +124,19 @@ export async function ingest(
             await response.body?.cancel();
             throw new Error(`Feed HTTP ${response.status}`);
           }
-          fetched.articles = await parseFeed(
-            await readBounded(response),
-            source,
-            clock(),
-          );
+          const body = await readBounded(response);
+          fetched.articles = source.history
+            ? await parseHistory(body, source, clock())
+            : await parseFeed(body, source, clock());
+          if (source.history) {
+            const pages = Number(response.headers.get("X-WP-TotalPages"));
+            if (!Number.isSafeInteger(pages) || pages < 1 || pages > 10000)
+              throw new Error(
+                "Provider response lacks valid archive pagination",
+              );
+            fetched.historyPage = page;
+            fetched.historyComplete = page! >= pages;
+          }
           // Preserve conditional metadata only after a successful parse/write.
           fetched.previous = {
             ...previous,
@@ -217,20 +241,42 @@ export async function ingest(
               .at(-1) ?? null;
           writes.push(
             env.DB.prepare(
-              "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL,item_count=?,etag=?,last_modified=?,last_published=COALESCE(?,last_published) WHERE id=?",
+              "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL,item_count=?,etag=?,last_modified=?,last_published=MAX(COALESCE(?,last_published),COALESCE(last_published,?)) WHERE id=?",
             ).bind(
               fetched.attemptedAt,
               fetched.checkedAt,
               new Date(
-                Date.parse(fetched.checkedAt) + source.intervalSeconds * 1000,
+                Date.parse(fetched.checkedAt) +
+                  (source.history && !fetched.historyComplete
+                    ? 60
+                    : source.intervalSeconds) *
+                    1000,
               ).toISOString(),
               fetched.articles.length,
               previous.etag,
               previous.lastModified,
               lastPublished,
+              lastPublished,
               source.id,
             ),
           );
+        }
+        if (!error && fetched.historyPage && !previous.historyComplete) {
+          for (const suffix of [
+            String(fetched.historyPage),
+            ...(fetched.historyComplete ? ["complete"] : []),
+          ]) {
+            writes.push(
+              env.DB.prepare(
+                "INSERT OR IGNORE INTO ingestion_runs(id,started_at,completed_at,new_articles) VALUES(?,?,?,?)",
+              ).bind(
+                `history:${source.id}:${suffix}`,
+                fetched.attemptedAt,
+                fetched.checkedAt,
+                fetched.articles.length,
+              ),
+            );
+          }
         }
         writes.push(
           env.DB.prepare(

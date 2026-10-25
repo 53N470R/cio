@@ -1,0 +1,301 @@
+{
+  "verifiedSources": [
+    {
+      "id": "abernathy-family-office",
+      "url": "https://abernathygroupfamilyoffice.com/feed/",
+      "publisherId": "abernathy-family-office",
+      "status": 200,
+      "bytes": 17313,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://abernathygroupfamilyoffice.com/",
+      "checkedAt": "2026-10-25",
+      "history": {
+        "endpoint": "https://abernathygroupfamilyoffice.com/wp-json/wp/v2/posts"
+      },
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "crestbridge-fiduciary",
+      "url": "https://www.crestfos.com/feed/",
+      "publisherId": "crestbridge-fiduciary",
+      "status": 200,
+      "bytes": 225063,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://www.crestfos.com/",
+      "checkedAt": "2026-10-25",
+      "history": {
+        "endpoint": "https://www.crestfos.com/wp-json/wp/v2/posts"
+      },
+      "reuse": "Publisher permits copying with attribution; retain attributed headline, publication date, link and a brief excerpt only, never full article bodies."
+    },
+    {
+      "id": "pittco-management",
+      "url": "https://pittcomanagement.com/feed/",
+      "publisherId": "pittco-management",
+      "status": 200,
+      "bytes": 16563,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://pittcomanagement.com/",
+      "checkedAt": "2026-10-25",
+      "history": {
+        "endpoint": "https://pittcomanagement.com/wp-json/wp/v2/posts"
+      },
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "raffles-family-office",
+      "url": "https://www.rafflesgroup.co/feed/",
+      "publisherId": "raffles-family-office",
+      "status": 200,
+      "bytes": 231082,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://www.rafflesgroup.co/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "tolleson-wealth",
+      "url": "https://www.tollesonwealth.com/feed/",
+      "publisherId": "tolleson-wealth",
+      "status": 200,
+      "bytes": 68002,
+      "usableItems": 12,
+      "datedItems": 12,
+      "discoveryUrl": "https://www.tollesonwealth.com/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "htgf",
+      "url": "https://www.htgf.de/en/feed/",
+      "publisherId": "htgf",
+      "status": 200,
+      "bytes": 152611,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://www.htgf.de/",
+      "checkedAt": "2026-10-25",
+      "history": {
+        "endpoint": "https://www.htgf.de/wp-json/wp/v2/posts",
+        "pathPrefix": "/en/"
+      },
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "version-one",
+      "url": "https://versionone.vc/feed/",
+      "publisherId": "version-one",
+      "status": 200,
+      "bytes": 76790,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://versionone.vc/",
+      "checkedAt": "2026-10-25",
+      "history": {
+        "endpoint": "https://versionone.vc/wp-json/wp/v2/posts"
+      },
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "peak-capital",
+      "url": "https://peak.capital/feed/",
+      "publisherId": "peak-capital",
+      "status": 200,
+      "bytes": 86606,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://peak.capital/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "panache-ventures",
+      "url": "https://www.panache.vc/blog-feed.xml",
+      "publisherId": "panache-ventures",
+      "status": 200,
+      "bytes": 17965,
+      "usableItems": 20,
+      "datedItems": 20,
+      "discoveryUrl": "https://www.panache.vc/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "keensight-capital",
+      "url": "https://keensight.com/feed/",
+      "publisherId": "keensight-capital",
+      "status": 200,
+      "bytes": 155996,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://keensight.com/",
+      "checkedAt": "2026-10-25",
+      "history": {
+        "endpoint": "https://keensight.com/wp-json/wp/v2/posts"
+      },
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "new-mountain-capital",
+      "url": "https://www.newmountaincapital.com/feed/",
+      "publisherId": "new-mountain-capital",
+      "status": 200,
+      "bytes": 40058,
+      "usableItems": 5,
+      "datedItems": 5,
+      "discoveryUrl": "https://www.newmountaincapital.com/",
+      "checkedAt": "2026-10-25",
+      "history": {
+        "endpoint": "https://www.newmountaincapital.com/wp-json/wp/v2/posts"
+      },
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "solar-power-world",
+      "url": "https://www.solarpowerworldonline.com/feed/",
+      "publisherId": "solar-power-world",
+      "status": 200,
+      "bytes": 26661,
+      "usableItems": 15,
+      "datedItems": 15,
+      "discoveryUrl": "https://www.solarpowerworldonline.com/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "vc-cafe",
+      "url": "https://www.vccafe.com/feed/",
+      "publisherId": "vc-cafe",
+      "status": 200,
+      "bytes": 155642,
+      "usableItems": 6,
+      "datedItems": 6,
+      "discoveryUrl": "https://www.vccafe.com/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "the-recursive",
+      "url": "https://www.therecursive.com/rss/",
+      "publisherId": "the-recursive",
+      "status": 200,
+      "bytes": 124120,
+      "usableItems": 15,
+      "datedItems": 15,
+      "discoveryUrl": "https://www.therecursive.com/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "the-stack",
+      "url": "https://www.thestack.technology/rss/",
+      "publisherId": "the-stack",
+      "status": 200,
+      "bytes": 87801,
+      "usableItems": 15,
+      "datedItems": 15,
+      "discoveryUrl": "https://www.thestack.technology/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    },
+    {
+      "id": "businesscloud",
+      "url": "https://businesscloud.co.uk/feed/",
+      "publisherId": "businesscloud",
+      "status": 200,
+      "bytes": 80735,
+      "usableItems": 10,
+      "datedItems": 10,
+      "discoveryUrl": "https://businesscloud.co.uk/",
+      "checkedAt": "2026-10-25",
+      "history": null,
+      "reuse": "Publisher-advertised public feed; retain attributed headline, link and date only. No article bodies, restricted services or protected endpoints. No broad republication license is inferred."
+    }
+  ],
+  "limitations": "Metadata candidates are public publisher-advertised interfaces with no explicit prohibitive clause located on inspected pages. This is not an affirmative open license. Uncertain specialist rights candidates and restricted feeds were excluded.",
+  "historyChecks": [
+    {
+      "id": "abernathy-family-office",
+      "url": "https://abernathygroupfamilyoffice.com/wp-json/wp/v2/posts?_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate_gmt&per_page=40&page=1",
+      "status": 200,
+      "bytes": 31460,
+      "items": 40,
+      "dated": 40,
+      "pages": "6",
+      "events": 15
+    },
+    {
+      "id": "crestbridge-fiduciary",
+      "url": "https://www.crestfos.com/wp-json/wp/v2/posts?_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate_gmt&per_page=40&page=1",
+      "status": 200,
+      "bytes": 12193,
+      "items": 40,
+      "dated": 40,
+      "pages": "4",
+      "events": 19
+    },
+    {
+      "id": "pittco-management",
+      "url": "https://pittcomanagement.com/wp-json/wp/v2/posts?_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate_gmt&per_page=40&page=1",
+      "status": 200,
+      "bytes": 20941,
+      "items": 30,
+      "dated": 30,
+      "pages": "1",
+      "events": 0,
+      "note": "Publisher metadata links to verified PRNewswire and BusinessWire release origins; explicitly allowlisted, no redirected content fetched."
+    },
+    {
+      "id": "htgf",
+      "url": "https://www.htgf.de/wp-json/wp/v2/posts?_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate_gmt&per_page=40&page=1",
+      "status": 200,
+      "bytes": 28342,
+      "items": 20,
+      "dated": 20,
+      "pages": "64",
+      "events": 14
+    },
+    {
+      "id": "version-one",
+      "url": "https://versionone.vc/wp-json/wp/v2/posts?_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate_gmt&per_page=40&page=1",
+      "status": 200,
+      "bytes": 23328,
+      "items": 40,
+      "dated": 40,
+      "pages": "16",
+      "events": 26
+    },
+    {
+      "id": "keensight-capital",
+      "url": "https://keensight.com/wp-json/wp/v2/posts?_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate_gmt&per_page=40&page=1",
+      "status": 200,
+      "bytes": 15405,
+      "items": 40,
+      "dated": 40,
+      "pages": "6",
+      "events": 36
+    },
+    {
+      "id": "new-mountain-capital",
+      "url": "https://www.newmountaincapital.com/wp-json/wp/v2/posts?_fields=id%2Clink%2Ctitle%2Cexcerpt%2Cdate_gmt&per_page=40&page=1",
+      "status": 200,
+      "bytes": 31753,
+      "items": 40,
+      "dated": 40,
+      "pages": "7",
+      "events": 18
+    }
+  ]
+}

@@ -19,7 +19,9 @@ import { MarketStrip } from "../components/Shell";
 import { formatTime, usePreferences } from "../preferences";
 export function DashboardPage() {
   const { domain } = useParams();
-  const [filters, set, period] = useFilters();
+  const [filters, set, period] = useFilters(
+    domain && domain !== "saved" ? "all" : "30",
+  );
   const { value } = usePreferences();
   const saved = domain === "saved",
     isCommand = !domain;
