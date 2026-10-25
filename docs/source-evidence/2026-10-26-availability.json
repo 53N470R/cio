@@ -26,7 +26,13 @@
       "publisherId": "publisher-ipsnews-net-43e5e182a1",
       "name": "Inter Press Service",
       "publisherDomain": "ipsnews.net",
-      "discoveryUrl": "https://www.ipsnews.net/news/regional-categories/global/"
+      "discoveryUrl": "https://www.ipsnews.net/news/regional-categories/global/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:01:57.238Z",
+        "lastSuccess": null,
+        "failures": 1,
+        "error": "Feed HTTP 526"
+      }
     },
     {
       "url": "https://www.uktech.news/feed",
@@ -53,7 +59,13 @@
       "publisherId": "publisher-uktech-news-fef518ee3c",
       "name": "UKTN",
       "publisherDomain": "uktech.news",
-      "discoveryUrl": "https://www.uktech.news/"
+      "discoveryUrl": "https://www.uktech.news/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:01:57.238Z",
+        "lastSuccess": "2026-10-25T20:01:57.308Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://tech.eu/feed/",
@@ -80,7 +92,13 @@
       "publisherId": "publisher-tech-eu-c4d3574ef3",
       "name": "Tech.eu",
       "publisherDomain": "tech.eu",
-      "discoveryUrl": "https://tech.eu/"
+      "discoveryUrl": "https://tech.eu/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:01:57.238Z",
+        "lastSuccess": "2026-10-25T20:01:57.308Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://siliconcanals.com/feed/",
@@ -107,7 +125,13 @@
       "publisherId": "publisher-siliconcanals-com-36e70fb013",
       "name": "Silicon Canals",
       "publisherDomain": "siliconcanals.com",
-      "discoveryUrl": "https://siliconcanals.com/"
+      "discoveryUrl": "https://siliconcanals.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:01:57.238Z",
+        "lastSuccess": "2026-10-25T20:01:57.265Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://fintechnews.sg/feed/",
@@ -134,7 +158,13 @@
       "publisherId": "publisher-fintechnews-sg-e7470c8d6d",
       "name": "Fintech Singapore",
       "publisherDomain": "fintechnews.sg",
-      "discoveryUrl": "https://fintechnews.sg/"
+      "discoveryUrl": "https://fintechnews.sg/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:01:59.843Z",
+        "lastSuccess": "2026-10-25T20:02:00.521Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://fintech.global/feed/",
@@ -161,7 +191,13 @@
       "publisherId": "publisher-fintech-global-c3f6ff626c",
       "name": "FinTech Global",
       "publisherDomain": "fintech.global",
-      "discoveryUrl": "https://fintech.global/"
+      "discoveryUrl": "https://fintech.global/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:01:59.843Z",
+        "lastSuccess": "2026-10-25T20:02:00.632Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://finovate.com/feed/",
@@ -188,7 +224,13 @@
       "publisherId": "publisher-finovate-com-3f7dc11806",
       "name": "Finovate",
       "publisherDomain": "finovate.com",
-      "discoveryUrl": "https://finovate.com/"
+      "discoveryUrl": "https://finovate.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:06.085Z",
+        "lastSuccess": "2026-10-25T20:02:06.105Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://www.bankingdive.com/feeds/news/",
@@ -215,7 +257,13 @@
       "publisherId": "publisher-bankingdive-com-e225e459be",
       "name": "Banking Dive",
       "publisherDomain": "bankingdive.com",
-      "discoveryUrl": "https://www.bankingdive.com/"
+      "discoveryUrl": "https://www.bankingdive.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:06.085Z",
+        "lastSuccess": "2026-10-25T20:02:06.101Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://www.crowdfundinsider.com/feed/",
@@ -242,7 +290,13 @@
       "publisherId": "publisher-crowdfundinsider-com-52011a8cd4",
       "name": "Crowdfund Insider",
       "publisherDomain": "crowdfundinsider.com",
-      "discoveryUrl": "https://www.crowdfundinsider.com/"
+      "discoveryUrl": "https://www.crowdfundinsider.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:06.085Z",
+        "lastSuccess": null,
+        "failures": 1,
+        "error": "Feed HTTP 403"
+      }
     },
     {
       "url": "https://entrackr.com/rss",
@@ -269,7 +323,13 @@
       "publisherId": "publisher-entrackr-com-5192203deb",
       "name": "Entrackr : Latest Posts",
       "publisherDomain": "entrackr.com",
-      "discoveryUrl": "https://entrackr.com/"
+      "discoveryUrl": "https://entrackr.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:06.085Z",
+        "lastSuccess": "2026-10-25T20:02:06.103Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://techfundingnews.com/feed/",
@@ -296,7 +356,13 @@
       "publisherId": "publisher-techfundingnews-com-9524a0577d",
       "name": "Tech Funding News",
       "publisherDomain": "techfundingnews.com",
-      "discoveryUrl": "https://techfundingnews.com/"
+      "discoveryUrl": "https://techfundingnews.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:09.266Z",
+        "lastSuccess": "2026-10-25T20:02:10.071Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://inc42.com/feed/",
@@ -323,7 +389,13 @@
       "publisherId": "publisher-inc42-com-c1b70fdfc0",
       "name": "Inc42 Media",
       "publisherDomain": "inc42.com",
-      "discoveryUrl": "https://inc42.com/"
+      "discoveryUrl": "https://inc42.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:09.266Z",
+        "lastSuccess": "2026-10-25T20:02:09.297Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://tearsheet.co/feed/",
@@ -350,7 +422,13 @@
       "publisherId": "publisher-tearsheet-co-9a2c692afa",
       "name": "Tearsheet",
       "publisherDomain": "tearsheet.co",
-      "discoveryUrl": "https://tearsheet.co/"
+      "discoveryUrl": "https://tearsheet.co/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:14.980Z",
+        "lastSuccess": "2026-10-25T20:02:15.173Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://alternativecreditinvestor.com/feed/",
@@ -377,7 +455,13 @@
       "publisherId": "publisher-alternativecreditinvestor-com-75bde595c6",
       "name": "Alternative Credit Investor",
       "publisherDomain": "alternativecreditinvestor.com",
-      "discoveryUrl": "https://alternativecreditinvestor.com/"
+      "discoveryUrl": "https://alternativecreditinvestor.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:14.980Z",
+        "lastSuccess": "2026-10-25T20:02:15.321Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://www.financialplanningtoday.co.uk/?format=feed&type=rss",
@@ -404,7 +488,13 @@
       "publisherId": "publisher-financialplanningtoday-co-uk-4666b21362",
       "name": "Financial Planning Today - News for plannners and paraplanners",
       "publisherDomain": "financialplanningtoday.co.uk",
-      "discoveryUrl": "https://www.financialplanningtoday.co.uk/"
+      "discoveryUrl": "https://www.financialplanningtoday.co.uk/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:14.980Z",
+        "lastSuccess": "2026-10-25T20:02:16.127Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://www.ipe.com/8126.rss",
@@ -431,7 +521,13 @@
       "publisherId": "publisher-ipe-com-2833f2c4a5",
       "name": "IPE - Top stories",
       "publisherDomain": "ipe.com",
-      "discoveryUrl": "https://www.ipe.com/"
+      "discoveryUrl": "https://www.ipe.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:14.980Z",
+        "lastSuccess": "2026-10-25T20:02:15.320Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://www.pv-magazine.com/feed/",
@@ -458,7 +554,13 @@
       "publisherId": "publisher-pv-magazine-com-4d29c677cf",
       "name": "pv magazine Global",
       "publisherDomain": "pv-magazine.com",
-      "discoveryUrl": "https://www.pv-magazine.com/"
+      "discoveryUrl": "https://www.pv-magazine.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:18.061Z",
+        "lastSuccess": "2026-10-25T20:02:18.216Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://www.finextra.com/rss/headlines.aspx",
@@ -485,7 +587,13 @@
       "publisherId": "publisher-finextra-com-8ccae19144",
       "name": "Finextra Research Headlines",
       "publisherDomain": "finextra.com",
-      "discoveryUrl": "https://www.finextra.com/featurearticle/2406/our-rss-feeds"
+      "discoveryUrl": "https://www.finextra.com/featurearticle/2406/our-rss-feeds",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:18.061Z",
+        "lastSuccess": "2026-10-25T20:02:18.078Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://thefintechtimes.com/feed/",
@@ -512,7 +620,13 @@
       "publisherId": "publisher-thefintechtimes-com-c6521069d7",
       "name": "The Fintech Times",
       "publisherDomain": "thefintechtimes.com",
-      "discoveryUrl": "https://thefintechtimes.com/"
+      "discoveryUrl": "https://thefintechtimes.com/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:23.313Z",
+        "lastSuccess": "2026-10-25T20:02:24.663Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://trellis.net/feed/",
@@ -539,7 +653,13 @@
       "publisherId": "publisher-trellis-net-e5049713f3",
       "name": "Trellis",
       "publisherDomain": "trellis.net",
-      "discoveryUrl": "https://trellis.net/"
+      "discoveryUrl": "https://trellis.net/",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:23.313Z",
+        "lastSuccess": "2026-10-25T20:02:24.408Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://chicago.suntimes.com/rss/index.xml",
@@ -566,7 +686,13 @@
       "publisherId": "publisher-suntimes-com-2518d8ef16",
       "name": "Chicago Sun-Times",
       "publisherDomain": "suntimes.com",
-      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv"
+      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:23.313Z",
+        "lastSuccess": "2026-10-25T20:02:23.404Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://kffhealthnews.org/feed/",
@@ -593,7 +719,13 @@
       "publisherId": "publisher-kffhealthnews-org-d1931cf8cd",
       "name": "KFF Health News",
       "publisherDomain": "kffhealthnews.org",
-      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv"
+      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:23.313Z",
+        "lastSuccess": "2026-10-25T20:02:23.409Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://www.mprnews.org/feed/homepage",
@@ -620,7 +752,13 @@
       "publisherId": "publisher-mprnews-org-016464108a",
       "name": "Homepage - MPR News",
       "publisherDomain": "mprnews.org",
-      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv"
+      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:26.860Z",
+        "lastSuccess": "2026-10-25T20:02:27.101Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://time.com/feed/",
@@ -647,7 +785,13 @@
       "publisherId": "publisher-time-com-b0ac234af7",
       "name": "TIME",
       "publisherDomain": "time.com",
-      "discoveryUrl": "https://github.com/yavuz/news-feed-list-of-countries"
+      "discoveryUrl": "https://github.com/yavuz/news-feed-list-of-countries",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:26.860Z",
+        "lastSuccess": "2026-10-25T20:02:26.907Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://journalrecord.com/feed/",
@@ -674,7 +818,13 @@
       "publisherId": "publisher-journalrecord-com-dd8b80442a",
       "name": "The Journal Record",
       "publisherDomain": "journalrecord.com",
-      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv"
+      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:31.475Z",
+        "lastSuccess": "2026-10-25T20:02:31.566Z",
+        "failures": 0,
+        "error": null
+      }
     },
     {
       "url": "https://www.seattletimes.com/feed/",
@@ -701,7 +851,94 @@
       "publisherId": "publisher-seattletimes-com-6655d1d7fd",
       "name": "The Seattle Times The Seattle Times",
       "publisherDomain": "seattletimes.com",
-      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv"
+      "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv",
+      "productionObservation": {
+        "lastAttempt": "2026-10-25T20:02:31.475Z",
+        "lastSuccess": null,
+        "failures": 1,
+        "error": "Feed HTTP 403"
+      }
+    },
+    {
+      "url": "https://financialit.net/rss.xml",
+      "checkedAt": "2026-10-25T20:07:59.303Z",
+      "status": 200,
+      "bytes": 65945,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latest": "2026-10-23T13:46:43.000Z",
+      "fingerprint": "e252b210586e3e193bf017e9bed6569792346d692327ed61c4175cb72e16c1c8",
+      "headlines": [
+        {
+          "headline": "12th Edition Liquidity Management for Financial Institutions",
+          "url": "https://financialit.net/news/fintech-startups/12th-edition-liquidity-management-financial-institutions",
+          "publishedAt": "2026-10-23T13:46:43.000Z"
+        },
+        {
+          "headline": "12th Edition Liquidity Management for Financial Institutions",
+          "url": "https://financialit.net/events/12th-edition-liquidity-management-financial-institutions",
+          "publishedAt": "2026-10-23T13:44:51.000Z"
+        }
+      ],
+      "id": "availability-4800f53af566",
+      "publisherId": "publisher-financialit-net-65facf59f9",
+      "name": "Financial IT",
+      "publisherDomain": "financialit.net",
+      "discoveryUrl": "https://financialit.net/"
+    },
+    {
+      "url": "https://www.sltrib.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+      "checkedAt": "2026-10-25T20:06:37.181Z",
+      "status": 200,
+      "bytes": 21224,
+      "usableItems": 14,
+      "datedItems": 14,
+      "latest": "2026-10-25T15:45:27.000Z",
+      "fingerprint": "39632a958a281bb1dac0062f652f5c34f138f43f1f2f05b59331e17e90e0ab36",
+      "headlines": [
+        {
+          "headline": "Alexis Kelner’s weapons in the fight to protect the Wasatch Mountains? Humor, wit and a dash of garlic.",
+          "url": "https://www.sltrib.com/news/environment/2026/10/25/alexis-kelner-utah-mountain/",
+          "publishedAt": "2026-10-25T12:00:00.000Z"
+        },
+        {
+          "headline": "Navajo Nation communities ordered to evacuate ahead of expected flooding",
+          "url": "https://www.sltrib.com/news/2026/10/25/navajo-nation-communities-ordered/",
+          "publishedAt": "2026-10-25T15:45:27.000Z"
+        }
+      ],
+      "id": "availability-f4924eaa111a",
+      "publisherId": "publisher-sltrib-com-cbebd4d185",
+      "name": "The Salt Lake Tribune",
+      "publisherDomain": "sltrib.com",
+      "discoveryUrl": "https://www.sltrib.com/arc/outboundfeeds/rss/category/news/?outputType=xml"
+    },
+    {
+      "url": "https://mauinow.com/feed/",
+      "checkedAt": "2026-10-25T20:06:37.160Z",
+      "status": 200,
+      "bytes": 92264,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latest": "2026-10-25T20:00:00.000Z",
+      "fingerprint": "3fb80d355cc8a2242217b288b1115aa48f569a039fcafaca5c278ae55feccedc",
+      "headlines": [
+        {
+          "headline": "UH Cancer Center receives $2.5 million grant to expand cancer care statewide",
+          "url": "https://mauinow.com/2026/10/25/uh-cancer-center-receives-2-5-million-grant-to-expand-cancer-care-statewide/",
+          "publishedAt": "2026-10-25T20:00:00.000Z"
+        },
+        {
+          "headline": "Piʻilani Highway motorcycle accident claims the life of 37-year-old Kīhei man",
+          "url": "https://mauinow.com/2026/10/25/pi%ca%bbilani-highway-motorcycle-accident-claims-the-life-of-37-year-old-kihei-man/",
+          "publishedAt": "2026-10-25T19:01:26.000Z"
+        }
+      ],
+      "id": "availability-33f6a36c4960",
+      "publisherId": "publisher-mauinow-com-38fb3de945",
+      "name": "Maui Now",
+      "publisherDomain": "mauinow.com",
+      "discoveryUrl": "https://mauinow.com/feed/"
     }
   ],
   "retiredSources": [
@@ -725,7 +962,8 @@
         "contentPolicy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification.",
         "id": "wto-7324abb370db",
         "verifiedAt": "2026-10-25T17:46:48.982Z"
-      }
+      },
+      "replacementPublisherId": "wto"
     },
     {
       "id": "pr-com-7df97d85c021",
@@ -750,7 +988,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-7df97d85c021",
         "verifiedAt": "2026-10-25T17:35:00.526Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-d707ed81d538",
@@ -775,7 +1014,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-d707ed81d538",
         "verifiedAt": "2026-10-25T17:35:01.180Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-904a2443b22a",
@@ -800,7 +1040,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-904a2443b22a",
         "verifiedAt": "2026-10-25T17:35:01.228Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-b6eeb2fab953",
@@ -825,7 +1066,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-b6eeb2fab953",
         "verifiedAt": "2026-10-25T17:35:01.920Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-121235240cd1",
@@ -850,7 +1092,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-121235240cd1",
         "verifiedAt": "2026-10-25T17:35:01.971Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-08209cc6ff20",
@@ -875,7 +1118,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-08209cc6ff20",
         "verifiedAt": "2026-10-25T17:35:02.729Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-042f8b269e6e",
@@ -900,7 +1144,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-042f8b269e6e",
         "verifiedAt": "2026-10-25T17:35:02.691Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-66f68303b8fd",
@@ -925,7 +1170,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-66f68303b8fd",
         "verifiedAt": "2026-10-25T17:35:03.581Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-7aac0127b682",
@@ -950,7 +1196,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-7aac0127b682",
         "verifiedAt": "2026-10-25T17:35:03.580Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-dbcb759f180d",
@@ -975,7 +1222,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-dbcb759f180d",
         "verifiedAt": "2026-10-25T17:35:04.308Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-30e6f942249e",
@@ -1000,7 +1248,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-30e6f942249e",
         "verifiedAt": "2026-10-25T17:35:04.288Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-6087f2548742",
@@ -1025,7 +1274,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-6087f2548742",
         "verifiedAt": "2026-10-25T17:35:05.057Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-4d47d53d7a4c",
@@ -1050,7 +1300,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-4d47d53d7a4c",
         "verifiedAt": "2026-10-25T17:35:05.036Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-2485d83d2b3f",
@@ -1075,7 +1326,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-2485d83d2b3f",
         "verifiedAt": "2026-10-25T17:35:05.784Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-4442dbfb1c71",
@@ -1100,7 +1352,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-4442dbfb1c71",
         "verifiedAt": "2026-10-25T17:35:05.767Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-22751df1e319",
@@ -1125,7 +1378,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-22751df1e319",
         "verifiedAt": "2026-10-25T17:35:06.528Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-98c497a24298",
@@ -1150,7 +1404,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-98c497a24298",
         "verifiedAt": "2026-10-25T17:35:06.538Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-f9bf65639641",
@@ -1175,7 +1430,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-f9bf65639641",
         "verifiedAt": "2026-10-25T17:35:07.271Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-6715641693d0",
@@ -1200,7 +1456,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-6715641693d0",
         "verifiedAt": "2026-10-25T17:35:07.253Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-6a128faffb82",
@@ -1225,7 +1482,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-6a128faffb82",
         "verifiedAt": "2026-10-25T17:35:07.973Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-d1a8a78135fe",
@@ -1250,7 +1508,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-d1a8a78135fe",
         "verifiedAt": "2026-10-25T17:35:07.991Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-97ade68645c4",
@@ -1275,7 +1534,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-97ade68645c4",
         "verifiedAt": "2026-10-25T17:35:08.710Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-cb4637f8b491",
@@ -1300,7 +1560,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-cb4637f8b491",
         "verifiedAt": "2026-10-25T17:35:08.736Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-621ffab8dfb0",
@@ -1325,7 +1586,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-621ffab8dfb0",
         "verifiedAt": "2026-10-25T17:35:09.433Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-8edfa71eb835",
@@ -1350,7 +1612,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-8edfa71eb835",
         "verifiedAt": "2026-10-25T17:35:09.434Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-0de93dcd92c4",
@@ -1375,7 +1638,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-0de93dcd92c4",
         "verifiedAt": "2026-10-25T17:35:10.160Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-f57b7e2ded5b",
@@ -1400,7 +1664,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-f57b7e2ded5b",
         "verifiedAt": "2026-10-25T17:52:21.929Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-128230049533",
@@ -1425,7 +1690,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-128230049533",
         "verifiedAt": "2026-10-25T17:52:23.913Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-16ed761762c5",
@@ -1450,7 +1716,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-16ed761762c5",
         "verifiedAt": "2026-10-25T17:52:24.767Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-80c718fe2bef",
@@ -1475,7 +1742,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-80c718fe2bef",
         "verifiedAt": "2026-10-25T17:52:25.625Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-8337b53feeb4",
@@ -1500,7 +1768,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-8337b53feeb4",
         "verifiedAt": "2026-10-25T17:52:26.480Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-0b542123e2a8",
@@ -1525,7 +1794,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-0b542123e2a8",
         "verifiedAt": "2026-10-25T17:52:27.330Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-8e45b2b05c6a",
@@ -1550,7 +1820,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-8e45b2b05c6a",
         "verifiedAt": "2026-10-25T17:52:28.197Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-00c8283d3050",
@@ -1575,7 +1846,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-00c8283d3050",
         "verifiedAt": "2026-10-25T17:52:29.024Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-2d0031f6d0d9",
@@ -1600,7 +1872,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-2d0031f6d0d9",
         "verifiedAt": "2026-10-25T17:52:29.865Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-f23032d3178f",
@@ -1625,7 +1898,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-f23032d3178f",
         "verifiedAt": "2026-10-25T17:52:30.720Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-fef9108b6250",
@@ -1650,7 +1924,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-fef9108b6250",
         "verifiedAt": "2026-10-25T17:52:31.584Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-73f68e1dbece",
@@ -1675,7 +1950,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-73f68e1dbece",
         "verifiedAt": "2026-10-25T17:52:32.461Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-7d212ff3c18f",
@@ -1700,7 +1976,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-7d212ff3c18f",
         "verifiedAt": "2026-10-25T17:52:33.348Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-0b28d4b85bee",
@@ -1725,7 +2002,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-0b28d4b85bee",
         "verifiedAt": "2026-10-25T17:52:34.225Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-99636eeafabc",
@@ -1750,7 +2028,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-99636eeafabc",
         "verifiedAt": "2026-10-25T17:52:35.089Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-757137da7906",
@@ -1775,7 +2054,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-757137da7906",
         "verifiedAt": "2026-10-25T17:52:35.982Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-37835d8aeb7b",
@@ -1800,7 +2080,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-37835d8aeb7b",
         "verifiedAt": "2026-10-25T17:52:36.828Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-00b4619bc677",
@@ -1825,7 +2106,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-00b4619bc677",
         "verifiedAt": "2026-10-25T17:52:37.702Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-6f192cbfd53b",
@@ -1850,7 +2132,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-6f192cbfd53b",
         "verifiedAt": "2026-10-25T17:52:38.558Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-4febebb50c2e",
@@ -1875,7 +2158,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-4febebb50c2e",
         "verifiedAt": "2026-10-25T17:52:39.424Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-9f0d20ae0e86",
@@ -1900,7 +2184,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-9f0d20ae0e86",
         "verifiedAt": "2026-10-25T17:52:40.299Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-4fe039c1daea",
@@ -1925,7 +2210,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-4fe039c1daea",
         "verifiedAt": "2026-10-25T17:52:41.139Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-36e0b1b11c62",
@@ -1950,7 +2236,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-36e0b1b11c62",
         "verifiedAt": "2026-10-25T17:52:41.989Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-bee56fe65334",
@@ -1975,7 +2262,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-bee56fe65334",
         "verifiedAt": "2026-10-25T17:52:42.849Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-98f4ccaa5055",
@@ -2000,7 +2288,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-98f4ccaa5055",
         "verifiedAt": "2026-10-25T17:52:43.728Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-32672c9d00c0",
@@ -2025,7 +2314,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-32672c9d00c0",
         "verifiedAt": "2026-10-25T17:52:44.575Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-3013d3add1d5",
@@ -2050,7 +2340,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-3013d3add1d5",
         "verifiedAt": "2026-10-25T17:52:45.437Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-3394a14c9caa",
@@ -2075,7 +2366,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-3394a14c9caa",
         "verifiedAt": "2026-10-25T17:52:46.287Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-0c72512c59ff",
@@ -2100,7 +2392,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-0c72512c59ff",
         "verifiedAt": "2026-10-25T17:52:47.136Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-0b86afc2861c",
@@ -2125,7 +2418,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-0b86afc2861c",
         "verifiedAt": "2026-10-25T17:52:47.992Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-2a50a6a3e7dd",
@@ -2150,7 +2444,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-2a50a6a3e7dd",
         "verifiedAt": "2026-10-25T17:52:48.844Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-b5e8dba9859e",
@@ -2175,7 +2470,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-b5e8dba9859e",
         "verifiedAt": "2026-10-25T17:52:49.710Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-a03b7c9f4e8a",
@@ -2200,7 +2496,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-a03b7c9f4e8a",
         "verifiedAt": "2026-10-25T17:52:50.574Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-49510f278de2",
@@ -2225,7 +2522,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-49510f278de2",
         "verifiedAt": "2026-10-25T17:52:51.422Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-979dba82acab",
@@ -2250,7 +2548,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-979dba82acab",
         "verifiedAt": "2026-10-25T17:52:52.266Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-0e6337c0f609",
@@ -2275,7 +2574,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-0e6337c0f609",
         "verifiedAt": "2026-10-25T17:52:53.126Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-fb92b6618462",
@@ -2300,7 +2600,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-fb92b6618462",
         "verifiedAt": "2026-10-25T17:52:53.981Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-b51ebb6a839b",
@@ -2325,7 +2626,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-b51ebb6a839b",
         "verifiedAt": "2026-10-25T17:52:54.843Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-cfb25f8ffbc3",
@@ -2350,7 +2652,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-cfb25f8ffbc3",
         "verifiedAt": "2026-10-25T17:52:55.692Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-ed1e3f5e6533",
@@ -2375,7 +2678,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-ed1e3f5e6533",
         "verifiedAt": "2026-10-25T17:52:56.540Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-0147828e67b6",
@@ -2400,7 +2704,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-0147828e67b6",
         "verifiedAt": "2026-10-25T17:52:57.404Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-301cc8c580d9",
@@ -2425,7 +2730,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-301cc8c580d9",
         "verifiedAt": "2026-10-25T17:52:58.288Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-94bb043f5909",
@@ -2450,7 +2756,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-94bb043f5909",
         "verifiedAt": "2026-10-25T17:52:59.148Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-09a2e4495cb9",
@@ -2475,7 +2782,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-09a2e4495cb9",
         "verifiedAt": "2026-10-25T17:52:59.993Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-63b66c1441bc",
@@ -2500,7 +2808,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-63b66c1441bc",
         "verifiedAt": "2026-10-25T17:53:00.926Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-402417604ee4",
@@ -2525,7 +2834,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-402417604ee4",
         "verifiedAt": "2026-10-25T17:53:01.799Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-5be969899aca",
@@ -2550,7 +2860,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-5be969899aca",
         "verifiedAt": "2026-10-25T17:53:03.828Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-3d410468be8d",
@@ -2575,7 +2886,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-3d410468be8d",
         "verifiedAt": "2026-10-25T17:53:06.097Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-8f05cceabe65",
@@ -2600,7 +2912,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-8f05cceabe65",
         "verifiedAt": "2026-10-25T17:53:07.235Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-63626518c0ad",
@@ -2625,7 +2938,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-63626518c0ad",
         "verifiedAt": "2026-10-25T17:53:08.099Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-655af12d3eb4",
@@ -2650,7 +2964,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-655af12d3eb4",
         "verifiedAt": "2026-10-25T17:53:08.931Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-f7b5f2a1f393",
@@ -2675,7 +2990,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-f7b5f2a1f393",
         "verifiedAt": "2026-10-25T17:53:09.770Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-4a45488ea1db",
@@ -2700,7 +3016,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-4a45488ea1db",
         "verifiedAt": "2026-10-25T17:53:10.606Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-f19168fb1e45",
@@ -2725,7 +3042,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-f19168fb1e45",
         "verifiedAt": "2026-10-25T17:53:11.446Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-6f4c0041ff28",
@@ -2750,7 +3068,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-6f4c0041ff28",
         "verifiedAt": "2026-10-25T17:53:12.299Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-89c6cf38bbce",
@@ -2775,7 +3094,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-89c6cf38bbce",
         "verifiedAt": "2026-10-25T17:53:13.156Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-f2bded15101c",
@@ -2800,7 +3120,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-f2bded15101c",
         "verifiedAt": "2026-10-25T17:53:13.983Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-c779d6b62614",
@@ -2825,7 +3146,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-c779d6b62614",
         "verifiedAt": "2026-10-25T17:53:15.669Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-d026dbab4a56",
@@ -2850,7 +3172,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-d026dbab4a56",
         "verifiedAt": "2026-10-25T17:53:16.528Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "pr-com-c0e9e1747475",
@@ -2875,7 +3198,8 @@
         "directHeadlineLink": true,
         "id": "pr-com-c0e9e1747475",
         "verifiedAt": "2026-10-25T17:53:18.254Z"
-      }
+      },
+      "replacementPublisherId": "pr-com"
     },
     {
       "id": "feed-43e5e182a1",
@@ -2884,8 +3208,8 @@
       "url": "https://www.ipsnews.net/news/regional-categories/global/feed/",
       "lastAttempt": "2026-10-25T19:14:08.765Z",
       "observedError": "Feed HTTP 526",
-      "reason": "Publisher endpoint failed in production; a healthy or separately verified endpoint retains publisher coverage.",
-      "replacementSourceId": "availability-113ebe25c62b",
+      "reason": "Unusable endpoint retired; a verified replacement publisher maintains the active coverage count.",
+      "replacementSourceId": "availability-4800f53af566",
       "definition": {
         "id": "feed-43e5e182a1",
         "publisherId": "publisher-ipsnews-net-43e5e182a1",
@@ -2899,7 +3223,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-financialit-net-65facf59f9"
     },
     {
       "id": "nse-announcements",
@@ -2922,7 +3247,8 @@
         "publisherId": "national-stock-exchange-india",
         "discoveryUrl": "https://www.nseindia.com/static/rss-feed",
         "verifiedAt": "2026-10-16T04:34:44.868Z"
-      }
+      },
+      "replacementPublisherId": "publisher-uktech-news-fef518ee3c"
     },
     {
       "id": "business-standard-releases",
@@ -2944,7 +3270,8 @@
         "publisherId": "business-standard",
         "discoveryUrl": "https://www.business-standard.com/rss-feeds/listing",
         "verifiedAt": "2026-10-16T04:34:44.957Z"
-      }
+      },
+      "replacementPublisherId": "publisher-tech-eu-c4d3574ef3"
     },
     {
       "id": "feed-02b90611ec",
@@ -2968,7 +3295,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-siliconcanals-com-36e70fb013"
     },
     {
       "id": "feed-51e3020044",
@@ -2992,7 +3320,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-fintechnews-sg-e7470c8d6d"
     },
     {
       "id": "feed-a3f4c6cddb",
@@ -3016,7 +3345,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-fintech-global-c3f6ff626c"
     },
     {
       "id": "feed-e03b4583fb",
@@ -3040,7 +3370,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-finovate-com-3f7dc11806"
     },
     {
       "id": "feed-91e11d2dab",
@@ -3064,7 +3395,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-bankingdive-com-e225e459be"
     },
     {
       "id": "feed-13b92d455d",
@@ -3074,7 +3406,7 @@
       "lastAttempt": "2026-10-25T19:16:59.032Z",
       "observedError": null,
       "reason": "Primary metadata identifies a classifieds service, not the publisher claimed by the discovery collection.",
-      "replacementSourceId": "availability-94cdbf9c9863",
+      "replacementSourceId": "availability-f4924eaa111a",
       "definition": {
         "id": "feed-13b92d455d",
         "publisherId": "publisher-dahaboo-com-13b92d455d",
@@ -3088,7 +3420,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-sltrib-com-cbebd4d185"
     },
     {
       "id": "feed-43710db9c0",
@@ -3112,7 +3445,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-entrackr-com-5192203deb"
     },
     {
       "id": "feed-7095abb0f7",
@@ -3136,7 +3470,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-techfundingnews-com-9524a0577d"
     },
     {
       "id": "feed-5549a14326",
@@ -3160,7 +3495,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-inc42-com-c1b70fdfc0"
     },
     {
       "id": "feed-57656dcf94",
@@ -3184,7 +3520,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-tearsheet-co-9a2c692afa"
     },
     {
       "id": "feed-89eadefafc",
@@ -3208,7 +3545,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-alternativecreditinvestor-com-75bde595c6"
     },
     {
       "id": "feed-17ea95b579",
@@ -3232,7 +3570,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-financialplanningtoday-co-uk-4666b21362"
     },
     {
       "id": "feed-e2ccdcd486",
@@ -3256,7 +3595,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-ipe-com-2833f2c4a5"
     },
     {
       "id": "feed-a682b3ba4e",
@@ -3280,7 +3620,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-pv-magazine-com-4d29c677cf"
     },
     {
       "id": "feed-606f8b0779",
@@ -3304,7 +3645,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-finextra-com-8ccae19144"
     },
     {
       "id": "feed-e2bc51208e",
@@ -3328,7 +3670,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-thefintechtimes-com-c6521069d7"
     },
     {
       "id": "feed-7896299e5d",
@@ -3352,7 +3695,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-trellis-net-e5049713f3"
     },
     {
       "id": "feed-15f970571c",
@@ -3376,7 +3720,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-suntimes-com-2518d8ef16"
     },
     {
       "id": "feed-2aab51ccfa",
@@ -3400,7 +3745,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-kffhealthnews-org-d1931cf8cd"
     },
     {
       "id": "feed-f0fed8a6f5",
@@ -3424,7 +3770,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-mprnews-org-016464108a"
     },
     {
       "id": "feed-917ba7400c",
@@ -3448,7 +3795,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-time-com-b0ac234af7"
     },
     {
       "id": "feed-21fd277f28",
@@ -3472,7 +3820,8 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-journalrecord-com-dd8b80442a"
     },
     {
       "id": "feed-1bc011bc66",
@@ -3482,7 +3831,7 @@
       "lastAttempt": "2026-10-25T19:42:14.274Z",
       "observedError": "Feed request or processing failed",
       "reason": "No usable publisher endpoint verified; retired from active coverage.",
-      "replacementSourceId": "availability-561624e7930d",
+      "replacementSourceId": "availability-33f6a36c4960",
       "definition": {
         "id": "feed-1bc011bc66",
         "publisherId": "publisher-dailybulldog-com-1bc011bc66",
@@ -3496,7 +3845,83 @@
         "excerptMaxCharacters": 0,
         "directHeadlineLink": true,
         "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
-      }
+      },
+      "replacementPublisherId": "publisher-mauinow-com-38fb3de945"
+    },
+    {
+      "id": "availability-113ebe25c62b",
+      "publisherId": "publisher-ipsnews-net-43e5e182a1",
+      "name": "Inter Press Service",
+      "url": "https://www.ipsnews.net/feed/",
+      "lastAttempt": "2026-10-25T20:01:57.238Z",
+      "observedError": "Feed HTTP 526",
+      "reason": "Passed local RSS verification but failed from the production Worker; replaced after observing the real production response.",
+      "replacementSourceId": "availability-4800f53af566",
+      "definition": {
+        "id": "availability-113ebe25c62b",
+        "publisherId": "publisher-ipsnews-net-43e5e182a1",
+        "name": "Inter Press Service",
+        "url": "https://www.ipsnews.net/feed/",
+        "website": "https://www.ipsnews.net",
+        "discoveryUrl": "https://www.ipsnews.net/news/regional-categories/global/",
+        "verifiedAt": "2026-10-25T19:51:09.390Z",
+        "reliability": "editorial",
+        "intervalSeconds": 43200,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "contentPolicy": "Public publisher feed headlines, dates and direct attributed links only. No article bodies, images, authentication or paywall requests. Rechecked with the production feed request identity before replacing an unavailable endpoint."
+      },
+      "replacementPublisherId": "publisher-financialit-net-65facf59f9"
+    },
+    {
+      "id": "availability-94cdbf9c9863",
+      "publisherId": "publisher-crowdfundinsider-com-52011a8cd4",
+      "name": "Crowdfund Insider",
+      "url": "https://www.crowdfundinsider.com/feed/",
+      "lastAttempt": "2026-10-25T20:02:06.085Z",
+      "observedError": "Feed HTTP 403",
+      "reason": "Passed local RSS verification but failed from the production Worker; replaced after observing the real production response.",
+      "replacementSourceId": "availability-f4924eaa111a",
+      "definition": {
+        "id": "availability-94cdbf9c9863",
+        "publisherId": "publisher-crowdfundinsider-com-52011a8cd4",
+        "name": "Crowdfund Insider",
+        "url": "https://www.crowdfundinsider.com/feed/",
+        "website": "https://www.crowdfundinsider.com/",
+        "discoveryUrl": "https://www.crowdfundinsider.com/",
+        "verifiedAt": "2026-10-25T19:51:04.998Z",
+        "reliability": "editorial",
+        "intervalSeconds": 43200,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "contentPolicy": "Public publisher feed headlines, dates and direct attributed links only. No article bodies, images, authentication or paywall requests. Rechecked with the production feed request identity before replacing an unavailable endpoint."
+      },
+      "replacementPublisherId": "publisher-sltrib-com-cbebd4d185"
+    },
+    {
+      "id": "availability-561624e7930d",
+      "publisherId": "publisher-seattletimes-com-6655d1d7fd",
+      "name": "The Seattle Times The Seattle Times",
+      "url": "https://www.seattletimes.com/feed/",
+      "lastAttempt": "2026-10-25T20:02:31.475Z",
+      "observedError": "Feed HTTP 403",
+      "reason": "Passed local RSS verification but failed from the production Worker; replaced after observing the real production response.",
+      "replacementSourceId": "availability-33f6a36c4960",
+      "definition": {
+        "id": "availability-561624e7930d",
+        "publisherId": "publisher-seattletimes-com-6655d1d7fd",
+        "name": "The Seattle Times The Seattle Times",
+        "url": "https://www.seattletimes.com/feed/",
+        "website": "https://www.seattletimes.com",
+        "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv",
+        "verifiedAt": "2026-10-25T19:54:26.502Z",
+        "reliability": "editorial",
+        "intervalSeconds": 43200,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "contentPolicy": "Public publisher feed headlines, dates and direct attributed links only. No article bodies, images, authentication or paywall requests. Rechecked with the production feed request identity before replacing an unavailable endpoint."
+      },
+      "replacementPublisherId": "publisher-mauinow-com-38fb3de945"
     }
   ],
   "identityCorrections": [

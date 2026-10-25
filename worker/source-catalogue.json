@@ -18590,20 +18590,6 @@
     "contentPolicy": "Publisher-owned public RSS/Atom headline metadata only, with attribution and direct links to the original publisher. No article bodies, images, authentication, paywall access or third-party scraping proxies."
   },
   {
-    "id": "availability-113ebe25c62b",
-    "publisherId": "publisher-ipsnews-net-43e5e182a1",
-    "name": "Inter Press Service",
-    "url": "https://www.ipsnews.net/feed/",
-    "website": "https://www.ipsnews.net",
-    "discoveryUrl": "https://www.ipsnews.net/news/regional-categories/global/",
-    "verifiedAt": "2026-10-25T19:51:09.390Z",
-    "reliability": "editorial",
-    "intervalSeconds": 43200,
-    "excerptMaxCharacters": 0,
-    "directHeadlineLink": true,
-    "contentPolicy": "Public publisher feed headlines, dates and direct attributed links only. No article bodies, images, authentication or paywall requests. Rechecked with the production feed request identity before replacing an unavailable endpoint."
-  },
-  {
     "id": "availability-89404d2c7d60",
     "publisherId": "publisher-uktech-news-fef518ee3c",
     "name": "UKTN",
@@ -18695,20 +18681,6 @@
     "website": "https://www.bankingdive.com/",
     "discoveryUrl": "https://www.bankingdive.com/",
     "verifiedAt": "2026-10-25T19:51:05.843Z",
-    "reliability": "editorial",
-    "intervalSeconds": 43200,
-    "excerptMaxCharacters": 0,
-    "directHeadlineLink": true,
-    "contentPolicy": "Public publisher feed headlines, dates and direct attributed links only. No article bodies, images, authentication or paywall requests. Rechecked with the production feed request identity before replacing an unavailable endpoint."
-  },
-  {
-    "id": "availability-94cdbf9c9863",
-    "publisherId": "publisher-crowdfundinsider-com-52011a8cd4",
-    "name": "Crowdfund Insider",
-    "url": "https://www.crowdfundinsider.com/feed/",
-    "website": "https://www.crowdfundinsider.com/",
-    "discoveryUrl": "https://www.crowdfundinsider.com/",
-    "verifiedAt": "2026-10-25T19:51:04.998Z",
     "reliability": "editorial",
     "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
@@ -18940,17 +18912,45 @@
     "contentPolicy": "Public publisher feed headlines, dates and direct attributed links only. No article bodies, images, authentication or paywall requests. Rechecked with the production feed request identity before replacing an unavailable endpoint."
   },
   {
-    "id": "availability-561624e7930d",
-    "publisherId": "publisher-seattletimes-com-6655d1d7fd",
-    "name": "The Seattle Times The Seattle Times",
-    "url": "https://www.seattletimes.com/feed/",
-    "website": "https://www.seattletimes.com",
-    "discoveryUrl": "https://github.com/Rybatter50-cloud/Feeds/blob/main/9_30_2026_feed_sources.csv",
-    "verifiedAt": "2026-10-25T19:54:26.502Z",
+    "id": "availability-4800f53af566",
+    "publisherId": "publisher-financialit-net-65facf59f9",
+    "name": "Financial IT",
+    "url": "https://financialit.net/rss.xml",
+    "website": "https://financialit.net/",
+    "discoveryUrl": "https://financialit.net/",
+    "verifiedAt": "2026-10-25T20:07:59.303Z",
     "reliability": "editorial",
     "intervalSeconds": 43200,
     "excerptMaxCharacters": 0,
     "directHeadlineLink": true,
-    "contentPolicy": "Public publisher feed headlines, dates and direct attributed links only. No article bodies, images, authentication or paywall requests. Rechecked with the production feed request identity before replacing an unavailable endpoint."
+    "contentPolicy": "Public publisher RSS headline metadata and direct attributed links only. No article bodies, images, paywall access or authentication. Verified as a replacement for an endpoint that failed from the production Worker."
+  },
+  {
+    "id": "availability-f4924eaa111a",
+    "publisherId": "publisher-sltrib-com-cbebd4d185",
+    "name": "The Salt Lake Tribune",
+    "url": "https://www.sltrib.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+    "website": "https://www.sltrib.com",
+    "discoveryUrl": "https://www.sltrib.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+    "verifiedAt": "2026-10-25T20:06:37.181Z",
+    "reliability": "editorial",
+    "intervalSeconds": 43200,
+    "excerptMaxCharacters": 0,
+    "directHeadlineLink": true,
+    "contentPolicy": "Public publisher RSS headline metadata and direct attributed links only. No article bodies, images, paywall access or authentication. Verified as a replacement for an endpoint that failed from the production Worker."
+  },
+  {
+    "id": "availability-33f6a36c4960",
+    "publisherId": "publisher-mauinow-com-38fb3de945",
+    "name": "Maui Now",
+    "url": "https://mauinow.com/feed/",
+    "website": "https://mauinow.com",
+    "discoveryUrl": "https://mauinow.com/feed/",
+    "verifiedAt": "2026-10-25T20:06:37.160Z",
+    "reliability": "editorial",
+    "intervalSeconds": 43200,
+    "excerptMaxCharacters": 0,
+    "directHeadlineLink": true,
+    "contentPolicy": "Public publisher RSS headline metadata and direct attributed links only. No article bodies, images, paywall access or authentication. Verified as a replacement for an endpoint that failed from the production Worker."
   }
 ]
