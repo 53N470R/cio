@@ -1,0 +1,360 @@
+import type {
+  Article,
+  DailyBrief,
+  EventDetail,
+  EventList,
+  EventRecord,
+  Filters,
+  InvestmentEvent,
+  SourceHealth,
+  Statistics,
+  Watch,
+} from "../shared/types";
+import { SOURCES } from "./providers";
+import { persistRecords } from "./persistence";
+const now = () => new Date().toISOString();
+const records = (rows: any[]) =>
+  rows.map((row) => ({
+    ...JSON.parse(row.record),
+    verification: row.verification ?? JSON.parse(row.record).verification,
+    bookmarked: !!row.bookmarked,
+    watched: !!row.watched,
+    unread: !!row.unread,
+  })) as EventRecord[];
+function filterSql(f: Filters, user = ""): { sql: string; args: any[] } {
+  const parts: string[] = ["1=1"];
+  const args: any[] = [];
+  if (f.domain && f.domain !== "global") {
+    parts.push(
+      "EXISTS (SELECT 1 FROM event_domains d WHERE d.event_id=e.id AND d.domain=?)",
+    );
+    args.push(f.domain);
+  }
+  if (f.q) {
+    parts.push(
+      "instr(lower(e.headline||' '||e.summary||' '||COALESCE(e.investor,'')),lower(?))>0",
+    );
+    args.push(f.q);
+  }
+  if (f.from) {
+    parts.push("COALESCE(e.published_at,e.detected_at)>=?");
+    args.push(f.from);
+  }
+  if (f.to) {
+    parts.push("COALESCE(e.published_at,e.detected_at)<=?");
+    args.push(f.to);
+  }
+  if (f.status) {
+    parts.push("e.status=?");
+    args.push(f.status);
+  }
+  if (f.verification) {
+    parts.push("e.verification=?");
+    args.push(f.verification);
+  }
+  if (f.bookmarked) {
+    parts.push(
+      "EXISTS (SELECT 1 FROM bookmarks b WHERE b.event_id=e.id AND b.user_id=?)",
+    );
+    args.push(user);
+  }
+  if (f.watched) {
+    parts.push(
+      "EXISTS (SELECT 1 FROM watchlists w WHERE w.user_id=? AND instr(lower(e.headline||' '||e.summary),lower(w.term))>0)",
+    );
+    args.push(user);
+  }
+  if (f.unread) {
+    parts.push(
+      "EXISTS (SELECT 1 FROM notifications n WHERE n.event_id=e.id AND n.user_id=? AND n.read_at IS NULL)",
+    );
+    args.push(user);
+  }
+  return { sql: parts.join(" AND "), args };
+}
+export class Store {
+  constructor(public db: D1Database) {}
+  async rows<T = any>(sql: string, ...args: any[]): Promise<T[]> {
+    return (
+      await this.db
+        .prepare(sql)
+        .bind(...args)
+        .all<T>()
+    ).results;
+  }
+  async initializeSources() {
+    await this.db
+      .prepare(
+        "INSERT INTO sources(id,definition) SELECT json_extract(value,'$.id'),value FROM json_each(?) WHERE 1 ON CONFLICT(id) DO UPDATE SET definition=excluded.definition WHERE sources.definition<>excluded.definition",
+      )
+      .bind(JSON.stringify(SOURCES))
+      .run();
+  }
+  async ensureUser(user: string) {
+    const r = await this.db
+      .prepare("INSERT OR IGNORE INTO users(id,created_at) VALUES(?,?)")
+      .bind(user, now())
+      .run();
+    if (r.meta.changes)
+      await this.db
+        .prepare(
+          "INSERT OR IGNORE INTO notifications(id,user_id,event_id,domain,created_at) SELECT ?||':'||e.id||':'||d.domain,?,e.id,d.domain,e.detected_at FROM events e JOIN event_domains d ON d.event_id=e.id WHERE COALESCE(e.published_at,e.detected_at)>=?",
+        )
+        .bind(user, user, new Date(Date.now() - 30 * 864e5).toISOString())
+        .run();
+  }
+  async saveArticle(article: Article, event: InvestmentEvent | null) {
+    const result = await persistRecords(
+      this.db,
+      [article],
+      event ? [event] : [],
+    );
+    return { article: !!result.articles, event: !!result.events };
+  }
+  async events(user: string, f: Filters): Promise<EventList> {
+    const { sql, args } = filterSql(f, user);
+    const page = f.page ?? 1,
+      limit = f.limit ?? 30;
+    const [items, total] = await Promise.all([
+      this.rows(
+        `SELECT e.record,e.verification,EXISTS(SELECT 1 FROM bookmarks b WHERE b.event_id=e.id AND b.user_id=?) bookmarked,EXISTS(SELECT 1 FROM notifications n WHERE n.event_id=e.id AND n.user_id=? AND n.read_at IS NULL) unread,EXISTS(SELECT 1 FROM watchlists w WHERE w.user_id=? AND instr(lower(e.headline||' '||e.summary),lower(w.term))>0) watched FROM events e WHERE ${sql} ORDER BY COALESCE(e.published_at,e.detected_at) DESC,e.id LIMIT ? OFFSET ?`,
+        user,
+        user,
+        user,
+        ...args,
+        limit,
+        (page - 1) * limit,
+      ),
+      this.db
+        .prepare(`SELECT COUNT(*) total FROM events e WHERE ${sql}`)
+        .bind(...args)
+        .first<number>("total"),
+    ]);
+    return { items: records(items), total: total ?? 0, page, limit };
+  }
+  async unreadCounts(user: string): Promise<Record<string, number>> {
+    return Object.fromEntries(
+      (
+        await this.rows(
+          "SELECT domain,COUNT(DISTINCT event_id) count FROM notifications WHERE user_id=? AND read_at IS NULL GROUP BY domain",
+          user,
+        )
+      ).map((x) => [x.domain, x.count]),
+    );
+  }
+  async detail(user: string, id: string): Promise<EventDetail | null> {
+    const row = await this.db
+      .prepare(
+        "SELECT record,verification,EXISTS(SELECT 1 FROM bookmarks WHERE user_id=? AND event_id=events.id) bookmarked FROM events WHERE id=?",
+      )
+      .bind(user, id)
+      .first<any>();
+    if (!row) return null;
+    const [sources, timeline, related] = await Promise.all([
+      this.rows(
+        "SELECT a.record FROM articles a JOIN event_sources s ON s.article_id=a.id WHERE s.event_id=? ORDER BY a.fetched_at",
+        id,
+      ),
+      this.rows(
+        "SELECT id,label,at,kind,source_url sourceUrl FROM event_timelines WHERE event_id=? ORDER BY at",
+        id,
+      ),
+      this.events(user, {
+        domain: JSON.parse(row.record).domains.find(
+          (d: string) => d !== "global",
+        ),
+        limit: 6,
+      }),
+    ]);
+    return {
+      event: records([row])[0],
+      sources: sources.map((x) => JSON.parse(x.record)),
+      timeline,
+      related: related.items.filter((x) => x.id !== id).slice(0, 4),
+    };
+  }
+  async markRead(user: string, event?: string) {
+    await this.db
+      .prepare(
+        `UPDATE notifications SET read_at=? WHERE user_id=? AND read_at IS NULL${event ? " AND event_id=?" : ""}`,
+      )
+      .bind(now(), user, ...(event ? [event] : []))
+      .run();
+  }
+  async statistics(f: Filters, user = ""): Promise<Statistics> {
+    const { sql, args } = filterSql(f, user);
+    const [base, capital, sectors, geographies, investors, activity] =
+      await Promise.all([
+        this.db
+          .prepare(
+            `SELECT COUNT(*) eventCount,COALESCE(SUM(e.verification='verified'),0) verifiedCount,COALESCE(SUM(e.verification='source_supported'),0) supportedCount,COALESCE(SUM(e.verification='review_required'),0) reviewCount,COALESCE(SUM(e.status='announced'),0) announcedCount,COALESCE(SUM(e.status='completed'),0) completedCount,COALESCE(SUM(e.capital_kind!='none' AND e.amount IS NULL),0) undisclosedCount FROM events e WHERE ${sql}`,
+          )
+          .bind(...args)
+          .first<any>(),
+        this.rows(
+          `SELECT currency,capital_kind kind,status,SUM(amount) value,COUNT(*) count FROM events e WHERE ${sql} AND amount IS NOT NULL AND currency IS NOT NULL AND verification!='review_required' AND capital_kind!='none' GROUP BY currency,capital_kind,status ORDER BY value DESC`,
+          ...args,
+        ),
+        this.rows(
+          `SELECT d.domain name,COUNT(DISTINCT e.id) count FROM events e JOIN event_domains d ON d.event_id=e.id WHERE ${sql} AND d.domain NOT IN ('global','capital-flows','deals','gcc') GROUP BY d.domain ORDER BY count DESC`,
+          ...args,
+        ),
+        this.rows(
+          `SELECT g.value name,COUNT(DISTINCT e.id) count FROM events e,json_each(e.record,'$.geographies') g WHERE ${sql} GROUP BY g.value ORDER BY count DESC`,
+          ...args,
+        ),
+        this.rows(
+          `SELECT investor name,COUNT(*) count FROM events e WHERE ${sql} AND investor IS NOT NULL GROUP BY investor ORDER BY count DESC LIMIT 8`,
+          ...args,
+        ),
+        this.rows(
+          `SELECT substr(COALESCE(published_at,detected_at),1,10) date,COUNT(*) count FROM events e WHERE ${sql} GROUP BY date ORDER BY date`,
+          ...args,
+        ),
+      ]);
+    return { ...base, capital, sectors, geographies, investors, activity };
+  }
+  async bookmark(user: string, event: string, enabled: boolean) {
+    await (
+      enabled
+        ? this.db
+            .prepare(
+              "INSERT OR IGNORE INTO bookmarks(user_id,event_id,created_at) VALUES(?,?,?)",
+            )
+            .bind(user, event, now())
+        : this.db
+            .prepare("DELETE FROM bookmarks WHERE user_id=? AND event_id=?")
+            .bind(user, event)
+    ).run();
+  }
+  async addWatch(user: string, term: string, kind: string) {
+    await this.db
+      .prepare(
+        "INSERT OR IGNORE INTO watchlists(id,user_id,term,kind,created_at) VALUES(?,?,?,?,?)",
+      )
+      .bind(crypto.randomUUID(), user, term, kind, now())
+      .run();
+  }
+  async removeWatch(user: string, id: string) {
+    await this.db
+      .prepare("DELETE FROM watchlists WHERE id=? AND user_id=?")
+      .bind(id, user)
+      .run();
+  }
+  async watches(user: string): Promise<Watch[]> {
+    return this.rows(
+      "SELECT w.id,w.term,w.kind,w.created_at createdAt,(SELECT COUNT(*) FROM events e WHERE instr(lower(e.headline||' '||e.summary),lower(w.term))>0) relatedCount,(SELECT COUNT(DISTINCT n.event_id) FROM notifications n JOIN events e ON e.id=n.event_id WHERE n.user_id=w.user_id AND n.read_at IS NULL AND instr(lower(e.headline||' '||e.summary),lower(w.term))>0) unreadCount FROM watchlists w WHERE w.user_id=? ORDER BY w.created_at DESC",
+      user,
+    );
+  }
+  async savePreferences(user: string, value: Record<string, unknown>) {
+    await this.db
+      .prepare(
+        "INSERT INTO preferences(user_id,record,updated_at) VALUES(?,?,?) ON CONFLICT(user_id) DO UPDATE SET record=excluded.record,updated_at=excluded.updated_at",
+      )
+      .bind(user, JSON.stringify(value), now())
+      .run();
+  }
+  async preferences(user: string): Promise<Record<string, unknown>> {
+    const row = await this.db
+      .prepare("SELECT record FROM preferences WHERE user_id=?")
+      .bind(user)
+      .first<string>("record");
+    return row ? JSON.parse(row) : {};
+  }
+  async acquireLease(owner: string, at: string) {
+    const r = await this.db
+      .prepare(
+        "INSERT INTO leases(id,owner,expires_at) VALUES('ingestion',?,?) ON CONFLICT(id) DO UPDATE SET owner=excluded.owner,expires_at=excluded.expires_at WHERE leases.expires_at<=?",
+      )
+      .bind(owner, new Date(Date.parse(at) + 120000).toISOString(), at)
+      .run();
+    return !!r.meta.changes;
+  }
+  async releaseLease(owner: string) {
+    await this.db
+      .prepare("DELETE FROM leases WHERE id='ingestion' AND owner=?")
+      .bind(owner)
+      .run();
+  }
+  async sourceHealth(): Promise<SourceHealth[]> {
+    return (await this.rows("SELECT * FROM sources ORDER BY id")).map((s) => ({
+      ...JSON.parse(s.definition),
+      lastAttempt: s.last_attempt,
+      lastSuccess: s.last_success,
+      lastPublished: s.last_published,
+      nextFetch: s.next_fetch,
+      failures: s.failures,
+      lastError: s.last_error,
+      itemCount: s.item_count,
+      etag: s.etag,
+    }));
+  }
+  async review(id: string) {
+    const row = await this.db
+      .prepare("SELECT record FROM events WHERE id=?")
+      .bind(id)
+      .first<string>("record");
+    if (!row) return false;
+    const e = JSON.parse(row);
+    e.verification = "verified";
+    await this.db
+      .prepare("UPDATE events SET verification='verified',record=? WHERE id=?")
+      .bind(JSON.stringify(e), id)
+      .run();
+    return true;
+  }
+  async brief(date: string): Promise<DailyBrief> {
+    const titles: [string, string[]][] = [
+      ["Global developments", ["global"]],
+      ["GCC capital movements", ["gcc"]],
+      [
+        "Private equity & private markets",
+        ["private-equity", "private-credit", "venture-capital"],
+      ],
+      ["Family offices & institutions", ["family-offices", "sovereign-wealth"]],
+      ["Oil & gas", ["oil-gas"]],
+      [
+        "Real estate & infrastructure",
+        ["real-estate", "infrastructure", "energy-transition"],
+      ],
+      ["AI & technology", ["ai-technology"]],
+      ["Macro risks", ["macro"]],
+      ["Notable transactions", ["deals"]],
+    ];
+    const list = await this.events("", {
+      from: `${date}T00:00:00.000Z`,
+      to: `${date}T23:59:59.999Z`,
+      limit: 100,
+    });
+    const brief: DailyBrief = {
+      date,
+      generatedAt: now(),
+      eventCount: list.total,
+      sections: titles.map(([title, domains]) => ({
+        title,
+        events: list.items
+          .filter((e) => domains.some((d) => e.domains.includes(d)))
+          .slice(0, 5)
+          .map(({ id, headline, sourceName, url }) => ({
+            id,
+            headline,
+            sourceName,
+            url,
+          })),
+      })),
+      questions: [
+        "Which announcements have independent confirmation or regulatory filings?",
+        "Which amounts are commitments, targets or completed transactions?",
+        "What sources are missing from the observed GCC, US and India sample?",
+      ],
+    };
+    await this.db
+      .prepare(
+        "INSERT INTO daily_briefs(id,date,generated_at,record) VALUES(?,?,?,?) ON CONFLICT(id) DO UPDATE SET generated_at=excluded.generated_at,record=excluded.record",
+      )
+      .bind(date, date, brief.generatedAt, JSON.stringify(brief))
+      .run();
+    return brief;
+  }
+}

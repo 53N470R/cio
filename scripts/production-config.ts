@@ -1,0 +1,39 @@
+export function productionConfigErrors(
+  config: any,
+  migrations: string[],
+): string[] {
+  const errors: string[] = [];
+  const vars = config.vars ?? {};
+  if (vars.ENVIRONMENT !== "production")
+    errors.push("Top-level ENVIRONMENT must be production.");
+  if (vars.AUTH_MODE === "local")
+    errors.push("Local authentication cannot be deployed to production.");
+  if (
+    !/^[-a-z0-9]+\.cloudflareaccess\.com$/.test(vars.ACCESS_TEAM_DOMAIN ?? "")
+  )
+    errors.push("Configure the real Cloudflare Access team domain.");
+  if (!/^[a-f0-9]{64}$/i.test(vars.ACCESS_AUD ?? ""))
+    errors.push(
+      "Configure the 64-character Cloudflare Access application audience.",
+    );
+  const db = config.d1_databases?.find((d: any) => d.binding === "DB");
+  if (
+    !db ||
+    !/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(
+      db.database_id ?? "",
+    ) ||
+    /^0{8}-0{4}-0{4}-0{4}-0{12}$/.test(db.database_id)
+  )
+    errors.push(
+      "Replace the production D1 database_id placeholder with the existing account database ID.",
+    );
+  if (db?.migrations_dir !== "migrations" || !migrations.length)
+    errors.push("Versioned D1 migrations must be present in migrations/.");
+  if (config.assets?.run_worker_first !== true)
+    errors.push(
+      "The Worker must authorize requests before serving application assets.",
+    );
+  if (!config.triggers?.crons?.includes("* * * * *"))
+    errors.push("The one-minute scheduled ingestion trigger is missing.");
+  return errors;
+}

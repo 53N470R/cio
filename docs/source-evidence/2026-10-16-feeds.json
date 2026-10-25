@@ -1,0 +1,83 @@
+[
+  {
+    "id": "admo-economy",
+    "url": "https://www.mediaoffice.abudhabi/en/economy/rss/",
+    "discovery": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
+    "checkedAt": "2026-10-16T04:34:42.646Z",
+    "status": 200,
+    "usableItems": 24,
+    "latestPublication": "2026-10-13T20:00:00.000Z"
+  },
+  {
+    "id": "admo-energy",
+    "url": "https://www.mediaoffice.abudhabi/en/energy/rss/",
+    "discovery": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
+    "checkedAt": "2026-10-16T04:34:43.393Z",
+    "status": 200,
+    "usableItems": 24,
+    "latestPublication": "2026-10-04T20:00:00.000Z"
+  },
+  {
+    "id": "rbi-press",
+    "url": "https://rbi.org.in/pressreleases_rss.xml",
+    "discovery": "https://www.rbi.org.in/Scripts/rss.aspx",
+    "checkedAt": "2026-10-16T04:34:44.733Z",
+    "status": 200,
+    "usableItems": 10,
+    "latestPublication": "2026-10-16T04:25:00.000Z"
+  },
+  {
+    "id": "nse-announcements",
+    "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+    "discovery": "https://www.nseindia.com/static/rss-feed",
+    "checkedAt": "2026-10-16T04:34:44.868Z",
+    "status": 200,
+    "usableItems": 4,
+    "latestPublication": "2026-10-16T04:33:47.000Z"
+  },
+  {
+    "id": "business-standard-releases",
+    "url": "https://www.business-standard.com/rss/content/press-releases-ani-22304.rss",
+    "discovery": "https://www.business-standard.com/rss-feeds/listing",
+    "checkedAt": "2026-10-16T04:34:44.957Z",
+    "status": 200,
+    "usableItems": 35,
+    "latestPublication": "2026-10-15T19:10:10.000Z"
+  },
+  {
+    "id": "prnewswire",
+    "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
+    "discovery": "https://www.prnewswire.com/rss/",
+    "checkedAt": "2026-10-16T04:34:45.199Z",
+    "status": 200,
+    "usableItems": 20,
+    "latestPublication": "2026-10-16T02:24:00.000Z"
+  },
+  {
+    "id": "prnewswire-deals",
+    "url": "https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss",
+    "discovery": "https://www.prnewswire.com/rss/",
+    "checkedAt": "2026-10-16T04:34:45.319Z",
+    "status": 200,
+    "usableItems": 20,
+    "latestPublication": "2026-10-16T03:40:00.000Z"
+  },
+  {
+    "id": "federal-reserve",
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "discovery": "https://www.federalreserve.gov/feeds/feeds.htm",
+    "checkedAt": "2026-10-16T04:34:45.378Z",
+    "status": 200,
+    "usableItems": 20,
+    "latestPublication": "2026-10-13T18:00:00.000Z"
+  },
+  {
+    "id": "ecb",
+    "url": "https://www.ecb.europa.eu/rss/press.html",
+    "discovery": "https://www.ecb.europa.eu/home/html/rss.en.html",
+    "checkedAt": "2026-10-16T04:34:45.543Z",
+    "status": 200,
+    "usableItems": 15,
+    "latestPublication": "2026-10-14T00:00:00.000Z"
+  }
+]

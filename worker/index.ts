@@ -1,0 +1,357 @@
+import type { Env } from "../shared/types";
+import { Hono } from "hono";
+import { z } from "zod";
+import { authenticate } from "./auth";
+import { Store } from "./store";
+import { ingest } from "./ingestion";
+import { marketSeries } from "./market";
+import type { Filters } from "../shared/types";
+const app = new Hono<{
+  Bindings: Env;
+  Variables: { userId: string; store: Store };
+}>();
+const filterSchema = z.object({
+  domain: z.string().max(60).optional(),
+  q: z.string().max(200).optional(),
+  from: z.iso.datetime().optional(),
+  to: z.iso.datetime().optional(),
+  status: z.enum(["announced", "completed", "unknown"]).optional(),
+  verification: z
+    .enum(["verified", "source_supported", "review_required"])
+    .optional(),
+  page: z.coerce.number().int().min(1).max(10000).default(1),
+  limit: z.coerce.number().int().min(1).max(100).default(30),
+  bookmarked: z.enum(["true", "false"]).optional(),
+  watched: z.enum(["true", "false"]).optional(),
+  unread: z.enum(["true", "false"]).optional(),
+});
+const filters = (query: Record<string, string>): Filters => {
+  const r = filterSchema.parse(query);
+  if (r.from && r.to && r.from > r.to) throw new Error("INVALID_RANGE");
+  return {
+    ...r,
+    bookmarked: r.bookmarked === "true",
+    watched: r.watched === "true",
+    unread: r.unread === "true",
+  };
+};
+async function body<T extends z.ZodType>(
+  req: Request,
+  schema: T,
+): Promise<z.output<T>> {
+  if (!req.headers.get("content-type")?.includes("application/json"))
+    throw new Error("INVALID_BODY");
+  const reader = req.body?.getReader();
+  let size = 0,
+    text = "";
+  const decoder = new TextDecoder();
+  if (!reader) throw new Error("INVALID_BODY");
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > 4096) {
+      await reader.cancel();
+      throw new Error("INVALID_BODY");
+    }
+    text += decoder.decode(value, { stream: true });
+  }
+  try {
+    return schema.parse(JSON.parse(text));
+  } catch {
+    throw new Error("INVALID_BODY");
+  }
+}
+app.use("*", async (c, next) => {
+  await next();
+  c.res = new Response(c.res.body, c.res);
+  const response = c.res;
+  response.headers.set("X-Content-Type-Options", "nosniff");
+  response.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  response.headers.set("X-Frame-Options", "DENY");
+  response.headers.set(
+    "Permissions-Policy",
+    "camera=(), microphone=(), geolocation=()",
+  );
+  response.headers.set(
+    "Content-Security-Policy",
+    "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; worker-src 'self'",
+  );
+  response.headers.set("Cache-Control", "no-store");
+  if (new URL(c.req.url).protocol === "https:")
+    response.headers.set(
+      "Strict-Transport-Security",
+      "max-age=31536000; includeSubDomains",
+    );
+});
+app.use("*", async (c, next) => {
+  // Public, non-sensitive install assets. The application shell and data always require auth.
+  if (
+    [
+      "/manifest.webmanifest",
+      "/icon.svg",
+      "/icon-192.png",
+      "/icon-512.png",
+      "/sw.js",
+      "/offline.html",
+    ].includes(c.req.path)
+  ) {
+    const r = await c.env.ASSETS.fetch(c.req.raw);
+    return r;
+  }
+  const user = await authenticate(c.req.raw, c.env);
+  if (!user)
+    return c.json(
+      {
+        error:
+          "Private workspace. Sign in through the configured Cloudflare Access application.",
+      },
+      401,
+    );
+  if (!["GET", "HEAD", "OPTIONS"].includes(c.req.method)) {
+    const origin = c.req.header("Origin");
+    if (
+      origin &&
+      origin !== new URL(c.req.url).origin &&
+      !(
+        c.env.ENVIRONMENT === "development" &&
+        /^http:\/\/(127\.0\.0\.1|localhost):5173$/.test(origin)
+      )
+    )
+      return c.json({ error: "Cross-origin write rejected." }, 403);
+    if (c.req.header("Sec-Fetch-Site") === "cross-site")
+      return c.json({ error: "Cross-site write rejected." }, 403);
+  }
+  c.set("userId", user);
+  const store = new Store(c.env.DB);
+  c.set("store", store);
+  if (c.req.path.startsWith("/api/")) {
+    await store.ensureUser(user);
+    if (c.req.method !== "GET") {
+      const window = Math.floor(Date.now() / 60000);
+      const key = `write:${user}`;
+      const row = await c.env.DB.prepare(
+        "INSERT INTO rate_limits(key,window,count) VALUES(?,?,1) ON CONFLICT(key) DO UPDATE SET count=CASE WHEN window=excluded.window THEN count+1 ELSE 1 END,window=excluded.window RETURNING count",
+      )
+        .bind(key, window)
+        .first<number>("count");
+      if ((row ?? 0) > 60)
+        return c.json(
+          { error: "Too many changes. Try again in a minute." },
+          429,
+        );
+    }
+  }
+  await next();
+});
+app.get("/api/dashboard", async (c) => {
+  const store = c.get("store"),
+    user = c.get("userId"),
+    f = filters(c.req.query());
+  const [stats, list, counts, sources, times, capital] = await Promise.all([
+    store.statistics(f, user),
+    store.events(user, { ...f, limit: 12 }),
+    store.unreadCounts(user),
+    store.sourceHealth(),
+    store.db
+      .prepare(
+        "SELECT MAX(completed_at) lastUpdate,MIN(started_at) coverageStart FROM ingestion_runs",
+      )
+      .first<any>(),
+    !f.domain && !f.bookmarked
+      ? store.events(user, { ...f, domain: "capital-flows", limit: 8 })
+      : Promise.resolve({ items: [] }),
+  ]);
+  return c.json({
+    stats,
+    events: [
+      ...capital.items,
+      ...list.items.filter((e) => !capital.items.some((c) => c.id === e.id)),
+    ].slice(0, 12),
+    counts,
+    sources,
+    lastUpdate: times?.lastUpdate ?? null,
+    coverageStart: times?.coverageStart ?? null,
+  });
+});
+app.get("/api/events", async (c) =>
+  c.json(await c.get("store").events(c.get("userId"), filters(c.req.query()))),
+);
+app.get("/api/events/:id", async (c) => {
+  const detail = await c
+    .get("store")
+    .detail(c.get("userId"), c.req.param("id"));
+  return detail ? c.json(detail) : c.json({ error: "Event not found" }, 404);
+});
+app.post("/api/events/:id/review", async (c) => {
+  const b = await body(
+    c.req.raw,
+    z.object({ confirmEvidence: z.literal(true) }),
+  );
+  return (await c.get("store").review(c.req.param("id")))
+    ? c.json({ ok: b.confirmEvidence })
+    : c.json({ error: "Event not found" }, 404);
+});
+app.get("/api/statistics", async (c) =>
+  c.json(
+    await c.get("store").statistics(filters(c.req.query()), c.get("userId")),
+  ),
+);
+app.get("/api/notifications/counts", async (c) =>
+  c.json(await c.get("store").unreadCounts(c.get("userId"))),
+);
+app.get("/api/notifications", async (c) => {
+  const store = c.get("store"),
+    user = c.get("userId"),
+    f = filters(c.req.query());
+  const condition = f.unread ? " AND n.read_at IS NULL" : "";
+  const items = await store.rows(
+    `SELECT MIN(n.id) id,e.id eventId,group_concat(DISTINCT n.domain) domain,MIN(n.created_at) createdAt,CASE WHEN SUM(n.read_at IS NULL)>0 THEN NULL ELSE MAX(n.read_at) END readAt,e.headline,json_extract(e.record,'$.sourceName') sourceName,e.importance,EXISTS(SELECT 1 FROM watchlists w WHERE w.user_id=? AND instr(lower(e.headline||' '||e.summary),lower(w.term))>0) watched FROM notifications n JOIN events e ON e.id=n.event_id WHERE n.user_id=?${condition} GROUP BY e.id ORDER BY createdAt DESC LIMIT ? OFFSET ?`,
+    user,
+    user,
+    f.limit,
+    (f.page! - 1) * f.limit!,
+  );
+  const total = await store.db
+    .prepare(
+      `SELECT COUNT(DISTINCT n.event_id) total FROM notifications n WHERE n.user_id=?${condition}`,
+    )
+    .bind(user)
+    .first<number>("total");
+  return c.json({ items, total, page: f.page, limit: f.limit });
+});
+app.post("/api/notifications/read", async (c) => {
+  const b = await body(
+    c.req.raw,
+    z
+      .object({
+        eventId: z.string().min(1).max(100).optional(),
+        all: z.boolean().optional(),
+      })
+      .refine((x) => x.all || x.eventId),
+  );
+  await c.get("store").markRead(c.get("userId"), b.all ? undefined : b.eventId);
+  return c.json({ ok: true });
+});
+app.get("/api/watchlists", async (c) =>
+  c.json(await c.get("store").watches(c.get("userId"))),
+);
+app.post("/api/watchlists", async (c) => {
+  const b = await body(
+    c.req.raw,
+    z.object({
+      term: z.string().trim().min(2).max(80),
+      kind: z.enum([
+        "investor",
+        "sector",
+        "company",
+        "commodity",
+        "country",
+        "theme",
+      ]),
+    }),
+  );
+  await c.get("store").addWatch(c.get("userId"), b.term, b.kind);
+  return c.json({ ok: true });
+});
+app.delete("/api/watchlists/:id", async (c) => {
+  await c.get("store").removeWatch(c.get("userId"), c.req.param("id"));
+  return c.json({ ok: true });
+});
+app.put("/api/bookmarks/:id", async (c) => {
+  const b = await body(c.req.raw, z.object({ enabled: z.boolean() }));
+  if (!(await c.get("store").detail(c.get("userId"), c.req.param("id"))))
+    return c.json({ error: "Event not found" }, 404);
+  await c.get("store").bookmark(c.get("userId"), c.req.param("id"), b.enabled);
+  return c.json({ ok: true });
+});
+app.get("/api/preferences", async (c) =>
+  c.json(await c.get("store").preferences(c.get("userId"))),
+);
+app.put("/api/preferences", async (c) => {
+  const b = await body(
+    c.req.raw,
+    z.object({
+      theme: z.enum(["dark", "light"]),
+      mode: z.enum(["executive", "terminal"]),
+      timezone: z.string().max(80).optional(),
+    }),
+  );
+  if (b.timezone)
+    try {
+      new Intl.DateTimeFormat("en", { timeZone: b.timezone }).format();
+    } catch {
+      return c.json({ error: "Invalid timezone" }, 400);
+    }
+  await c.get("store").savePreferences(c.get("userId"), b);
+  return c.json({ ok: true });
+});
+app.get("/api/brief", async (c) => {
+  const date = c.req.query("date") ?? new Date().toISOString().slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(Date.parse(date)))
+    return c.json({ error: "Invalid date" }, 400);
+  return c.json(await c.get("store").brief(date));
+});
+app.get("/api/sources", async (c) => {
+  await c.get("store").initializeSources();
+  return c.json(await c.get("store").sourceHealth());
+});
+app.get("/api/health", async (c) => {
+  const s = c.get("store");
+  return c.json({
+    environment: c.env.ENVIRONMENT,
+    authentication:
+      c.env.ENVIRONMENT === "development"
+        ? "Local development only"
+        : "Signed Cloudflare Access JWT",
+    pollSeconds: 60,
+    providerIntervalSeconds: 300,
+    sources: await s.sourceHealth(),
+    runs: await s.rows(
+      "SELECT * FROM ingestion_runs ORDER BY started_at DESC LIMIT 20",
+    ),
+    fetches: await s.rows(
+      "SELECT * FROM source_fetches ORDER BY fetched_at DESC LIMIT 30",
+    ),
+  });
+});
+app.get("/api/market", async (c) => {
+  const currency = z
+    .enum(["USD", "INR", "WTI"])
+    .parse(c.req.query("currency") ?? "USD");
+  const from =
+      c.req.query("from") ??
+      new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10),
+    to = c.req.query("to") ?? new Date().toISOString().slice(0, 10);
+  if (
+    !/^\d{4}-\d{2}-\d{2}$/.test(from) ||
+    !/^\d{4}-\d{2}-\d{2}$/.test(to) ||
+    from > to
+  )
+    return c.json({ error: "Invalid market date range" }, 400);
+  return c.json(await marketSeries(c.get("store"), currency, from, to));
+});
+app.post("/api/ingest", async (c) => c.json(await ingest(c.env)));
+app.all("/api/*", (c) => c.json({ error: "API route not found" }, 404));
+app.get("*", (c) => c.env.ASSETS.fetch(c.req.raw));
+app.onError((err, c) => {
+  if (
+    err instanceof z.ZodError ||
+    ["INVALID_BODY", "INVALID_RANGE"].includes(err.message)
+  )
+    return c.json(
+      { error: "Invalid input. Check the submitted fields and date range." },
+      400,
+    );
+  console.error("Atlas request failed", { path: c.req.path, type: err.name });
+  return c.json(
+    { error: "Request failed. Check database migrations and system health." },
+    500,
+  );
+});
+export default {
+  fetch: app.fetch,
+  scheduled(_controller: ScheduledController, env: Env, ctx: ExecutionContext) {
+    ctx.waitUntil(ingest(env).then(() => undefined));
+  },
+};

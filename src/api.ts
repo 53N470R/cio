@@ -1,0 +1,57 @@
+import { QueryClient } from "@tanstack/react-query";
+export const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      refetchInterval: 60_000,
+      refetchIntervalInBackground: false,
+      staleTime: 20_000,
+      retry: 1,
+      refetchOnWindowFocus: true,
+    },
+  },
+});
+export class ApiError extends Error {
+  constructor(
+    public status: number,
+    message: string,
+  ) {
+    super(message);
+  }
+}
+export async function api<T>(path: string, init?: RequestInit): Promise<T> {
+  const response = await fetch(`/api${path}`, {
+    credentials: "same-origin",
+    ...init,
+    headers: {
+      ...(init?.body ? { "Content-Type": "application/json" } : {}),
+      ...init?.headers,
+    },
+  });
+  if (!response.ok) {
+    let message = "Unable to reach the research workspace.";
+    try {
+      message =
+        ((await response.json()) as { error?: string }).error ?? message;
+    } catch {}
+    throw new ApiError(response.status, message);
+  }
+  return response.json();
+}
+export async function write<T = unknown>(
+  path: string,
+  method = "POST",
+  body?: unknown,
+): Promise<T> {
+  return api<T>(path, {
+    method,
+    ...(body === undefined ? {} : { body: JSON.stringify(body) }),
+  });
+}
+export function params(value: Record<string, unknown>): string {
+  const query = new URLSearchParams();
+  for (const [k, v] of Object.entries(value))
+    if (v !== undefined && v !== null && v !== "" && v !== false)
+      query.set(k, String(v));
+  return query.size ? `?${query}` : "";
+}
+export const invalidate = () => queryClient.invalidateQueries();

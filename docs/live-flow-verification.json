@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-10-16T03:51:37.640Z",
+  "event": {
+    "id": "12b22fd174e8625ea7ad28c743dbccfd",
+    "headline": "WaveDivision Capital, Stephens Capital Partners, and The Pritzker Organization Partner with Management to Acquire EarthLink",
+    "source": "PR Newswire · Mergers & Acquisitions",
+    "url": "https://www.prnewswire.com/news-releases/wavedivision-capital-stephens-capital-partners-and-the-pritzker-organization-partner-with-management-to-acquire-earthlink-302910600.html",
+    "publishedAt": "2026-10-15T20:24:00.000Z",
+    "detectedAt": "2026-10-16T03:43:14.022Z",
+    "capitalKind": "acquisition",
+    "status": "announced",
+    "verification": "review_required"
+  },
+  "sourceRecords": 1,
+  "notificationDomains": "capital-flows,deals,global",
+  "capitalFlowEvents": 11,
+  "chart": {
+    "provider": "European Central Bank",
+    "label": "EUR / USD",
+    "observations": 6,
+    "from": "2026-10-08",
+    "to": "2026-10-15"
+  },
+  "providers": [
+    {
+      "id": "ecb",
+      "lastSuccess": "2026-10-16T03:43:15.754Z",
+      "itemCount": 15,
+      "error": null
+    },
+    {
+      "id": "federal-reserve",
+      "lastSuccess": "2026-10-16T03:43:14.022Z",
+      "itemCount": 20,
+      "error": null
+    },
+    {
+      "id": "prnewswire",
+      "lastSuccess": "2026-10-16T03:43:15.754Z",
+      "itemCount": 20,
+      "error": null
+    },
+    {
+      "id": "prnewswire-deals",
+      "lastSuccess": "2026-10-16T03:43:14.022Z",
+      "itemCount": 20,
+      "error": null
+    }
+  ]
+}
