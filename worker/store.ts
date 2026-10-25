@@ -13,6 +13,28 @@ import type {
 } from "../shared/types";
 import { SOURCES } from "./providers";
 import { persistRecords } from "./persistence";
+const sourceDefinitions = new Map(SOURCES.map((source) => [source.id, source]));
+let catalogueRegistration:
+  Promise<{ revision: string; payload: string }> | undefined;
+function registration() {
+  return (catalogueRegistration ??= (async () => {
+    const digest = await crypto.subtle.digest(
+      "SHA-256",
+      new TextEncoder().encode(JSON.stringify(SOURCES)),
+    );
+    const revision = Array.from(new Uint8Array(digest), (b) =>
+      b.toString(16).padStart(2, "0"),
+    ).join("");
+    return {
+      revision,
+      payload: JSON.stringify(
+        SOURCES.map((source, i) =>
+          i ? source : { ...source, _catalogueRevision: revision },
+        ),
+      ),
+    };
+  })());
+}
 const now = () => new Date().toISOString();
 const records = (rows: any[]) =>
   rows.map((row) => ({
@@ -85,11 +107,21 @@ export class Store {
     ).results;
   }
   async initializeSources() {
+    const catalogue = await registration();
+    // The first source carries the revision in its definition. The bulk upsert
+    // is atomic, so a matching revision means that complete version is stored.
+    const stored = await this.db
+      .prepare(
+        "SELECT json_extract(definition,'$._catalogueRevision') revision FROM sources WHERE id=?",
+      )
+      .bind(SOURCES[0].id)
+      .first<{ revision: string }>();
+    if (stored?.revision === catalogue.revision) return;
     await this.db
       .prepare(
         "INSERT INTO sources(id,definition) SELECT json_extract(value,'$.id'),value FROM json_each(?) WHERE 1 ON CONFLICT(id) DO UPDATE SET definition=excluded.definition WHERE sources.definition<>excluded.definition",
       )
-      .bind(JSON.stringify(SOURCES))
+      .bind(catalogue.payload)
       .run();
   }
   async ensureUser(user: string) {
@@ -290,34 +322,37 @@ export class Store {
   }
   async sourceHealth(): Promise<SourceHealth[]> {
     return (
-      await this.rows(`SELECT s.*,
+      await this
+        .rows(`SELECT s.id,s.etag,s.last_modified,s.last_attempt,s.last_success,s.last_published,s.next_fetch,s.failures,s.last_error,s.item_count,
       COALESCE((SELECT MAX(CAST(substr(r.id,length('history:'||s.id||':')+1) AS INTEGER)) FROM ingestion_runs r WHERE r.id >= 'history:'||s.id||':' AND r.id < 'history:'||s.id||';' AND r.id GLOB 'history:'||s.id||':[0-9]*' AND r.completed_at IS NOT NULL),0) AS history_page,
       (SELECT MAX(r.completed_at) FROM ingestion_runs r WHERE r.id >= 'history:'||s.id||':' AND r.id < 'history:'||s.id||';' AND r.id GLOB 'history:'||s.id||':[0-9]*') AS history_last_success,
       EXISTS(SELECT 1 FROM ingestion_runs r WHERE r.id='history:'||s.id||':complete' AND r.completed_at IS NOT NULL) AS history_complete
       FROM sources s ORDER BY s.id`)
-    ).map((s) => ({
-      ...JSON.parse(s.definition),
-      historyPage: s.history_page,
-      historyLastSuccess: s.history_last_success,
-      historyComplete: !!s.history_complete,
-      lastAttempt: s.last_attempt,
-      lastSuccess: s.last_success,
-      lastPublished: s.last_published,
-      nextFetch: s.last_attempt
-        ? new Date(
-            Math.max(
-              Date.parse(s.next_fetch ?? s.last_attempt),
-              Date.parse(s.last_attempt) +
-                JSON.parse(s.definition).intervalSeconds * 1000,
-            ),
-          ).toISOString()
-        : s.next_fetch,
-      failures: s.failures,
-      lastError: s.last_error,
-      itemCount: s.item_count,
-      etag: s.etag,
-      lastModified: s.last_modified,
-    }));
+    )
+      .filter((s) => sourceDefinitions.has(s.id))
+      .map((s) => ({
+        ...sourceDefinitions.get(s.id)!,
+        historyPage: s.history_page,
+        historyLastSuccess: s.history_last_success,
+        historyComplete: !!s.history_complete,
+        lastAttempt: s.last_attempt,
+        lastSuccess: s.last_success,
+        lastPublished: s.last_published,
+        nextFetch: s.last_attempt
+          ? new Date(
+              Math.max(
+                Date.parse(s.next_fetch ?? s.last_attempt),
+                Date.parse(s.last_attempt) +
+                  sourceDefinitions.get(s.id)!.intervalSeconds * 1000,
+              ),
+            ).toISOString()
+          : s.next_fetch,
+        failures: s.failures,
+        lastError: s.last_error,
+        itemCount: s.item_count,
+        etag: s.etag,
+        lastModified: s.last_modified,
+      }));
   }
   async review(id: string) {
     const row = await this.db

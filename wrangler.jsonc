@@ -21,7 +21,7 @@
     "AUTH_MODE": "public",
     "ACCESS_TEAM_DOMAIN": "",
     "ACCESS_AUD": "",
-    "FEED_CONTACT": "",
+    "FEED_CONTACT": "https://cio.strr.tech",
   },
   "d1_databases": [
     {
@@ -40,7 +40,7 @@
         "AUTH_MODE": "local",
         "ACCESS_TEAM_DOMAIN": "",
         "ACCESS_AUD": "",
-        "FEED_CONTACT": "",
+        "FEED_CONTACT": "https://cio.strr.tech",
       },
       "d1_databases": [
         {

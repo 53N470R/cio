@@ -42,3 +42,17 @@ Coverage adds institutional announcements, central-bank publications and economi
 PR.com additions retain headline text, publisher attribution and functional headline links directly to the original release, as its [RSS terms](https://www.pr.com/terms-of-use) require. No excerpts or images are retained for these additions. Government metadata links retain attribution; the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) applies where indicated by the issuing body.
 
 News remains served from stored records. Every source has a minimum 12-hour refresh interval. The internal minutely eligibility check dispatches at most 30 successive six-feed batches, so an initial 636-feed sweep needs at least four ticks plus network time; failures and backoff can extend it.
+
+### 1,099-publisher expansion — 26 October 2026
+
+The current catalogue contains **1,099 distinct publishers/institutions and 1,472 feed endpoints**. It adds one primary, verified feed for each of 836 new publishers and retains the previous 636 endpoints. Publisher count and working-feed count are different measurements.
+
+[Dated publisher evidence](2026-10-26-publishers.json) records the exact endpoints, publisher domains and names, discovery collections, successful HTTP responses, bounded response sizes, current dated-item counts, business-headline examples and duplicate-content fingerprints. Each addition has at least two dated items in the preceding 120 days and a business/sector headline. Article links predominantly belong to the publisher itself. Publisher domains are grouped with the Public Suffix List; topic feeds, case variations and alternate subdomains do not create extra publishers. Independent publications in different countries can have the same name.
+
+Candidate discovery used the public [global feed collection](https://github.com/Rybatter50-cloud/Feeds) and [country publisher collection](https://github.com/yavuz/news-feed-list-of-countries). Collection entries were not treated as verified: their primary publisher RSS documents were requested and parsed directly. Scraper/proxy endpoints, blocked responses, stale feeds, known incompatible-use publishers and duplicate content sets were excluded. Added sources include specialist business outlets and general newsrooms supplying business, economic or sector reporting; this is not a count of specialist financial publications. The existing rule-based classification remains in use and is strongest for English-language reporting.
+
+Additions retain headlines, dates and direct attributed links only. No article bodies, images, paywall requests, authenticated feeds or Phase 2 AI features were added. Production now identifies feed requests with the CIO website as its contact URL. Verification is a dated observation; production health and failures remain separate and visible.
+
+To support the larger catalogue, source registration uses an atomic, versioned upsert once per changed catalogue. Warm batches only read the revision. Source health reads mutable database fields and combines them with bundled definitions instead of repeatedly transferring every definition. Existing success/failure state is preserved. No schema migration or paid service change is required.
+
+The refresh interval remains at least 12 hours. The existing 30-call coordinator cap and six-feed batches remain in place. An initial full sweep requires at least nine eligibility ticks plus provider time, retries and backoff; stored news remains available during ingestion.

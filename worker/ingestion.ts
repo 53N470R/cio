@@ -312,22 +312,24 @@ export async function ingest(
       await db.batch(writes);
     }
     if (result.newEvents) await store.brief(at.slice(0, 10));
-    await db
-      .prepare(
-        "UPDATE ingestion_runs SET completed_at=?,new_articles=?,new_events=?,failures=? WHERE id=?",
-      )
-      .bind(
-        new Date().toISOString(),
-        result.newArticles,
-        result.newEvents,
-        result.failures,
-        owner,
-      )
-      .run();
-    await db
-      .prepare("DELETE FROM source_fetches WHERE fetched_at<?")
-      .bind(new Date(Date.parse(at) - 30 * 864e5).toISOString())
-      .run();
+    // Final bookkeeping shares one transaction/API call so even a cold
+    // catalogue initialization stays within the free invocation budget.
+    await db.batch([
+      db
+        .prepare(
+          "UPDATE ingestion_runs SET completed_at=?,new_articles=?,new_events=?,failures=? WHERE id=?",
+        )
+        .bind(
+          new Date().toISOString(),
+          result.newArticles,
+          result.newEvents,
+          result.failures,
+          owner,
+        ),
+      db
+        .prepare("DELETE FROM source_fetches WHERE fetched_at<?")
+        .bind(new Date(Date.parse(at) - 30 * 864e5).toISOString()),
+    ]);
     return result;
   } finally {
     await store.releaseLease(owner);

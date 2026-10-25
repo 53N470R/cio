@@ -99,11 +99,21 @@ test("new catalogue entries match successful dated production-parser evidence", 
       "utf8",
     ),
   );
+  const publishers = JSON.parse(
+    await readFile(
+      new URL(
+        "../docs/source-evidence/2026-10-26-publishers.json",
+        import.meta.url,
+      ),
+      "utf8",
+    ),
+  );
   const checks = new Map(
     [
       ...evidence.verifiedSources,
       ...specialist.verifiedSources,
       ...expanded.verifiedSources,
+      ...publishers.verifiedSources,
     ].map((x: any) => [x.id, x]),
   );
   for (const source of SOURCES.slice(9)) {
@@ -116,10 +126,10 @@ test("new catalogue entries match successful dated production-parser evidence", 
     assert.ok(check.bytes <= 1_500_000);
   }
 });
-test("expanded catalogue contains exactly 636 distinct endpoints and counts publishers separately", () => {
-  assert.equal(SOURCES.length, 636);
-  assert.equal(new Set(SOURCES.map((s) => s.url)).size, 636);
-  assert.ok(new Set(SOURCES.map((s) => s.publisherId)).size < SOURCES.length);
+test("expanded catalogue contains exactly 1099 publishers with distinct endpoints", () => {
+  assert.equal(new Set(SOURCES.map((s) => s.publisherId)).size, 1099);
+  assert.equal(new Set(SOURCES.map((s) => s.url)).size, SOURCES.length);
+  assert.ok(SOURCES.length > 1099);
 });
 
 test("headline-only syndication preserves attribution and directs readers to the publisher", async () => {
@@ -165,4 +175,111 @@ test("overlapping topic feeds cannot count one article as multiple investments",
     )?.count,
     1,
   );
+});
+
+test("a warm catalogue check avoids resending all source definitions and still initializes a fresh database", async () => {
+  const db = testDatabase();
+  const statements: string[] = [];
+  const observed = {
+    prepare(sql: string) {
+      statements.push(sql);
+      return db.prepare(sql);
+    },
+    batch: db.batch.bind(db),
+  };
+  const store = new Store(observed);
+  await store.initializeSources();
+  statements.length = 0;
+  await store.initializeSources();
+  assert.ok(
+    !statements.some((sql) => /INSERT INTO sources/.test(sql)),
+    "warm initialization must not resend the catalogue",
+  );
+  const second = testDatabase();
+  await new Store(second).initializeSources();
+  assert.equal(
+    (
+      await second
+        .prepare("SELECT COUNT(*) n FROM sources")
+        .first<{ n: number }>()
+    )?.n,
+    SOURCES.length,
+  );
+});
+
+test("source health reads mutable state without transferring static definitions from the database", async () => {
+  const db = testDatabase();
+  await new Store(db).initializeSources();
+  await db
+    .prepare(
+      "UPDATE sources SET failures=2,last_error='temporary',item_count=7 WHERE id=?",
+    )
+    .bind(SOURCES[0].id)
+    .run();
+  const statements: string[] = [];
+  const store = new Store({
+    prepare(sql: string) {
+      statements.push(sql);
+      return db.prepare(sql);
+    },
+    batch: db.batch.bind(db),
+  });
+  const health = await store.sourceHealth();
+  assert.ok(!statements.some((sql) => /SELECT s\.\*|s\.definition/.test(sql)));
+  const entry = health.find((s) => s.id === SOURCES[0].id)!;
+  assert.equal(entry.contentPolicy, SOURCES[0].contentPolicy);
+  assert.equal(entry.failures, 2);
+  assert.equal(entry.itemCount, 7);
+});
+
+test("new publisher evidence has one fresh, business-relevant primary feed per publisher", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { verifiedSources: checks } = JSON.parse(
+    await readFile(
+      new URL(
+        "../docs/source-evidence/2026-10-26-publishers.json",
+        import.meta.url,
+      ),
+      "utf8",
+    ),
+  );
+  assert.equal(checks.length, 836);
+  assert.equal(new Set(checks.map((c: any) => c.publisherDomain)).size, 836);
+  assert.equal(new Set(checks.map((c: any) => c.publisherId)).size, 836);
+  assert.equal(new Set(checks.map((c: any) => c.fingerprint)).size, 836);
+  for (const c of checks) {
+    assert.ok(c.datedItems >= 2 && c.businessItems >= 1, c.id);
+    assert.ok(
+      Date.parse(c.latest) >= Date.parse(c.checkedAt) - 120 * 86400000,
+      c.id,
+    );
+    const source = SOURCES.find((s) => s.id === c.id)!;
+    assert.equal(source.excerptMaxCharacters, 0);
+    assert.equal(source.directHeadlineLink, true);
+    assert.equal(source.discoveryUrl, source.url);
+  }
+});
+
+test("a changed catalogue revision updates definitions without resetting source health", async () => {
+  const db = testDatabase();
+  const store = new Store(db);
+  await store.initializeSources();
+  await db
+    .prepare(
+      "UPDATE sources SET definition=json_set(definition,'$.name','old name','$._catalogueRevision','old version'),last_success='2026-10-25T12:00:00.000Z',failures=2 WHERE id=?",
+    )
+    .bind(SOURCES[0].id)
+    .run();
+  await store.initializeSources();
+  const saved = await db
+    .prepare("SELECT definition,last_success,failures FROM sources WHERE id=?")
+    .bind(SOURCES[0].id)
+    .first<any>();
+  assert.equal(JSON.parse(saved.definition).name, SOURCES[0].name);
+  assert.notEqual(
+    JSON.parse(saved.definition)._catalogueRevision,
+    "old version",
+  );
+  assert.equal(saved.last_success, "2026-10-25T12:00:00.000Z");
+  assert.equal(saved.failures, 2);
 });
