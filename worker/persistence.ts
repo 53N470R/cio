@@ -17,9 +17,14 @@ export async function persistRecords(
   const canonicalClusters = new Map(
     existing.results.map((a) => [a.id, a.cluster_id]),
   );
+  // Multiple feeds in one transaction can report the same URL with different
+  // titles. Give every occurrence the first cluster, as serial inserts do.
+  for (const article of articles)
+    if (!canonicalClusters.has(article.id))
+      canonicalClusters.set(article.id, article.clusterId);
   const remap = new Map(
     articles
-      .filter((a) => canonicalClusters.has(a.id))
+      .filter((a) => canonicalClusters.get(a.id) !== a.clusterId)
       .map((a) => [a.clusterId, canonicalClusters.get(a.id)!]),
   );
   articles = articles.map((a) => ({

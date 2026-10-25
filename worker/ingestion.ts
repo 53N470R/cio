@@ -1,4 +1,10 @@
-import type { Env } from "../shared/types";
+import type {
+  Article,
+  Env,
+  SourceDefinition,
+  SourceHealth,
+} from "../shared/types";
+import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import {
   SOURCES,
   fetchBounded,
@@ -8,16 +14,36 @@ import {
 import { Store } from "./store";
 import { extractEvent, parseFeed } from "./intelligence";
 import { persistRecords } from "./persistence";
+
+type FetchedSource = {
+  source: SourceDefinition;
+  previous: SourceHealth;
+  articles: Article[];
+  status: number | null;
+  error: string | null;
+  retryAfterSeconds: number;
+  started: number;
+  attemptedAt: string;
+  checkedAt: string;
+};
+
 export async function ingest(
   env: Env,
   fetcher: FetcherFn = fetch,
   at = new Date().toISOString(),
 ) {
+  const started = Date.now();
+  const clock = () =>
+    new Date(Date.parse(at) + Date.now() - started).toISOString();
   const store = new Store(env.DB);
   const owner = crypto.randomUUID();
   const result = { newEvents: 0, newArticles: 0, failures: 0, skipped: false };
   if (!(await store.acquireLease(owner, at)))
     return { ...result, skipped: true };
+  const renew = async () => {
+    if (!(await store.renewLease(owner, clock())))
+      throw new Error("Ingestion lease expired before persistence");
+  };
   try {
     await store.initializeSources();
     await env.DB.prepare(
@@ -25,27 +51,34 @@ export async function ingest(
     )
       .bind(owner, at)
       .run();
-    const health = await store.sourceHealth();
-    const due = SOURCES.filter((s) => {
-      const state = health.find((h) => h.id === s.id);
-      return !state?.nextFetch || state.nextFetch <= at;
-    })
+    const health = new Map((await store.sourceHealth()).map((s) => [s.id, s]));
+    const due = SOURCES.filter(
+      (s) => !health.get(s.id)?.nextFetch || health.get(s.id)!.nextFetch! <= at,
+    )
       .sort((a, b) =>
-        (health.find((h) => h.id === a.id)?.nextFetch ?? "").localeCompare(
-          health.find((h) => h.id === b.id)?.nextFetch ?? "",
+        (health.get(a.id)?.nextFetch ?? "").localeCompare(
+          health.get(b.id)?.nextFetch ?? "",
         ),
       )
-      .slice(0, 2);
-    let persistenceQueue: Promise<void> = Promise.resolve();
-    const process = async (source: (typeof SOURCES)[number]) => {
-      const start = Date.now();
-      let status: number | null = null,
-        count = 0,
-        error: string | null = null,
-        retryAfterSeconds = 0;
-      const previous = await env.DB.prepare("SELECT * FROM sources WHERE id=?")
-        .bind(source.id)
-        .first<any>();
+      .slice(0, INGESTION_POLICY.sourcesPerRun);
+
+    const fetchSource = async (
+      source: SourceDefinition,
+    ): Promise<FetchedSource> => {
+      const previous = health.get(source.id);
+      if (!previous)
+        throw new Error("Source state missing after initialization");
+      const fetched: FetchedSource = {
+        source,
+        previous,
+        articles: [],
+        status: null,
+        error: null,
+        retryAfterSeconds: 0,
+        started: Date.now(),
+        attemptedAt: clock(),
+        checkedAt: clock(),
+      };
       try {
         const headers: Record<string, string> = {
           "User-Agent": `CIOAtlas/0.1 (+${env.FEED_CONTACT || source.website})`,
@@ -53,137 +86,168 @@ export async function ingest(
             "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9",
         };
         if (previous.etag) headers["If-None-Match"] = previous.etag;
-        if (previous.last_modified)
-          headers["If-Modified-Since"] = previous.last_modified;
+        if (previous.lastModified)
+          headers["If-Modified-Since"] = previous.lastModified;
         const response = await fetchBounded(source.url, { headers }, fetcher);
-        status = response.status;
+        fetched.status = response.status;
         const retryAfter = response.headers.get("retry-after");
         if (retryAfter) {
           const seconds = Number(retryAfter);
-          retryAfterSeconds = Number.isFinite(seconds)
+          const delay = Number.isFinite(seconds)
             ? Math.max(0, seconds)
-            : Math.max(0, (Date.parse(retryAfter) - Date.parse(at)) / 1000);
-          if (!Number.isFinite(retryAfterSeconds)) retryAfterSeconds = 0;
-          retryAfterSeconds = Math.min(retryAfterSeconds, 7 * 86400);
+            : Math.max(
+                0,
+                (Date.parse(retryAfter) - Date.parse(clock())) / 1000,
+              );
+          fetched.retryAfterSeconds = Number.isFinite(delay)
+            ? Math.min(delay, 7 * 86400)
+            : 0;
         }
-        if (status === 304) {
-          await env.DB.prepare(
-            "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL WHERE id=?",
-          )
-            .bind(
-              at,
-              at,
-              new Date(
-                Date.parse(at) + source.intervalSeconds * 1000,
-              ).toISOString(),
-              source.id,
-            )
-            .run();
-        } else {
-          if (!response.ok) throw new Error(`Feed HTTP ${status}`);
-          const articles = await parseFeed(
+        if (response.status !== 304) {
+          if (!response.ok) {
+            await response.body?.cancel();
+            throw new Error(`Feed HTTP ${response.status}`);
+          }
+          fetched.articles = await parseFeed(
             await readBounded(response),
             source,
-            at,
+            clock(),
           );
-          count = articles.length;
-          // Parallel fetches share the lease; serialize matching + writes so two
-          // publishers arriving in this cycle see the same canonical event.
-          const saving = persistenceQueue.then(() =>
-            persistRecords(
-              env.DB,
-              articles,
-              articles
-                .map(extractEvent)
-                .filter((e): e is NonNullable<typeof e> => e !== null),
+          // Preserve conditional metadata only after a successful parse/write.
+          fetched.previous = {
+            ...previous,
+            etag: response.headers.get("etag"),
+            lastModified: response.headers.get("last-modified"),
+          };
+        }
+      } catch (error) {
+        if (env.ENVIRONMENT === "development")
+          console.error("Provider diagnostic", {
+            source: source.id,
+            type: error instanceof Error ? error.name : "unknown",
+            message: error instanceof Error ? error.message : "unknown",
+          });
+        fetched.error =
+          error instanceof Error &&
+          /^Feed HTTP|Invalid or oversized|Response is not|Provider response/.test(
+            error.message,
+          )
+            ? error.message
+            : "Feed request or processing failed";
+      }
+      fetched.checkedAt = clock();
+      return fetched;
+    };
+
+    for (let i = 0; i < due.length; i += INGESTION_POLICY.concurrency) {
+      // Fetches have no database side effects. Settle every sibling before
+      // persistence or releasing the shared cross-source deduplication lease.
+      const settled = await Promise.allSettled(
+        due.slice(i, i + INGESTION_POLICY.concurrency).map(fetchSource),
+      );
+      const rejected = settled.find((r) => r.status === "rejected");
+      if (rejected?.status === "rejected") throw rejected.reason;
+      const wave = settled.map(
+        (r) => (r as PromiseFulfilledResult<FetchedSource>).value,
+      );
+      const articles = wave.flatMap((s) => s.articles);
+      // Serialize bounded chunks across sources and waves. Existing matching sees
+      // earlier chunks, so faster fetching cannot create duplicate deal alerts.
+      for (
+        let j = 0;
+        j < articles.length;
+        j += INGESTION_POLICY.recordsPerBatch
+      ) {
+        await renew();
+        const chunk = articles.slice(j, j + INGESTION_POLICY.recordsPerBatch);
+        const saved = await persistRecords(
+          env.DB,
+          chunk,
+          chunk
+            .map(extractEvent)
+            .filter((e): e is NonNullable<typeof e> => e !== null),
+        );
+        result.newArticles += saved.articles;
+        result.newEvents += saved.events;
+      }
+      await renew();
+      const writes: D1PreparedStatement[] = [];
+      for (const fetched of wave) {
+        const { source, previous, status, error } = fetched;
+        if (error) {
+          result.failures++;
+          const backoff = Math.max(
+            fetched.retryAfterSeconds,
+            Math.min(
+              3600,
+              source.intervalSeconds * 2 ** Math.min(previous.failures + 1, 4),
             ),
           );
-          persistenceQueue = saving.then(
-            () => undefined,
-            () => undefined,
+          writes.push(
+            env.DB.prepare(
+              "UPDATE sources SET last_attempt=?,next_fetch=?,failures=failures+1,last_error=? WHERE id=?",
+            ).bind(
+              fetched.attemptedAt,
+              new Date(
+                Date.parse(fetched.checkedAt) + backoff * 1000,
+              ).toISOString(),
+              error,
+              source.id,
+            ),
           );
-          const saved = await saving;
-          result.newArticles += saved.articles;
-          result.newEvents += saved.events;
+        } else if (status === 304) {
+          writes.push(
+            env.DB.prepare(
+              "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL WHERE id=?",
+            ).bind(
+              fetched.attemptedAt,
+              fetched.checkedAt,
+              new Date(
+                Date.parse(fetched.checkedAt) + source.intervalSeconds * 1000,
+              ).toISOString(),
+              source.id,
+            ),
+          );
+        } else {
           const lastPublished =
-            articles
+            fetched.articles
               .map((a) => a.publishedAt)
               .filter(Boolean)
               .sort()
               .at(-1) ?? null;
-          await env.DB.prepare(
-            "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL,item_count=?,etag=?,last_modified=?,last_published=COALESCE(?,last_published) WHERE id=?",
-          )
-            .bind(
-              at,
-              at,
+          writes.push(
+            env.DB.prepare(
+              "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL,item_count=?,etag=?,last_modified=?,last_published=COALESCE(?,last_published) WHERE id=?",
+            ).bind(
+              fetched.attemptedAt,
+              fetched.checkedAt,
               new Date(
-                Date.parse(at) + source.intervalSeconds * 1000,
+                Date.parse(fetched.checkedAt) + source.intervalSeconds * 1000,
               ).toISOString(),
-              count,
-              response.headers.get("etag"),
-              response.headers.get("last-modified"),
+              fetched.articles.length,
+              previous.etag,
+              previous.lastModified,
               lastPublished,
               source.id,
-            )
-            .run();
+            ),
+          );
         }
-      } catch (e) {
-        if (env.ENVIRONMENT === "development")
-          console.error("Provider diagnostic", {
-            source: source.id,
-            type: e instanceof Error ? e.name : "unknown",
-            message: e instanceof Error ? e.message : "unknown",
-          });
-        error =
-          e instanceof Error &&
-          /^Feed HTTP|Invalid or oversized|Response is not|Provider response/.test(
-            e.message,
-          )
-            ? e.message
-            : "Feed request or processing failed";
-        result.failures++;
-        const backoff = Math.max(
-          retryAfterSeconds,
-          Math.min(
-            3600,
-            source.intervalSeconds * 2 ** Math.min(previous.failures + 1, 4),
+        writes.push(
+          env.DB.prepare(
+            "INSERT INTO source_fetches(id,source_id,fetched_at,status,item_count,error,duration_ms) VALUES(?,?,?,?,?,?,?)",
+          ).bind(
+            crypto.randomUUID(),
+            source.id,
+            fetched.attemptedAt,
+            status,
+            fetched.articles.length,
+            error,
+            Date.now() - fetched.started,
           ),
         );
-        await env.DB.prepare(
-          "UPDATE sources SET last_attempt=?,next_fetch=?,failures=failures+1,last_error=? WHERE id=?",
-        )
-          .bind(
-            at,
-            new Date(Date.parse(at) + backoff * 1000).toISOString(),
-            error,
-            source.id,
-          )
-          .run();
       }
-      await env.DB.prepare(
-        "INSERT INTO source_fetches(id,source_id,fetched_at,status,item_count,error,duration_ms) VALUES(?,?,?,?,?,?,?)",
-      )
-        .bind(
-          crypto.randomUUID(),
-          source.id,
-          at,
-          status,
-          count,
-          error,
-          Date.now() - start,
-        )
-        .run();
-    };
-    // Two providers at a time; each provider is independent and failure-isolated.
-    for (let i = 0; i < due.length; i += 2) {
-      // A database failure in one provider must not release the shared lease
-      // while another provider still owns an in-flight fetch or transaction.
-      const settled = await Promise.allSettled(
-        due.slice(i, i + 2).map(process),
-      );
-      const failure = settled.find((r) => r.status === "rejected");
-      if (failure?.status === "rejected") throw failure.reason;
+      // One API call per wave, with health and its fetch log committed together.
+      await env.DB.batch(writes);
     }
     if (result.newEvents) await store.brief(at.slice(0, 10));
     await env.DB.prepare(

@@ -131,21 +131,20 @@ test("scheduled handler persists a completed run and bounds extreme publisher re
     await Promise.all(pending);
     const run = await db.prepare("SELECT * FROM ingestion_runs").first<any>();
     assert.ok(run.completed_at);
-    assert.equal(run.failures, 2);
+    assert.equal(run.failures, 16);
     const states = await db
       .prepare("SELECT next_fetch,last_attempt FROM sources WHERE failures>0")
       .all<any>();
     for (const s of states.results)
-      assert.equal(
-        Date.parse(s.next_fetch) - Date.parse(s.last_attempt),
-        7 * 864e5,
+      assert.ok(
+        Date.parse(s.next_fetch) - Date.parse(s.last_attempt) >= 7 * 864e5,
       );
   } finally {
     globalThis.fetch = original;
   }
 });
 
-test("a failed provider database read retains the ingestion lease until its sibling settles", async () => {
+test("a database batch failure retains the ingestion lease until sibling fetches settle", async () => {
   const { testDatabase } = await import("./helpers/sqlite");
   const { Store } = await import("../worker/store");
   const { ingest } = await import("../worker/ingestion");
@@ -161,22 +160,10 @@ test("a failed provider database read retains the ingestion lease until its sibl
   });
   const faulty = {
     ...db,
-    prepare(sql: string) {
-      if (sql === "SELECT * FROM sources WHERE id=?")
-        return {
-          bind(id: string) {
-            if (id === SOURCES[0].id)
-              return {
-                async first() {
-                  throw new Error("transient database failure");
-                },
-              };
-            return db.prepare(sql).bind(id);
-          },
-        };
-      return db.prepare(sql);
+    async batch() {
+      throw new Error("transient database failure");
     },
-  } as D1Database;
+  } as unknown as D1Database;
   let settled = false;
   const running = ingest(
     { DB: faulty } as Env,

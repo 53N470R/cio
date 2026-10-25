@@ -1,3 +1,4 @@
+import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { SOURCES } from "../worker/providers";
@@ -36,7 +37,7 @@ test("every configured feed is attempted within a bounded rotation without starv
   const store = new Store(testDatabase());
   const seen = new Set<string>();
   const start = Date.parse("2026-10-25T01:00:00.000Z");
-  const cycles = Math.ceil(SOURCES.length / 2);
+  const cycles = Math.ceil(SOURCES.length / INGESTION_POLICY.sourcesPerRun);
   for (let i = 0; i < cycles * 2; i++) {
     let requests = 0;
     await ingest(
@@ -48,7 +49,7 @@ test("every configured feed is attempted within a bounded rotation without starv
       },
       new Date(start + i * 60_000).toISOString(),
     );
-    assert.ok(requests <= 2);
+    assert.ok(requests <= INGESTION_POLICY.sourcesPerRun);
     if (i === cycles - 1) assert.equal(seen.size, SOURCES.length);
   }
   const health = await store.sourceHealth();

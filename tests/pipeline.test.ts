@@ -1,3 +1,4 @@
+import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { testDatabase } from "./helpers/sqlite";
@@ -86,7 +87,11 @@ test("real ingestion persists classified records, throttles duplicate cycles and
   assert.equal(result.newEvents, 1);
   assert.equal((await store.events("alice", {})).total, 1);
   assert.equal((await store.unreadCounts("alice"))["ai-technology"], 1);
-  for (let i = 1; i < Math.ceil(SOURCES.length / 2); i++)
+  for (
+    let i = 1;
+    i < Math.ceil(SOURCES.length / INGESTION_POLICY.sourcesPerRun);
+    i++
+  )
     await ingest(
       { DB: store.db } as Env,
       fetcher,
@@ -96,7 +101,8 @@ test("real ingestion persists classified records, throttles duplicate cycles and
     );
   const repeatAt = new Date(
     Date.parse("2026-10-16T02:00:00.000Z") +
-      (Math.ceil(SOURCES.length / 2) - 1) * 60_000 +
+      (Math.ceil(SOURCES.length / INGESTION_POLICY.sourcesPerRun) - 1) *
+        60_000 +
       30_000,
   ).toISOString();
   const throttled = (await store.sourceHealth()).filter(
@@ -115,13 +121,20 @@ test("real ingestion persists classified records, throttles duplicate cycles and
       ?.failures,
     1,
   );
-  for (let i = 0; i < Math.ceil(SOURCES.length / 2); i++)
+  for (
+    let i = 0;
+    i < Math.ceil(SOURCES.length / INGESTION_POLICY.sourcesPerRun);
+    i++
+  )
     await ingest(
       { DB: store.db } as Env,
       async () => new Response(null, { status: 304 }),
       new Date(
         Date.parse("2026-10-16T02:00:00.000Z") +
-          (Math.ceil(SOURCES.length / 2) + 15 + i) * 60_000,
+          (Math.ceil(SOURCES.length / INGESTION_POLICY.sourcesPerRun) +
+            15 +
+            i) *
+            60_000,
       ).toISOString(),
     );
   assert.equal(
@@ -131,7 +144,7 @@ test("real ingestion persists classified records, throttles duplicate cycles and
   );
   assert.equal((await store.events("alice", {})).total, 1);
 });
-test("two distinct forty-item feeds fit within the free-tier fifty-query invocation budget", async () => {
+test("sixteen distinct forty-item feeds fit within the free-tier fifty-query invocation budget", async () => {
   const db = testDatabase(50);
   let feed = 0;
   const result = await ingest(
@@ -143,7 +156,7 @@ test("two distinct forty-item feeds fit within the free-tier fifty-query invocat
     },
     "2026-10-16T02:00:00.000Z",
   );
-  assert.equal(result.newEvents, 80);
+  assert.equal(result.newEvents, 640);
   assert.equal(result.failures, 0);
 });
 const fx =

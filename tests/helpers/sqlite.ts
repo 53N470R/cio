@@ -14,6 +14,14 @@ export function testDatabase(queryLimit = Infinity): D1Database {
   };
   const prepare = (sql: string) => {
     let values: any[] = [];
+    const execute = () => {
+      const out = sqlite.prepare(sql).run(...values);
+      return {
+        success: true,
+        results: [],
+        meta: { changes: Number(out.changes) },
+      };
+    };
     const statement = {
       bind(...args: any[]) {
         values = args;
@@ -34,23 +42,21 @@ export function testDatabase(queryLimit = Infinity): D1Database {
       },
       async run() {
         consume();
-        const out = sqlite.prepare(sql).run(...values);
-        return {
-          success: true,
-          results: [],
-          meta: { changes: Number(out.changes) },
-        };
+        return execute();
       },
+      runInBatch: execute,
     };
     return statement;
   };
   return {
     prepare,
     async batch(statements: any[]) {
+      // D1 counts a batch as one API call against its invocation query limit.
+      consume();
       sqlite.exec("BEGIN");
       try {
         const result = [];
-        for (const s of statements) result.push(await s.run());
+        for (const s of statements) result.push(s.runInBatch());
         sqlite.exec("COMMIT");
         return result;
       } catch (e) {

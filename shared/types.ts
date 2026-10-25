@@ -73,6 +73,7 @@ export interface SourceDefinition {
   contentPolicy: string;
 }
 export interface SourceHealth extends SourceDefinition {
+  lastModified: string | null;
   lastAttempt: string | null;
   lastSuccess: string | null;
   lastPublished: string | null;

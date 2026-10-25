@@ -277,6 +277,15 @@ export class Store {
       .bind(owner)
       .run();
   }
+  async renewLease(owner: string, at: string) {
+    const r = await this.db
+      .prepare(
+        "UPDATE leases SET expires_at=? WHERE id='ingestion' AND owner=? AND expires_at>?",
+      )
+      .bind(new Date(Date.parse(at) + 120000).toISOString(), owner, at)
+      .run();
+    return !!r.meta.changes;
+  }
   async sourceHealth(): Promise<SourceHealth[]> {
     return (await this.rows("SELECT * FROM sources ORDER BY id")).map((s) => ({
       ...JSON.parse(s.definition),
@@ -288,6 +297,7 @@ export class Store {
       lastError: s.last_error,
       itemCount: s.item_count,
       etag: s.etag,
+      lastModified: s.last_modified,
     }));
   }
   async review(id: string) {

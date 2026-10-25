@@ -1,3 +1,4 @@
+import { INGESTION_POLICY } from "../../shared/ingestion-policy";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useMutation, useQuery } from "@tanstack/react-query";
@@ -507,12 +508,15 @@ export function SourcesPage() {
                 Every minute, the central Worker checks which providers are
                 eligible for fetching. {query.data.length} feeds represent{" "}
                 {new Set(query.data.map((s) => s.publisherId ?? s.id)).size}{" "}
-                distinct publishers or institutions. Two feeds are checked per
-                minute, so a full rotation takes at least{" "}
-                {Math.ceil(query.data.length / 2)} minutes. Provider minimum
-                intervals, publishing delays, outages and failure backoff can
-                extend this. Conditional requests reduce repeat downloads. The
-                active interface refreshes every 60 seconds.
+                distinct publishers or institutions. Up to{" "}
+                {INGESTION_POLICY.sourcesPerRun} feeds are checked per minute in
+                batches of {INGESTION_POLICY.concurrency}, so an initial sweep
+                takes at least{" "}
+                {Math.ceil(query.data.length / INGESTION_POLICY.sourcesPerRun)}{" "}
+                minutes. Successful feeds retain their five- or ten-minute
+                minimum intervals. Publishing delays, outages and failure
+                backoff can extend this. Conditional requests reduce repeat
+                downloads. The active interface refreshes every 60 seconds.
               </p>
               <p>
                 Coverage is an observed sample of central banks, regulators,

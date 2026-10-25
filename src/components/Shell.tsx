@@ -226,7 +226,7 @@ export function Shell() {
             {sources.data?.length
               ? `${healthy}/${sources.data.length} sources available`
               : "Checking sources"}
-            <span className="strip-divider">|</span>60s intelligence cycle
+            <span className="strip-divider">|</span>60s screen refresh
           </span>
           <button
             onClick={() => refresh.mutate()}
