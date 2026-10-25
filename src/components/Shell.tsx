@@ -1,3 +1,4 @@
+import { sourceAvailability } from "../../shared/source-availability";
 import { useEffect, useRef, useState } from "react";
 import {
   Link,
@@ -74,8 +75,8 @@ export function Shell() {
     setMobile(false);
     setSearchOpen(false);
   }, [location.pathname]);
-  const healthy =
-    sources.data?.filter((s) => s.lastSuccess && !s.failures).length ?? 0;
+  const availability = sourceAvailability(sources.data ?? []);
+  const healthy = availability.availablePublishers;
   return (
     <div className={`workspace ${collapsed ? "sidebar-collapsed" : ""}`}>
       {mobile && (
@@ -222,11 +223,13 @@ export function Shell() {
         </header>
         <div className="system-strip">
           <span>
-            <span className={`status-light ${healthy ? "" : "warning"}`} />
+            <span
+              className={`status-light ${healthy === availability.totalPublishers && healthy > 0 ? "" : "warning"}`}
+            />
             {sources.isError
               ? "Source status unavailable — database request failed"
               : sources.data?.length
-                ? `${healthy}/${sources.data.length} feeds available`
+                ? `${healthy}/${availability.totalPublishers} publishers available`
                 : "Checking sources"}
             <span className="strip-divider">|</span>12h refresh
           </span>

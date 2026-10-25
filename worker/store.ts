@@ -36,14 +36,25 @@ function registration() {
   })());
 }
 const now = () => new Date().toISOString();
+function articleRecord(row: any) {
+  const record = JSON.parse(row.record);
+  return {
+    ...record,
+    sourceName:
+      sourceDefinitions.get(record.sourceId)?.name ?? record.sourceName,
+  };
+}
 const records = (rows: any[]) =>
-  rows.map((row) => ({
-    ...JSON.parse(row.record),
-    verification: row.verification ?? JSON.parse(row.record).verification,
-    bookmarked: !!row.bookmarked,
-    watched: !!row.watched,
-    unread: !!row.unread,
-  })) as EventRecord[];
+  rows.map((row) => {
+    const record = articleRecord(row);
+    return {
+      ...record,
+      verification: row.verification ?? record.verification,
+      bookmarked: !!row.bookmarked,
+      watched: !!row.watched,
+      unread: !!row.unread,
+    };
+  }) as EventRecord[];
 function filterSql(f: Filters, user = ""): { sql: string; args: any[] } {
   const parts: string[] = ["1=1"];
   const args: any[] = [];
@@ -202,7 +213,7 @@ export class Store {
     ]);
     return {
       event: records([row])[0],
-      sources: sources.map((x) => JSON.parse(x.record)),
+      sources: sources.map(articleRecord),
       timeline,
       related: related.items.filter((x) => x.id !== id).slice(0, 4),
     };

@@ -56,3 +56,11 @@ Additions retain headlines, dates and direct attributed links only. No article b
 To support the larger catalogue, source registration uses an atomic, versioned upsert once per changed catalogue. Warm batches only read the revision. Source health reads mutable database fields and combines them with bundled definitions instead of repeatedly transferring every definition. Existing success/failure state is preserved. No schema migration or paid service change is required.
 
 The refresh interval remains at least 12 hours. The existing 30-call coordinator cap and six-feed batches remain in place. An initial full sweep requires at least nine eligibility ticks plus provider time, retries and backoff; stored news remains available during ingestion.
+
+### Production availability repair — 26 October 2026
+
+After the initial sweep, production had 1,074 available publishers and 25 without a working endpoint. The [availability repair evidence](2026-10-26-availability.json) records each production error, retired endpoint, replacement, primary feed check and attribution correction. The active catalogue keeps **1,099 publishers across 1,385 endpoints**.
+
+One publisher is retained through a separately advertised alternative feed. Twenty-five replacement publishers cover publishers with unusable feeds and a classifieds feed that a discovery collection had mislabeled as a news publisher. The replacements prioritize finance, investment and startup publications. Failed topic feeds are removed from active polling where other working feeds retain the same publisher. Source rows, articles and fetch history remain stored; retired sources cannot inflate the active availability count. NSE's unavailable endpoint and timezone metadata are archived, and its timestamp parser remains tested.
+
+Primary metadata also corrected nine collection-supplied attribution labels. Active article and citation displays use the verified catalogue name. Publisher availability now means at least one successfully checked active endpoint per publisher; failed and unchecked feeds do not count as available. Local feed checks never set production health. The Worker still performs the real initial fetch, with ordinary provider failures shown honestly.

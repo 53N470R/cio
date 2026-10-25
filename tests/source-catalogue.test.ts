@@ -108,12 +108,22 @@ test("new catalogue entries match successful dated production-parser evidence", 
       "utf8",
     ),
   );
+  const availability = JSON.parse(
+    await readFile(
+      new URL(
+        "../docs/source-evidence/2026-10-26-availability.json",
+        import.meta.url,
+      ),
+      "utf8",
+    ),
+  );
   const checks = new Map(
     [
       ...evidence.verifiedSources,
       ...specialist.verifiedSources,
       ...expanded.verifiedSources,
       ...publishers.verifiedSources,
+      ...availability.verifiedSources,
     ].map((x: any) => [x.id, x]),
   );
   for (const source of SOURCES.slice(9)) {
@@ -247,13 +257,33 @@ test("new publisher evidence has one fresh, business-relevant primary feed per p
   assert.equal(new Set(checks.map((c: any) => c.publisherDomain)).size, 836);
   assert.equal(new Set(checks.map((c: any) => c.publisherId)).size, 836);
   assert.equal(new Set(checks.map((c: any) => c.fingerprint)).size, 836);
+  const availability = JSON.parse(
+    await readFile(
+      new URL(
+        "../docs/source-evidence/2026-10-26-availability.json",
+        import.meta.url,
+      ),
+      "utf8",
+    ),
+  );
   for (const c of checks) {
     assert.ok(c.datedItems >= 2 && c.businessItems >= 1, c.id);
     assert.ok(
       Date.parse(c.latest) >= Date.parse(c.checkedAt) - 120 * 86400000,
       c.id,
     );
-    const source = SOURCES.find((s) => s.id === c.id)!;
+    const source = SOURCES.find((s) => s.id === c.id);
+    if (!source) {
+      const retirement = availability.retiredSources.find(
+        (s: any) => s.id === c.id,
+      );
+      assert.ok(retirement?.reason, c.id);
+      assert.ok(
+        SOURCES.some((s) => s.id === retirement.replacementSourceId),
+        c.id,
+      );
+      continue;
+    }
     assert.equal(source.excerptMaxCharacters, 0);
     assert.equal(source.directHeadlineLink, true);
     assert.equal(source.discoveryUrl, source.url);

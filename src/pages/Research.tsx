@@ -1,3 +1,4 @@
+import { sourceAvailability } from "../../shared/source-availability";
 import { INGESTION_POLICY } from "../../shared/ingestion-policy";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
@@ -430,12 +431,17 @@ export function SourcesPage() {
     queryKey: ["sources"],
     queryFn: () => api<SourceHealth[]>("/sources"),
   });
+  const availability = sourceAvailability(query.data ?? []);
   return (
     <div className="page">
       <PageHeading
         eyebrow="TRANSPARENCY & PROVENANCE"
         title="Data Sources"
-        description="Real providers, their observed freshness and what each can support."
+        description={
+          query.data
+            ? `${availability.availablePublishers}/${availability.totalPublishers} publishers available · ${availability.availableFeeds}/${availability.totalFeeds} feeds available. Unchecked feeds are not counted as available.`
+            : "Real providers, their observed freshness and what each can support."
+        }
       />
       {query.isPending ? (
         <Loading />
