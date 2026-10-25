@@ -64,11 +64,15 @@ function filterSql(f: Filters, user = ""): { sql: string; args: any[] } {
     );
     args.push(f.domain);
   }
-  if (f.q) {
-    parts.push(
-      "instr(lower(e.headline||' '||e.summary||' '||COALESCE(e.investor,'')),lower(?))>0",
-    );
-    args.push(f.q);
+  if (f.q?.trim()) {
+    // Literal, ANDed words span headline and structured classification fields.
+    // Values stay bound parameters: SQL wildcards and punctuation are literal.
+    const searchable =
+      "e.headline||' '||e.summary||' '||COALESCE(e.investor,'')||' '||COALESCE(json_extract(e.record,'$.recipient'),'')||' '||COALESCE(json_extract(e.record,'$.geographies'),'')||' '||replace(COALESCE(json_extract(e.record,'$.domains'),''),'-',' ')||' '||COALESCE(json_extract(e.record,'$.investorType'),'')||' '||COALESCE(json_extract(e.record,'$.eventType'),'')";
+    for (const word of f.q.trim().split(/\s+/).slice(0, 20)) {
+      parts.push(`instr(lower(${searchable}),lower(?))>0`);
+      args.push(word);
+    }
   }
   if (f.datedOnly) parts.push("e.published_at IS NOT NULL");
   if (f.from) {

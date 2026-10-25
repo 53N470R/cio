@@ -43,6 +43,7 @@ export async function marketSeries(
   from: string,
   to: string,
   fetcher: FetcherFn = fetch,
+  forceRefresh = false,
 ): Promise<MarketSeries> {
   const oil = currency === "WTI";
   const id = oil ? "WTI" : `EUR${currency}`;
@@ -68,7 +69,12 @@ export async function marketSeries(
         availableTo: null,
         stale: true,
       };
-  if (!cached || Date.now() - Date.parse(cached.fetched_at) > 6 * 3600000) {
+  if (
+    forceRefresh ||
+    !cached ||
+    !Number.isFinite(Date.parse(cached.fetched_at)) ||
+    Date.now() - Date.parse(cached.fetched_at) >= (oil ? 6 : 24) * 3600000
+  ) {
     try {
       const response = await fetchBounded(sourceUrl, {}, fetcher);
       if (!response.ok) throw new Error("Historical data unavailable");
@@ -125,4 +131,18 @@ export async function marketSeries(
     ...series,
     points: series.points.filter((p) => p.date >= from && p.date <= to),
   };
+}
+
+// The daily cron runs independently of browser traffic. ECB retains the actual
+// business-day observation date; weekends never create synthetic rates.
+export async function refreshCurrencies(
+  store: Store,
+  fetcher: FetcherFn = fetch,
+) {
+  const today = new Date().toISOString().slice(0, 10);
+  return Promise.all(
+    ["USD", "INR"].map((currency) =>
+      marketSeries(store, currency, "1900-01-01", today, fetcher, true),
+    ),
+  );
 }

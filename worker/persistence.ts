@@ -1,6 +1,7 @@
 import type { Database } from "../shared/database";
 import type { Article, InvestmentEvent } from "../shared/types";
 import { stableId } from "./intelligence";
+import { SOURCES } from "./providers";
 import { sameInvestment } from "./event-identity";
 // Set-based inserts keep a full feed within D1's per-invocation query budget.
 // All inserts for a feed, including unread state, are one atomic transaction.
@@ -137,6 +138,11 @@ export async function persistRecords(
       }),
   );
   const en = JSON.stringify(entities);
+  const officialSources = JSON.stringify(
+    SOURCES.filter(
+      (s) => s.reliability === "official" || s.reliability === "issuer_release",
+    ).map((s) => ({ id: s.id, name: s.name, kind: s.reliability })),
+  );
   const result = await db.batch([
     db
       .prepare(
@@ -168,6 +174,20 @@ export async function persistRecords(
         "UPDATE events SET record=json_set(record,'$.domains',json((SELECT json_group_array(domain) FROM event_domains WHERE event_id=events.id))) WHERE id IN (SELECT json_extract(value,'$.id') FROM json_each(?))",
       )
       .bind(e),
+    db
+      .prepare(
+        `UPDATE events SET record=json_set(record,'$.officialEvidence',json((
+          SELECT json_group_array(json_object(
+            'sourceId',a.source_id,'sourceName',json_extract(o.value,'$.name'),
+            'url',a.canonical_url,'publishedAt',a.published_at,
+            'kind',json_extract(o.value,'$.kind'),
+            'method',CASE WHEN json_extract(a.record,'$.clusterMatch.method')='transaction_identity' THEN 'transaction_identity' ELSE 'exact_identity' END
+          )) FROM event_sources es JOIN articles a ON a.id=es.article_id
+          JOIN json_each(?) o ON json_extract(o.value,'$.id')=a.source_id
+          WHERE es.event_id=events.id
+        ))) WHERE id IN (SELECT json_extract(value,'$.id') FROM json_each(?))`,
+      )
+      .bind(officialSources, e),
     db
       .prepare(
         "INSERT OR IGNORE INTO notifications(id,user_id,event_id,domain,created_at) SELECT u.id||':'||json_extract(e.value,'$.id')||':'||d.value,u.id,json_extract(e.value,'$.id'),d.value,json_extract(e.value,'$.fetchedAt') FROM users u,json_each(?) e,json_each(e.value,'$.domains') d",

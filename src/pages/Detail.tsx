@@ -115,6 +115,45 @@ export function DetailPage() {
               independently confirmed unless explicitly reviewed.
             </div>
           </Panel>
+          <Panel
+            title="Official announcement cross-check"
+            eyebrow="AUTOMATIC EVIDENCE MATCHING"
+          >
+            {e.officialEvidence?.length ? (
+              <>
+                <p>
+                  Matching official or issuer announcements are linked below.
+                  This supports the event identity; individual claims still
+                  require review.
+                </p>
+                {e.officialEvidence.map((item) => (
+                  <p key={item.url}>
+                    <a href={item.url} target="_blank" rel="noreferrer">
+                      {item.sourceName} ·{" "}
+                      {item.kind === "official"
+                        ? "Official outlet"
+                        : "Issuer announcement"}{" "}
+                      <ArrowUpRight size={12} />
+                    </a>
+                    <small>
+                      {" "}
+                      · Published {formatTime(
+                        item.publishedAt,
+                        value.timezone,
+                      )}{" "}
+                      · {item.method.replaceAll("_", " ")}
+                    </small>
+                  </p>
+                ))}
+              </>
+            ) : (
+              <p>
+                Awaiting official corroboration. No matching announcement has
+                been linked from the connected official and issuer feeds. This
+                does not establish whether the report is true or false.
+              </p>
+            )}
+          </Panel>
           <Panel title="Investment details" eyebrow="STRUCTURED EXTRACTION">
             <dl className="details-grid">
               {fields.map(([label, content]) => (

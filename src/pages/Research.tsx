@@ -1,3 +1,4 @@
+import { REQUIRED_PUBLISHERS } from "../../shared/required-publishers";
 import { sourceAvailability } from "../../shared/source-availability";
 import { INGESTION_POLICY } from "../../shared/ingestion-policy";
 import { lazy, Suspense, useEffect, useState } from "react";
@@ -443,6 +444,39 @@ export function SourcesPage() {
             : "Real providers, their observed freshness and what each can support."
         }
       />
+      <Panel
+        title="Requested publishers"
+        eyebrow="INDIVIDUAL CONNECTION STATUS"
+      >
+        <p>
+          Each publisher is tracked separately. Reference links below are not
+          counted as connected feeds.
+        </p>
+        {REQUIRED_PUBLISHERS.map((publisher) => {
+          const feeds = (query.data ?? []).filter(
+            (source) =>
+              new URL(source.website).hostname.replace(/^www\./, "") ===
+              publisher.domain,
+          );
+          const available = feeds.some(
+            (source) =>
+              source.lastSuccess && source.lastAttempt && source.failures === 0,
+          );
+          return (
+            <p key={publisher.domain}>
+              <a href={publisher.website} target="_blank" rel="noreferrer">
+                {publisher.name}
+              </a>{" "}
+              ·{" "}
+              {available
+                ? "Connected"
+                : feeds.length
+                  ? "Configured; awaiting successful check"
+                  : publisher.blocker}
+            </p>
+          );
+        })}
+      </Panel>
       {query.isPending ? (
         <Loading />
       ) : query.isError ? (

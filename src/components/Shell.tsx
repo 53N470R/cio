@@ -24,7 +24,11 @@ import {
   X,
   ArrowUpRight,
 } from "lucide-react";
-import { DOMAIN_GROUPS } from "../../shared/domains";
+import {
+  DOMAIN_GROUPS,
+  DOMAIN_NAMES,
+  classificationRules,
+} from "../../shared/domains";
 import type { EventList, MarketSeries, SourceHealth } from "../../shared/types";
 import { api, invalidate, params, write } from "../api";
 import { formatTime, usePreferences } from "../preferences";
@@ -35,6 +39,7 @@ export function Shell() {
     [searchOpen, setSearchOpen] = useState(false),
     [term, setTerm] = useState("");
   const searchRef = useRef<HTMLInputElement>(null);
+  const [searchDomain, setSearchDomain] = useState("");
   const navigate = useNavigate();
   const location = useLocation();
   const counts = useQuery({
@@ -46,8 +51,11 @@ export function Shell() {
     queryFn: () => api<SourceHealth[]>("/sources"),
   });
   const search = useQuery({
-    queryKey: ["search", term],
-    queryFn: () => api<EventList>(`/events${params({ q: term, limit: 8 })}`),
+    queryKey: ["search", term.trim(), searchDomain],
+    queryFn: () =>
+      api<EventList>(
+        `/events${params({ q: term.trim(), domain: searchDomain || undefined, limit: 8 })}`,
+      ),
     enabled: searchOpen && term.trim().length > 1,
   });
   const refresh = useMutation({
@@ -298,6 +306,18 @@ export function Shell() {
                 <X size={18} />
               </button>
             </div>
+            <select
+              aria-label="Search section"
+              value={searchDomain}
+              onChange={(e) => setSearchDomain(e.target.value)}
+            >
+              <option value="">All sections and sectors</option>
+              {classificationRules.map(([id]) => (
+                <option key={id} value={id}>
+                  {DOMAIN_NAMES[id] ?? id}
+                </option>
+              ))}
+            </select>
             <div className="search-results">
               {term.length < 2 ? (
                 <p>
@@ -331,6 +351,14 @@ export function Shell() {
                 <p>No stored events match this search.</p>
               )}
             </div>
+            {term.trim().length > 1 && (
+              <Link
+                onClick={() => setSearchOpen(false)}
+                to={`/${searchDomain || "global"}${params({ q: term.trim(), period: "all" })}`}
+              >
+                View all matching results ({search.data?.total ?? "…"})
+              </Link>
+            )}
             <div className="search-hint">
               <Command size={12} /> K to open <span>ESC to close</span>
             </div>
@@ -344,8 +372,8 @@ export function MarketStrip() {
   const query = (currency: string) => ({
     queryKey: ["market-strip", currency],
     queryFn: () => api<MarketSeries>(`/market?currency=${currency}`),
-    staleTime: 43_200_000,
-    refetchInterval: 43_200_000,
+    staleTime: currency === "WTI" ? 43_200_000 : 86_400_000,
+    refetchInterval: currency === "WTI" ? 43_200_000 : 86_400_000,
   });
   const usd = useQuery(query("USD")),
     inr = useQuery(query("INR"));

@@ -6,7 +6,7 @@ export function useFilters(
   defaultPeriod = "30",
 ): [Filters, (key: string, value: string) => void, string] {
   const [p, set] = useSearchParams();
-  const rawPeriod = p.get("period") ?? defaultPeriod;
+  const rawPeriod = p.get("period") ?? (p.get("q") ? "all" : defaultPeriod);
   const period = ["1", "7", "30", "90", "all", "custom"].includes(rawPeriod)
     ? rawPeriod
     : "30";
@@ -27,7 +27,7 @@ export function useFilters(
       : undefined;
   return [
     {
-      datedOnly: period === "all" || undefined,
+      datedOnly: (period === "all" && !p.get("q")) || undefined,
       q: p.get("q") ?? undefined,
       from: from?.length === 10 ? `${from}T00:00:00.000Z` : from,
       to,

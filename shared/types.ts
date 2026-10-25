@@ -33,7 +33,16 @@ export interface Article {
   publishedAt: string | null;
   fetchedAt: string;
 }
+export interface OfficialEvidence {
+  sourceId: string;
+  sourceName: string;
+  url: string;
+  publishedAt: string | null;
+  kind: "official" | "issuer_release";
+  method: "exact_identity" | "transaction_identity";
+}
 export interface InvestmentEvent extends Article {
+  officialEvidence?: OfficialEvidence[];
   eventType: string;
   status: EventStatus;
   capitalKind: CapitalKind;

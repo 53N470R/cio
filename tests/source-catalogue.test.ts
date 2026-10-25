@@ -117,6 +117,15 @@ test("new catalogue entries match successful dated production-parser evidence", 
       "utf8",
     ),
   );
+  const doubled = JSON.parse(
+    await readFile(
+      new URL(
+        "../docs/source-evidence/2026-10-26-doubled-publishers.json",
+        import.meta.url,
+      ),
+      "utf8",
+    ),
+  );
   const checks = new Map(
     [
       ...evidence.verifiedSources,
@@ -124,6 +133,7 @@ test("new catalogue entries match successful dated production-parser evidence", 
       ...expanded.verifiedSources,
       ...publishers.verifiedSources,
       ...availability.verifiedSources,
+      ...doubled.verifiedSources,
     ].map((x: any) => [x.id, x]),
   );
   for (const source of SOURCES.slice(9)) {
@@ -136,10 +146,10 @@ test("new catalogue entries match successful dated production-parser evidence", 
     assert.ok(check.bytes <= 1_500_000);
   }
 });
-test("expanded catalogue contains exactly 1099 publishers with distinct endpoints", () => {
-  assert.equal(new Set(SOURCES.map((s) => s.publisherId)).size, 1099);
+test("expanded catalogue contains exactly 2198 publishers with distinct endpoints", () => {
+  assert.equal(new Set(SOURCES.map((s) => s.publisherId)).size, 2198);
   assert.equal(new Set(SOURCES.map((s) => s.url)).size, SOURCES.length);
-  assert.ok(SOURCES.length > 1099);
+  assert.ok(SOURCES.length > 2198);
 });
 
 test("headline-only syndication preserves attribution and directs readers to the publisher", async () => {

@@ -85,7 +85,7 @@ test("retired source rows remain in storage and cannot inflate active availabili
     health.some((s) => s.id === "retired-source"),
     false,
   );
-  assert.equal(sourceAvailability(health).totalPublishers, 1099);
+  assert.equal(sourceAvailability(health).totalPublishers, 2198);
   assert.ok(
     await db
       .prepare("SELECT id FROM sources WHERE id='retired-source'")

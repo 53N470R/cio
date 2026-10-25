@@ -6,7 +6,7 @@ import { z } from "zod";
 import { authenticate } from "./auth";
 import { Store } from "./store";
 import { ingest } from "./ingestion";
-import { marketSeries } from "./market";
+import { marketSeries, refreshCurrencies } from "./market";
 import type { Filters } from "../shared/types";
 const app = new Hono<{
   Bindings: Env;
@@ -468,7 +468,11 @@ app.onError((err, c) => {
 });
 export default {
   fetch: app.fetch,
-  scheduled(_controller: ScheduledController, env: Env, ctx: ExecutionContext) {
-    ctx.waitUntil(sweepSources(env).then(() => undefined));
+  scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext) {
+    ctx.waitUntil(
+      controller.cron === "0 18 * * *"
+        ? refreshCurrencies(new Store(databaseFor(env))).then(() => undefined)
+        : sweepSources(env).then(() => undefined),
+    );
   },
 };

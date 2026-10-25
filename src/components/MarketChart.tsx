@@ -52,8 +52,8 @@ export default function MarketChart({
     queryFn: () =>
       api<MarketSeries>(`/market${params({ currency, from, to })}`),
     enabled: !!from && !!to && from <= to,
-    staleTime: 43_200_000,
-    refetchInterval: 43_200_000,
+    staleTime: currency === "WTI" ? 43_200_000 : 86_400_000,
+    refetchInterval: currency === "WTI" ? 43_200_000 : 86_400_000,
   });
   const first = query.data?.points[0]?.value;
   const positiveWindow =
