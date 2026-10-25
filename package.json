@@ -24,6 +24,7 @@
     "format": "prettier --write --ignore-unknown src worker shared scripts tests *.ts *.json *.jsonc public/*.{js,html,webmanifest,svg}"
   },
   "dependencies": {
+    "@libsql/client": "^0.18.0",
     "@tanstack/react-query": "^5.104.3",
     "fast-xml-parser": "^5.11.2",
     "hono": "^4.13.13",

@@ -198,6 +198,9 @@ export interface DailyBrief {
 }
 export interface Env {
   DB: D1Database;
+  DATABASE_PROVIDER?: "d1" | "turso" | string;
+  TURSO_DATABASE_URL?: string;
+  TURSO_AUTH_TOKEN?: string;
   ASSETS: Fetcher;
   ENVIRONMENT: string;
   AUTH_MODE?: string;

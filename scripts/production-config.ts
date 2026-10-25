@@ -33,6 +33,23 @@ export function productionConfigErrors(
         "Configure the 64-character Cloudflare Access application audience.",
       );
   }
+  if (
+    vars.DATABASE_PROVIDER &&
+    !["d1", "turso"].includes(vars.DATABASE_PROVIDER)
+  )
+    errors.push("Unsupported database provider.");
+  if (vars.DATABASE_PROVIDER === "turso") {
+    if (
+      !/^libsql:\/\/[-a-z0-9.]+\.turso\.io\/?$/i.test(
+        vars.TURSO_DATABASE_URL ?? "",
+      )
+    )
+      errors.push("Configure the Turso database URL.");
+    if (!config.secrets?.required?.includes("TURSO_AUTH_TOKEN"))
+      errors.push("Declare required encrypted Worker secret TURSO_AUTH_TOKEN.");
+    if ("TURSO_AUTH_TOKEN" in vars)
+      errors.push("TURSO_AUTH_TOKEN must be an encrypted Worker secret.");
+  }
   const db = config.d1_databases?.find((d: any) => d.binding === "DB");
   if (
     !db ||

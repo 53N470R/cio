@@ -1,3 +1,5 @@
+import { databaseFor } from "./database";
+import type { DatabaseStatement } from "../shared/database";
 import type {
   Article,
   Env,
@@ -38,7 +40,8 @@ export async function ingest(
   const started = Date.now();
   const clock = () =>
     new Date(Date.parse(at) + Date.now() - started).toISOString();
-  const store = new Store(env.DB);
+  const db = databaseFor(env);
+  const store = new Store(db);
   const owner = crypto.randomUUID();
   const result = { newEvents: 0, newArticles: 0, failures: 0, skipped: false };
   if (!(await store.acquireLease(owner, at)))
@@ -49,9 +52,8 @@ export async function ingest(
   };
   try {
     await store.initializeSources();
-    await env.DB.prepare(
-      "INSERT INTO ingestion_runs(id,started_at) VALUES(?,?)",
-    )
+    await db
+      .prepare("INSERT INTO ingestion_runs(id,started_at) VALUES(?,?)")
       .bind(owner, at)
       .run();
     const health = new Map((await store.sourceHealth()).map((s) => [s.id, s]));
@@ -185,7 +187,7 @@ export async function ingest(
         await renew();
         const chunk = articles.slice(j, j + INGESTION_POLICY.recordsPerBatch);
         const saved = await persistRecords(
-          env.DB,
+          db,
           chunk,
           chunk
             .map(extractEvent)
@@ -195,7 +197,7 @@ export async function ingest(
         result.newEvents += saved.events;
       }
       await renew();
-      const writes: D1PreparedStatement[] = [];
+      const writes: DatabaseStatement[] = [];
       for (const fetched of wave) {
         const { source, previous, status, error } = fetched;
         if (error) {
@@ -208,29 +210,33 @@ export async function ingest(
             ),
           );
           writes.push(
-            env.DB.prepare(
-              "UPDATE sources SET last_attempt=?,next_fetch=?,failures=failures+1,last_error=? WHERE id=?",
-            ).bind(
-              fetched.attemptedAt,
-              new Date(
-                Date.parse(fetched.checkedAt) + backoff * 1000,
-              ).toISOString(),
-              error,
-              source.id,
-            ),
+            db
+              .prepare(
+                "UPDATE sources SET last_attempt=?,next_fetch=?,failures=failures+1,last_error=? WHERE id=?",
+              )
+              .bind(
+                fetched.attemptedAt,
+                new Date(
+                  Date.parse(fetched.checkedAt) + backoff * 1000,
+                ).toISOString(),
+                error,
+                source.id,
+              ),
           );
         } else if (status === 304) {
           writes.push(
-            env.DB.prepare(
-              "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL WHERE id=?",
-            ).bind(
-              fetched.attemptedAt,
-              fetched.checkedAt,
-              new Date(
-                Date.parse(fetched.checkedAt) + source.intervalSeconds * 1000,
-              ).toISOString(),
-              source.id,
-            ),
+            db
+              .prepare(
+                "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL WHERE id=?",
+              )
+              .bind(
+                fetched.attemptedAt,
+                fetched.checkedAt,
+                new Date(
+                  Date.parse(fetched.checkedAt) + source.intervalSeconds * 1000,
+                ).toISOString(),
+                source.id,
+              ),
           );
         } else {
           const lastPublished =
@@ -240,25 +246,27 @@ export async function ingest(
               .sort()
               .at(-1) ?? null;
           writes.push(
-            env.DB.prepare(
-              "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL,item_count=?,etag=?,last_modified=?,last_published=MAX(COALESCE(?,last_published),COALESCE(last_published,?)) WHERE id=?",
-            ).bind(
-              fetched.attemptedAt,
-              fetched.checkedAt,
-              new Date(
-                Date.parse(fetched.checkedAt) +
-                  (source.history && !fetched.historyComplete
-                    ? 60
-                    : source.intervalSeconds) *
-                    1000,
-              ).toISOString(),
-              fetched.articles.length,
-              previous.etag,
-              previous.lastModified,
-              lastPublished,
-              lastPublished,
-              source.id,
-            ),
+            db
+              .prepare(
+                "UPDATE sources SET last_attempt=?,last_success=?,next_fetch=?,failures=0,last_error=NULL,item_count=?,etag=?,last_modified=?,last_published=MAX(COALESCE(?,last_published),COALESCE(last_published,?)) WHERE id=?",
+              )
+              .bind(
+                fetched.attemptedAt,
+                fetched.checkedAt,
+                new Date(
+                  Date.parse(fetched.checkedAt) +
+                    (source.history && !fetched.historyComplete
+                      ? 60
+                      : source.intervalSeconds) *
+                      1000,
+                ).toISOString(),
+                fetched.articles.length,
+                previous.etag,
+                previous.lastModified,
+                lastPublished,
+                lastPublished,
+                source.id,
+              ),
           );
         }
         if (!error && fetched.historyPage && !previous.historyComplete) {
@@ -267,38 +275,43 @@ export async function ingest(
             ...(fetched.historyComplete ? ["complete"] : []),
           ]) {
             writes.push(
-              env.DB.prepare(
-                "INSERT OR IGNORE INTO ingestion_runs(id,started_at,completed_at,new_articles) VALUES(?,?,?,?)",
-              ).bind(
-                `history:${source.id}:${suffix}`,
-                fetched.attemptedAt,
-                fetched.checkedAt,
-                fetched.articles.length,
-              ),
+              db
+                .prepare(
+                  "INSERT OR IGNORE INTO ingestion_runs(id,started_at,completed_at,new_articles) VALUES(?,?,?,?)",
+                )
+                .bind(
+                  `history:${source.id}:${suffix}`,
+                  fetched.attemptedAt,
+                  fetched.checkedAt,
+                  fetched.articles.length,
+                ),
             );
           }
         }
         writes.push(
-          env.DB.prepare(
-            "INSERT INTO source_fetches(id,source_id,fetched_at,status,item_count,error,duration_ms) VALUES(?,?,?,?,?,?,?)",
-          ).bind(
-            crypto.randomUUID(),
-            source.id,
-            fetched.attemptedAt,
-            status,
-            fetched.articles.length,
-            error,
-            Date.now() - fetched.started,
-          ),
+          db
+            .prepare(
+              "INSERT INTO source_fetches(id,source_id,fetched_at,status,item_count,error,duration_ms) VALUES(?,?,?,?,?,?,?)",
+            )
+            .bind(
+              crypto.randomUUID(),
+              source.id,
+              fetched.attemptedAt,
+              status,
+              fetched.articles.length,
+              error,
+              Date.now() - fetched.started,
+            ),
         );
       }
       // One API call per wave, with health and its fetch log committed together.
-      await env.DB.batch(writes);
+      await db.batch(writes);
     }
     if (result.newEvents) await store.brief(at.slice(0, 10));
-    await env.DB.prepare(
-      "UPDATE ingestion_runs SET completed_at=?,new_articles=?,new_events=?,failures=? WHERE id=?",
-    )
+    await db
+      .prepare(
+        "UPDATE ingestion_runs SET completed_at=?,new_articles=?,new_events=?,failures=? WHERE id=?",
+      )
       .bind(
         new Date().toISOString(),
         result.newArticles,
@@ -307,7 +320,8 @@ export async function ingest(
         owner,
       )
       .run();
-    await env.DB.prepare("DELETE FROM source_fetches WHERE fetched_at<?")
+    await db
+      .prepare("DELETE FROM source_fetches WHERE fetched_at<?")
       .bind(new Date(Date.parse(at) - 30 * 864e5).toISOString())
       .run();
     return result;

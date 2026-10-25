@@ -1,3 +1,4 @@
+import type { Database } from "../shared/database";
 import type {
   Article,
   DailyBrief,
@@ -74,7 +75,7 @@ function filterSql(f: Filters, user = ""): { sql: string; args: any[] } {
   return { sql: parts.join(" AND "), args };
 }
 export class Store {
-  constructor(public db: D1Database) {}
+  constructor(public db: Database) {}
   async rows<T = any>(sql: string, ...args: any[]): Promise<T[]> {
     return (
       await this.db

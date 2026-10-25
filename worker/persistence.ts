@@ -1,10 +1,11 @@
+import type { Database } from "../shared/database";
 import type { Article, InvestmentEvent } from "../shared/types";
 import { stableId } from "./intelligence";
 import { sameInvestment } from "./event-identity";
 // Set-based inserts keep a full feed within D1's per-invocation query budget.
 // All inserts for a feed, including unread state, are one atomic transaction.
 export async function persistRecords(
-  db: D1Database,
+  db: Database,
   articles: Article[],
   events: InvestmentEvent[],
 ) {

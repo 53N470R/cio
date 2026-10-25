@@ -1,3 +1,4 @@
+import { databaseFor } from "./database";
 import type { Env } from "../shared/types";
 import { Hono } from "hono";
 import { z } from "zod";
@@ -157,16 +158,18 @@ app.use("*", async (c, next) => {
       return c.json({ error: "Cross-site write rejected." }, 403);
   }
   c.set("userId", user);
-  const store = new Store(c.env.DB);
+  const db = databaseFor(c.env);
+  const store = new Store(db);
   c.set("store", store);
   if (c.req.path.startsWith("/api/")) {
     if (!publicView) await store.ensureUser(user);
     if (c.req.method !== "GET") {
       const window = Math.floor(Date.now() / 60000);
       const key = `write:${user}`;
-      const row = await c.env.DB.prepare(
-        "INSERT INTO rate_limits(key,window,count) VALUES(?,?,1) ON CONFLICT(key) DO UPDATE SET count=CASE WHEN window=excluded.window THEN count+1 ELSE 1 END,window=excluded.window RETURNING count",
-      )
+      const row = await db
+        .prepare(
+          "INSERT INTO rate_limits(key,window,count) VALUES(?,?,1) ON CONFLICT(key) DO UPDATE SET count=CASE WHEN window=excluded.window THEN count+1 ELSE 1 END,window=excluded.window RETURNING count",
+        )
         .bind(key, window)
         .first<number>("count");
       if ((row ?? 0) > 60)
@@ -196,7 +199,10 @@ app.use("/api/*", async (c, next) => {
     return next();
   const url = new URL(c.req.url);
   url.searchParams.sort();
-  url.searchParams.set("_cio_edge_cache", "public-research-v1");
+  url.searchParams.set(
+    "_cio_edge_cache",
+    `public-research-v1-${c.env.DATABASE_PROVIDER ?? "d1"}`,
+  );
   const key = new Request(url.toString());
   try {
     const hit = await cache.match(key);
