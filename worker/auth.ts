@@ -14,6 +14,40 @@ export async function authenticate(
     ["127.0.0.1", "localhost", "[::1]"].includes(host)
   )
     return "local-researcher";
+  if (env.AUTH_MODE === "basic") {
+    if (
+      new URL(request.url).protocol !== "https:" ||
+      !env.BASIC_AUTH_USERNAME ||
+      env.BASIC_AUTH_USERNAME.includes(":") ||
+      !env.BASIC_AUTH_PASSWORD ||
+      env.BASIC_AUTH_PASSWORD.length < 20
+    )
+      return null;
+    const header = request.headers.get("Authorization") ?? "";
+    if (header.length > 2048 || !/^Basic [A-Za-z0-9+/]+={0,2}$/i.test(header))
+      return null;
+    try {
+      const supplied = Uint8Array.from(atob(header.slice(6)), (c) =>
+        c.charCodeAt(0),
+      );
+      const expected = new TextEncoder().encode(
+        `${env.BASIC_AUTH_USERNAME}:${env.BASIC_AUTH_PASSWORD}`,
+      );
+      // Compare fixed-length SHA-256 digests without credential-length early exits.
+      const [a, b] = await Promise.all(
+        [supplied, expected].map((v) => crypto.subtle.digest("SHA-256", v)),
+      );
+      const left = new Uint8Array(a),
+        right = new Uint8Array(b);
+      let difference = 0;
+      for (let i = 0; i < left.length; i++) difference |= left[i] ^ right[i];
+      return difference === 0
+        ? await stableId(`basic:${env.BASIC_AUTH_USERNAME}`)
+        : null;
+    } catch {
+      return null;
+    }
+  }
   if (
     !env.ACCESS_AUD ||
     !env.ACCESS_TEAM_DOMAIN ||

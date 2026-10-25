@@ -99,15 +99,25 @@ app.use("*", async (c, next) => {
     const r = await c.env.ASSETS.fetch(c.req.raw);
     return r;
   }
+  if (c.env.AUTH_MODE === "basic" && new URL(c.req.url).protocol !== "https:") {
+    const secure = new URL(c.req.url);
+    secure.protocol = "https:";
+    return c.redirect(secure.toString(), 308);
+  }
   const user = await authenticate(c.req.raw, c.env);
-  if (!user)
+  if (!user) {
+    if (c.env.AUTH_MODE === "basic")
+      c.header("WWW-Authenticate", 'Basic realm="CIO Atlas", charset="UTF-8"');
     return c.json(
       {
         error:
-          "Private workspace. Sign in through the configured Cloudflare Access application.",
+          c.env.AUTH_MODE === "basic"
+            ? "Private workspace. Sign in with your configured workspace credentials."
+            : "Private workspace. Sign in through the configured Cloudflare Access application.",
       },
       401,
     );
+  }
   if (!["GET", "HEAD", "OPTIONS"].includes(c.req.method)) {
     const origin = c.req.header("Origin");
     if (
@@ -303,7 +313,9 @@ app.get("/api/health", async (c) => {
     authentication:
       c.env.ENVIRONMENT === "development"
         ? "Local development only"
-        : "Signed Cloudflare Access JWT",
+        : c.env.AUTH_MODE === "basic"
+          ? "HTTPS username/password"
+          : "Signed Cloudflare Access JWT",
     pollSeconds: 60,
     providerIntervalSeconds: 300,
     sources: await s.sourceHealth(),

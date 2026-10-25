@@ -8,14 +8,31 @@ export function productionConfigErrors(
     errors.push("Top-level ENVIRONMENT must be production.");
   if (vars.AUTH_MODE === "local")
     errors.push("Local authentication cannot be deployed to production.");
-  if (
-    !/^[-a-z0-9]+\.cloudflareaccess\.com$/.test(vars.ACCESS_TEAM_DOMAIN ?? "")
-  )
-    errors.push("Configure the real Cloudflare Access team domain.");
-  if (!/^[a-f0-9]{64}$/i.test(vars.ACCESS_AUD ?? ""))
-    errors.push(
-      "Configure the 64-character Cloudflare Access application audience.",
-    );
+  if (vars.AUTH_MODE === "basic") {
+    for (const secret of ["BASIC_AUTH_USERNAME", "BASIC_AUTH_PASSWORD"]) {
+      if (!config.secrets?.required?.includes(secret))
+        errors.push(`Declare required encrypted Worker secret ${secret}.`);
+      if (secret in vars)
+        errors.push(
+          `${secret} must be an encrypted Worker secret, not a plaintext var.`,
+        );
+    }
+  } else {
+    if (
+      vars.AUTH_MODE &&
+      vars.AUTH_MODE !== "access" &&
+      vars.AUTH_MODE !== "local"
+    )
+      errors.push("Unsupported production authentication mode.");
+    if (
+      !/^[-a-z0-9]+\.cloudflareaccess\.com$/.test(vars.ACCESS_TEAM_DOMAIN ?? "")
+    )
+      errors.push("Configure the real Cloudflare Access team domain.");
+    if (!/^[a-f0-9]{64}$/i.test(vars.ACCESS_AUD ?? ""))
+      errors.push(
+        "Configure the 64-character Cloudflare Access application audience.",
+      );
+  }
   const db = config.d1_databases?.find((d: any) => d.binding === "DB");
   if (
     !db ||

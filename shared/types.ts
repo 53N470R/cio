@@ -189,6 +189,8 @@ export interface Env {
   ASSETS: Fetcher;
   ENVIRONMENT: string;
   AUTH_MODE?: string;
+  BASIC_AUTH_USERNAME?: string;
+  BASIC_AUTH_PASSWORD?: string;
   ACCESS_TEAM_DOMAIN?: string;
   ACCESS_AUD?: string;
   FEED_CONTACT?: string;

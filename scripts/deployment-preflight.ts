@@ -19,5 +19,5 @@ if (errors.length) {
   process.exitCode = 1;
 } else
   console.log(
-    "Local production configuration passed. Remote Access policy, applied migrations, routes and Cron still require account-side verification. No external resources were changed.",
+    "Local production configuration passed. Encrypted Worker secrets/authentication, applied migrations, routes and Cron still require account-side verification. No external resources were changed.",
   );
