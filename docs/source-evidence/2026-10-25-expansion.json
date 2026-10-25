@@ -1,0 +1,1749 @@
+{
+  "verifiedSources": [
+    {
+      "id": "admo-economy",
+      "publisherId": "abu-dhabi-media-office",
+      "url": "https://www.mediaoffice.abudhabi/en/economy/rss/",
+      "discovery": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
+      "checkedAt": "2026-10-16T04:34:42.646Z",
+      "status": 200,
+      "usableItems": 24,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "admo-energy",
+      "publisherId": "abu-dhabi-media-office",
+      "url": "https://www.mediaoffice.abudhabi/en/energy/rss/",
+      "discovery": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
+      "checkedAt": "2026-10-16T04:34:43.393Z",
+      "status": 200,
+      "usableItems": 24,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "rbi-press",
+      "publisherId": "reserve-bank-of-india",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "discovery": "https://www.rbi.org.in/Scripts/rss.aspx",
+      "checkedAt": "2026-10-16T04:34:44.733Z",
+      "status": 200,
+      "usableItems": 10,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "nse-announcements",
+      "publisherId": "national-stock-exchange-india",
+      "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+      "discovery": "https://www.nseindia.com/static/rss-feed",
+      "checkedAt": "2026-10-16T04:34:44.868Z",
+      "status": 200,
+      "usableItems": 4,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "business-standard-releases",
+      "publisherId": "business-standard",
+      "url": "https://www.business-standard.com/rss/content/press-releases-ani-22304.rss",
+      "discovery": "https://www.business-standard.com/rss-feeds/listing",
+      "checkedAt": "2026-10-16T04:34:44.957Z",
+      "status": 200,
+      "usableItems": 35,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "prnewswire",
+      "publisherId": "pr-newswire",
+      "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
+      "discovery": "https://www.prnewswire.com/rss/",
+      "checkedAt": "2026-10-16T04:34:45.199Z",
+      "status": 200,
+      "usableItems": 20,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "prnewswire-deals",
+      "publisherId": "pr-newswire",
+      "url": "https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss",
+      "discovery": "https://www.prnewswire.com/rss/",
+      "checkedAt": "2026-10-16T04:34:45.319Z",
+      "status": 200,
+      "usableItems": 20,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "federal-reserve",
+      "publisherId": "federal-reserve-board",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "discovery": "https://www.federalreserve.gov/feeds/feeds.htm",
+      "checkedAt": "2026-10-16T04:34:45.378Z",
+      "status": 200,
+      "usableItems": 20,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "ecb",
+      "publisherId": "european-central-bank",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "discovery": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "checkedAt": "2026-10-16T04:34:45.543Z",
+      "status": 200,
+      "usableItems": 15,
+      "verification": "Previously enabled; retained source ID and most recent saved verification."
+    },
+    {
+      "id": "bank-of-canada",
+      "publisherId": "bank-of-canada",
+      "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+      "discovery": "https://www.bankofcanada.ca/rss-feeds/",
+      "checkedAt": "2026-10-25T06:29:14.189Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-09-10T11:00:09.000Z",
+      "bytes": 12048,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "bank-of-england",
+      "publisherId": "bank-of-england",
+      "url": "https://www.bankofengland.co.uk/rss/news",
+      "discovery": "https://www.bankofengland.co.uk/rss",
+      "checkedAt": "2026-10-25T06:29:14.280Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-22T20:00:00.000Z",
+      "bytes": 26175,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "norges-bank",
+      "publisherId": "norges-bank",
+      "url": "https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/",
+      "discovery": "https://www.norges-bank.no/en/rss-feeds/",
+      "checkedAt": "2026-10-25T06:29:14.433Z",
+      "status": 200,
+      "usableItems": 5,
+      "datedItems": 5,
+      "latestPublication": "2026-09-30T08:00:00.000Z",
+      "bytes": 5063,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "bank-of-japan",
+      "publisherId": "bank-of-japan",
+      "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+      "discovery": "https://www.boj.or.jp/en/tips.htm",
+      "checkedAt": "2026-10-25T06:29:14.516Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T06:00:00.000Z",
+      "bytes": 16929,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "wto",
+      "publisherId": "wto",
+      "url": "https://www.wto.org/library/rss/latest_news_e.xml",
+      "discovery": "https://www.wto.org/english/res_e/webcas_e/rss_e.htm",
+      "checkedAt": "2026-10-25T06:29:14.591Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-21T00:00:00.000Z",
+      "bytes": 60106,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "bank-for-international-settlements",
+      "publisherId": "bank-for-international-settlements",
+      "url": "https://www.bis.org/doclist/all_pressrels.rss",
+      "discovery": "https://www.bis.org/rss",
+      "checkedAt": "2026-10-25T06:29:14.664Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-16T00:00:00.000Z",
+      "bytes": 14881,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "us-energy-information-administration",
+      "publisherId": "us-energy-information-administration",
+      "url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "discovery": "https://www.eia.gov/tools/rssfeeds/",
+      "checkedAt": "2026-10-25T06:29:15.127Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-22T14:00:00.000Z",
+      "bytes": 13007,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "european-investment-bank",
+      "publisherId": "european-investment-bank",
+      "url": "https://www.eib.org/en/press/all/index.rss",
+      "discovery": "https://www.eib.org/en/infocentre/rss/index.htm",
+      "checkedAt": "2026-10-25T06:29:15.215Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-23T15:45:00.000Z",
+      "bytes": 15527,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "central-bank-of-ireland",
+      "publisherId": "central-bank-of-ireland",
+      "url": "https://www.centralbank.ie/feeds/news-media-feed",
+      "discovery": "https://www.centralbank.ie/fns/rss-feeds",
+      "checkedAt": "2026-10-25T06:29:15.545Z",
+      "status": 200,
+      "usableItems": 25,
+      "datedItems": 25,
+      "latestPublication": "2026-10-15T13:03:24.000Z",
+      "bytes": 236078,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "us-occ",
+      "publisherId": "us-occ",
+      "url": "https://www.occ.gov/rss/occ_news.xml",
+      "discovery": "https://www.occ.gov/rss/index-rss.html",
+      "checkedAt": "2026-10-25T06:29:16.028Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-22T15:00:00.000Z",
+      "bytes": 8645,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "asian-development-bank",
+      "publisherId": "asian-development-bank",
+      "url": "https://feeds.feedburner.com/adb_news",
+      "discovery": "https://www.adb.org/rss",
+      "checkedAt": "2026-10-25T06:29:16.240Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T00:00:00.000Z",
+      "bytes": 12519,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "swiss-national-bank",
+      "publisherId": "swiss-national-bank",
+      "url": "https://www.snb.ch/public/rss/en/news",
+      "discovery": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+      "checkedAt": "2026-10-25T06:29:16.361Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-22T22:00:00.000Z",
+      "bytes": 34849,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "us-bureau-of-economic-analysis",
+      "publisherId": "us-bureau-of-economic-analysis",
+      "url": "https://apps.bea.gov/rss/rss.xml",
+      "discovery": "https://www.bea.gov/rss",
+      "checkedAt": "2026-10-25T06:29:16.505Z",
+      "status": 200,
+      "usableItems": 39,
+      "datedItems": 39,
+      "latestPublication": "2026-10-06T12:30:00.000Z",
+      "bytes": 88554,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "deutsche-bundesbank",
+      "publisherId": "deutsche-bundesbank",
+      "url": "https://www.bundesbank.de/service/rss/en/633306/feed.rss",
+      "discovery": "https://www.bundesbank.de/en/homepage/rss",
+      "checkedAt": "2026-10-25T06:29:16.755Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-22T07:40:00.000Z",
+      "bytes": 8356,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "czech-national-bank",
+      "publisherId": "czech-national-bank",
+      "url": "https://www.cnb.cz/en/.content/rss-feed/rss-feed_tz.xml",
+      "discovery": "https://www.cnb.cz/en/general/rss/index.html",
+      "checkedAt": "2026-10-25T06:29:16.952Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-19T08:00:00.000Z",
+      "bytes": 7726,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "uk-hm-treasury",
+      "publisherId": "uk-hm-treasury",
+      "url": "https://www.gov.uk/government/organisations/hm-treasury.atom",
+      "discovery": "https://www.gov.uk/government/organisations/hm-treasury",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:17.022Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-24T05:00:05.000Z",
+      "bytes": 13336,
+      "policy": "Official HM Treasury announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-competition-and-markets-authority",
+      "publisherId": "uk-competition-and-markets-authority",
+      "url": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
+      "discovery": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:17.070Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-22T09:02:23.000Z",
+      "bytes": 13653,
+      "policy": "Official Competition and Markets Authority announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-department-for-business-and-trade",
+      "publisherId": "uk-department-for-business-and-trade",
+      "url": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "discovery": "https://www.gov.uk/government/organisations/department-for-business-and-trade",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:17.074Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-22T12:04:07.000Z",
+      "bytes": 12889,
+      "policy": "Official Department for Business and Trade announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "german-bmz",
+      "publisherId": "german-bmz",
+      "url": "https://www.bmz.de/en/feed.rss",
+      "discovery": "https://www.bmz.de/en/services/rss-feeds",
+      "checkedAt": "2026-10-25T06:29:17.192Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-15T15:00:00.000Z",
+      "bytes": 6948,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "bank-of-korea",
+      "publisherId": "bank-of-korea",
+      "url": "https://www.bok.or.kr/eng/bbs/E0000634/news.rss?menuNo=400069",
+      "discovery": "https://www.bok.or.kr/static/view/eng/popup/rss_popup.html",
+      "checkedAt": "2026-10-25T06:29:17.437Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-22T02:00:00.000Z",
+      "bytes": 287607,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "uk-export-finance",
+      "publisherId": "uk-export-finance",
+      "url": "https://www.gov.uk/government/organisations/uk-export-finance.atom",
+      "discovery": "https://www.gov.uk/government/organisations/uk-export-finance",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:17.548Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T12:26:11.000Z",
+      "bytes": 12871,
+      "policy": "Official Export Finance announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-department-for-energy-security-and-net-zero",
+      "publisherId": "uk-department-for-energy-security-and-net-zero",
+      "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "discovery": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:17.644Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-24T07:07:06.000Z",
+      "bytes": 12648,
+      "policy": "Official Department for Energy Security and Net Zero announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "swedish-riksbank",
+      "publisherId": "swedish-riksbank",
+      "url": "https://www.riksbank.se/en-gb/rss/press-releases/",
+      "discovery": "https://www.riksbank.se/en-gb/press-and-published/subscribe-via-rss/",
+      "checkedAt": "2026-10-25T06:29:17.877Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-08T06:00:44.000Z",
+      "bytes": 11200,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "european-banking-authority",
+      "publisherId": "european-banking-authority",
+      "url": "https://www.eba.europa.eu/news-press/news/rss.xml",
+      "discovery": "https://www.eba.europa.eu/",
+      "checkedAt": "2026-10-25T06:29:18.081Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-23T13:19:12.000Z",
+      "bytes": 9964,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "financial-stability-board",
+      "publisherId": "financial-stability-board",
+      "url": "https://www.fsb.org/feed/",
+      "discovery": "https://www.fsb.org/feed/",
+      "checkedAt": "2026-10-25T06:29:18.515Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-24T11:00:00.000Z",
+      "bytes": 12445,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "statistics-netherlands",
+      "publisherId": "statistics-netherlands",
+      "url": "https://www.cbs.nl/nl-nl/rss-feeds/macro-economie",
+      "discovery": "https://www.cbs.nl/nl-nl/rss-feeds",
+      "checkedAt": "2026-10-25T06:29:18.634Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T11:24:00.000Z",
+      "bytes": 22641,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "destatis",
+      "publisherId": "destatis",
+      "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
+      "discovery": "https://www.destatis.de/DE/Service/RSS/RSS_Einfuehrung/_inhalt.html",
+      "checkedAt": "2026-10-25T06:29:18.751Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-23T06:00:00.000Z",
+      "bytes": 9699,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "statistics-norway",
+      "publisherId": "statistics-norway",
+      "url": "https://www.ssb.no/rss/?lang=en",
+      "discovery": "https://www.ssb.no/diverse/rss",
+      "checkedAt": "2026-10-25T06:29:19.009Z",
+      "status": 200,
+      "usableItems": 8,
+      "datedItems": 8,
+      "latestPublication": "2026-10-23T06:00:00.000Z",
+      "bytes": 5954,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "bank-of-russia",
+      "publisherId": "bank-of-russia",
+      "url": "https://www.cbr.ru/rss/EngRssPress",
+      "discovery": "https://www.cbr.ru/development/RSS/",
+      "checkedAt": "2026-10-25T06:29:19.393Z",
+      "status": 200,
+      "usableItems": 14,
+      "datedItems": 14,
+      "latestPublication": "2026-10-23T10:30:00.000Z",
+      "bytes": 58338,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "federal-reserve-bank-of-san-francisco",
+      "publisherId": "federal-reserve-bank-of-san-francisco",
+      "url": "https://www.frbsf.org/subscriptions/economic-letter-rss-feed/",
+      "discovery": "https://www.frbsf.org/subscriptions/",
+      "checkedAt": "2026-10-25T06:29:19.616Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-14T00:00:00.000Z",
+      "bytes": 16934,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "south-african-revenue-service",
+      "publisherId": "south-african-revenue-service",
+      "url": "https://www.sars.gov.za/feed/?post_type=latest_news",
+      "discovery": "https://www.sars.gov.za/about/rss-feeds/",
+      "checkedAt": "2026-10-25T06:29:19.774Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-23T12:06:28.000Z",
+      "bytes": 18718,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "uk-companies-house",
+      "publisherId": "uk-companies-house",
+      "url": "https://www.gov.uk/government/organisations/companies-house.atom",
+      "discovery": "https://www.gov.uk/government/organisations/companies-house",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:20.199Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T15:09:39.000Z",
+      "bytes": 12669,
+      "policy": "Official Companies House announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-hm-revenue-and-customs",
+      "publisherId": "uk-hm-revenue-and-customs",
+      "url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+      "discovery": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:20.244Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-24T17:50:02.000Z",
+      "bytes": 12492,
+      "policy": "Official HM Revenue and Customs announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-department-for-science-innovation-and-technology",
+      "publisherId": "uk-department-for-science-innovation-and-technology",
+      "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
+      "discovery": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:20.289Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T14:56:15.000Z",
+      "bytes": 12307,
+      "policy": "Official Department for Science Innovation and Technology announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-insolvency-service",
+      "publisherId": "uk-insolvency-service",
+      "url": "https://www.gov.uk/government/organisations/insolvency-service.atom",
+      "discovery": "https://www.gov.uk/government/organisations/insolvency-service",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:20.333Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-21T14:01:41.000Z",
+      "bytes": 13304,
+      "policy": "Official Insolvency Service announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-department-for-environment-food-and-rural-affairs",
+      "publisherId": "uk-department-for-environment-food-and-rural-affairs",
+      "url": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs.atom",
+      "discovery": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:20.541Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T16:00:05.000Z",
+      "bytes": 13952,
+      "policy": "Official Department for Environment Food and Rural Affairs announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-department-for-transport",
+      "publisherId": "uk-department-for-transport",
+      "url": "https://www.gov.uk/government/organisations/department-for-transport.atom",
+      "discovery": "https://www.gov.uk/government/organisations/department-for-transport",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:20.756Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T12:58:29.000Z",
+      "bytes": 13095,
+      "policy": "Official Department for Transport announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "federal-reserve-bank-of-atlanta",
+      "publisherId": "federal-reserve-bank-of-atlanta",
+      "url": "https://www.atlantafed.org/rss/Headlines",
+      "discovery": "https://www.atlantafed.org/RSS",
+      "checkedAt": "2026-10-25T06:29:20.760Z",
+      "status": 200,
+      "usableItems": 15,
+      "datedItems": 15,
+      "latestPublication": "2026-09-30T16:00:00.000Z",
+      "bytes": 8397,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "federal-reserve-bank-of-dallas",
+      "publisherId": "federal-reserve-bank-of-dallas",
+      "url": "https://www.dallasfed.org/rss/dallasfed.xml",
+      "discovery": "https://www.dallasfed.org/rss.htm",
+      "checkedAt": "2026-10-25T06:29:20.916Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-20T14:59:00.000Z",
+      "bytes": 56866,
+      "policy": "Official economic, financial, regulatory or development announcements. Attributed headline and bounded feed excerpt with original link; no article-body fetching, images or implied independent verification."
+    },
+    {
+      "id": "uk-ministry-of-housing-communities-and-local-government",
+      "publisherId": "uk-ministry-of-housing-communities-and-local-government",
+      "url": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government.atom",
+      "discovery": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-and-local-government",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:20.935Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T15:38:46.000Z",
+      "bytes": 13657,
+      "policy": "Official Ministry of Housing Communities and Local Government announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-department-for-work-and-pensions",
+      "publisherId": "uk-department-for-work-and-pensions",
+      "url": "https://www.gov.uk/government/organisations/department-for-work-pensions.atom",
+      "discovery": "https://www.gov.uk/government/organisations/department-for-work-pensions",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:20.960Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T14:35:52.000Z",
+      "bytes": 13134,
+      "policy": "Official Department for Work and Pensions announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-atomic-energy-authority",
+      "publisherId": "uk-atomic-energy-authority",
+      "url": "https://www.gov.uk/government/organisations/uk-atomic-energy-authority.atom",
+      "discovery": "https://www.gov.uk/government/organisations/uk-atomic-energy-authority",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:21.036Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-21T11:09:33.000Z",
+      "bytes": 12471,
+      "policy": "Official Atomic Energy Authority announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-national-infrastructure-and-service-transformation-authority",
+      "publisherId": "uk-national-infrastructure-and-service-transformation-authority",
+      "url": "https://www.gov.uk/government/organisations/national-infrastructure-and-service-transformation-authority.atom",
+      "discovery": "https://www.gov.uk/government/organisations/national-infrastructure-and-service-transformation-authority",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:21.470Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-09-10T09:00:05.000Z",
+      "bytes": 12042,
+      "policy": "Official National Infrastructure and Service Transformation Authority announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-space-agency",
+      "publisherId": "uk-space-agency",
+      "url": "https://www.gov.uk/government/organisations/uk-space-agency.atom",
+      "discovery": "https://www.gov.uk/government/organisations/uk-space-agency",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:14.365Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-22T15:53:41.000Z",
+      "bytes": 12931,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "intellectual-property-office",
+      "publisherId": "intellectual-property-office",
+      "url": "https://www.gov.uk/government/organisations/intellectual-property-office.atom",
+      "discovery": "https://www.gov.uk/government/organisations/intellectual-property-office",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:14.350Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T12:35:11.000Z",
+      "bytes": 11359,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "office-of-rail-and-road",
+      "publisherId": "office-of-rail-and-road",
+      "url": "https://www.gov.uk/government/organisations/office-of-rail-and-road.atom",
+      "discovery": "https://www.gov.uk/government/organisations/office-of-rail-and-road",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:14.373Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-22T08:30:04.000Z",
+      "bytes": 15262,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-research-and-innovation",
+      "publisherId": "uk-research-and-innovation",
+      "url": "https://www.gov.uk/government/organisations/uk-research-and-innovation.atom",
+      "discovery": "https://www.gov.uk/government/organisations/uk-research-and-innovation",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:14.552Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-13T09:32:00.000Z",
+      "bytes": 14101,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "ofwat",
+      "publisherId": "ofwat",
+      "url": "https://www.gov.uk/government/organisations/the-water-services-regulation-authority.atom",
+      "discovery": "https://www.gov.uk/government/organisations/the-water-services-regulation-authority",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:14.713Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-16T11:50:44.000Z",
+      "bytes": 11491,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "office-for-national-statistics",
+      "publisherId": "office-for-national-statistics",
+      "url": "https://www.gov.uk/government/organisations/office-for-national-statistics.atom",
+      "discovery": "https://www.gov.uk/government/organisations/office-for-national-statistics",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:14.852Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-24T08:30:05.000Z",
+      "bytes": 16229,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "nuclear-decommissioning-authority",
+      "publisherId": "nuclear-decommissioning-authority",
+      "url": "https://www.gov.uk/government/organisations/nuclear-decommissioning-authority.atom",
+      "discovery": "https://www.gov.uk/government/organisations/nuclear-decommissioning-authority",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:15.079Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-22T10:55:39.000Z",
+      "bytes": 12727,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "planning-inspectorate",
+      "publisherId": "planning-inspectorate",
+      "url": "https://www.gov.uk/government/organisations/planning-inspectorate.atom",
+      "discovery": "https://www.gov.uk/government/organisations/planning-inspectorate",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:15.455Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T10:15:12.000Z",
+      "bytes": 13621,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "environment-agency",
+      "publisherId": "environment-agency",
+      "url": "https://www.gov.uk/government/organisations/environment-agency.atom",
+      "discovery": "https://www.gov.uk/government/organisations/environment-agency",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:15.457Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-24T08:32:01.000Z",
+      "bytes": 12636,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "government-property-agency",
+      "publisherId": "government-property-agency",
+      "url": "https://www.gov.uk/government/organisations/government-property-agency.atom",
+      "discovery": "https://www.gov.uk/government/organisations/government-property-agency",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:15.587Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-13T13:33:13.000Z",
+      "bytes": 12054,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "government-actuary-s-department",
+      "publisherId": "government-actuary-s-department",
+      "url": "https://www.gov.uk/government/organisations/government-actuarys-department.atom",
+      "discovery": "https://www.gov.uk/government/organisations/government-actuarys-department",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:15.894Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-21T15:40:05.000Z",
+      "bytes": 12729,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "homes-england",
+      "publisherId": "homes-england",
+      "url": "https://www.gov.uk/government/organisations/homes-england.atom",
+      "discovery": "https://www.gov.uk/government/organisations/homes-england",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:15.917Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T13:34:28.000Z",
+      "bytes": 12327,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "national-highways",
+      "publisherId": "national-highways",
+      "url": "https://www.gov.uk/government/organisations/national-highways.atom",
+      "discovery": "https://www.gov.uk/government/organisations/national-highways",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:16.130Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-15T13:39:55.000Z",
+      "bytes": 13024,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "building-digital-uk",
+      "publisherId": "building-digital-uk",
+      "url": "https://www.gov.uk/government/organisations/building-digital-uk.atom",
+      "discovery": "https://www.gov.uk/government/organisations/building-digital-uk",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:16.222Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T14:56:15.000Z",
+      "bytes": 12771,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "uk-debt-management-office",
+      "publisherId": "uk-debt-management-office",
+      "url": "https://www.gov.uk/government/organisations/uk-debt-management-office.atom",
+      "discovery": "https://www.gov.uk/government/organisations/uk-debt-management-office",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:16.346Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-09-24T14:06:47.000Z",
+      "bytes": 13441,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "north-sea-transition-authority",
+      "publisherId": "north-sea-transition-authority",
+      "url": "https://www.gov.uk/government/organisations/north-sea-transition-authority.atom",
+      "discovery": "https://www.gov.uk/government/organisations/north-sea-transition-authority",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:16.425Z",
+      "status": 200,
+      "usableItems": 12,
+      "datedItems": 12,
+      "latestPublication": "2026-10-23T16:30:25.000Z",
+      "bytes": 7993,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "office-for-budget-responsibility",
+      "publisherId": "office-for-budget-responsibility",
+      "url": "https://www.gov.uk/government/organisations/office-for-budget-responsibility.atom",
+      "discovery": "https://www.gov.uk/government/organisations/office-for-budget-responsibility",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:16.866Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-07-07T08:31:00.000Z",
+      "bytes": 13020,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "department-for-the-economy-northern-ireland",
+      "publisherId": "department-for-the-economy-northern-ireland",
+      "url": "https://www.gov.uk/government/organisations/department-for-the-economy-northern-ireland.atom",
+      "discovery": "https://www.gov.uk/government/organisations/department-for-the-economy-northern-ireland",
+      "terms": "https://www.gov.uk/help/terms-conditions",
+      "checkedAt": "2026-10-25T06:29:17.206Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-21T13:19:25.000Z",
+      "bytes": 15035,
+      "policy": "Official economic, infrastructure, energy, property or innovation announcements. Contains public sector information licensed under the Open Government Licence v3.0. Attributed headline and bounded feed excerpt with original link; exclude third-party materials."
+    },
+    {
+      "id": "canada-canada-economic-development-for-quebec-regions",
+      "publisherId": "canada-canada-economic-development-for-quebec-regions",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=economicdevelopmentquebecregions&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canada%20Economic%20Development%20for%20Quebec%20Regions",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:46.801Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-09-02T13:59:30.000Z",
+      "bytes": 46838,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-atlantic-canada-opportunities-agency",
+      "publisherId": "canada-atlantic-canada-opportunities-agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=atlanticcanadaopportunities&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-0-23&pick=50&format=atom&atomtitle=Atlantic%20Canada%20Opportunities%20Agency",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:46.831Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T15:14:28.000Z",
+      "bytes": 39069,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-canada-revenue-agency",
+      "publisherId": "canada-canada-revenue-agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=revenueagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canada%20Revenue%20Agency",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:47.270Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-09-14T13:00:00.000Z",
+      "bytes": 42082,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-canadian-international-trade-tribunal",
+      "publisherId": "canada-canadian-international-trade-tribunal",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadianinternationaltradetribunal&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20International%20Trade%20Tribunal",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:47.304Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-16T20:10:00.000Z",
+      "bytes": 54084,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-canada-energy-regulator",
+      "publisherId": "canada-canada-energy-regulator",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=nationalenergyboard&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Canada%20Energy%20Regulator",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:47.359Z",
+      "status": 200,
+      "usableItems": 1,
+      "datedItems": 1,
+      "latestPublication": "2026-09-28T21:24:43.000Z",
+      "bytes": 1551,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-agriculture-and-agri-food-canada",
+      "publisherId": "canada-agriculture-and-agri-food-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=agricultureagrifood&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Agriculture%20and%20Agri-Food%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:47.689Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T14:38:52.000Z",
+      "bytes": 48050,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-canadian-nuclear-safety-commission",
+      "publisherId": "canada-canadian-nuclear-safety-commission",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadiannuclearsafetycommission&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Nuclear%20Safety%20Commission",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:47.732Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-01T18:27:28.000Z",
+      "bytes": 48772,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-canadian-northern-economic-development-agency",
+      "publisherId": "canada-canadian-northern-economic-development-agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadiannortherneconomicdevelopmentagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Northern%20Economic%20Development%20Agency",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:47.866Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-21T16:05:49.000Z",
+      "bytes": 49921,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-competition-bureau-canada",
+      "publisherId": "canada-competition-bureau-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=competitionbureau&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Competition%20Bureau%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.300Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-20T16:58:28.000Z",
+      "bytes": 40079,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-canadian-space-agency",
+      "publisherId": "canada-canadian-space-agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=spaceagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Space%20Agency",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.308Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-19T17:49:59.000Z",
+      "bytes": 40645,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-employment-and-social-development-canada",
+      "publisherId": "canada-employment-and-social-development-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofemploymentandsocialdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Employment%20and%20Social%20Development%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.373Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T16:19:07.000Z",
+      "bytes": 45012,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-environment-and-climate-change-canada",
+      "publisherId": "canada-environment-and-climate-change-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftheenvironment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Environment%20and%20Climate%20Change%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.616Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T19:40:36.000Z",
+      "bytes": 47769,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-department-of-finance-canada",
+      "publisherId": "canada-department-of-finance-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentfinance&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Department%20of%20Finance%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.627Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-20T18:52:59.000Z",
+      "bytes": 47873,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-fednor",
+      "publisherId": "canada-fednor",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=fednor&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=FedNor",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.728Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T14:10:29.000Z",
+      "bytes": 53304,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-global-affairs-canada",
+      "publisherId": "canada-global-affairs-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofforeignaffairstradeanddevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Global%20Affairs%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.904Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T18:08:26.000Z",
+      "bytes": 45894,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-federal-economic-development-agency-for-southern-ontario",
+      "publisherId": "canada-federal-economic-development-agency-for-southern-ontario",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=economicdevelopmentsouthernontario&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Federal%20Economic%20Development%20Agency%20for%20Southern%20Ontario",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.955Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-15T14:42:35.000Z",
+      "bytes": 48487,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-financial-consumer-agency-of-canada",
+      "publisherId": "canada-financial-consumer-agency-of-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=financialconsumeragency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Financial%20Consumer%20Agency%20of%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:48.983Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T10:25:30.000Z",
+      "bytes": 38014,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-innovation-science-and-economic-development-canada",
+      "publisherId": "canada-innovation-science-and-economic-development-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofindustry&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Innovation,%20Science%20and%20Economic%20Development%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:49.532Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T15:30:03.000Z",
+      "bytes": 42942,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-housing-infrastructure-and-communities-canada",
+      "publisherId": "canada-housing-infrastructure-and-communities-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=officeinfrastructure&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Housing%20Infrastructure%2c%20and%20Communities%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:49.628Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T19:14:32.000Z",
+      "bytes": 45423,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-impact-assessment-agency-of-canada",
+      "publisherId": "canada-impact-assessment-agency-of-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=impactassessmentagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Impact%20Assessment%20Agency%20of%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:49.933Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-09T18:45:55.000Z",
+      "bytes": 48416,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-pacific-economic-development-canada",
+      "publisherId": "canada-pacific-economic-development-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=pacificeconomicdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Pacific%20Economic%20Development%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:49.955Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-09-16T16:05:51.000Z",
+      "bytes": 90704,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-national-research-council-canada",
+      "publisherId": "canada-national-research-council-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=nationalresearchcouncil&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=National%20Research%20Council%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:49.967Z",
+      "status": 200,
+      "usableItems": 32,
+      "datedItems": 32,
+      "latestPublication": "2026-10-14T18:20:08.000Z",
+      "bytes": 28370,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-prairies-economic-development-canada",
+      "publisherId": "canada-prairies-economic-development-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=prairieseconomicdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Prairies%20Economic%20Development%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:50.126Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-22T18:00:00.000Z",
+      "bytes": 86072,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-public-services-and-procurement-canada",
+      "publisherId": "canada-public-services-and-procurement-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofpublicworksandgovernmentservices&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Public%20Services%20and%20Procurement%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:50.192Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-21T14:01:18.000Z",
+      "bytes": 40684,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-statistics-canada",
+      "publisherId": "canada-statistics-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=statisticscanada&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Statistics%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:50.394Z",
+      "status": 200,
+      "usableItems": 7,
+      "datedItems": 7,
+      "latestPublication": "2026-09-14T12:30:00.000Z",
+      "bytes": 5439,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-natural-resources-canada",
+      "publisherId": "canada-natural-resources-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=naturalresourcescanada&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Natural%20Resources%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:50.518Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T18:30:00.000Z",
+      "bytes": 46284,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-treasury-board-of-canada-secretariat",
+      "publisherId": "canada-treasury-board-of-canada-secretariat",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=treasuryboardsecretariat&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Treasury%20Board%20of%20Canada%20Secretariat",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:50.553Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-22T15:15:25.000Z",
+      "bytes": 37347,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "canada-transport-canada",
+      "publisherId": "canada-transport-canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftransport&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Transport%20Canada",
+      "discovery": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "terms": "https://www.canada.ca/en/transparency/terms.html",
+      "checkedAt": "2026-10-25T06:30:50.705Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T14:31:13.000Z",
+      "bytes": 46008,
+      "policy": "Official Canadian economic, investment, industry or regulatory announcements. Noncommercial attributed reproduction only under Canada.ca terms; headline and bounded feed excerpt are copies of the linked original. No government logos, third-party content or implied endorsement. Review permission before commercial redistribution."
+    },
+    {
+      "id": "techcrunch",
+      "publisherId": "techcrunch",
+      "url": "https://techcrunch.com/feed/",
+      "discovery": "https://techcrunch.com/",
+      "terms": "https://techcrunch.com/rss-terms-of-use/",
+      "checkedAt": "2026-10-25T06:29:14.234Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-24T20:46:34.000Z",
+      "bytes": 17274,
+      "policy": "Editorial startup, venture capital and technology reporting. RSS-provided headline and excerpt only, attributed and linked to TechCrunch; no inserted advertising, article scraping, images or full articles. Feed content remains source wording."
+    },
+    {
+      "id": "esg-news",
+      "publisherId": "esg-news",
+      "url": "https://esgnews.com/feed/",
+      "discovery": "https://esgnews.com/",
+      "terms": "https://esgnews.com/copyright/",
+      "checkedAt": "2026-10-25T06:29:14.254Z",
+      "status": 200,
+      "usableItems": 40,
+      "datedItems": 40,
+      "latestPublication": "2026-10-23T14:14:05.000Z",
+      "bytes": 75374,
+      "policy": "Editorial sustainability, energy and investment news. Free browser-based display of RSS headlines and up to 140 characters of feed teaser, attributed and linked to ESG News. No paid service, commercial gain, images, full articles or rewritten source content."
+    }
+  ],
+  "excludedCandidates": [
+    {
+      "publisher": "TreasuryDirect",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced/rss",
+      "reason": "Unavailable, missing usable publication dates/titles, or stale feed; not enabled."
+    },
+    {
+      "publisher": "Czech Statistical Office",
+      "url": "https://csu.gov.cz/rss/produkty?kodVlastnostiVystupu=RI&jazyk=EN",
+      "reason": "Unavailable, missing usable publication dates/titles, or stale feed; not enabled."
+    },
+    {
+      "publisher": "European Securities and Markets Authority",
+      "url": "https://www.esma.europa.eu/rss.xml",
+      "reason": "Unavailable, missing usable publication dates/titles, or stale feed; not enabled."
+    },
+    {
+      "publisher": "Statistics Canada",
+      "url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/36-eng.atom",
+      "reason": "Unavailable, missing usable publication dates/titles, or stale feed; not enabled."
+    },
+    {
+      "publisher": "Federal Reserve Bank of Boston",
+      "url": "https://www.bostonfed.org/feeds/rss_news.xml",
+      "reason": "Unavailable, missing usable publication dates/titles, or stale feed; not enabled."
+    },
+    {
+      "publisher": "Federal Reserve Bank of Chicago",
+      "url": "https://www.chicagofed.org/forms/rss/NewsReleases",
+      "reason": "Unavailable, missing usable publication dates/titles, or stale feed; not enabled."
+    },
+    {
+      "publisher": "Canada Infrastructure Bank",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadainfrastructurebank&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Canada%20Infrastructure%20Bank",
+      "reason": "Stale government news feed; not enabled."
+    },
+    {
+      "publisher": "Canadian Transportation Agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=transportationagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Transportation%20Agency",
+      "reason": "Stale government news feed; not enabled."
+    },
+    {
+      "publisher": "Financial Transactions and Reports Analysis Centre of Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=financialtransactionsreportsanalysis&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Financial%20Transactions%20and%20Reports%20Analysis%20Centre%20of%20Canada",
+      "reason": "Stale government news feed; not enabled."
+    },
+    {
+      "publisher": "Qatar News Agency",
+      "url": "https://qna.org.qa/en/Pages/RSS-Feeds/Economy-Local",
+      "reason": "Official economy RSS index and working feed. Terms reserve rights but no feed-specific public redistribution grant was found. Confirm headline/excerpt syndication basis before public display.",
+      "blockers": ["public_redistribution_rights_unconfirmed"]
+    },
+    {
+      "publisher": "Arab News",
+      "url": "https://www.arabnews.com/rss.xml",
+      "reason": "Initial /rss fetch redirected to rss.xml and yielded feed-shaped content; direct canonical validation returned HTTP 403. No restriction bypass attempted.",
+      "blockers": [
+        "HTTP_403",
+        "canonical_access_inconsistent",
+        "publisher_owned_discovery_page_not_confirmed"
+      ]
+    },
+    {
+      "publisher": "Times of Oman",
+      "url": "https://timesofoman.com/feed/",
+      "reason": "Homepage advertises this feed; HTTP 200 XML fails strict XML parsing due to an unbound prefix. Redirects from /feed/ to /feed.",
+      "blockers": [
+        "malformed_xml_unbound_prefix",
+        "redirect_refused_by_current_fetcher",
+        "rights_not_reviewed"
+      ]
+    },
+    {
+      "publisher": "PIB",
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "reason": "Copyright policy allows reproduction without prior approval with accurate context and prominent attribution; third-party material excluded. English advertised feed redirects to Hindi (Lang=2, reg=48), has 20 items and no item publication timestamps.",
+      "blockers": [
+        "advertised_english_feed_redirects_to_hindi",
+        "item_dates_missing",
+        "redirect_refused_by_current_fetcher"
+      ]
+    },
+    {
+      "publisher": "IBEF",
+      "url": "https://www.ibef.org/news/feed",
+      "reason": "Terms clauses 5 and 12 prohibit automated monitoring/copying and reproduction/distribution beyond non-commercial personal use without express prior consent.",
+      "blockers": [
+        "personal_use_only",
+        "prior_consent_required_for_automation_and_republication"
+      ]
+    },
+    {
+      "publisher": "Entrackr",
+      "url": "https://entrackr.com/rss",
+      "reason": "Terms limit extracts to personal noncommercial use and prohibit republication, systematic data collection, and creating a database without express written consent.",
+      "blockers": [
+        "personal_use_only",
+        "republication_prohibited",
+        "automated_collection_requires_permission"
+      ]
+    },
+    {
+      "publisher": "Inc42",
+      "url": "https://inc42.com/feed/",
+      "reason": "Terms restrict content to personal, noncommercial/internal business use; copying/distribution and republication require written approval.",
+      "blockers": [
+        "personal_or_internal_use_only",
+        "republication_requires_permission"
+      ]
+    },
+    {
+      "publisher": "Mint",
+      "url": "https://www.livemint.com/rss/companies",
+      "reason": "Terms expressly cover RSS and allow personal noncommercial access; public republishing/systematic copying requires written permission or separate license.",
+      "blockers": [
+        "personal_use_only",
+        "RSS_explicitly_in_terms",
+        "public_republication_requires_license"
+      ]
+    },
+    {
+      "publisher": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/feeder/default.rss",
+      "reason": "The Hindu Group terms include RSS; permit noncommercial personal or academic dissemination and require credit. Public CIO dashboard redistribution is not established.",
+      "blockers": [
+        "personal_or_academic_noncommercial_use",
+        "public_republication_rights_unconfirmed"
+      ]
+    },
+    {
+      "publisher": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/news/company/rssfeeds/2143429.cms",
+      "reason": "RSS page itself explicitly grants personal noncommercial use and forbids display, hosting, aggregation and commercial use without consent from Times Internet.",
+      "blockers": [
+        "personal_use_only",
+        "public_aggregation_expressly_prohibited"
+      ]
+    },
+    {
+      "publisher": "Dubai Chronicle",
+      "url": "https://www.dubaichronicle.com/feed/",
+      "reason": "RSS page grants website display of headlines, summaries and links for noncommercial use, retaining content/attribution; restrictions also prohibit alterations. Enable only after public dashboard commercial status and excerpt handling meet those terms.",
+      "blockers": [
+        "noncommercial_only",
+        "no_alteration_condition",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "MENAbytes",
+      "url": "https://www.menabytes.com/feed/",
+      "reason": "Publisher advertises public feed, but newest item is September 2025. No public syndication policy located in homepage discovery.",
+      "blockers": [
+        "stale_more_than_one_year",
+        "public_redistribution_rights_unconfirmed",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "Fintechnews Middle East",
+      "url": "https://fintechnews.ae/feed/",
+      "reason": "Privacy/disclaimer copyright section requires prior written agreement for any reproduction of elements. Count once across Fintech News Network country brands.",
+      "blockers": [
+        "reproduction_requires_written_agreement",
+        "publisher_group_CK_Finanzpro",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "GCC Business News",
+      "url": "https://www.gccbusinessnews.com/feed/",
+      "reason": "Terms allow own personal use and prohibit republishing, reproducing and redistributing website content.",
+      "blockers": [
+        "personal_use_only",
+        "republication_prohibited",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "Doha News",
+      "url": "https://dohanews.co/feed/",
+      "reason": "Homepage advertises public RSS. Linked privacy policy is not a content license; public headline/excerpt redistribution rights were not established.",
+      "blockers": [
+        "public_redistribution_rights_unconfirmed",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "Bahrain This Week",
+      "url": "https://www.bahrainthisweek.com/feed/",
+      "reason": "Homepage advertises public RSS. No publisher-owned syndication terms found in inspected discovery page; review before public distribution.",
+      "blockers": [
+        "public_redistribution_rights_unconfirmed",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "NCAER",
+      "url": "https://ncaer.org/feed/",
+      "reason": "Homepage advertises RSS, but only two items dated January 2020 are returned. No live current research feed established.",
+      "blockers": ["stale_2020", "public_redistribution_rights_unconfirmed"]
+    },
+    {
+      "publisher": "CSEP",
+      "url": "https://csep.org/feed/",
+      "reason": "Homepage advertises RSS; HTTP 200 parseable RSS contains zero items. No current publication coverage established.",
+      "blockers": ["empty_feed", "public_redistribution_rights_unconfirmed"]
+    },
+    {
+      "publisher": "IDSA",
+      "url": "https://idsa.in/feed",
+      "reason": "Terms allow attributed content sharing only two days after posting, with named credit/live original URL, except protected publication types; PDF mirroring prohibited. Current feed newest item February 2024.",
+      "blockers": [
+        "stale_2024",
+        "48_hour_redistribution_delay",
+        "protected_publication_exceptions"
+      ]
+    },
+    {
+      "publisher": "Oman Observer",
+      "url": "https://www.omanobserver.om/rssFeed/4",
+      "reason": "Terms limit website content to personal noncommercial use and prohibit copying/display/publishing/storage without prior written consent.",
+      "blockers": [
+        "personal_use_only",
+        "republication_requires_permission",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "Gulf Times",
+      "url": "https://www.gulf-times.com/rssFeed/3",
+      "reason": "Terms permit personal noncommercial access and require prior written consent for copying, storing, distribution, publication or commercial exploitation.",
+      "blockers": [
+        "personal_use_only",
+        "republication_requires_permission",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "Income Tax Department",
+      "url": "https://wm.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/rss",
+      "reason": "Official tax feeds page advertises this press-release feed. Normal unauthenticated request returned HTTP 403; no bypass or alternate concealed endpoint used.",
+      "blockers": ["HTTP_403", "rights_not_reviewed"]
+    },
+    {
+      "publisher": "Indian Express",
+      "url": "https://indianexpress.com/section/business/economy/feed/",
+      "reason": "Terms explicitly cover RSS and grant only personal noncommercial use. Copying, curating, storing or redistributing for non-personal/third-party use requires written approval.",
+      "blockers": [
+        "personal_use_only",
+        "RSS_explicitly_in_terms",
+        "nonpersonal_curation_and_storage_prohibited",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "Indian Startup News",
+      "url": "https://indianstartupnews.com/rss",
+      "reason": "Terms grant own personal use and prohibit republishing, reproducing or redistributing material.",
+      "blockers": [
+        "personal_use_only",
+        "republication_prohibited",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "VIE Stories",
+      "url": "https://viestories.com/rss",
+      "reason": "Terms grant own personal use and prohibit republishing/reproduction. Feed is 1,989,269 bytes, exceeding current worker readBounded limit 1,500,000.",
+      "blockers": [
+        "personal_use_only",
+        "republication_prohibited",
+        "exceeds_current_1500000_byte_feed_limit",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "India Briefing",
+      "url": "https://www.india-briefing.com/news/feed/",
+      "reason": "Publisher homepage advertises /news/feed/, but it redirects to HTML news listing; strict XML parse fails. Terms require express written permission for reproduction/distribution.",
+      "blockers": [
+        "redirect_to_html",
+        "not_parseable_RSS",
+        "republication_requires_permission",
+        "editorial_enum_needed"
+      ]
+    },
+    {
+      "publisher": "GCAA",
+      "url": "https://www.gcaa.gov.ae/_layouts/15/listfeed.aspx?List=%7bC47C3814-6315-475F-912E-EB71D080B8AB%7d&Source=https%3a//www.gcaa.gov.ae/Lists/NewsList/AllItems.aspx",
+      "reason": "Official RSS page advertises SharePoint feed; one current aviation news item returned. Copyright policy reserves rights and prohibits unauthorized reproduction; feed-specific public redistribution basis unconfirmed.",
+      "blockers": [
+        "public_redistribution_rights_unconfirmed",
+        "sector_specific_aviation"
+      ]
+    },
+    {
+      "publisher": "MEED",
+      "url": "http://www.meed.com/sector/banking-finance/rss",
+      "reason": "RSS discovery page offers sector feeds. Terms reserve private viewing/personal records and prohibit database creation or transmission to third parties unless expressly permitted.",
+      "blockers": [
+        "private_viewing_personal_records_only",
+        "republication_requires_permission",
+        "editorial_enum_needed",
+        "advertised_HTTP_URL_redirects"
+      ]
+    },
+    {
+      "publisher": "SEBI",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "terms": "https://www.sebi.gov.in/website-policy.html",
+      "reason": "Website copyright policy requires advance permission for reproduction. RSS access verified, but public reuse permission has not been obtained."
+    }
+  ],
+  "originalSourcesRecheck": [
+    {
+      "id": "admo-economy",
+      "publisherId": "abu-dhabi-media-office",
+      "url": "https://www.mediaoffice.abudhabi/en/economy/rss/",
+      "discovery": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
+      "checkedAt": "2026-10-25T06:34:49.702Z",
+      "status": 200,
+      "usableItems": 24,
+      "datedItems": 24,
+      "latestPublication": "2026-10-22T20:00:00.000Z"
+    },
+    {
+      "id": "admo-energy",
+      "publisherId": "abu-dhabi-media-office",
+      "url": "https://www.mediaoffice.abudhabi/en/energy/rss/",
+      "discovery": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
+      "checkedAt": "2026-10-25T06:34:50.071Z",
+      "status": 200,
+      "usableItems": 24,
+      "datedItems": 24,
+      "latestPublication": "2026-10-23T20:00:00.000Z"
+    },
+    {
+      "id": "rbi-press",
+      "publisherId": "reserve-bank-of-india",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "discovery": "https://www.rbi.org.in/Scripts/rss.aspx",
+      "checkedAt": "2026-10-25T06:34:50.413Z",
+      "status": 200,
+      "usableItems": 10,
+      "datedItems": 10,
+      "latestPublication": "2026-10-23T13:55:00.000Z"
+    },
+    {
+      "id": "nse-announcements",
+      "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+      "checkedAt": "2026-10-25T06:34:50.797Z",
+      "error": "TimeoutError: The operation was aborted due to timeout"
+    },
+    {
+      "id": "business-standard-releases",
+      "publisherId": "business-standard",
+      "url": "https://www.business-standard.com/rss/content/press-releases-ani-22304.rss",
+      "discovery": "https://www.business-standard.com/rss-feeds/listing",
+      "checkedAt": "2026-10-25T06:35:14.804Z",
+      "status": 403,
+      "usableItems": 0,
+      "datedItems": 0
+    },
+    {
+      "id": "prnewswire",
+      "publisherId": "pr-newswire",
+      "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
+      "discovery": "https://www.prnewswire.com/rss/",
+      "checkedAt": "2026-10-25T06:35:14.974Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-25T06:22:00.000Z"
+    },
+    {
+      "id": "prnewswire-deals",
+      "publisherId": "pr-newswire",
+      "url": "https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss",
+      "discovery": "https://www.prnewswire.com/rss/",
+      "checkedAt": "2026-10-25T06:35:15.192Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-23T21:45:00.000Z"
+    },
+    {
+      "id": "federal-reserve",
+      "publisherId": "federal-reserve-board",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "discovery": "https://www.federalreserve.gov/feeds/feeds.htm",
+      "checkedAt": "2026-10-25T06:35:15.879Z",
+      "status": 200,
+      "usableItems": 20,
+      "datedItems": 20,
+      "latestPublication": "2026-10-16T15:00:00.000Z"
+    },
+    {
+      "id": "ecb",
+      "publisherId": "european-central-bank",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "discovery": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "checkedAt": "2026-10-25T06:35:16.279Z",
+      "status": 200,
+      "usableItems": 15,
+      "datedItems": 15,
+      "latestPublication": "2026-10-24T06:00:00.000Z"
+    }
+  ]
+}

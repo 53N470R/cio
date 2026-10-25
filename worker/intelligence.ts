@@ -58,7 +58,12 @@ export function normalizeUrl(input: string): string | null {
 }
 export async function parseFeed(
   xml: string,
-  source: { id: string; name: string; timezoneOffset?: string },
+  source: {
+    id: string;
+    name: string;
+    timezoneOffset?: string;
+    excerptMaxCharacters?: number;
+  },
   at: string,
 ): Promise<Article[]> {
   if (
@@ -116,7 +121,7 @@ export async function parseFeed(
               : null;
           const summary = plainText(
             item.description ?? item.summary?.["#text"] ?? item.summary ?? "",
-            800,
+            Math.min(800, Math.max(0, source.excerptMaxCharacters ?? 800)),
           );
           const normalizedTitle = headline
             .toLowerCase()

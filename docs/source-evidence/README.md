@@ -1,4 +1,14 @@
-# Source verification — 16 October 2026
+# Source verification — 25 October 2026
+
+The [expansion audit](2026-10-25-expansion.json) records the expanded **100-feed / 98-institution-or-publisher** catalogue. All 91 new feeds returned HTTP 200 and usable dated articles through the production parser during this session. The nine original feeds retain their IDs and history; their latest recheck is recorded separately in the audit. Discovery links point to publisher-owned RSS directories or advertised HTML alternate-feed links. Canonical HTTPS URLs are configured directly; no redirect bypass or restricted-page scraper was added.
+
+The expansion is weighted toward official economic, regulatory, industry and infrastructure announcements, including distinct UK and Canadian institutions hosted on shared national syndication platforms. It is not 98 newspaper brands and does not guarantee comprehensive GCC/India investment coverage. The API/UI display observed health, publication dates and failures. Two providers per minute means at least **50 minutes** for a full rotation, and only the first 40 feed entries per response are read. High-volume items can be missed between checks.
+
+GOV.UK material includes public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Third-party content and official logos are excluded. [Canada.ca terms](https://www.canada.ca/en/transparency/terms.html) permit attributed noncommercial reproduction; commercial redistribution needs permission. [TechCrunch RSS terms](https://techcrunch.com/rss-terms-of-use/) permit feed content with attribution and original links, without inserted advertising. [ESG News copyright policy](https://esgnews.com/copyright/) permits free browser-based RSS display under stated conditions; its teasers are capped at 140 characters. Other sources retain bounded attributed feed excerpts and original links; availability does not grant unrestricted article republication. Recheck source-specific terms before monetization.
+
+SEBI was technically reachable but excluded because its [website policy](https://www.sebi.gov.in/website-policy.html) requires advance reproduction permission. ET, Mint, Indian Express, Entrackr, Inc42, BusinessLine, IBEF and several Gulf publications were excluded for reuse restrictions. Other exclusions include stale/undated/empty feeds, oversized XML and normal HTTP access failures. No paid API or AI service was introduced.
+
+## Original verification — 16 October 2026
 
 The [machine-readable feed check](2026-10-16-feeds.json) records exact allowlisted endpoints, HTTP results, usable parsed item counts and retrieval times. Re-run read-only with `node --import tsx scripts/verify-sources.ts`. RSS is treated as publisher-offered syndication: retain attributed headlines and bounded feed excerpts, link to originals, never request restricted articles or filing PDFs. Availability does not grant unrestricted republication rights.
 

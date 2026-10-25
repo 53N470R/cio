@@ -58,12 +58,17 @@ export interface EventRecord extends InvestmentEvent {
   unread?: boolean;
 }
 export interface SourceDefinition {
+  publisherId: string;
+  discoveryUrl: string;
+  verifiedAt: string;
+  termsUrl?: string;
+  excerptMaxCharacters?: number;
   timezoneOffset?: string;
   id: string;
   name: string;
   url: string;
   website: string;
-  reliability: "official" | "issuer_release";
+  reliability: "official" | "issuer_release" | "editorial";
   intervalSeconds: number;
   contentPolicy: string;
 }

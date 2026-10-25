@@ -90,11 +90,26 @@ test("real ingestion persists classified records, throttles duplicate cycles and
     await ingest(
       { DB: store.db } as Env,
       fetcher,
-      `2026-10-16T02:0${i}:00.000Z`,
+      new Date(
+        Date.parse("2026-10-16T02:00:00.000Z") + i * 60_000,
+      ).toISOString(),
     );
-  const before = calls;
-  await ingest({ DB: store.db } as Env, fetcher, "2026-10-16T02:04:30.000Z");
-  assert.equal(calls, before);
+  const repeatAt = new Date(
+    Date.parse("2026-10-16T02:00:00.000Z") +
+      (Math.ceil(SOURCES.length / 2) - 1) * 60_000 +
+      30_000,
+  ).toISOString();
+  const throttled = (await store.sourceHealth()).filter(
+    (s) => s.nextFetch && s.nextFetch > repeatAt,
+  );
+  const repeated = await ingest({ DB: store.db } as Env, fetcher, repeatAt);
+  assert.equal(repeated.newEvents, 0);
+  const afterRepeat = await store.sourceHealth();
+  for (const source of throttled)
+    assert.equal(
+      afterRepeat.find((s) => s.id === source.id)?.lastAttempt,
+      source.lastAttempt,
+    );
   assert.equal(
     (await store.sourceHealth()).find((s) => s.id === "federal-reserve")
       ?.failures,
@@ -104,7 +119,10 @@ test("real ingestion persists classified records, throttles duplicate cycles and
     await ingest(
       { DB: store.db } as Env,
       async () => new Response(null, { status: 304 }),
-      `2026-10-16T02:${15 + i}:00.000Z`,
+      new Date(
+        Date.parse("2026-10-16T02:00:00.000Z") +
+          (Math.ceil(SOURCES.length / 2) + 15 + i) * 60_000,
+      ).toISOString(),
     );
   assert.equal(
     (await store.sourceHealth()).find((s) => s.id === "federal-reserve")
@@ -113,15 +131,19 @@ test("real ingestion persists classified records, throttles duplicate cycles and
   );
   assert.equal((await store.events("alice", {})).total, 1);
 });
-test("a full forty-item provider feed fits within the free-tier fifty-query invocation budget", async () => {
+test("two distinct forty-item feeds fit within the free-tier fifty-query invocation budget", async () => {
   const db = testDatabase(50);
-  const xml = `<rss><channel>${Array.from({ length: 40 }, (_, i) => `<item><title>Example Fund ${i} commits USD 2 billion to infrastructure</title><link>https://example.org/${i}</link><pubDate>Fri, 16 Oct 2026 01:00:00 GMT</pubDate></item>`).join("")}</channel></rss>`;
+  let feed = 0;
   const result = await ingest(
     { DB: db } as Env,
-    async () => new Response(xml),
+    async () => {
+      const offset = feed++ * 40;
+      const xml = `<rss><channel>${Array.from({ length: 40 }, (_, i) => `<item><title>Example Fund ${offset + i} commits USD 2 billion to infrastructure</title><link>https://example.org/${offset + i}</link><pubDate>Fri, 16 Oct 2026 01:00:00 GMT</pubDate></item>`).join("")}</channel></rss>`;
+      return new Response(xml);
+    },
     "2026-10-16T02:00:00.000Z",
   );
-  assert.equal(result.newEvents, 40);
+  assert.equal(result.newEvents, 80);
   assert.equal(result.failures, 0);
 });
 const fx =

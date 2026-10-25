@@ -444,7 +444,9 @@ export function SourcesPage() {
                 eyebrow={
                   s.reliability === "official"
                     ? "OFFICIAL PRIMARY SOURCE"
-                    : "ISSUER PRESS RELEASES"
+                    : s.reliability === "editorial"
+                      ? "EDITORIAL REPORTING"
+                      : "ISSUER PRESS RELEASES"
                 }
                 action={
                   <span
@@ -503,19 +505,24 @@ export function SourcesPage() {
             <div className="prose">
               <p>
                 Every minute, the central Worker checks which providers are
-                eligible for fetching. Each enabled feed is limited to one check
-                per five or ten minutes, with two simultaneous providers,
-                conditional ETag/Last-Modified headers, bounded retries and
-                failure backoff. The active interface refreshes every 60
-                seconds.
+                eligible for fetching. {query.data.length} feeds represent{" "}
+                {new Set(query.data.map((s) => s.publisherId ?? s.id)).size}{" "}
+                distinct publishers or institutions. Two feeds are checked per
+                minute, so a full rotation takes at least{" "}
+                {Math.ceil(query.data.length / 2)} minutes. Provider minimum
+                intervals, publishing delays, outages and failure backoff can
+                extend this. Conditional requests reduce repeat downloads. The
+                active interface refreshes every 60 seconds.
               </p>
               <p>
-                Coverage is an observed sample. The current providers offer
-                central-bank releases, Abu Dhabi institutional announcements,
-                Indian company filings and issuer financial news. Direct
-                sovereign-fund and family-office feeds remain unavailable.
-                Geography filters only show records actually found in these
-                feeds.
+                Coverage is an observed sample of central banks, regulators,
+                development agencies, infrastructure and energy institutions,
+                Abu Dhabi announcements, Indian company filings, issuer releases
+                and editorial startup and investment news. At most 40 items are
+                read from each response; busy feeds may lose items between
+                checks. Direct sovereign-fund and family-office feeds remain
+                unavailable. Geography filters only show records actually found
+                in these feeds.
               </p>
               <p>
                 Rule-based extraction recognizes explicit monetary mentions and
