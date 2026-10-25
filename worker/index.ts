@@ -104,8 +104,30 @@ app.use("*", async (c, next) => {
     secure.protocol = "https:";
     return c.redirect(secure.toString(), 308);
   }
-  const user = await authenticate(c.req.raw, c.env);
-  if (!user) {
+  const publicView = c.env.AUTH_MODE === "public";
+  if (publicView) {
+    if (!["GET", "HEAD"].includes(c.req.method))
+      return c.json({ error: "This public workspace is read-only." }, 403);
+    if (c.req.path === "/api/preferences")
+      return c.json({
+        theme: "dark",
+        mode: "executive",
+        timezone: "Asia/Kolkata",
+      });
+    if (c.req.path === "/api/watchlists") return c.json([]);
+    if (c.req.path === "/api/notifications/counts") return c.json({});
+    if (c.req.path === "/api/notifications")
+      return c.json({ items: [], total: 0, page: 1, limit: 30 });
+    if (
+      c.req.path.startsWith("/api/") &&
+      !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|market|brief)$/.test(
+        c.req.path,
+      )
+    )
+      return c.json({ error: "This endpoint is private." }, 403);
+  }
+  const user = publicView ? "" : ((await authenticate(c.req.raw, c.env)) ?? "");
+  if (!user && !publicView) {
     if (c.env.AUTH_MODE === "basic")
       c.header("WWW-Authenticate", 'Basic realm="CIO Atlas", charset="UTF-8"');
     return c.json(
@@ -136,7 +158,7 @@ app.use("*", async (c, next) => {
   const store = new Store(c.env.DB);
   c.set("store", store);
   if (c.req.path.startsWith("/api/")) {
-    await store.ensureUser(user);
+    if (!publicView) await store.ensureUser(user);
     if (c.req.method !== "GET") {
       const window = Math.floor(Date.now() / 60000);
       const key = `write:${user}`;

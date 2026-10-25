@@ -17,7 +17,7 @@ export function productionConfigErrors(
           `${secret} must be an encrypted Worker secret, not a plaintext var.`,
         );
     }
-  } else {
+  } else if (vars.AUTH_MODE !== "public") {
     if (
       vars.AUTH_MODE &&
       vars.AUTH_MODE !== "access" &&

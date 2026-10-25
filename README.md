@@ -2,7 +2,11 @@
 
 A private institutional investment research workspace. React + TypeScript + Vite, one Cloudflare Worker, D1, and deterministic extraction. No Python, Docker, paid LLM or invented live records.
 
-## Current production login
+## Current public access
+
+Production now uses `AUTH_MODE=public`: research and charts are available without login. Public access is read-only; personal notifications/watchlists/preferences are empty/default, operational health is private, and all API mutations are refused. Existing private account data is retained. Scheduled ingestion continues independently. The password/Access instructions below describe optional private modes, not the current public setting.
+
+## Previous private login
 
 The `cio` Worker now uses an HTTPS username/password prompt without Zero Trust enrollment. Set `BASIC_AUTH_USERNAME` and `BASIC_AUTH_PASSWORD` as encrypted Worker secrets; use a unique password of at least 20 characters. See [password setup and limitations](docs/password-access.md). Access JWT support remains available, but the earlier dated deployment/audit sections describe the previous Access-only configuration.
 
