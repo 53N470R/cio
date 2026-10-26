@@ -1,3 +1,4 @@
+import { SOURCES } from "./providers";
 import { checkFeeds, checkPendingFeeds } from "./feed-checks";
 import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import { DAILY_REFRESH_CRON } from "./news-schedule";
@@ -146,7 +147,7 @@ app.use("*", async (c, next) => {
       return c.json({ items: [], total: 0, page: 1, limit: 30 });
     if (
       c.req.path.startsWith("/api/") &&
-      !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|market|brief)$/.test(
+      !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|source-summary|market|brief)$/.test(
         c.req.path,
       )
     )
@@ -215,7 +216,7 @@ app.use("/api/*", async (c, next) => {
     !cache ||
     c.env.AUTH_MODE !== "public" ||
     c.req.method !== "GET" ||
-    !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|market|brief)$/.test(
+    !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|source-summary|market|brief)$/.test(
       c.req.path,
     )
   )
@@ -253,7 +254,7 @@ app.get("/api/dashboard", async (c) => {
     store.statistics(f, user),
     store.events(user, { ...f, limit: 12 }),
     store.unreadCounts(user),
-    store.sourceHealth(),
+    c.req.query("compactSources") === "1" ? Promise.resolve([]) : store.sourceHealth(),
     store.db
       .prepare(
         "SELECT MAX(completed_at) lastUpdate,MIN(started_at) coverageStart FROM ingestion_runs",
@@ -271,6 +272,7 @@ app.get("/api/dashboard", async (c) => {
     ].slice(0, 12),
     counts,
     sources,
+    configuredSourceCount: SOURCES.length,
     lastUpdate: times?.lastUpdate ?? null,
     coverageStart: times?.coverageStart ?? null,
   });
@@ -392,6 +394,10 @@ app.get("/api/brief", async (c) => {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(Date.parse(date)))
     return c.json({ error: "Invalid date" }, 400);
   return c.json(await c.get("store").brief(date));
+});
+app.get("/api/source-summary", async (c) => {
+  await c.get("store").initializeSources();
+  return c.json(await c.get("store").sourceSummary());
 });
 app.get("/api/sources", async (c) => {
   await c.get("store").initializeSources();

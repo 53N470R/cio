@@ -1,3 +1,4 @@
+import { sourceAvailability } from "../shared/source-availability";
 import type { Database } from "../shared/database";
 import type {
   Article,
@@ -353,6 +354,19 @@ export class Store {
       revision, at, limit,
     );
     return this.sourceHealth(ids.map(row => row.id));
+  }
+  async sourceSummary() {
+    // Header counts need mutable check state only, not static feed definitions,
+    // article-history queries or a multi-megabyte catalogue response.
+    const rows = await this.rows<{
+      id: string; last_attempt: string | null; last_success: string | null;
+      failures: number; probe_at: string | null; probe_ok: number | null;
+    }>("SELECT id,last_attempt,last_success,failures,json_extract(definition,'$._probeAt') probe_at,json_extract(definition,'$._probeOk') probe_ok FROM sources");
+    return sourceAvailability(rows.filter(row => sourceDefinitions.has(row.id)).map(row => ({
+      publisherId: sourceDefinitions.get(row.id)!.publisherId,
+      lastAttempt: row.last_attempt, lastSuccess: row.last_success,
+      failures: row.failures, probeAt: row.probe_at, probeOk: !!row.probe_ok,
+    })));
   }
   async sourceHealth(ids?: string[]): Promise<SourceHealth[]> {
     if (ids && !ids.length) return [];

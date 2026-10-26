@@ -1,6 +1,6 @@
 # 50,000-publisher request: measured status and remaining work
 
-As of 26 October 2026, **5,244 publishers/institutions and 5,530 endpoints** are configured. The requested 50,000 target is **not achieved**. The counters report real configured identities and production fetch results, never directory rows or placeholders.
+As of 26 October 2026, **9,810 publishers/institutions and 10,096 endpoints** are configured. The requested 50,000 target is **not achieved**. The counters report real configured identities and production fetch results, never directory rows or placeholders.
 
 ## Supplied CSVs
 
@@ -16,7 +16,7 @@ The existing Worker cron continues automatically without an AI service or this c
 
 ## Why 50,000 is not configured yet
 
-There are **44,756 additional verified publisher identities missing**. The existing raw feed directory contains 56,872 endpoint rows but only 29,389 hostnames before publisher ownership deduplication, freshness checks or removing non-news sites. Multiple endpoints, subdomains and duplicate feeds cannot be counted as independent verified publishers. The smaller candidate pool likewise does not establish another 45,000 working publishers. More legitimate primary feed inventories or licensed publisher access are needed; arbitrary endpoint guesses and restricted scraping are not substitutes.
+There are **40,190 additional verified publisher identities missing**. The existing raw feed directory contains 56,872 endpoint rows but only 29,389 hostnames before publisher ownership deduplication, freshness checks or removing non-news sites. Multiple endpoints, subdomains and duplicate feeds cannot be counted as independent verified publishers. The smaller candidate pool likewise does not establish another 45,000 working publishers. More legitimate primary feed inventories or licensed publisher access are needed; arbitrary endpoint guesses and restricted scraping are not substitutes.
 
 The pre-import 5,286-feed catalogue measured 3,531,314 bytes as compact UTF-8 JSON. At the same metadata density, a tenfold catalogue would be roughly 35.3 MB before runtime objects and API serialization; this is an estimate, not a measured 50,000-source implementation. The current registry is bundled into the Worker and registered atomically in the database. A larger implementation needs bounded registration, paginated health APIs and a measured runtime-memory/startup test before release. This document does not claim those changes have been implemented.
 
@@ -30,3 +30,13 @@ The pre-import 5,286-feed catalogue measured 3,531,314 bytes as compact UTF-8 JS
 2. Incrementally register source definitions and paginate health delivery before bundling a materially larger registry.
 3. Measure fetch CPU, memory, startup, ingestion latency and database usage with a representative disjoint source shard, then establish that a full real cycle completes within six hours on the authorized plan.
 4. Only increase the displayed active count after real additions, and retain visible failed/reference states. No paid resources, account changes or fabricated sources are authorized by this implementation.
+
+## Further verified expansion
+
+The remaining prepared inventory of **7,663 candidate domains** has now been checked: **4,766** passed HTTP/parser/date/ownership validation. Final registered-domain, normalized-name, endpoint and article-link fingerprint checks excluded **200** duplicate, unidentified or unsuitable candidates. **4,566 publishers** were added, bringing the catalogue to **9,810 publishers and 10,096 feeds**. Each new feed is scheduled at 21,600 seconds. Exact proofs, errors and rejected identities are retained in [the further expansion evidence](source-evidence/2026-10-26-toward-fifty-thousand.json). This is still below 50,000.
+
+A checker-local timeout cluster was identified through independent requests returning HTTP 200 from several affected providers. Those 852 inconclusive attempts were discarded, and affected candidates were rechecked with lower concurrency and separate DNS worker capacity. They are not counted as publisher failures on the basis of that incident. Production availability remains independently measured by the Worker.
+
+For the larger catalogue, the header now requests `/api/source-summary`, returning only availability counters from mutable check-state columns. It does not load static feed definitions or per-source history queries. The dashboard requests `compactSources=1`, receiving `configuredSourceCount` and an empty legacy `sources` array. The unparameterized dashboard and `/api/sources` retain their original full response for compatibility. The Sources page continues to show complete feed details, current failures and the requested-outlet directory. No interface redesign or AI functionality was added.
+
+The current catalogue requires at most **40,384 normal source checks/day** before retries. The API changes reduce response transfer and normal dashboard allocations; they do not prove that atomic registration, source-detail rendering, ingestion CPU, memory or database allowances support 50,000 publishers. Those earlier release gates remain open. Cloudflare first-pass checks and news ingestion proceed in bounded batches after deployment; setup-host verification is not an instant production-availability claim.

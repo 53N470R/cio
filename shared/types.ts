@@ -155,6 +155,7 @@ export interface Dashboard {
   events: EventRecord[];
   counts: Record<string, number>;
   sources: SourceHealth[];
+  configuredSourceCount?: number;
   lastUpdate: string | null;
   coverageStart: string | null;
 }

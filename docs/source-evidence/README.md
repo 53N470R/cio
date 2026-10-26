@@ -76,3 +76,5 @@ Cloudflare follow-up: advertised Arab News RSS returned HTTP 403 from the deploy
 The first complete Cloudflare pass finished with 2,165 available publishers and 33 further failed feeds. A second replacement batch preserves the 2,198-publisher / 2,484-feed total. The evidence file retains 59 retired attempts in total, including replacement chains; retirement does not delete historical event records. Replacement candidates sharing the repeatedly failing syndication delivery pattern were excluded.
 
 - `2026-10-26-csv-outlets.json`: reconciliation of both supplied Middle East CSVs (871 unique domains), dated discovery outcomes and 244 new verified publisher feeds. Includes explicit unachieved 50,000 target and real active totals. Prior reviewed errors retain their original check dates.
+
+- `2026-10-26-toward-fifty-thousand.json`: all 7,663 remaining prepared candidate domains checked; 4,766 parser successes, 200 final exclusions, and 4,566 verified publisher additions. Records the actual 9,810-publisher total and unachieved 50,000 target.

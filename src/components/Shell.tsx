@@ -30,7 +30,7 @@ import {
   DOMAIN_NAMES,
   classificationRules,
 } from "../../shared/domains";
-import type { EventList, MarketSeries, SourceHealth } from "../../shared/types";
+import type { EventList, MarketSeries } from "../../shared/types";
 import { api, invalidate, params, write } from "../api";
 import { formatTime, usePreferences } from "../preferences";
 export function Shell() {
@@ -48,9 +48,9 @@ export function Shell() {
     queryFn: () => api<Record<string, number>>("/notifications/counts"),
   });
   const sources = useQuery({
-    queryKey: ["sources"],
-    refetchInterval: (query) => sourceAvailability((query.state.data ?? []) as SourceHealth[]).pendingPublishers > 0 ? 60_000 : 21_600_000,
-    queryFn: () => api<SourceHealth[]>("/sources"),
+    queryKey: ["source-summary"],
+    refetchInterval: (query) => ((query.state.data as ReturnType<typeof sourceAvailability> | undefined)?.pendingPublishers ?? 0) > 0 ? 60_000 : 21_600_000,
+    queryFn: () => api<ReturnType<typeof sourceAvailability>>("/source-summary"),
   });
   const search = useQuery({
     queryKey: ["search", term.trim(), searchDomain],
@@ -85,7 +85,7 @@ export function Shell() {
     setMobile(false);
     setSearchOpen(false);
   }, [location.pathname]);
-  const availability = sourceAvailability(sources.data ?? []);
+  const availability = sources.data ?? sourceAvailability([]);
   const healthy = availability.availablePublishers;
   return (
     <div className={`workspace ${collapsed ? "sidebar-collapsed" : ""}`}>
@@ -238,7 +238,7 @@ export function Shell() {
             />
             {sources.isError
               ? "Source status unavailable — database request failed"
-              : sources.data?.length
+              : sources.data?.totalPublishers
                 ? `${healthy}/${availability.totalPublishers} publishers available`
                 : "Checking sources"}
             <span className="strip-divider">|</span>6h refresh

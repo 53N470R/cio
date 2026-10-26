@@ -34,7 +34,7 @@ export function DashboardPage() {
   };
   const dashboard = useQuery({
     queryKey: ["dashboard", queryFilters],
-    queryFn: () => api<Dashboard>(`/dashboard${params(queryFilters)}`),
+    queryFn: () => api<Dashboard>(`/dashboard${params({ ...queryFilters, compactSources: "1" })}`),
   });
   const list = useQuery({
     queryKey: ["events", queryFilters],
@@ -101,7 +101,7 @@ export function DashboardPage() {
           <div className="coverage-caption">
             <Radio size={12} />
             <span>
-              Observed sample from {dashboard.data.sources.length} configured
+              Observed sample from {dashboard.data.configuredSourceCount ?? dashboard.data.sources.length} configured
               feeds. Publication and retrieval delays apply. Counts reflect the
               selected period.
             </span>
