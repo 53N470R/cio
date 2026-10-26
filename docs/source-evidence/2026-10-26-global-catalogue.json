@@ -1,0 +1,77 @@
+{
+  "basePublishers": 9810,
+  "baseFeeds": 10096,
+  "verificationPasses": {
+    "cio-world-checks.jsonl": {
+      "checked": 42467,
+      "passed": 31106
+    },
+    "cio-world-phase2-checks.jsonl": {
+      "checked": 9735,
+      "passed": 5570
+    },
+    "cio-world-phase3-checks.jsonl": {
+      "checked": 6168,
+      "passed": 3295
+    },
+    "cio-world-phase4-checks.jsonl": {
+      "checked": 427,
+      "passed": 10
+    }
+  },
+  "passingCandidates": 39981,
+  "addedPublishers": 39136,
+  "rejectedCandidates": 845,
+  "activePublishers": 48946,
+  "activeFeeds": 49232,
+  "requestedTargetPublishers": 50000,
+  "targetAchieved": false,
+  "proofFiles": [
+    "global-catalogue/verified-000.json",
+    "global-catalogue/verified-001.json",
+    "global-catalogue/verified-002.json",
+    "global-catalogue/verified-003.json",
+    "global-catalogue/verified-004.json",
+    "global-catalogue/verified-005.json",
+    "global-catalogue/verified-006.json",
+    "global-catalogue/verified-007.json",
+    "global-catalogue/verified-008.json",
+    "global-catalogue/verified-009.json",
+    "global-catalogue/verified-010.json",
+    "global-catalogue/verified-011.json",
+    "global-catalogue/verified-012.json",
+    "global-catalogue/verified-013.json",
+    "global-catalogue/verified-014.json",
+    "global-catalogue/verified-015.json",
+    "global-catalogue/verified-016.json",
+    "global-catalogue/verified-017.json",
+    "global-catalogue/verified-018.json",
+    "global-catalogue/verified-019.json",
+    "global-catalogue/verified-020.json",
+    "global-catalogue/verified-021.json",
+    "global-catalogue/verified-022.json",
+    "global-catalogue/verified-023.json",
+    "global-catalogue/verified-024.json",
+    "global-catalogue/verified-025.json",
+    "global-catalogue/verified-026.json",
+    "global-catalogue/verified-027.json",
+    "global-catalogue/verified-028.json",
+    "global-catalogue/verified-029.json",
+    "global-catalogue/verified-030.json",
+    "global-catalogue/verified-031.json",
+    "global-catalogue/verified-032.json",
+    "global-catalogue/verified-033.json",
+    "global-catalogue/verified-034.json",
+    "global-catalogue/verified-035.json",
+    "global-catalogue/verified-036.json",
+    "global-catalogue/verified-037.json",
+    "global-catalogue/verified-038.json",
+    "global-catalogue/verified-039.json"
+  ],
+  "verificationScope": "Setup-host HTTP 200, production RSS/Atom or explicit Google News sitemap parsing, at least two dated items in the preceding 120 days, at least 60 percent publisher-owned dated article links, 1.5 MB cap, same-registered-domain HTTPS redirects only. Technical accessibility is not a blanket republication license or proof of independent organizational ownership. No runtime availability is fabricated.",
+  "identityScope": "Stable publisher identifiers; new additions are unique Public Suffix List registered domains, additionally screened against normalized publisher names, exact endpoints and feed article-link fingerprints. Different domains can share an ultimate owner. Directory-only candidates are not counted.",
+  "discovery": "InfoBubble public RSS database (ODbL-1.0), Mera feed list, retained raw feed inventories and feeds/news-sitemaps explicitly advertised on historical GDELT publisher homepages/robots files. Historical directory entries alone never establish current availability.",
+  "contentScope": "Headline, date and original link only for new sources, and investment observations only. No full article, feed excerpt, image or runtime AI.",
+  "license": "ODbL-1.0 for combined feed-directory metadata; publisher content retains its own rights.",
+  "productionAvailability": "Pending until a real successful check by the deployed Worker; independent of setup-host validation."
+}

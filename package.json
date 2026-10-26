@@ -16,14 +16,14 @@
     "test": "node --import tsx --test tests/*.test.ts",
     "test:browser": "playwright test",
     "typecheck": "tsc --noEmit",
-    "build": "node scripts/prepare-source-catalogue.mjs && npm run typecheck && vite build && node scripts/finalize-pwa.mjs",
+    "build": "node scripts/prepare-source-catalogue.mjs && node scripts/export-source-directory.mjs && npm run typecheck && vite build && node scripts/finalize-pwa.mjs",
     "deploy:check": "wrangler deploy --dry-run --env=\"\"",
     "sources:verify": "tsx scripts/verify-sources.ts",
     "production:check": "tsx scripts/deployment-preflight.ts",
     "db:production": "npm run production:check && wrangler d1 migrations apply atlas --remote --env=\"\"",
     "deploy": "npm run production:check && npm run build && wrangler deploy --env=\"\"",
     "format": "prettier --write --ignore-unknown src worker shared scripts tests *.ts *.json *.jsonc public/*.{js,html,webmanifest,svg}",
-    "catalogue:prepare": "node scripts/prepare-source-catalogue.mjs"
+    "catalogue:prepare": "node scripts/prepare-source-catalogue.mjs && node scripts/export-source-directory.mjs"
   },
   "dependencies": {
     "@libsql/client": "^0.18.0",

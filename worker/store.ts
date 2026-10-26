@@ -1,4 +1,4 @@
-import { sourceAvailability } from "../shared/source-availability";
+import { feedCheckState } from "../shared/source-availability";
 import { SOURCE_STATE_SQL } from "./source-state";
 import catalogueManifest from "./catalogue-manifest.json";
 import { CatalogueRegistrar } from "./catalogue-registration";
@@ -15,7 +15,7 @@ import type {
   Statistics,
   Watch,
 } from "../shared/types";
-import { SOURCES, SOURCE_BY_ID } from "./providers";
+import { SOURCES, SOURCE_BY_ID, PUBLISHER_FEED_COUNTS } from "./providers";
 import { persistRecords } from "./persistence";
 const sourceDefinitions = SOURCE_BY_ID;
 const catalogueRegistrar = new CatalogueRegistrar(SOURCES, catalogueManifest);
@@ -327,19 +327,41 @@ export class Store {
     return this.sourceHealth(ids.map(row => row.id));
   }
   async sourceSummary() {
-    // Header counts need mutable check state only, not static feed definitions,
-    // article-history queries or a multi-megabyte catalogue response.
+    // Aggregate in the database: transferring every mutable state would still
+    // make a large catalogue expensive to parse in a Free-plan Worker.
+    const aggregate=(await this.rows<{
+      feeds:number;publishers:number;available_feeds:number;failed_feeds:number;
+      available_publishers:number;failed_publishers:number;
+    }>(`WITH health AS (SELECT json_extract(definition,'$.publisherId') publisher,${SOURCE_STATE_SQL} state FROM sources WHERE json_extract(definition,'$._catalogueRevision')=?),
+      publishers AS (SELECT publisher,count(*) feeds,sum(state='available') available,sum(state='pending') pending,sum(state='failed') failed FROM health GROUP BY publisher)
+      SELECT COALESCE(sum(feeds),0) feeds,count(*) publishers,COALESCE(sum(available),0) available_feeds,COALESCE(sum(failed),0) failed_feeds,
+      COALESCE(sum(available>0),0) available_publishers,COALESCE(sum(available=0 AND pending=0),0) failed_publishers FROM publishers`,catalogueManifest.revision))[0];
+    if(aggregate.feeds===SOURCES.length)return {
+      totalPublishers:aggregate.publishers,availablePublishers:aggregate.available_publishers,
+      pendingPublishers:aggregate.publishers-aggregate.available_publishers-aggregate.failed_publishers,
+      unavailablePublishers:aggregate.failed_publishers,totalFeeds:aggregate.feeds,
+      availableFeeds:aggregate.available_feeds,pendingFeeds:aggregate.feeds-aggregate.available_feeds-aggregate.failed_feeds,
+      failedFeeds:aggregate.failed_feeds,
+    };
+    // During staged activation, count existing valid health against the new
+    // static IDs. Missing definitions remain pending; retired rows stay excluded.
     const rows = await this.rows<{
       id: string; last_attempt: string | null; last_success: string | null;
       failures: number; probe_at: string | null; probe_ok: number | null;
     }>("SELECT id,last_attempt,last_success,failures,json_extract(definition,'$._probeAt') probe_at,json_extract(definition,'$._probeOk') probe_ok FROM sources");
-    const states = new Map(rows.map(row => [row.id, row]));
-    return sourceAvailability(SOURCES.map(source => {
-      const row = states.get(source.id);
-      return { publisherId: source.publisherId, lastAttempt: row?.last_attempt ?? null,
-        lastSuccess: row?.last_success ?? null, failures: row?.failures ?? 0,
-        probeAt: row?.probe_at ?? null, probeOk: !!row?.probe_ok };
-    }));
+    const publishers=new Map<string,{available:boolean;failed:number}>();let availableFeeds=0,failedFeeds=0;
+    for(const row of rows){
+      const source=SOURCE_BY_ID.get(row.id);if(!source)continue;
+      const state=feedCheckState({publisherId:source.publisherId,lastAttempt:row.last_attempt,lastSuccess:row.last_success,failures:row.failures,probeAt:row.probe_at,probeOk:!!row.probe_ok});
+      const publisher=publishers.get(source.publisherId)??{available:false,failed:0};
+      if(state.status==='available'){availableFeeds++;publisher.available=true;}
+      if(state.status==='failed'){failedFeeds++;publisher.failed++;}
+      publishers.set(source.publisherId,publisher);
+    }
+    let availablePublishers=0,unavailablePublishers=0;
+    for(const [id,state] of publishers){if(state.available)availablePublishers++;else if(state.failed===PUBLISHER_FEED_COUNTS.get(id))unavailablePublishers++;}
+    return {totalPublishers:PUBLISHER_FEED_COUNTS.size,availablePublishers,pendingPublishers:PUBLISHER_FEED_COUNTS.size-availablePublishers-unavailablePublishers,unavailablePublishers,
+      totalFeeds:SOURCES.length,availableFeeds,pendingFeeds:SOURCES.length-availableFeeds-failedFeeds,failedFeeds};
   }
   async sourcePage(options: { limit: number; after?: string; status?: string }) {
     const revision = catalogueManifest.revision;

@@ -1,8 +1,10 @@
 import type { SourceDefinition } from "../shared/types";
-import catalogue from "./source-catalogue.json";
+import catalogue from "./source-catalogue";
 
 export const SOURCES: SourceDefinition[] = catalogue as SourceDefinition[];
 export const SOURCE_BY_ID = new Map(SOURCES.map(source=>[source.id,source]));
+export const PUBLISHER_FEED_COUNTS = new Map<string,number>();
+for(const source of SOURCES)PUBLISHER_FEED_COUNTS.set(source.publisherId,(PUBLISHER_FEED_COUNTS.get(source.publisherId)??0)+1);
 
 export type FetcherFn = (
   input: string | URL | Request,

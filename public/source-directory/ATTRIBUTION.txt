@@ -1,0 +1,27 @@
+CIO Atlas feed-directory metadata
+
+This combined feed-directory metadata database is made available under the Open Data Commons Open Database License (ODbL) v1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+A copy is supplied as LICENSE.txt. Download index.json and every listed JSON shard to obtain the complete machine-readable database without a fee. SHA-256 hashes identify exact files. The catalogue is modified by CIO Atlas through endpoint verification, registered-domain/name/content deduplication, feed selection, content policies and scheduling metadata.
+
+Includes a derivative of the InfoBubble World RSS Database:
+https://github.com/infobubble/infobubble-support
+https://github.com/infobubble/infobubble-support/tree/main/Sources
+InfoBubble's database is provided under ODbL-1.0. Upstream automated category, country and language assignments are unverified and are not published here as verified event facts.
+
+The GDELT Project: https://www.gdeltproject.org/
+GDELT hostname discovery and its Global Frontpage Graph were used to identify candidate publisher sites. Historical domain entries are not counted as connected sources without current direct-feed verification.
+https://blog.gdeltproject.org/announcing-gdelt-global-frontpage-graph-gfg/
+
+Tranco: https://tranco-list.eu/
+V. Le Pochat, T. Van Goethem, S. Tajalizadehkhoob, M. Korczynski, and W. Joosen, "Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation," NDSS 2019.
+https://doi.org/10.14722/ndss.2019.23386
+
+Majestic Million: https://majestic.com/reports/majestic-million
+Credit to Majestic-12 Ltd. under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) for upstream ranking order. No ranking dataset is redistributed, and CIO's directory is not a Majestic ranking.
+
+Other discovery inventories: https://github.com/joho-todai/mera-news-rss-feeds , https://github.com/yavuz/news-feed-list-of-countries , https://github.com/rumca-js/awesome-database-feeds . Exact discovery URLs and verification timestamps are retained on the records. Earlier specialist and user-supplied directory evidence is retained in the repository.
+
+License scope: feed-directory database metadata only. Publisher content, article headlines, logos, trademarks, images and individual websites retain their respective rights; no license to their content is implied by this directory license. Application source code and the investment event database are outside this metadata database license. A public feed is not blanket permission for full republication. New broad feeds store only relevant investment headlines, dates and original links, without excerpts or article-body retrieval. Publishers may change access or reuse conditions.
+
+Publisher count means distinct configured publisher identifiers; new additions use distinct registered publisher domains plus name/endpoint/feed-fingerprint checks. Separate sites can share an ultimate owner. Technical setup verification is separate from live production reachability; failures and unchecked sources remain visible on the website.

@@ -4,9 +4,11 @@
     "name": "Gulf News",
     "website": "https://gulfnews.com",
     "region": "United Arab Emirates",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-350b2476fc29b42b"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/uae-newspapers-online/"
   },
   {
@@ -48,9 +50,11 @@
     "name": "Al Bayan",
     "website": "https://albayan.ae",
     "region": "United Arab Emirates",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-3ee59b9d6d17ca5c"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/uae-newspapers-online/"
   },
   {
@@ -78,9 +82,11 @@
     "name": "Emarat Al Youm",
     "website": "https://emaratalyoum.com",
     "region": "United Arab Emirates",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-7fe1d331c8d0ec42"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/uae-newspapers-online/"
   },
   {
@@ -88,9 +94,11 @@
     "name": "Al Watan UAE",
     "website": "https://alwatan.ae",
     "region": "United Arab Emirates",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-3795b6e184c7cdec"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/uae-newspapers-online/"
   },
   {
@@ -110,9 +118,11 @@
     "name": "WAM - Emirates News Agency",
     "website": "https://wam.ae",
     "region": "United Arab Emirates",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-ac48ae33501d710e"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/uae-newspapers-online/"
   },
   {
@@ -142,9 +152,11 @@
     "name": "Sharjah24",
     "website": "https://sharjah24.ae",
     "region": "United Arab Emirates",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-fa28e20b7884ca33"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/uae-newspapers-online/"
   },
   {
@@ -310,9 +322,11 @@
     "name": "Saudi Gazette",
     "website": "https://saudigazette.com.sa",
     "region": "Saudi Arabia",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-adf8c15cf4824ee7"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/saudi-newspapers-online/"
   },
   {
@@ -332,9 +346,11 @@
     "name": "Okaz",
     "website": "https://okaz.com.sa",
     "region": "Saudi Arabia",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-1c5cdbffbe9952bd"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/saudi-newspapers-online/"
   },
   {
@@ -352,9 +368,11 @@
     "name": "Al Jazirah",
     "website": "https://al-jazirah.com",
     "region": "Saudi Arabia",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-0e0cd70c1c93a797"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/saudi-newspapers-online/"
   },
   {
@@ -418,9 +436,11 @@
     "name": "Al Eqtisadiah",
     "website": "https://aleqt.com",
     "region": "Saudi Arabia",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-ac9c997884f3f7e1"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/saudi-newspapers-online/"
   },
   {
@@ -480,9 +500,11 @@
     "name": "Akhbaar24",
     "website": "https://akhbaar24.com",
     "region": "Saudi Arabia",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-831185d19f778dbc"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/saudi-newspapers-online/"
   },
   {
@@ -502,9 +524,11 @@
     "name": "Al Mowaten",
     "website": "https://almowaten.net",
     "region": "Saudi Arabia",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-4bad2609c23ffb57"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/saudi-newspapers-online/"
   },
   {
@@ -512,9 +536,11 @@
     "name": "Slaati",
     "website": "https://slaati.com",
     "region": "Saudi Arabia",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-4df3a91540b45cac"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/saudi-newspapers-online/"
   },
   {
@@ -612,9 +638,11 @@
     "name": "Arriyadiyah",
     "website": "https://arriyadiyah.com",
     "region": "Saudi Arabia",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-0c9158febc678235"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/saudi-newspapers-online/"
   },
   {
@@ -712,9 +740,11 @@
     "name": "Qatar Tribune",
     "website": "https://qatar-tribune.com",
     "region": "Qatar",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-79d9e90cea7a1c29"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/qatari-newspapers-online/"
   },
   {
@@ -744,9 +774,11 @@
     "name": "Al Raya",
     "website": "https://raya.com",
     "region": "Qatar",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-358cb070b4264744"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/qatari-newspapers-online/"
   },
   {
@@ -1586,9 +1618,11 @@
     "name": "Roya News",
     "website": "https://royanews.tv",
     "region": "Jordan",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-90d38a50481d5052"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/jordanian-newspapers-online/"
   },
   {
@@ -1646,9 +1680,11 @@
     "name": "Al Bawaba",
     "website": "https://albawaba.com",
     "region": "Jordan",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-ede2fee9648f8a48"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/jordanian-newspapers-online/"
   },
   {
@@ -1656,9 +1692,11 @@
     "name": "Al Wakeel News",
     "website": "https://alwakeelnews.com",
     "region": "Jordan",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-35ce297cfa3ddf01"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/jordanian-newspapers-online/"
   },
   {
@@ -1676,9 +1714,11 @@
     "name": "An-Nahar",
     "website": "https://annahar.com",
     "region": "Lebanon",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-dbaf6640932a53fe"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/lebanese-newspapers-online/"
   },
   {
@@ -1804,9 +1844,11 @@
     "name": "Al Modon",
     "website": "https://www.almodon.com",
     "region": "Lebanon",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-8228e5eb485fe644"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/lebanese-newspapers-online/"
   },
   {
@@ -1926,9 +1968,11 @@
     "name": "National News Agency Lebanon",
     "website": "https://nna-leb.gov.lb",
     "region": "Lebanon",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-b7d11fc42864518e"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/lebanese-newspapers-online/"
   },
   {
@@ -2508,9 +2552,11 @@
     "name": "Wattan News",
     "website": "https://wattan.net",
     "region": "Palestine",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-839b3c6c4603981f"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/palestinian-newspapers-online/"
   },
   {
@@ -2848,9 +2894,11 @@
     "name": "Islamic Republic News Agency (IRNA)",
     "website": "https://irna.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-218c1fe7dc10"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -2858,9 +2906,11 @@
     "name": "Iranian Students News Agency (ISNA)",
     "website": "https://isna.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-8854b397e140"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -2900,9 +2950,11 @@
     "name": "Iranian Labour News Agency (ILNA)",
     "website": "https://ilna.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-5220c35a28d8"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -2920,9 +2972,11 @@
     "name": "Young Journalists Club",
     "website": "https://yjc.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-3ecff1999880"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -2930,9 +2984,11 @@
     "name": "Student News Network (SNN)",
     "website": "https://snn.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-3a34ce09443c"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -2952,9 +3008,11 @@
     "name": "Mizan News Agency",
     "website": "https://mizanonline.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-18df09a9e669"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -2962,9 +3020,11 @@
     "name": "Defa Press",
     "website": "https://defapress.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-49194e2e85ab0827"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3002,9 +3062,11 @@
     "name": "Hamshahri",
     "website": "https://hamshahrionline.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-3c8e66387fa9"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3012,9 +3074,11 @@
     "name": "Ettelaat",
     "website": "https://ettelaat.com",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-b5788493f53864a8"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3022,9 +3086,11 @@
     "name": "Kayhan Iran",
     "website": "https://kayhan.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-a94b8d9dfec68009"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3032,9 +3098,11 @@
     "name": "Shargh Daily",
     "website": "https://sharghdaily.com",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-64b57e624fb3"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3061,9 +3129,11 @@
     "name": "Jame Jam",
     "website": "https://jamejamonline.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-775524c463b63c25"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3081,9 +3151,11 @@
     "name": "Donya-e Eqtesad",
     "website": "https://donya-e-eqtesad.com",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-70361ba2aeec2f34"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3101,9 +3173,11 @@
     "name": "Eghtesad Online",
     "website": "https://eghtesadonline.com",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-e79f1012f95f9d54"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3133,9 +3207,11 @@
     "name": "Iran International",
     "website": "https://iranintl.com",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-e4a46867bbcb6600"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/iranian-newspapers-online/"
   },
   {
@@ -3387,9 +3463,11 @@
     "name": "Milliyet",
     "website": "https://milliyet.com.tr",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-1823254b142986f8"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3397,9 +3475,11 @@
     "name": "Cumhuriyet",
     "website": "https://cumhuriyet.com.tr",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-c7a8c79951b4"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3429,9 +3509,11 @@
     "name": "Yeni Şafak",
     "website": "https://yenisafak.com",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-836e9684ff1947a5"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3483,9 +3565,11 @@
     "name": "BirGün",
     "website": "https://birgun.net",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-0baded0daa7b"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3545,9 +3629,11 @@
     "name": "Bianet",
     "website": "https://bianet.org",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-c9a3ca022011a848"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3555,9 +3641,11 @@
     "name": "Evrensel",
     "website": "https://evrensel.net",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-432b26d30e8dfe97"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3595,9 +3683,11 @@
     "name": "Yeni Akit",
     "website": "https://yeniakit.com.tr",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-25c42c205424b840"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3691,9 +3781,11 @@
     "name": "Habertürk",
     "website": "https://haberturk.com",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-78b271a40823"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3763,9 +3855,11 @@
     "name": "Anadolu Agency",
     "website": "https://aa.com.tr",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-dab7497099daf322"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3803,9 +3897,11 @@
     "name": "Bloomberg HT",
     "website": "https://bloomberght.com",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-c27b64839b714d8c"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3865,9 +3961,11 @@
     "name": "Hürriyet Daily News",
     "website": "https://hurriyetdailynews.com",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-acd3430eeb80f541"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/turkish-newspapers-online/"
   },
   {
@@ -3909,9 +4007,11 @@
     "name": "Yedioth Ahronoth",
     "website": "https://ynet.co.il",
     "region": "Israel",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-3df7b2d876055da1"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/israeli-newspapers-online/"
   },
   {
@@ -3929,9 +4029,11 @@
     "name": "Maariv",
     "website": "https://maariv.co.il",
     "region": "Israel",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-7d0a0abda35f"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/israeli-newspapers-online/"
   },
   {
@@ -3985,9 +4087,11 @@
     "name": "TheMarker",
     "website": "https://themarker.com",
     "region": "Israel",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-dae3b034d83028c7"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/israeli-newspapers-online/"
   },
   {
@@ -4007,9 +4111,11 @@
     "name": "Mako",
     "website": "https://mako.co.il",
     "region": "Israel",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-2c2364261013b669"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/israeli-newspapers-online/"
   },
   {
@@ -4335,9 +4441,11 @@
     "name": "Al Shorouk",
     "website": "https://shorouknews.com",
     "region": "Egypt",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-expand-d00767365815"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://www.newsmedialists.com/egypt/newspapers"
   },
   {
@@ -4683,9 +4791,11 @@
     "name": "Ahl Masr",
     "website": "https://ahlmasrnews.com",
     "region": "Egypt",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-1d4cef2c48b819f6"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://www.newsmedialists.com/egypt/newspapers"
   },
   {
@@ -4907,9 +5017,11 @@
     "name": "Al-Monitor",
     "website": "https://al-monitor.com",
     "region": "Regional / pan-Arab",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-72fea1ebfd02e90a"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/middle-east-newspapers/"
   },
   {
@@ -5117,9 +5229,11 @@
     "name": "CNN Arabic",
     "website": "https://arabic.cnn.com",
     "region": "Regional / pan-Arab",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-dca929727e4fb6d2"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://newspapersonline.com/middle-east-newspapers/"
   },
   {
@@ -6069,9 +6183,11 @@
     "name": "Timeturk",
     "website": "https://timeturk.com",
     "region": "Türkiye",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "Final direct-feed verification failed: Error: Invalid or oversized XML feed",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-d4dffd4066f2554e"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://github.com/bakinazik/rss/blob/main/README.md"
   },
   {
@@ -8195,9 +8311,11 @@
     "name": "Mogaz Masr",
     "website": "https://mogazmasr.com",
     "region": "Egypt",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-351ac46ea6b8954b"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://freenewsapi.ai/sources/by-country/eg"
   },
   {
@@ -8631,9 +8749,11 @@
     "name": "ISCANews",
     "website": "https://iscanews.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-69b115da676bea3d"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://freenewsapi.ai/sources/by-country/ir"
   },
   {
@@ -8641,9 +8761,11 @@
     "name": "CHTN Cultural Heritage News",
     "website": "https://chtn.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-7b938e54bc6d21d7"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://freenewsapi.ai/sources/by-country/ir"
   },
   {
@@ -8891,9 +9013,11 @@
     "name": "Pedal Iran",
     "website": "https://pedal.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-28f634de3bce13f7"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://freenewsapi.ai/sources/by-country/ir"
   },
   {
@@ -9163,9 +9287,11 @@
     "name": "Mes Press",
     "website": "https://mespress.ir",
     "region": "Iran",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No usable current publisher RSS/Atom feed passed verification",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-73ef0dfad3b78f3a"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://freenewsapi.ai/sources/by-country/ir"
   },
   {
@@ -9425,9 +9551,11 @@
     "name": "Iraq Today",
     "website": "https://iraqtoday.com",
     "region": "Iraq",
-    "status": "unresolved",
-    "sourceIds": [],
-    "reason": "No public feed discovered from publisher or existing feed directories",
+    "status": "verified",
+    "sourceIds": [
+      "feed-world-c1fd82cd124add52"
+    ],
+    "reason": "Public feed verified in the global expansion; production availability is checked independently",
     "provenance": "https://www.una-oic.org/en/countries/iraq/"
   },
   {

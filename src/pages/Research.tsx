@@ -621,14 +621,15 @@ export function SourcesPage() {
           </div>
           <Panel title="Coverage & methodology">
             <div className="prose">
+              <p>Feed-directory metadata includes the InfoBubble public RSS database, with GDELT, Tranco and Majestic attribution, under ODbL-1.0. <a href="/source-directory/index.json" target="_blank" rel="noreferrer">Download the complete directory</a>{" · "}<a href="/source-directory/ATTRIBUTION.txt" target="_blank" rel="noreferrer">Attribution and license scope</a>. Publisher content retains its own rights. New publisher identities are deduplicated by registered domain, name and feed content; separate sites can share an owner.</p>
               <p>
                 All {availability.totalFeeds} configured feed endpoints from{" "}
                 {availability.totalPublishers} publishers
-                are listed immediately. News is served from stored records.
+                are available through the paginated directory. News is served from stored records.
                 Feeds refresh every 6 hours; the scheduler checks eligibility
                 internally and processes due batches back to back, with a
                 maximum of 300 news feeds per scheduler tick. A full initial sweep
-                can span several minutes. Provider failures remain visible.
+                can take hours at this scale; retries and backoff can extend it. Provider failures remain visible.
               </p>
               <p>
                 Coverage is an observed sample of central banks, regulators,

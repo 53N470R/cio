@@ -1,0 +1,41 @@
+{
+  "environment": "Local workerd via Wrangler, isolated local D1 state; no production capacity claim",
+  "cataloguePublishers": 48946,
+  "catalogueFeeds": 49232,
+  "revision": "2c306ede29e2d2934fee6a8224c5f7f9e6e20408a8a33648c34695b512ab5240",
+  "workerUploadKiB": 16528.66,
+  "previousWorkerUploadKiB": 36400.51,
+  "heapSnapshotBeforeBytes": 101763224,
+  "heapSnapshotAfterBytes": 60409328,
+  "heapSnapshotScope": "Runtime.getHeapUsage snapshots of separate warm local isolates, not peak RSS or provider-ingestion memory; forced garbage collection was not available",
+  "smoke": {
+    "registrationSteps": 1,
+    "pageCount": 1,
+    "registrationWallMs": 86,
+    "summary": {
+      "totalPublishers": 48946,
+      "availablePublishers": 0,
+      "pendingPublishers": 48946,
+      "unavailablePublishers": 0,
+      "totalFeeds": 49232,
+      "availableFeeds": 0,
+      "pendingFeeds": 49232,
+      "failedFeeds": 0,
+      "revision": "2c306ede29e2d2934fee6a8224c5f7f9e6e20408a8a33648c34695b512ab5240"
+    },
+    "summaryWallMs": 706,
+    "page60": 60,
+    "nextCursor": true,
+    "legacyStatus": 400,
+    "exportStatus": 200,
+    "exportFeeds": 49232
+  },
+  "tests": {
+    "fullSuitePassed": 137,
+    "postPackingFocusedPassed": 10,
+    "bravePaginationPassed": true,
+    "productionBuildPassed": true,
+    "wranglerDryRunPassed": true
+  },
+  "remainingLimits": "No sustained production six-hour throughput or monthly-quota load test. Platform CPU/memory/database limits and publisher backoff remain finite."
+}

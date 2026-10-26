@@ -25,7 +25,7 @@ test("compact source counts preserve latest check precedence and exclude retired
   assert.ok(JSON.stringify(summary).length < 500);
 });
 
-test("public summary and compact dashboard avoid sending the full catalogue while legacy sources remain available", async () => {
+test("public summary and compact dashboard avoid sending the full catalogue and bound legacy responses", async () => {
   const env={ DB:testDatabase(), AUTH_MODE:"public", ENVIRONMENT:"production" } as Env;
   await new Store(env.DB!).initializeSources();
   const response=await app.fetch(new Request("https://cio.example/api/source-summary"),env,{} as ExecutionContext);
@@ -39,7 +39,17 @@ test("public summary and compact dashboard avoid sending the full catalogue whil
   assert.equal(data.configuredSourceCount,SOURCES.length);
   assert.ok(JSON.stringify(data).length<20000);
   const legacy=await app.fetch(new Request("https://cio.example/api/dashboard"),env,{} as ExecutionContext);
-  assert.equal((await legacy.json() as {sources:unknown[]}).sources.length,SOURCES.length);
+  assert.equal((await legacy.json() as {sources:unknown[]}).sources.length,SOURCES.length>12000?0:SOURCES.length);
   const denied=await app.fetch(new Request("https://cio.example/api/source-summary",{method:"POST"}),env,{} as ExecutionContext);
   assert.equal(denied.status,403);
+});
+
+test('a ready catalogue summary transfers aggregate rows rather than every source state', async()=>{
+ const db=testDatabase(),store=new Store(db);await store.initializeSources();
+ const original=store.rows.bind(store);
+ store.rows=async <T=any>(sql:string,...args:any[]):Promise<T[]>=>{
+  const rows=await original<T>(sql,...args);assert.ok(rows.length<=1,'Summary transferred the whole catalogue');return rows;
+ };
+ const summary=await store.sourceSummary();assert.equal(summary.totalFeeds,SOURCES.length);
+ assert.equal(summary.pendingPublishers,new Set(SOURCES.map(s=>s.publisherId)).size);
 });

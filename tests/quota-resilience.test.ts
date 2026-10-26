@@ -69,7 +69,7 @@ test("public research responses share a short edge cache while private mode neve
   t.after(() => Reflect.deleteProperty(globalThis, "caches"));
   const db = testDatabase();
   const env = { DB: db, AUTH_MODE: "public", ENVIRONMENT: "production" } as Env;
-  const request = () => new Request("https://cio.example.org/api/sources");
+  const request = () => new Request("https://cio.example.org/api/sources?limit=60&status=all");
   const first = await worker.fetch(request(), env, {} as ExecutionContext);
   assert.equal(first.status, 200);
   assert.equal(puts, 1);
