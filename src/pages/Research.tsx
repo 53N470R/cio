@@ -495,13 +495,13 @@ export function SourcesPage() {
           </p>;
         })}
       </Panel>
-      <Panel title="Requested Middle East outlets" eyebrow="500 REQUESTED ENTRIES">
+      <Panel title="Requested Middle East outlets" eyebrow={`${middleEastPublishers.length} REQUESTED ENTRIES`}>
         <p>Only configured feeds contribute to source totals. Reference links do not ingest news. New feeds join six-hour news cycles; local verification does not guarantee provider access from Cloudflare.</p>
         <details>
-          <summary>View all 500 outlets and connection status</summary>
+          <summary>View all {middleEastPublishers.length} outlets and connection status</summary>
           {middleEastPublishers.map((publisher) => {
-            const feeds = (query.data ?? []).filter((source) => publisher.sourceIds.includes(source.id));
-            const available = feeds.some((source) => source.lastSuccess && source.lastAttempt && source.failures === 0);
+            const feeds = (query.data ?? []).filter((source) => (publisher.sourceIds as string[]).includes(source.id));
+            const available = feeds.some((source) => feedCheckState(source).status === "available");
             const failed = feeds.some((source) => feedCheckState(source).status === "failed");
             return <p key={publisher.number}>
               <a href={publisher.website} target="_blank" rel="noreferrer">{publisher.name}</a>

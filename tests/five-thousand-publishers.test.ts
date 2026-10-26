@@ -4,8 +4,8 @@ import evidence from '../docs/source-evidence/2026-10-26-five-thousand.json';
 import { SOURCES } from '../worker/providers';
 import { queryClient } from '../src/api';
 
-test('exactly 5000 publishers are supported by distinct identities and fresh feed proofs', () => {
-  assert.equal(new Set(SOURCES.map(s=>s.publisherId)).size,5000);
+test('the original 5000 publishers retain distinct identities and dated feed proofs', () => {
+  assert.ok(new Set(SOURCES.map(s=>s.publisherId)).size>=5000);
   assert.equal(new Set(SOURCES.map(s=>s.url)).size,SOURCES.length);
   assert.equal(evidence.basePublishers - evidence.retiredSources.length + evidence.verifiedSources.length + evidence.institutionSources.length,5000);
   assert.equal(evidence.existingChecks.length,2581);

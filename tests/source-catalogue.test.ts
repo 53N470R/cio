@@ -1,3 +1,4 @@
+import csvEvidence from "../docs/source-evidence/2026-10-26-csv-outlets.json";
 import fiveThousandEvidence from "../docs/source-evidence/2026-10-26-five-thousand.json";
 import middleEastEvidence from "../docs/source-evidence/2026-10-26-middle-east.json";
 import { INGESTION_POLICY } from "../shared/ingestion-policy";
@@ -139,6 +140,7 @@ test("new catalogue entries match successful dated production-parser evidence", 
       ...middleEastEvidence.verifiedSources,
       ...fiveThousandEvidence.verifiedSources,
       ...fiveThousandEvidence.institutionSources,
+      ...csvEvidence.verifiedSources,
     ].map((x: any) => [x.id, x]),
   );
   for (const source of SOURCES.slice(9)) {
@@ -152,7 +154,7 @@ test("new catalogue entries match successful dated production-parser evidence", 
   }
 });
 test("expanded catalogue includes verified Middle East additions with distinct endpoints", () => {
-  assert.equal(new Set(SOURCES.map((s) => s.publisherId)).size, fiveThousandEvidence.targetPublishers);
+  assert.equal(new Set(SOURCES.map((s) => s.publisherId)).size, csvEvidence.activePublishers);
   assert.equal(new Set(SOURCES.map((s) => s.url)).size, SOURCES.length);
   assert.ok(SOURCES.length > 2198);
 });
