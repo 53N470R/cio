@@ -33,6 +33,24 @@ export function productionConfigErrors(
         "Configure the 64-character Cloudflare Access application audience.",
       );
   }
+  if (vars.AUTH_MODE === "public") {
+    for (const name of [
+      "API_RATE_LIMITER",
+      "LOGIN_RATE_LIMITER",
+      "NOTE_WRITE_LIMITER",
+    ]) {
+      const binding = config.ratelimits?.find((r: any) => r.name === name);
+      if (
+        !binding ||
+        !/^\d+$/.test(binding.namespace_id ?? "") ||
+        binding.simple?.period !== 60 ||
+        !Number.isInteger(binding.simple?.limit) ||
+        binding.simple.limit < 1 ||
+        binding.simple.limit > 120
+      )
+        errors.push(`Configure the native ${name} abuse-protection binding.`);
+    }
+  }
   if (
     vars.DATABASE_PROVIDER &&
     !["d1", "turso"].includes(vars.DATABASE_PROVIDER)

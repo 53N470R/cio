@@ -1,3 +1,4 @@
+import { AccountProvider } from "./accounts";
 import React from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
@@ -21,22 +22,24 @@ createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <QueryClientProvider client={queryClient}>
       <PreferencesProvider>
-        <BrowserRouter>
-          <Routes>
-            <Route element={<Shell />}>
-              <Route index element={<DashboardPage />} />
-              <Route path="event/:id" element={<DetailPage />} />
-              <Route path="notifications" element={<NotificationsPage />} />
-              <Route path="watchlists" element={<WatchlistsPage />} />
-              <Route path="brief" element={<BriefPage />} />
-              <Route path="sources" element={<SourcesPage />} />
-              <Route path="settings" element={<SettingsPage />} />
-              <Route path="health" element={<HealthPage />} />
-              <Route path="commodities-fx" element={<MarketsPage />} />
-              <Route path=":domain" element={<DashboardPage />} />
-            </Route>
-          </Routes>
-        </BrowserRouter>
+        <AccountProvider>
+          <BrowserRouter>
+            <Routes>
+              <Route element={<Shell />}>
+                <Route index element={<DashboardPage />} />
+                <Route path="event/:id" element={<DetailPage />} />
+                <Route path="notifications" element={<NotificationsPage />} />
+                <Route path="watchlists" element={<WatchlistsPage />} />
+                <Route path="brief" element={<BriefPage />} />
+                <Route path="sources" element={<SourcesPage />} />
+                <Route path="settings" element={<SettingsPage />} />
+                <Route path="health" element={<HealthPage />} />
+                <Route path="commodities-fx" element={<MarketsPage />} />
+                <Route path=":domain" element={<DashboardPage />} />
+              </Route>
+            </Routes>
+          </BrowserRouter>
+        </AccountProvider>
       </PreferencesProvider>
     </QueryClientProvider>
   </React.StrictMode>,

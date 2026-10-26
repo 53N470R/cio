@@ -1,3 +1,4 @@
+import { AccountMenu } from "../accounts";
 import { Notes } from "./Notes";
 import { sourceAvailability } from "../../shared/source-availability";
 import { useEffect, useRef, useState } from "react";
@@ -228,7 +229,7 @@ export function Shell() {
               <Bell size={17} />
               {!!counts.data?.global && <span />}
             </Link>
-            <span className="avatar">CIO</span>
+            <AccountMenu />
           </div>
         </header>
         <div className="system-strip">

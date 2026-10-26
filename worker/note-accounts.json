@@ -1,0 +1,20 @@
+[
+  {
+    "username": "jayesh",
+    "iterations": 100000,
+    "salt": "031e697791f1a6150f5a25e913def15057d4a7c2436dc364",
+    "hash": "d9a6a94249db110710ce5513df1dd45dd4ea461eee853e2b12d203c9eada0140"
+  },
+  {
+    "username": "jatin",
+    "iterations": 100000,
+    "salt": "0a49210bfef6de1d1effbc74db87f783c4e8745308da2f2e",
+    "hash": "a876501d2b5cdb6bba43e0c8ba1c9bb05dbae35c15ed5f8a454915d2b5e54c99"
+  },
+  {
+    "username": "strr",
+    "iterations": 100000,
+    "salt": "9fd2e577e0083a81c5476bd56ee518ea3173c7382b177a14",
+    "hash": "2e04c6ab87cc756449ad3502ecf8d0628c5831da9d04093b329fdf9509808137"
+  }
+]

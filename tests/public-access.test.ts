@@ -59,6 +59,15 @@ test("explicit public production mode passes configuration checks without Access
     productionConfigErrors(
       {
         vars: { ENVIRONMENT: "production", AUTH_MODE: "public" },
+        ratelimits: [
+          "API_RATE_LIMITER",
+          "LOGIN_RATE_LIMITER",
+          "NOTE_WRITE_LIMITER",
+        ].map((name, i) => ({
+          name,
+          namespace_id: String(710269001 + i),
+          simple: { limit: 60, period: 60 },
+        })),
         assets: { run_worker_first: true },
         triggers: { crons: ["* * * * *"] },
         d1_databases: [

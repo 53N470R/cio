@@ -1,3 +1,6 @@
+import { allowRequest, validResearchQuery } from "./request-guard";
+import noteAccounts from "./note-accounts.json";
+import { createPrivateWorkspace } from "./private-workspace";
 import catalogueManifest from "./catalogue-manifest.json";
 import requestedSourceIds from "../shared/requested-source-ids.json";
 import { SOURCES } from "./providers";
@@ -83,12 +86,26 @@ app.post("/internal/ingest", async (c) => {
     ))
   )
     return c.json({ error: "Not found" }, 404);
-  return c.json(await ingest(c.env, fetch, new Date().toISOString(), INGESTION_POLICY.scheduledSourcesPerRun));
+  return c.json(
+    await ingest(
+      c.env,
+      fetch,
+      new Date().toISOString(),
+      INGESTION_POLICY.scheduledSourcesPerRun,
+    ),
+  );
 });
 app.post("/internal/check-feeds", async (c) => {
   const secret = c.env.TURSO_AUTH_TOKEN;
-  if (!secret || !(await validIngestionSignature(secret, c.req.header("X-CIO-Time") ?? "", c.req.header("X-CIO-Signature") ?? "")))
-    return c.json({error:"Not found"},404);
+  if (
+    !secret ||
+    !(await validIngestionSignature(
+      secret,
+      c.req.header("X-CIO-Time") ?? "",
+      c.req.header("X-CIO-Signature") ?? "",
+    ))
+  )
+    return c.json({ error: "Not found" }, 404);
   return c.json(await checkFeeds(c.env));
 });
 app.use("*", async (c, next) => {
@@ -98,6 +115,8 @@ app.use("*", async (c, next) => {
   response.headers.set("X-Content-Type-Options", "nosniff");
   response.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
   response.headers.set("X-Frame-Options", "DENY");
+  response.headers.set("Cross-Origin-Opener-Policy", "same-origin");
+  response.headers.set("Cross-Origin-Resource-Policy", "same-origin");
   response.headers.set(
     "Permissions-Policy",
     "camera=(), microphone=(), geolocation=()",
@@ -113,6 +132,26 @@ app.use("*", async (c, next) => {
       "max-age=31536000; includeSubDomains",
     );
 });
+// Reject bursts and cache-busting input before any SQL work.
+app.use("/api/*", async (c, next) => {
+  if (
+    !(await allowRequest(
+      c.env.API_RATE_LIMITER,
+      `api:${c.req.header("CF-Connecting-IP") ?? "unknown"}`,
+    ))
+  ) {
+    c.header("Retry-After", "60");
+    return c.json(
+      { error: "Too many requests. Please retry in a minute." },
+      429,
+    );
+  }
+  if (c.env.AUTH_MODE === "public" && !validResearchQuery(new URL(c.req.url)))
+    return c.json({ error: "Unknown or duplicate query parameters." }, 400);
+  await next();
+});
+// Account cookies protect only private notebooks; public research remains unchanged.
+app.route("/", createPrivateWorkspace(noteAccounts));
 app.use("*", async (c, next) => {
   // Public, non-sensitive install assets. The application shell and data always require auth.
   if (
@@ -256,7 +295,9 @@ app.get("/api/dashboard", async (c) => {
     store.statistics(f, user),
     store.events(user, { ...f, limit: 12 }),
     store.unreadCounts(user),
-    c.req.query("compactSources") === "1" || SOURCES.length > 12000 ? Promise.resolve([]) : store.sourceHealth(),
+    c.req.query("compactSources") === "1" || SOURCES.length > 12000
+      ? Promise.resolve([])
+      : store.sourceHealth(),
     store.db
       .prepare(
         "SELECT MAX(completed_at) lastUpdate,MIN(started_at) coverageStart FROM ingestion_runs",
@@ -399,46 +440,95 @@ app.get("/api/brief", async (c) => {
 });
 app.get("/api/source-summary", async (c) => {
   await c.get("store").initializeSources();
-  return c.json({ ...await c.get("store").sourceSummary(), revision: catalogueManifest.revision });
+  return c.json({
+    ...(await c.get("store").sourceSummary()),
+    revision: catalogueManifest.revision,
+  });
 });
 app.get("/api/sources", async (c) => {
   const store = c.get("store");
   const ready = await store.initializeSources();
   if (c.req.query("requested") === "1") {
     const items = [];
-    for (let start=0; start<Math.min(requestedSourceIds.length,1500); start+=100)
-      items.push(...await store.sourceHealth(requestedSourceIds.slice(start,start+100)));
+    for (
+      let start = 0;
+      start < Math.min(requestedSourceIds.length, 1500);
+      start += 100
+    )
+      items.push(
+        ...(await store.sourceHealth(
+          requestedSourceIds.slice(start, start + 100),
+        )),
+      );
     return c.json(items);
   }
   if (c.req.query("ids")) {
     const ids = c.req.query("ids")!.split(",");
-    if (!ids.length || ids.length > 100 || ids.some(id => !/^[a-z0-9-]{1,100}$/.test(id)))
-      return c.json({error:"Supply at most 100 valid source IDs."},400);
+    if (
+      !ids.length ||
+      ids.length > 100 ||
+      ids.some((id) => !/^[a-z0-9-]{1,100}$/.test(id))
+    )
+      return c.json({ error: "Supply at most 100 valid source IDs." }, 400);
     return c.json(await store.sourceHealth(ids));
   }
   const limitText = c.req.query("limit");
   if (!limitText) {
-    if (SOURCES.length > 12000) return c.json({error:"Use /api/sources?limit=60 for this large catalogue."},400);
+    if (SOURCES.length > 12000)
+      return c.json(
+        { error: "Use /api/sources?limit=60 for this large catalogue." },
+        400,
+      );
     return c.json(await store.sourceHealth());
   }
-  const limit=Number(limitText),status=c.req.query("status")??"all";
-  if(!/^\d+$/.test(limitText)||!Number.isSafeInteger(limit)||limit<1||limit>100||!["all","available","failed","pending"].includes(status))
-    return c.json({error:"Source pages require limit 1–100 and a valid status."},400);
-  let after="";
-  const cursor=c.req.query("cursor");
-  if(cursor){
-    try{
-      if(cursor.length>2000)throw Error();
-      const data=JSON.parse(atob(cursor));
-      if(typeof data.id!=="string"||!/^[a-z0-9-]{1,100}$/.test(data.id)||data.status!==status)throw Error();
-      if(data.revision!==catalogueManifest.revision)return c.json({error:"Source catalogue changed. Reload the first page."},409);
-      after=data.id;
-    }catch{return c.json({error:"Invalid source-page cursor."},400);}
+  const limit = Number(limitText),
+    status = c.req.query("status") ?? "all";
+  if (
+    !/^\d+$/.test(limitText) ||
+    !Number.isSafeInteger(limit) ||
+    limit < 1 ||
+    limit > 100 ||
+    !["all", "available", "failed", "pending"].includes(status)
+  )
+    return c.json(
+      { error: "Source pages require limit 1–100 and a valid status." },
+      400,
+    );
+  let after = "";
+  const cursor = c.req.query("cursor");
+  if (cursor) {
+    try {
+      if (cursor.length > 2000) throw Error();
+      const data = JSON.parse(atob(cursor));
+      if (
+        typeof data.id !== "string" ||
+        !/^[a-z0-9-]{1,100}$/.test(data.id) ||
+        data.status !== status
+      )
+        throw Error();
+      if (data.revision !== catalogueManifest.revision)
+        return c.json(
+          { error: "Source catalogue changed. Reload the first page." },
+          409,
+        );
+      after = data.id;
+    } catch {
+      return c.json({ error: "Invalid source-page cursor." }, 400);
+    }
   }
-  const page=await store.sourcePage({limit,after,status});
-  return c.json({items:ready?page.items:[],revision:page.revision,total:page.total,
-    nextCursor:ready&&page.after?btoa(JSON.stringify({id:page.after,revision:page.revision,status})):null,
-    initializing:!ready});
+  const page = await store.sourcePage({ limit, after, status });
+  return c.json({
+    items: ready ? page.items : [],
+    revision: page.revision,
+    total: page.total,
+    nextCursor:
+      ready && page.after
+        ? btoa(
+            JSON.stringify({ id: page.after, revision: page.revision, status }),
+          )
+        : null,
+    initializing: !ready,
+  });
 });
 
 app.get("/api/health", async (c) => {
@@ -453,7 +543,10 @@ app.get("/api/health", async (c) => {
           : "Signed Cloudflare Access JWT",
     pollSeconds: 60,
     providerIntervalSeconds: 300,
-    sources: c.req.query("compact") === "1" || SOURCES.length > 12000 ? [] : await s.sourceHealth(),
+    sources:
+      c.req.query("compact") === "1" || SOURCES.length > 12000
+        ? []
+        : await s.sourceHealth(),
     runs: await s.rows(
       "SELECT * FROM ingestion_runs ORDER BY started_at DESC LIMIT 20",
     ),
@@ -525,7 +618,9 @@ export default {
     ctx.waitUntil(
       controller.cron === DAILY_REFRESH_CRON
         ? refreshCurrencies(new Store(databaseFor(env))).then(() => undefined)
-        : Promise.all([checkPendingFeeds(env), sweepSources(env)]).then(() => undefined),
+        : Promise.all([checkPendingFeeds(env), sweepSources(env)]).then(
+            () => undefined,
+          ),
     );
   },
 };

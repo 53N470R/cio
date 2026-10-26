@@ -226,6 +226,15 @@ export interface DailyBrief {
   questions: string[];
 }
 export interface Env {
+  API_RATE_LIMITER?: {
+    limit(input: { key: string }): Promise<{ success: boolean }>;
+  };
+  LOGIN_RATE_LIMITER?: {
+    limit(input: { key: string }): Promise<{ success: boolean }>;
+  };
+  NOTE_WRITE_LIMITER?: {
+    limit(input: { key: string }): Promise<{ success: boolean }>;
+  };
   DB: D1Database;
   SELF?: Fetcher;
   DATABASE_PROVIDER?: "d1" | "turso" | string;
