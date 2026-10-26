@@ -1,0 +1,140 @@
+[
+  {
+    "name": "Mubadala",
+    "domain": "mubadala.com",
+    "website": "https://www.mubadala.com/en",
+    "query": "Mubadala",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "ADIA — Abu Dhabi Investment Authority",
+    "domain": "adia.ae",
+    "website": "https://www.adia.ae/en/publications",
+    "query": "ADIA",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "ADQ",
+    "domain": "adq.ae",
+    "website": "https://www.adq.ae/",
+    "query": "ADQ",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "ADIO — Abu Dhabi Investment Office",
+    "domain": "investwithabudhabi.com",
+    "website": "https://www.investwithabudhabi.com/en/News",
+    "query": "ADIO",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "Emirates Investment Authority",
+    "domain": "eia.gov.ae",
+    "website": "https://www.eia.gov.ae/",
+    "query": "Emirates Investment Authority",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "Dubai Holding",
+    "domain": "dubaiholding.com",
+    "website": "https://www.dubaiholding.com/en/media-hub/press-releases",
+    "query": "Dubai Holding",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "Invest AD — Abu Dhabi Investment Company",
+    "domain": "investad.com",
+    "website": "https://www.investad.com/",
+    "query": "Invest AD",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "FAB — First Abu Dhabi Bank",
+    "domain": "bankfab.com",
+    "website": "https://www.bankfab.com/en-ae/about-fab/group/in-the-media",
+    "query": "First Abu Dhabi Bank",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "Emirates NBD",
+    "domain": "emiratesnbd.com",
+    "website": "https://www.emiratesnbd.com/en/media-center",
+    "query": "Emirates NBD",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "SNB — Saudi National Bank",
+    "domain": "alahli.com",
+    "website": "https://www.alahli.com/",
+    "query": "Saudi National Bank",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "PIF — Public Investment Fund",
+    "domain": "pif.gov.sa",
+    "website": "https://www.pif.gov.sa/en/news-and-insights/",
+    "query": "PIF",
+    "sourceIds": [],
+    "reason": "Official website refused automated access"
+  },
+  {
+    "name": "KIA — Kuwait Investment Authority",
+    "domain": "kia.gov.kw",
+    "website": "https://www.kia.gov.kw/press-room/",
+    "query": "Kuwait Investment Authority",
+    "sourceIds": [
+      "institution-kia-gov-kw"
+    ],
+    "reason": "Verified official feed; production check pending"
+  },
+  {
+    "name": "QIA — Qatar Investment Authority",
+    "domain": "qia.qa",
+    "website": "https://www.qia.qa/en/Newsroom/pages/default.aspx",
+    "query": "QIA",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "OIA — Oman Investment Authority",
+    "domain": "oia.gov.om",
+    "website": "https://oia.gov.om/en/media-center/news",
+    "query": "Oman Investment Authority",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "Aramco Ventures",
+    "domain": "aramcoventures.com",
+    "website": "https://aramcoventures.com/all-news/",
+    "query": "Aramco Ventures",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "Tilad Investment Company",
+    "domain": "tilad.com",
+    "website": "https://www.tilad.com/",
+    "query": "Tilad",
+    "sourceIds": [],
+    "reason": "No usable public official RSS/Atom feed verified"
+  },
+  {
+    "name": "Temasek",
+    "domain": "temasek.com.sg",
+    "website": "https://www.temasek.com.sg/en/news-and-resources/news-room",
+    "query": "Temasek",
+    "sourceIds": [],
+    "reason": "Official website refused automated access"
+  }
+]

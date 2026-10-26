@@ -1,3 +1,4 @@
+import institutionPublishers from "../../shared/institution-publishers.json";
 import middleEastPublishers from "../../shared/middle-east-publishers.json";
 import { REQUIRED_PUBLISHERS } from "../../shared/required-publishers";
 import { sourceAvailability } from "../../shared/source-availability";
@@ -478,8 +479,21 @@ export function SourcesPage() {
           );
         })}
       </Panel>
+      <Panel title="Requested investment institutions" eyebrow="OFFICIAL SOURCES & COVERAGE">
+        <p>Direct official feeds are identified below. Reference pages are excluded from connected-source totals; coverage links search reporting already collected across the site.</p>
+        {institutionPublishers.map((institution) => {
+          const feeds = (query.data ?? []).filter(source => institution.sourceIds.includes(source.id));
+          const connected = feeds.some(source => source.lastSuccess && source.lastAttempt && !source.failures);
+          const failed = feeds.some(source => source.failures > 0);
+          return <p key={institution.domain}>
+            <a href={institution.website} target="_blank" rel="noreferrer">{institution.name}</a>{" · "}
+            {connected ? "Official feed connected" : failed ? "Official feed configured; latest production fetch failed" : institution.sourceIds.length ? "Official feed verified; production check pending" : `Reference only: ${institution.reason}`}
+            {" · "}<Link to={`/?q=${encodeURIComponent(institution.query)}&period=all`}>Search collected coverage</Link>
+          </p>;
+        })}
+      </Panel>
       <Panel title="Requested Middle East outlets" eyebrow="500 REQUESTED ENTRIES">
-        <p>Only configured feeds contribute to source totals. Reference links do not ingest news. New feeds join the daily 06:00 IST cycle; local verification does not guarantee provider access from Cloudflare.</p>
+        <p>Only configured feeds contribute to source totals. Reference links do not ingest news. New feeds join six-hour news cycles; local verification does not guarantee provider access from Cloudflare.</p>
         <details>
           <summary>View all 500 outlets and connection status</summary>
           {middleEastPublishers.map((publisher) => {
@@ -571,7 +585,7 @@ export function SourcesPage() {
                 All {query.data.length} configured feed endpoints from{" "}
                 {new Set(query.data.map((s) => s.publisherId)).size} publishers
                 are listed immediately. News is served from stored records.
-                Feeds refresh every 12 hours; the scheduler checks eligibility
+                Feeds refresh every 6 hours; the scheduler checks eligibility
                 internally and processes due batches back to back, with a
                 maximum of 180 feeds per scheduler tick. A full initial sweep
                 can span several minutes. Provider failures remain visible.

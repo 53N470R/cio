@@ -151,6 +151,8 @@ test("a database batch failure retains the ingestion lease until sibling fetches
   const { SOURCES } = await import("../worker/providers");
   const db = testDatabase();
   const store = new Store(db);
+  // Fail the persistence batch, after catalogue registration has succeeded.
+  await store.initializeSources();
   let startFetch!: () => void, finishFetch!: () => void;
   const started = new Promise<void>((resolve) => {
     startFetch = resolve;

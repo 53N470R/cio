@@ -64,10 +64,13 @@ export async function ingest(
       .prepare("INSERT INTO ingestion_runs(id,started_at) VALUES(?,?)")
       .bind(owner, at)
       .run();
-    const health = new Map((await store.sourceHealth()).map((s) => [s.id, s]));
+    const selectedHealth = env.ENVIRONMENT === "production"
+      ? await store.dueSourceHealth(at, sourceLimit)
+      : await store.sourceHealth();
+    const health = new Map(selectedHealth.map((s) => [s.id, s]));
     const due = SOURCES.filter(
       (s) => env.ENVIRONMENT === "production"
-        ? newsRefreshDue(health.get(s.id), at)
+        ? health.has(s.id) && newsRefreshDue(health.get(s.id), at)
         : !health.get(s.id)?.nextFetch || health.get(s.id)!.nextFetch! <= at,
     )
       .sort((a, b) =>

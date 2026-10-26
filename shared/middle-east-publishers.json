@@ -1275,11 +1275,9 @@
     "name": "News Yemen",
     "website": "https://newsyemen.net",
     "region": "Yemen",
-    "status": "verified",
-    "sourceIds": [
-      "middle-east-6ee5a2d2194b"
-    ],
-    "reason": "Verified public feed; awaiting the next production ingestion check"
+    "status": "reference_only",
+    "sourceIds": [],
+    "reason": "Previously configured feed refused production access (HTTP 403); no bypass attempted"
   },
   {
     "number": 135,
@@ -3120,11 +3118,9 @@
     "name": "Karar",
     "website": "https://karar.com",
     "region": "Türkiye",
-    "status": "verified",
-    "sourceIds": [
-      "middle-east-093cced367c5"
-    ],
-    "reason": "Verified public feed; awaiting the next production ingestion check"
+    "status": "reference_only",
+    "sourceIds": [],
+    "reason": "Previously configured feed refused production access (HTTP 403); no bypass attempted"
   },
   {
     "number": 330,

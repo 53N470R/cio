@@ -2450,3 +2450,32 @@ kbd {
     transition: none !important;
   }
 }
+
+.shared-notes {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 40;
+  width: min(320px, calc(100vw - 32px));
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: 0 8px 28px var(--shadow);
+}
+.shared-notes summary { padding: 12px 16px; cursor: pointer; color: var(--gold); font-weight: 600; }
+.shared-notes label, .shared-notes small { display: block; margin: 0 16px 10px; color: var(--muted); }
+.shared-notes textarea {
+  display: block;
+  width: calc(100% - 32px);
+  height: 180px;
+  max-height: 50vh;
+  margin: 0 16px 12px;
+  padding: 10px;
+  resize: vertical;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font: inherit;
+}
+.shared-notes textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }

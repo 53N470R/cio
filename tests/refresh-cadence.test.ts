@@ -6,8 +6,8 @@ import {
   ingestionSignature,
   validIngestionSignature,
 } from "../worker/sweep";
-test("all publisher refresh intervals are at least twelve hours", () => {
-  assert.ok(SOURCES.every((s) => s.intervalSeconds >= 43200));
+test("all publisher refresh intervals are six hours", () => {
+  assert.ok(SOURCES.every((s) => s.intervalSeconds === 21600));
 });
 test("a sweep advances successive batches without minute-by-minute delays", async () => {
   let calls = 0;

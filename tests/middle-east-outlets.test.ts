@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import directory from '../shared/middle-east-publishers.json';
+import latest from '../docs/source-evidence/2026-10-26-five-thousand.json';
 import evidence from '../docs/source-evidence/2026-10-26-middle-east.json';
 import { SOURCES } from '../worker/providers';
 
@@ -20,6 +21,7 @@ test('new Middle East feeds have real current parser evidence, editorial reliabi
   assert.ok(evidence.verifiedSources.length > 0);
   for (const proof of evidence.verifiedSources) {
     const source = SOURCES.find(s => s.id === proof.id)!;
+    if (!source && latest.retiredSources.some(s=>s.id===proof.id)) continue;
     assert.ok(source, proof.id);
     assert.equal(source.url, proof.url);
     assert.equal(source.publisherId, proof.publisherId);

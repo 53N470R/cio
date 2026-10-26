@@ -1,3 +1,4 @@
+import { Notes } from "./Notes";
 import { sourceAvailability } from "../../shared/source-availability";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -239,7 +240,7 @@ export function Shell() {
               : sources.data?.length
                 ? `${healthy}/${availability.totalPublishers} publishers available`
                 : "Checking sources"}
-            <span className="strip-divider">|</span>12h refresh
+            <span className="strip-divider">|</span>6h refresh
           </span>
           <button
             onClick={() => refresh.mutate()}
@@ -271,6 +272,7 @@ export function Shell() {
         <main id="main-content">
           <Outlet />
         </main>
+        <Notes />
         <footer className="page-footer">
           <span>
             CIO ATLAS <b>·</b> PRIVATE INVESTMENT INTELLIGENCE

@@ -20,7 +20,7 @@ function registration() {
   return (catalogueRegistration ??= (async () => {
     const digest = await crypto.subtle.digest(
       "SHA-256",
-      new TextEncoder().encode(JSON.stringify(SOURCES)),
+      new TextEncoder().encode(JSON.stringify({ registrationVersion: 2, sources: SOURCES })),
     );
     const revision = Array.from(new Uint8Array(digest), (b) =>
       b.toString(16).padStart(2, "0"),
@@ -28,8 +28,8 @@ function registration() {
     return {
       revision,
       payload: JSON.stringify(
-        SOURCES.map((source, i) =>
-          i ? source : { ...source, _catalogueRevision: revision },
+        SOURCES.map((source) =>
+          ({ ...source, _catalogueRevision: revision }),
         ),
       ),
     };
@@ -132,12 +132,14 @@ export class Store {
       .bind(SOURCES[0].id)
       .first<{ revision: string }>();
     if (stored?.revision === catalogue.revision) return;
-    await this.db
-      .prepare(
+    await this.db.batch([
+      this.db.prepare("CREATE INDEX IF NOT EXISTS sources_due_revision ON sources(json_extract(definition,'$._catalogueRevision'),COALESCE(next_fetch,''),id)"),
+      this.db.prepare(
         "INSERT INTO sources(id,definition) SELECT json_extract(value,'$.id'),value FROM json_each(?) WHERE 1 ON CONFLICT(id) DO UPDATE SET definition=excluded.definition WHERE sources.definition<>excluded.definition",
-      )
-      .bind(catalogue.payload)
-      .run();
+      ).bind(catalogue.payload),
+      // Recalculate successful schedules when the interval changes; preserve failure backoff.
+      this.db.prepare("UPDATE sources SET next_fetch=strftime('%Y-%m-%dT%H:%M:%fZ',last_attempt,'+'||json_extract(definition,'$.intervalSeconds')||' seconds') WHERE last_attempt IS NOT NULL AND failures=0 AND json_extract(definition,'$._catalogueRevision')=?").bind(catalogue.revision),
+    ]);
   }
   async ensureUser(user: string) {
     const r = await this.db
@@ -335,14 +337,24 @@ export class Store {
       .run();
     return !!r.meta.changes;
   }
-  async sourceHealth(): Promise<SourceHealth[]> {
+  async dueSourceHealth(at: string, limit: number): Promise<SourceHealth[]> {
+    const { revision } = await registration();
+    const ids = await this.rows<{ id: string }>(
+      "SELECT id FROM sources WHERE json_extract(definition,'$._catalogueRevision')=? AND COALESCE(next_fetch,'')<=? ORDER BY COALESCE(next_fetch,''),id LIMIT ?",
+      revision, at, limit,
+    );
+    return this.sourceHealth(ids.map(row => row.id));
+  }
+  async sourceHealth(ids?: string[]): Promise<SourceHealth[]> {
+    if (ids && !ids.length) return [];
+    const restriction = ids ? `WHERE s.id IN (${ids.map(() => "?").join(",")})` : "";
     return (
       await this
         .rows(`SELECT s.id,s.etag,s.last_modified,s.last_attempt,s.last_success,s.last_published,s.next_fetch,s.failures,s.last_error,s.item_count,
       COALESCE((SELECT MAX(CAST(substr(r.id,length('history:'||s.id||':')+1) AS INTEGER)) FROM ingestion_runs r WHERE r.id >= 'history:'||s.id||':' AND r.id < 'history:'||s.id||';' AND r.id GLOB 'history:'||s.id||':[0-9]*' AND r.completed_at IS NOT NULL),0) AS history_page,
       (SELECT MAX(r.completed_at) FROM ingestion_runs r WHERE r.id >= 'history:'||s.id||':' AND r.id < 'history:'||s.id||';' AND r.id GLOB 'history:'||s.id||':[0-9]*') AS history_last_success,
       EXISTS(SELECT 1 FROM ingestion_runs r WHERE r.id='history:'||s.id||':complete' AND r.completed_at IS NOT NULL) AS history_complete
-      FROM sources s ORDER BY s.id`)
+      FROM sources s ${restriction} ORDER BY s.id`, ...(ids ?? []))
     )
       .filter((s) => sourceDefinitions.has(s.id))
       .map((s) => ({

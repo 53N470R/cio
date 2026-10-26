@@ -396,7 +396,7 @@ export function extractEvent(article: Article): InvestmentEvent | null {
     recipient,
     investorType:
       investor &&
-      /\b(adia|mubadala|adq|public investment fund|gic|temasek)\b/i.test(
+      /\b(adia|mubadala|adq|public investment fund|qatar investment authority|kuwait investment authority|oman investment authority|emirates investment authority|qia|oia|pif|gic|temasek)\b/i.test(
         investor,
       )
         ? "Sovereign investment institution"

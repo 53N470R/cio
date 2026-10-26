@@ -38,15 +38,15 @@ The local launcher supplies Node's public CA trust roots to workerd when no cust
 
 | Adapter | Endpoint / coverage | Minimum interval |
 | --- | --- | --- |
-| Federal Reserve | [Official all-press RSS](https://www.federalreserve.gov/feeds/press_all.xml) | 12 hours |
-| ECB | [Official press RSS](https://www.ecb.europa.eu/rss/press.html) | 12 hours |
-| PR Newswire financial services | [Issuer release RSS](https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss) | 12 hours |
-| PR Newswire M&A | [Transaction release RSS](https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss) | 12 hours |
-| Abu Dhabi Media Office Economy | [Official RSS](https://www.mediaoffice.abudhabi/en/economy/rss/) | 12 hours |
-| Abu Dhabi Media Office Energy | [Official RSS](https://www.mediaoffice.abudhabi/en/energy/rss/) | 12 hours |
-| Reserve Bank of India | [Official press RSS](https://rbi.org.in/pressreleases_rss.xml) | 12 hours |
+| Federal Reserve | [Official all-press RSS](https://www.federalreserve.gov/feeds/press_all.xml) | 6 hours |
+| ECB | [Official press RSS](https://www.ecb.europa.eu/rss/press.html) | 6 hours |
+| PR Newswire financial services | [Issuer release RSS](https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss) | 6 hours |
+| PR Newswire M&A | [Transaction release RSS](https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss) | 6 hours |
+| Abu Dhabi Media Office Economy | [Official RSS](https://www.mediaoffice.abudhabi/en/economy/rss/) | 6 hours |
+| Abu Dhabi Media Office Energy | [Official RSS](https://www.mediaoffice.abudhabi/en/energy/rss/) | 6 hours |
+| Reserve Bank of India | [Official press RSS](https://rbi.org.in/pressreleases_rss.xml) | 6 hours |
 | NSE India corporate announcements | [Exchange RSS](https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml) | Retired: unavailable in production |
-| Business Standard ANI releases | [Issuer release RSS](https://www.business-standard.com/rss/content/press-releases-ani-22304.rss) | 12 hours |
+| Business Standard ANI releases | [Issuer release RSS](https://www.business-standard.com/rss/content/press-releases-ani-22304.rss) | 6 hours |
 | EIA WTI Cushing spot | [Official daily history](https://www.eia.gov/dnav/pet/hist/RWTCd.htm) | 6-hour cache |
 | ECB historical reference rates | [Rolling daily FX observations](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml) | 24 hours; daily scheduled refresh |
 
@@ -62,7 +62,7 @@ Source URLs cannot be supplied through public APIs. Add adapters to the allowlis
 
 Production Cron is `* * * * *`. Each invocation takes a D1 lease, selects up to 16 oldest-due providers, applies provider throttles/ETag/Last-Modified, and performs at most four concurrent requests. Each fetch wave settles before records are persisted in serialized chunks of up to 80 articles, preserving cross-source deduplication. Source health and logs are batched together, and the lease is renewed before persistence. Transient failures have at most two attempts, with a 12-second timeout and 1.5 MB response limit. Explicit `Retry-After` is honored in scheduling up to seven days, preventing malformed extreme values from breaking run completion. Failure backoff retains valid records. Atomic, set-based writes keep full feeds inside the tested 50-query invocation budget.
 
-The production catalogue contains **2,295 distinct publishers/institutions across 2,581 active feed endpoints**. Distinct publishers are counted separately on the Sources page. Production news refresh starts daily at 06:00 IST. Each feed is attempted once per daily cycle, with provider intervals and failure backoff still respected. Production processes up to 30 successive six-feed batches per cron tick (180 feeds), giving a theoretical minimum of fifteen ticks for a full initial sweep. Actual provider responses, retries, ingestion writes and invocation limits can make the first sweep substantially longer. Stored news and source definitions load independently of ingestion. Provider outages, retries and backoff can extend detection.
+The production catalogue contains **5,000 distinct publisher/institution identifiers across 5,286 active feed endpoints**. Distinct publishers are counted separately on the Sources page. Production news uses six-hour cycles at 00:00, 06:00, 12:00 and 18:00 IST. Each eligible feed is attempted once per cycle, with failure backoff still respected. Production processes up to 30 successive six-feed batches per cron tick (180 feeds), giving a theoretical minimum of thirty ticks for a full initial sweep. Actual provider responses, retries, ingestion writes and invocation limits can make the first sweep substantially longer. Stored news and source definitions load independently of ingestion. Provider outages, retries and backoff can extend detection.
 
 Feeds retain a maximum of 40 records per response. Providers with a higher publication rate may publish and evict records between checks; this is not comprehensive coverage. Startup, downtime, publishing lag, provider outages and throttling can all delay detection beyond 60 seconds. Active client queries refresh every 60 seconds without page reloads. Manual refresh uses the same central pipeline and cannot bypass provider throttles.
 
@@ -114,7 +114,7 @@ Cloudflare Access manages the secure session cookie. The Worker verifies JWT sig
 
 ### Free-tier considerations
 
-Cron checks eligibility each minute; it does not fetch every provider each minute. At 2,581 feeds, there are at most 2,581 normal scheduled feed checks per daily 06:00 IST cycle, excluding retries and any separately enabled historical adapters. Turso is the production database; the D1 binding remains for rollback and local development. Six-feed child invocations and a 30-call coordinator cap keep a catalogue sweep within Cloudflare invocation limits.
+Cron checks eligibility each minute; it does not fetch every provider each minute. At 5,286 feeds, there are at most 21,144 normal scheduled feed checks/day across four six-hour cycles, excluding retries and any separately enabled historical adapters. Turso is the production database; the D1 binding remains for rollback and local development. Six-feed child invocations and a 30-call coordinator cap keep a catalogue sweep within Cloudflare invocation limits.
 
 Actual CPU, D1 rows read/written (including index writes), storage, Access eligibility and account-wide usage must be checked after deployment. Unchanged feeds still incur provider-health/run writes, and broad statistics/search scan the observed dataset. Aggregates are computed from persisted records. Public research responses share a 60-second internal edge cache; private authenticated responses bypass it. Already stored article URLs skip repeated duplicate-candidate scans and insert transactions. **The account exhausted its free D1 daily row-read allowance on 2026-10-25.** The API now reports the quota/reset time explicitly. The allowance resets at 00:00 UTC (05:30 IST); code cannot reset it. No paid plan was enabled. Free-tier CPU viability remains unverified. Monitor before expanding source count/history or adding users. See [D1 limits](https://developers.cloudflare.com/d1/platform/limits/), [Workers limits](https://developers.cloudflare.com/workers/platform/limits/) and [Cron documentation](https://developers.cloudflare.com/workers/configuration/cron-triggers/).
 
@@ -131,6 +131,8 @@ Further work can extend direct authorized institutional coverage, extraction rev
 
 Specialist sources and dated history: see [coverage and production status](docs/source-evidence/2026-10-25-coverage-status.md). Domain pages default to dated All history; command retains 30 days. Private family office and Unicode-hyphen variants normalize to Family Offices. Review uncertainty remains excluded from capital totals. The 100-observed / 70-source-supported target is per section and remains unmet in some sections; never pad counts or infer comprehensive coverage.
 
-Daily currency refresh, section-aware keyword search and automatic official-announcement matching are documented in [the operation guide](docs/official-corroboration-and-currency.md). FX refreshes daily at 00:30 UTC / 06:00 IST; news starts its daily cycle at the same time, with batches continuing afterward.
+Daily currency refresh, section-aware keyword search and automatic official-announcement matching are documented in [the operation guide](docs/official-corroboration-and-currency.md). FX refreshes daily at 00:30 UTC / 06:00 IST; news follows six-hour cycles at 00:00, 06:00, 12:00 and 18:00 IST, with batches continuing afterward.
 
 The 26 October Middle East attachment is accounted for in [the 500-outlet review](docs/middle-east-outlets.md). Verified additions enter the same daily news cycle; reference-only and unresolved rows are excluded from active totals.
+
+The latest catalogue expansion, complete existing-source recheck and indexed six-hour scheduler are documented in [the 5,000-publisher operation guide](docs/five-thousand-publishers.md). Run `npm run sources:verify` for bounded, read-only endpoint checks without any AI service.

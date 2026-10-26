@@ -73,7 +73,7 @@ export const classificationRules: [string, RegExp][] = [
   ["family-offices", /\bfamily(?: investment)? offic(?:e|es)\b/i],
   [
     "sovereign-wealth",
-    /\b(sovereign wealth|sovereign fund|adia|mubadala|adq|public investment fund|qatar investment authority|gic|temasek)\b/i,
+    /\b(sovereign wealth|sovereign fund|adia|mubadala|adq|public investment fund|qatar investment authority|kuwait investment authority|oman investment authority|emirates investment authority|qia|oia|pif|gic|temasek)\b/i,
   ],
   [
     "private-equity",
