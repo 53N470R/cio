@@ -1,3 +1,4 @@
+import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import type { Env } from "../shared/types";
 import { ingest } from "./ingestion";
 import { SOURCES } from "./providers";
@@ -44,7 +45,7 @@ export async function sweepSources(env: Env) {
   if (!env.SELF || !env.TURSO_AUTH_TOKEN) return ingest(env);
   // Separate invocations keep each batch inside the free Worker's subrequest
   // budget. The coordinator advances immediately, without minute-long gaps.
-  for (let i = 0; i < Math.min(30, Math.ceil(SOURCES.length / 6) + 1); i++) {
+  for (let i = 0; i < Math.min(30, Math.ceil(SOURCES.length / INGESTION_POLICY.scheduledSourcesPerRun) + 1); i++) {
     const time = String(Date.now());
     const response = await env.SELF.fetch(
       new Request("https://cio.internal/internal/ingest", {

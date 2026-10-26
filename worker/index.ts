@@ -1,3 +1,4 @@
+import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import { DAILY_REFRESH_CRON } from "./news-schedule";
 import { sweepSources, validIngestionSignature } from "./sweep";
 import { databaseFor } from "./database";
@@ -78,7 +79,7 @@ app.post("/internal/ingest", async (c) => {
     ))
   )
     return c.json({ error: "Not found" }, 404);
-  return c.json(await ingest(c.env, fetch, new Date().toISOString(), 6));
+  return c.json(await ingest(c.env, fetch, new Date().toISOString(), INGESTION_POLICY.scheduledSourcesPerRun));
 });
 app.use("*", async (c, next) => {
   await next();

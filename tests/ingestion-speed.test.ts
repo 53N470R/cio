@@ -57,7 +57,7 @@ test("a full fast invocation ingests sixteen distinct forty-item feeds below fif
     "2026-10-25T02:00:00.000Z",
   );
   assert.equal(calls, 16);
-  assert.equal(peak, 4);
+  assert.equal(peak, 8);
   assert.equal(result.newArticles, 640);
   assert.equal(result.newEvents, 640);
   assert.equal(result.failures, 0);
