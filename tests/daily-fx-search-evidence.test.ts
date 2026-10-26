@@ -129,7 +129,7 @@ test("production configuration schedules currency updates independently every da
   const config = parse(
     await readFile(new URL("../wrangler.jsonc", import.meta.url), "utf8"),
   );
-  assert.ok(config.triggers.crons.includes("0 18 * * *"));
+  assert.ok(config.triggers.crons.includes("30 0 * * *"));
   assert.ok(config.triggers.crons.includes("* * * * *"));
 });
 

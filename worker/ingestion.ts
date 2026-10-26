@@ -1,3 +1,4 @@
+import { newsRefreshDue } from "./news-schedule";
 import { databaseFor } from "./database";
 import type { DatabaseStatement } from "../shared/database";
 import type {
@@ -65,7 +66,9 @@ export async function ingest(
       .run();
     const health = new Map((await store.sourceHealth()).map((s) => [s.id, s]));
     const due = SOURCES.filter(
-      (s) => !health.get(s.id)?.nextFetch || health.get(s.id)!.nextFetch! <= at,
+      (s) => env.ENVIRONMENT === "production"
+        ? newsRefreshDue(health.get(s.id), at)
+        : !health.get(s.id)?.nextFetch || health.get(s.id)!.nextFetch! <= at,
     )
       .sort((a, b) =>
         (health.get(a.id)?.nextFetch ?? "").localeCompare(

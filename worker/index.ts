@@ -1,3 +1,4 @@
+import { DAILY_REFRESH_CRON } from "./news-schedule";
 import { sweepSources, validIngestionSignature } from "./sweep";
 import { databaseFor } from "./database";
 import type { Env } from "../shared/types";
@@ -470,7 +471,7 @@ export default {
   fetch: app.fetch,
   scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext) {
     ctx.waitUntil(
-      controller.cron === "0 18 * * *"
+      controller.cron === DAILY_REFRESH_CRON
         ? refreshCurrencies(new Store(databaseFor(env))).then(() => undefined)
         : sweepSources(env).then(() => undefined),
     );

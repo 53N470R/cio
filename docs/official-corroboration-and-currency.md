@@ -2,7 +2,7 @@
 
 ## Currency
 
-Cloudflare schedules an independent FX job at **18:00 UTC / 23:30 IST every day**. It refreshes EUR/USD and EUR/INR using European Central Bank published reference observations. Browser and on-demand currency retrieval use a 24-hour cache; news remains on its existing minimum 12-hour provider interval, and WTI retains its existing schedule. Weekends and holidays retain the last genuine business-day observation. Retrieval time and observation date are different. Provider failures retain prior history and expose the stale/error state. This is a daily reference rate, not a live trading quote.
+Cloudflare schedules an independent FX job at **00:30 UTC / 06:00 IST every day**. It refreshes EUR/USD and EUR/INR using European Central Bank published reference observations. Browser and on-demand currency retrieval use a 24-hour cache; news starts a daily cycle at 06:00 IST, attempting each source once per cycle while preserving provider backoff, and WTI retains its existing schedule. Weekends and holidays retain the last genuine business-day observation. Retrieval time and observation date are different. Provider failures retain prior history and expose the stale/error state. This is a daily reference rate, not a live trading quote.
 
 ## Official announcement matching
 
@@ -23,4 +23,4 @@ Global search is available from the header/home screen, with an all-sections or 
 - The National (UAE): [RSS guidance](https://www.thenationalnews.com/uae/rss-feeds-1.536712) and [current terms](https://www.thenationalnews.com/terms-and-conditions/) restrict public reuse. Listed individually as a reference, not falsely marked connected.
 - Zawya: its current official homepage did not advertise a usable public feed in the direct check. Listed individually as a reference pending a verified publisher-supplied feed or licensed connection. No guessed endpoints, scraping proxy or restricted article extraction is used.
 
-No database migration is needed. Existing JSON event records hold the additional official citation metadata. Scheduled news eligibility remains minutely; individual provider fetches remain at least 12 hours apart.
+No database migration is needed. Existing JSON event records hold the additional official citation metadata. Minutely ticks continue the daily news cycle; a source already attempted since 06:00 IST waits until the next cycle. Slow sources and backoff can delay completion.
