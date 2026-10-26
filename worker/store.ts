@@ -20,7 +20,7 @@ function registration() {
   return (catalogueRegistration ??= (async () => {
     const digest = await crypto.subtle.digest(
       "SHA-256",
-      new TextEncoder().encode(JSON.stringify({ registrationVersion: 2, sources: SOURCES })),
+      new TextEncoder().encode(JSON.stringify({ registrationVersion: 3, sources: SOURCES })),
     );
     const revision = Array.from(new Uint8Array(digest), (b) =>
       b.toString(16).padStart(2, "0"),
@@ -133,9 +133,10 @@ export class Store {
       .first<{ revision: string }>();
     if (stored?.revision === catalogue.revision) return;
     await this.db.batch([
+      this.db.prepare("CREATE INDEX IF NOT EXISTS sources_probe_due ON sources(json_extract(definition,'$._catalogueRevision'),last_attempt,COALESCE(json_extract(definition,'$._probeAfter'),''))"),
       this.db.prepare("CREATE INDEX IF NOT EXISTS sources_due_revision ON sources(json_extract(definition,'$._catalogueRevision'),COALESCE(next_fetch,''),id)"),
       this.db.prepare(
-        "INSERT INTO sources(id,definition) SELECT json_extract(value,'$.id'),value FROM json_each(?) WHERE 1 ON CONFLICT(id) DO UPDATE SET definition=excluded.definition WHERE sources.definition<>excluded.definition",
+        "INSERT INTO sources(id,definition) SELECT json_extract(value,'$.id'),value FROM json_each(?) WHERE 1 ON CONFLICT(id) DO UPDATE SET definition=excluded.definition WHERE COALESCE(json_extract(sources.definition,'$._catalogueRevision'),'')<>COALESCE(json_extract(excluded.definition,'$._catalogueRevision'),'')",
       ).bind(catalogue.payload),
       // Recalculate successful schedules when the interval changes; preserve failure backoff.
       this.db.prepare("UPDATE sources SET next_fetch=strftime('%Y-%m-%dT%H:%M:%fZ',last_attempt,'+'||json_extract(definition,'$.intervalSeconds')||' seconds') WHERE last_attempt IS NOT NULL AND failures=0 AND json_extract(definition,'$._catalogueRevision')=?").bind(catalogue.revision),
@@ -337,6 +338,14 @@ export class Store {
       .run();
     return !!r.meta.changes;
   }
+  async claimFeedChecks(at: string, limit = 4) {
+    const { revision } = await registration();
+    const claimed = await this.rows<{ id: string }>(
+      "UPDATE sources SET definition=json_set(definition,'$._probeAfter',?) WHERE id IN (SELECT id FROM sources WHERE json_extract(definition,'$._catalogueRevision')=? AND last_attempt IS NULL AND COALESCE(json_extract(definition,'$._probeAfter'),'')<=? AND json_extract(definition,'$._probeAt') IS NULL LIMIT ?) RETURNING id",
+      new Date(Date.parse(at) + 120000).toISOString(), revision, at, limit,
+    );
+    return this.sourceHealth(claimed.map(row => row.id));
+  }
   async dueSourceHealth(at: string, limit: number): Promise<SourceHealth[]> {
     const { revision } = await registration();
     const ids = await this.rows<{ id: string }>(
@@ -350,7 +359,7 @@ export class Store {
     const restriction = ids ? `WHERE s.id IN (${ids.map(() => "?").join(",")})` : "";
     return (
       await this
-        .rows(`SELECT s.id,s.etag,s.last_modified,s.last_attempt,s.last_success,s.last_published,s.next_fetch,s.failures,s.last_error,s.item_count,
+        .rows(`SELECT s.id,json_extract(s.definition,'$._probeAt') AS probe_at,json_extract(s.definition,'$._probeOk') AS probe_ok,json_extract(s.definition,'$._probeError') AS probe_error,s.etag,s.last_modified,s.last_attempt,s.last_success,s.last_published,s.next_fetch,s.failures,s.last_error,s.item_count,
       COALESCE((SELECT MAX(CAST(substr(r.id,length('history:'||s.id||':')+1) AS INTEGER)) FROM ingestion_runs r WHERE r.id >= 'history:'||s.id||':' AND r.id < 'history:'||s.id||';' AND r.id GLOB 'history:'||s.id||':[0-9]*' AND r.completed_at IS NOT NULL),0) AS history_page,
       (SELECT MAX(r.completed_at) FROM ingestion_runs r WHERE r.id >= 'history:'||s.id||':' AND r.id < 'history:'||s.id||';' AND r.id GLOB 'history:'||s.id||':[0-9]*') AS history_last_success,
       EXISTS(SELECT 1 FROM ingestion_runs r WHERE r.id='history:'||s.id||':complete' AND r.completed_at IS NOT NULL) AS history_complete
@@ -362,6 +371,9 @@ export class Store {
         historyPage: s.history_page,
         historyLastSuccess: s.history_last_success,
         historyComplete: !!s.history_complete,
+        probeAt: s.probe_at,
+        probeOk: !!s.probe_ok,
+        probeError: s.probe_error,
         lastAttempt: s.last_attempt,
         lastSuccess: s.last_success,
         lastPublished: s.last_published,

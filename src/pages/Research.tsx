@@ -1,7 +1,7 @@
 import institutionPublishers from "../../shared/institution-publishers.json";
 import middleEastPublishers from "../../shared/middle-east-publishers.json";
 import { REQUIRED_PUBLISHERS } from "../../shared/required-publishers";
-import { sourceAvailability } from "../../shared/source-availability";
+import { sourceAvailability, feedCheckState } from "../../shared/source-availability";
 import { INGESTION_POLICY } from "../../shared/ingestion-policy";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
@@ -430,11 +430,14 @@ export function BriefPage() {
 }
 export function SourcesPage() {
   const { value } = usePreferences();
+  const [statusFilter, setStatusFilter] = useState("failed");
   const query = useQuery({
     queryKey: ["sources"],
+    refetchInterval: (query) => sourceAvailability((query.state.data ?? []) as SourceHealth[]).pendingPublishers > 0 ? 60_000 : 21_600_000,
     queryFn: () => api<SourceHealth[]>("/sources"),
   });
   const availability = sourceAvailability(query.data ?? []);
+  const filteredSources = (query.data ?? []).filter(source => statusFilter === "all" || feedCheckState(source).status === statusFilter);
   return (
     <div className="page">
       <PageHeading
@@ -462,7 +465,7 @@ export function SourcesPage() {
           );
           const available = feeds.some(
             (source) =>
-              source.lastSuccess && source.lastAttempt && source.failures === 0,
+              feedCheckState(source).status === "available",
           );
           return (
             <p key={publisher.domain}>
@@ -483,8 +486,8 @@ export function SourcesPage() {
         <p>Direct official feeds are identified below. Reference pages are excluded from connected-source totals; coverage links search reporting already collected across the site.</p>
         {institutionPublishers.map((institution) => {
           const feeds = (query.data ?? []).filter(source => institution.sourceIds.includes(source.id));
-          const connected = feeds.some(source => source.lastSuccess && source.lastAttempt && !source.failures);
-          const failed = feeds.some(source => source.failures > 0);
+          const connected = feeds.some(source => feedCheckState(source).status === "available");
+          const failed = feeds.some(source => feedCheckState(source).status === "failed");
           return <p key={institution.domain}>
             <a href={institution.website} target="_blank" rel="noreferrer">{institution.name}</a>{" · "}
             {connected ? "Official feed connected" : failed ? "Official feed configured; latest production fetch failed" : institution.sourceIds.length ? "Official feed verified; production check pending" : `Reference only: ${institution.reason}`}
@@ -499,7 +502,7 @@ export function SourcesPage() {
           {middleEastPublishers.map((publisher) => {
             const feeds = (query.data ?? []).filter((source) => publisher.sourceIds.includes(source.id));
             const available = feeds.some((source) => source.lastSuccess && source.lastAttempt && source.failures === 0);
-            const failed = feeds.some((source) => source.failures > 0);
+            const failed = feeds.some((source) => feedCheckState(source).status === "failed");
             return <p key={publisher.number}>
               <a href={publisher.website} target="_blank" rel="noreferrer">{publisher.name}</a>
               {" · "}{publisher.region}{" · "}
@@ -514,8 +517,18 @@ export function SourcesPage() {
         <ErrorState error={query.error} />
       ) : (
         <>
+          <label className="source-status-filter">Source status{" "}
+            <select aria-label="Source status" value={statusFilter} onChange={event => setStatusFilter(event.target.value)}>
+              <option value="all">All feeds ({availability.totalFeeds})</option>
+              <option value="failed">Failed only ({availability.failedFeeds})</option>
+              <option value="pending">Awaiting check ({availability.pendingFeeds})</option>
+              <option value="available">Available ({availability.availableFeeds})</option>
+            </select>
+          </label>
+          <p>Availability checks run independently from news processing. “Feed reachable · news pending” means the feed passed a real fetch and parser check; its investment records have not yet been imported. Initial check status refreshes here every minute.</p>
+          {!filteredSources.length && <p role="status">No feeds match this filter.</p>}
           <div className="source-cards">
-            {query.data.map((s) => (
+            {filteredSources.map((s) => (
               <Panel
                 key={s.id}
                 title={s.name}
@@ -528,19 +541,23 @@ export function SourcesPage() {
                 }
                 action={
                   <span
-                    className={`tag ${s.failures ? "review_required" : s.lastSuccess ? "source_supported" : ""}`}
+                    className={`tag ${feedCheckState(s).status === "failed" ? "review_required" : feedCheckState(s).status === "available" ? "source_supported" : ""}`}
                   >
-                    {s.failures
+                    {feedCheckState(s).status === "failed"
                       ? "Fetch failed"
-                      : s.lastSuccess
-                        ? "Available"
-                        : "Not fetched"}
+                      : feedCheckState(s).status === "available"
+                        ? !s.lastAttempt ? "Feed reachable · news pending" : "Available"
+                        : "Awaiting check"}
                   </span>
                 }
               >
                 <dl className="source-facts">
                   <div>
-                    <dt>Last successful check</dt>
+                    <dt>Latest connection check</dt>
+                    <dd>{formatTime(feedCheckState(s).checkedAt, value.timezone)}</dd>
+                  </div>
+                  <div>
+                    <dt>News last imported</dt>
                     <dd>{formatTime(s.lastSuccess, value.timezone)}</dd>
                   </div>
                   <div>
@@ -562,9 +579,9 @@ export function SourcesPage() {
                     <dd>{s.itemCount}</dd>
                   </div>
                 </dl>
-                {s.lastError && (
+                {feedCheckState(s).error && (
                   <p className="inline-alert">
-                    {s.lastError} · Valid stored data is retained.
+                    {feedCheckState(s).error} · Valid stored data is retained.
                   </p>
                 )}
                 <p className="source-policy">{s.contentPolicy}</p>
@@ -587,7 +604,7 @@ export function SourcesPage() {
                 are listed immediately. News is served from stored records.
                 Feeds refresh every 6 hours; the scheduler checks eligibility
                 internally and processes due batches back to back, with a
-                maximum of 180 feeds per scheduler tick. A full initial sweep
+                maximum of 240 news feeds per scheduler tick. A full initial sweep
                 can span several minutes. Provider failures remain visible.
               </p>
               <p>
@@ -596,8 +613,8 @@ export function SourcesPage() {
                 Abu Dhabi announcements, Indian company filings, issuer releases
                 and editorial startup and investment news. At most 40 items are
                 read from each response; busy feeds may lose items between
-                checks. Direct sovereign-fund and family-office feeds remain
-                unavailable. Geography filters only show records actually found
+                checks. Direct institutional feeds vary by provider; reference-only
+                institutions are excluded from connected feed totals. Geography filters only show records actually found
                 in these feeds.
               </p>
               <p>

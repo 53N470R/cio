@@ -136,3 +136,5 @@ Daily currency refresh, section-aware keyword search and automatic official-anno
 The 26 October Middle East attachment is accounted for in [the 500-outlet review](docs/middle-east-outlets.md). Verified additions enter the same daily news cycle; reference-only and unresolved rows are excluded from active totals.
 
 The latest catalogue expansion, complete existing-source recheck and indexed six-hour scheduler are documented in [the 5,000-publisher operation guide](docs/five-thousand-publishers.md). Run `npm run sources:verify` for bounded, read-only endpoint checks without any AI service.
+
+The Sources page now opens in **Failed only** view, including first-pass connection errors. A private, bounded parallel checker verifies pending feeds independently of investment processing; genuinely reachable feeds awaiting import are labelled separately. Source counters refresh each minute while checks are pending. Normal news polling remains six-hourly.

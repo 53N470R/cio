@@ -2,7 +2,12 @@ import type { SourceHealth } from "./types";
 type State = Pick<
   SourceHealth,
   "publisherId" | "lastAttempt" | "lastSuccess" | "failures"
->;
+> & Partial<Pick<SourceHealth, "probeAt" | "probeOk" | "probeError" | "lastError">>;
+export function feedCheckState(source: State) {
+  if (source.probeAt && (!source.lastAttempt || source.probeAt > source.lastAttempt))
+    return { status: source.probeOk ? "available" : "failed", checkedAt: source.probeAt, error: source.probeError ?? null } as const;
+  return { status: !source.lastAttempt ? "pending" : source.lastSuccess && !source.failures ? "available" : "failed", checkedAt: source.lastAttempt, error: source.lastError ?? null } as const;
+}
 export function sourceAvailability(sources: readonly State[]) {
   const publishers = new Map<
     string,
@@ -13,12 +18,12 @@ export function sourceAvailability(sources: readonly State[]) {
   for (const source of sources) {
     const id = source.publisherId.trim().toLowerCase();
     const state = publishers.get(id) ?? { available: false, pending: false };
-    const available =
-      !!source.lastAttempt && !!source.lastSuccess && source.failures === 0;
+    const check = feedCheckState(source);
+    const available = check.status === "available";
     if (available) availableFeeds++;
-    if (!source.lastAttempt) pendingFeeds++;
+    if (check.status === "pending") pendingFeeds++;
     state.available ||= available;
-    state.pending ||= !source.lastAttempt;
+    state.pending ||= check.status === "pending";
     publishers.set(id, state);
   }
   const states = [...publishers.values()];

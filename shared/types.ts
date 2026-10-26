@@ -86,6 +86,9 @@ export interface SourceDefinition {
   contentPolicy: string;
 }
 export interface SourceHealth extends SourceDefinition {
+  probeAt?: string | null;
+  probeOk?: boolean;
+  probeError?: string | null;
   historyLastSuccess?: string | null;
   historyPage?: number;
   historyComplete?: boolean;

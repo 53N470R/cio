@@ -49,6 +49,7 @@ export function Shell() {
   });
   const sources = useQuery({
     queryKey: ["sources"],
+    refetchInterval: (query) => sourceAvailability((query.state.data ?? []) as SourceHealth[]).pendingPublishers > 0 ? 60_000 : 21_600_000,
     queryFn: () => api<SourceHealth[]>("/sources"),
   });
   const search = useQuery({

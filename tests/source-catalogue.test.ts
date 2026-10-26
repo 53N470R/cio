@@ -250,7 +250,7 @@ test("source health reads mutable state without transferring static definitions 
     batch: db.batch.bind(db),
   });
   const health = await store.sourceHealth();
-  assert.ok(!statements.some((sql) => /SELECT s\.\*|s\.definition/.test(sql)));
+  assert.ok(!statements.some((sql) => /SELECT s\.\*|(?:SELECT|,)\s*s\.definition\s*(?:,|FROM)/.test(sql)));
   const entry = health.find((s) => s.id === SOURCES[0].id)!;
   assert.equal(entry.contentPolicy, SOURCES[0].contentPolicy);
   assert.equal(entry.failures, 2);

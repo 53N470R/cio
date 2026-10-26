@@ -1,3 +1,4 @@
+import { checkFeeds, checkPendingFeeds } from "./feed-checks";
 import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import { DAILY_REFRESH_CRON } from "./news-schedule";
 import { sweepSources, validIngestionSignature } from "./sweep";
@@ -80,6 +81,12 @@ app.post("/internal/ingest", async (c) => {
   )
     return c.json({ error: "Not found" }, 404);
   return c.json(await ingest(c.env, fetch, new Date().toISOString(), INGESTION_POLICY.scheduledSourcesPerRun));
+});
+app.post("/internal/check-feeds", async (c) => {
+  const secret = c.env.TURSO_AUTH_TOKEN;
+  if (!secret || !(await validIngestionSignature(secret, c.req.header("X-CIO-Time") ?? "", c.req.header("X-CIO-Signature") ?? "")))
+    return c.json({error:"Not found"},404);
+  return c.json(await checkFeeds(c.env));
 });
 app.use("*", async (c, next) => {
   await next();
@@ -474,7 +481,7 @@ export default {
     ctx.waitUntil(
       controller.cron === DAILY_REFRESH_CRON
         ? refreshCurrencies(new Store(databaseFor(env))).then(() => undefined)
-        : sweepSources(env).then(() => undefined),
+        : Promise.all([checkPendingFeeds(env), sweepSources(env)]).then(() => undefined),
     );
   },
 };
