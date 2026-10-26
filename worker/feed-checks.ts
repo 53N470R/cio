@@ -9,10 +9,11 @@ import { ingestionSignature } from "./sweep";
 // First-pass reachability only. It never creates articles/events, moves news
 // last_attempt, changes validators or marks news as already ingested.
 export async function checkFeeds(env: Env, fetcher: FetcherFn = fetch, at = new Date().toISOString()) {
-  const store = new Store(databaseFor(env));
-  await store.initializeSources();
-  const sources = await store.claimFeedChecks(at);
-  const results = await Promise.all(sources.map(async source => {
+  const store = new Store(databaseFor(env), env.ENVIRONMENT === "production");
+  if (!(await store.initializeSources())) return { checked: 0, preparing: true };
+  const sources = await store.claimFeedChecks(at,12);
+  const results = [];
+  for(let start=0;start<sources.length;start+=6) results.push(...await Promise.all(sources.slice(start,start+6).map(async source => {
     let error: string | null = null;
     let retrySeconds = source.intervalSeconds * 2;
     try {
@@ -31,7 +32,7 @@ export async function checkFeeds(env: Env, fetcher: FetcherFn = fetch, at = new 
       if (!articles.length) throw Error("Provider response contains no usable feed items");
     } catch (e) { error = e instanceof Error ? e.message : "Feed check failed"; }
     return { source, error, retrySeconds };
-  }));
+  })));
   if (results.length) await store.db.batch(results.map(({source,error,retrySeconds}) => store.db.prepare(
     "UPDATE sources SET definition=json_set(definition,'$._probeAt',?,'$._probeOk',?,'$._probeError',?),next_fetch=CASE WHEN last_attempt IS NULL AND ? IS NOT NULL THEN MAX(COALESCE(next_fetch,''),?) ELSE next_fetch END WHERE id=?",
   ).bind(at, error ? 0 : 1, error, error, new Date(Date.parse(at)+retrySeconds*1000).toISOString(), source.id)));
@@ -46,8 +47,8 @@ export async function checkPendingFeeds(env: Env) {
       const time=String(Date.now());
       const r=await env.SELF!.fetch(new Request("https://cio.internal/internal/check-feeds", {method:"POST", headers:{"X-CIO-Time":time,"X-CIO-Signature":await ingestionSignature(env.TURSO_AUTH_TOKEN!,time)}}));
       if (!r.ok) throw Error("Feed check batch failed");
-      return (await r.json() as {checked:number}).checked;
+      return await r.json() as {checked:number;preparing?:boolean};
     }));
-    if (checked.every(n=>n===0)) break;
+    if (checked.every(r=>r.checked===0&&!r.preparing)) break;
   }
 }

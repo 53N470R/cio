@@ -27,6 +27,7 @@ test("compact source counts preserve latest check precedence and exclude retired
 
 test("public summary and compact dashboard avoid sending the full catalogue while legacy sources remain available", async () => {
   const env={ DB:testDatabase(), AUTH_MODE:"public", ENVIRONMENT:"production" } as Env;
+  await new Store(env.DB!).initializeSources();
   const response=await app.fetch(new Request("https://cio.example/api/source-summary"),env,{} as ExecutionContext);
   assert.equal(response.status,200);
   const summary=await response.json() as {totalFeeds:number};

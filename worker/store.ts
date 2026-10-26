@@ -1,4 +1,7 @@
 import { sourceAvailability } from "../shared/source-availability";
+import { SOURCE_STATE_SQL } from "./source-state";
+import catalogueManifest from "./catalogue-manifest.json";
+import { CatalogueRegistrar } from "./catalogue-registration";
 import type { Database } from "../shared/database";
 import type {
   Article,
@@ -12,30 +15,11 @@ import type {
   Statistics,
   Watch,
 } from "../shared/types";
-import { SOURCES } from "./providers";
+import { SOURCES, SOURCE_BY_ID } from "./providers";
 import { persistRecords } from "./persistence";
-const sourceDefinitions = new Map(SOURCES.map((source) => [source.id, source]));
-let catalogueRegistration:
-  Promise<{ revision: string; payload: string }> | undefined;
-function registration() {
-  return (catalogueRegistration ??= (async () => {
-    const digest = await crypto.subtle.digest(
-      "SHA-256",
-      new TextEncoder().encode(JSON.stringify({ registrationVersion: 3, sources: SOURCES })),
-    );
-    const revision = Array.from(new Uint8Array(digest), (b) =>
-      b.toString(16).padStart(2, "0"),
-    ).join("");
-    return {
-      revision,
-      payload: JSON.stringify(
-        SOURCES.map((source) =>
-          ({ ...source, _catalogueRevision: revision }),
-        ),
-      ),
-    };
-  })());
-}
+const sourceDefinitions = SOURCE_BY_ID;
+const catalogueRegistrar = new CatalogueRegistrar(SOURCES, catalogueManifest);
+const registration = async () => ({ revision: catalogueManifest.revision });
 const now = () => new Date().toISOString();
 function articleRecord(row: any) {
   const record = JSON.parse(row.record);
@@ -113,7 +97,7 @@ function filterSql(f: Filters, user = ""): { sql: string; args: any[] } {
   return { sql: parts.join(" AND "), args };
 }
 export class Store {
-  constructor(public db: Database) {}
+  constructor(public db: Database, readonly boundedRegistration = false) {}
   async rows<T = any>(sql: string, ...args: any[]): Promise<T[]> {
     return (
       await this.db
@@ -123,25 +107,12 @@ export class Store {
     ).results;
   }
   async initializeSources() {
-    const catalogue = await registration();
-    // The first source carries the revision in its definition. The bulk upsert
-    // is atomic, so a matching revision means that complete version is stored.
-    const stored = await this.db
-      .prepare(
-        "SELECT json_extract(definition,'$._catalogueRevision') revision FROM sources WHERE id=?",
-      )
-      .bind(SOURCES[0].id)
-      .first<{ revision: string }>();
-    if (stored?.revision === catalogue.revision) return;
-    await this.db.batch([
-      this.db.prepare("CREATE INDEX IF NOT EXISTS sources_probe_due ON sources(json_extract(definition,'$._catalogueRevision'),last_attempt,COALESCE(json_extract(definition,'$._probeAfter'),''))"),
-      this.db.prepare("CREATE INDEX IF NOT EXISTS sources_due_revision ON sources(json_extract(definition,'$._catalogueRevision'),COALESCE(next_fetch,''),id)"),
-      this.db.prepare(
-        "INSERT INTO sources(id,definition) SELECT json_extract(value,'$.id'),value FROM json_each(?) WHERE 1 ON CONFLICT(id) DO UPDATE SET definition=excluded.definition WHERE COALESCE(json_extract(sources.definition,'$._catalogueRevision'),'')<>COALESCE(json_extract(excluded.definition,'$._catalogueRevision'),'')",
-      ).bind(catalogue.payload),
-      // Recalculate successful schedules when the interval changes; preserve failure backoff.
-      this.db.prepare("UPDATE sources SET next_fetch=strftime('%Y-%m-%dT%H:%M:%fZ',last_attempt,'+'||json_extract(definition,'$.intervalSeconds')||' seconds') WHERE last_attempt IS NOT NULL AND failures=0 AND json_extract(definition,'$._catalogueRevision')=?").bind(catalogue.revision),
-    ]);
+    do {
+      const result = await catalogueRegistrar.ensure(this.db, 4);
+      if (result.status === "ready") return true;
+      if (result.status === "superseded") return false;
+      if (this.boundedRegistration) return false;
+    } while (true);
   }
   async ensureUser(user: string) {
     const r = await this.db
@@ -362,14 +333,34 @@ export class Store {
       id: string; last_attempt: string | null; last_success: string | null;
       failures: number; probe_at: string | null; probe_ok: number | null;
     }>("SELECT id,last_attempt,last_success,failures,json_extract(definition,'$._probeAt') probe_at,json_extract(definition,'$._probeOk') probe_ok FROM sources");
-    return sourceAvailability(rows.filter(row => sourceDefinitions.has(row.id)).map(row => ({
-      publisherId: sourceDefinitions.get(row.id)!.publisherId,
-      lastAttempt: row.last_attempt, lastSuccess: row.last_success,
-      failures: row.failures, probeAt: row.probe_at, probeOk: !!row.probe_ok,
-    })));
+    const states = new Map(rows.map(row => [row.id, row]));
+    return sourceAvailability(SOURCES.map(source => {
+      const row = states.get(source.id);
+      return { publisherId: source.publisherId, lastAttempt: row?.last_attempt ?? null,
+        lastSuccess: row?.last_success ?? null, failures: row?.failures ?? 0,
+        probeAt: row?.probe_at ?? null, probeOk: !!row?.probe_ok };
+    }));
+  }
+  async sourcePage(options: { limit: number; after?: string; status?: string }) {
+    const revision = catalogueManifest.revision;
+    const status = options.status ?? "all";
+    const predicate = status === "all" ? "" : ` AND ${SOURCE_STATE_SQL}=?`;
+    const values: unknown[] = status === "all" ? [revision] : [revision, status];
+    const ids = await this.rows<{ id: string }>(
+      `SELECT id FROM sources WHERE json_extract(definition,'$._catalogueRevision')=?${predicate} AND id>? ORDER BY id LIMIT ?`,
+      ...values, options.after ?? "", options.limit + 1,
+    );
+    const hasMore = ids.length > options.limit;
+    const page = ids.slice(0, options.limit);
+    const total = options.after ? undefined : status === "all" ? SOURCES.length : await this.db.prepare(
+      `SELECT count(*) total FROM sources WHERE json_extract(definition,'$._catalogueRevision')=?${predicate}`,
+    ).bind(...values).first<number>("total");
+    return { items: await this.sourceHealth(page.map(row => row.id)),
+      after: hasMore ? page.at(-1)!.id : null, revision, total };
   }
   async sourceHealth(ids?: string[]): Promise<SourceHealth[]> {
     if (ids && !ids.length) return [];
+    if (ids && ids.length > 100) throw Error("Source health lookup exceeds the 100-ID limit");
     const restriction = ids ? `WHERE s.id IN (${ids.map(() => "?").join(",")})` : "";
     return (
       await this

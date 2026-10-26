@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { testDatabase } from "./helpers/sqlite";
+import { testDatabase, resetQueryBudget } from "./helpers/sqlite";
 import { ingest } from "../worker/ingestion";
 import { SOURCES } from "../worker/providers";
 import { Store } from "../worker/store";
@@ -39,7 +39,11 @@ test("D1 batches consume one API call and preserve atomic rollback", async () =>
 });
 
 test("a full fast invocation ingests sixteen distinct forty-item feeds below fifty D1 calls", async () => {
-  const db = testDatabase(50);
+  const db = testDatabase();
+  await new Store(db).initializeSources();
+  await db.prepare("UPDATE sources SET next_fetch='2030-01-01T00:00:00Z'").run();
+  for(const source of SOURCES.filter(source=>!source.history).slice(0,16))await db.prepare('UPDATE sources SET next_fetch=NULL WHERE id=?').bind(source.id).run();
+  resetQueryBudget(db,50);
   let calls = 0,
     active = 0,
     peak = 0;
@@ -57,7 +61,7 @@ test("a full fast invocation ingests sixteen distinct forty-item feeds below fif
     "2026-10-25T02:00:00.000Z",
   );
   assert.equal(calls, 16);
-  assert.equal(peak, 8);
+  assert.equal(peak, 6);
   assert.equal(result.newArticles, 640);
   assert.equal(result.newEvents, 640);
   assert.equal(result.failures, 0);
@@ -91,6 +95,8 @@ test("fast waves preserve validators and merge duplicate transactions across wav
     )
     .bind(SOURCES[0].id)
     .run();
+  await db.prepare("UPDATE sources SET next_fetch='2030-01-01T00:00:00Z'").run();
+  for(const source of SOURCES.slice(0,16))await db.prepare('UPDATE sources SET next_fetch=NULL WHERE id=?').bind(source.id).run();
   const seen: string[] = [];
   let validators: Headers | undefined;
   const result = await ingest(
@@ -251,6 +257,8 @@ test("an existing URL identity takes precedence over a new matching headline in 
     "2026-10-25T01:30:00Z",
   );
   await store.saveArticle(original, extractEvent(original));
+  await db.prepare("UPDATE sources SET next_fetch='2030-01-01T00:00:00Z'").run();
+  for(const source of SOURCES.filter(source=>!source.history).slice(0,16))await db.prepare('UPDATE sources SET next_fetch=NULL WHERE id=?').bind(source.id).run();
   let call = 0;
   const result = await ingest(
     { DB: db } as Env,

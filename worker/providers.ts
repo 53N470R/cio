@@ -2,6 +2,7 @@ import type { SourceDefinition } from "../shared/types";
 import catalogue from "./source-catalogue.json";
 
 export const SOURCES: SourceDefinition[] = catalogue as SourceDefinition[];
+export const SOURCE_BY_ID = new Map(SOURCES.map(source=>[source.id,source]));
 
 export type FetcherFn = (
   input: string | URL | Request,
@@ -44,8 +45,10 @@ export async function readBounded(
   response: Response,
   maxBytes = 1_500_000,
 ): Promise<string> {
-  if (Number(response.headers.get("content-length") ?? 0) > maxBytes)
+  if (Number(response.headers.get("content-length") ?? 0) > maxBytes) {
+    await response.body?.cancel();
     throw new Error("Provider response exceeds size limit");
+  }
   const reader = response.body?.getReader();
   if (!reader) return "";
   const chunks: Uint8Array[] = [];

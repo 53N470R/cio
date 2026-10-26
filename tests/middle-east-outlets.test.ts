@@ -1,13 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import directory from '../shared/middle-east-publishers.json';
+import csvEvidence from '../docs/source-evidence/2026-10-26-csv-outlets.json';
 import latest from '../docs/source-evidence/2026-10-26-five-thousand.json';
 import evidence from '../docs/source-evidence/2026-10-26-middle-east.json';
 import { SOURCES } from '../worker/providers';
 
-test('all 500 requested rows have explicit connection outcomes without reference inflation', () => {
-  assert.equal(directory.length, 500);
-  assert.equal(new Set(directory.map(p => p.number)).size, 500);
+test('all requested rows have explicit connection outcomes without reference inflation', () => {
+  assert.equal(directory.length, csvEvidence.requestedDirectoryEntries);
+  assert.equal(new Set(directory.map(p => p.number)).size, csvEvidence.requestedDirectoryEntries);
   const active = new Map(SOURCES.map(s => [s.id, s]));
   for (const publisher of directory) {
     assert.equal(new URL(publisher.website).protocol, 'https:');

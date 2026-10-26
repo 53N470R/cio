@@ -23,6 +23,7 @@ import type {
   EventList,
   Notification,
   SourceHealth,
+  SourcePage,
   Watch,
 } from "../../shared/types";
 import { DOMAIN_NAMES } from "../../shared/domains";
@@ -431,20 +432,36 @@ export function BriefPage() {
 export function SourcesPage() {
   const { value } = usePreferences();
   const [statusFilter, setStatusFilter] = useState("failed");
-  const query = useQuery({
-    queryKey: ["sources"],
-    refetchInterval: (query) => sourceAvailability((query.state.data ?? []) as SourceHealth[]).pendingPublishers > 0 ? 60_000 : 21_600_000,
-    queryFn: () => api<SourceHealth[]>("/sources"),
+  const [cursorHistory, setCursorHistory] = useState<string[]>([]);
+  const summary = useQuery({
+    queryKey: ["source-summary"],
+    refetchInterval: (query) => ((query.state.data as ReturnType<typeof sourceAvailability> | undefined)?.pendingPublishers ?? 0) > 0 ? 60_000 : 21_600_000,
+    queryFn: () => api<ReturnType<typeof sourceAvailability> & {revision?:string}>("/source-summary"),
   });
-  const availability = sourceAvailability(query.data ?? []);
-  const filteredSources = (query.data ?? []).filter(source => statusFilter === "all" || feedCheckState(source).status === statusFilter);
+  const cursor = cursorHistory.at(-1);
+  useEffect(()=>setCursorHistory([]),[summary.data?.revision]);
+  const query = useQuery({
+    queryKey: ["source-pages", statusFilter, summary.data?.revision, cursor],
+    enabled: !!summary.data,
+    queryFn: () => api<SourcePage>(`/sources${params({limit:60,status:statusFilter,cursor})}`),
+    refetchInterval: query => query.state.data?.initializing ? 10_000 : (summary.data?.pendingPublishers ?? 0)>0 ? 60_000 : 21_600_000,
+  });
+  const requested = useQuery({
+    queryKey: ["requested-source-status",summary.data?.revision],
+    queryFn: () => api<SourceHealth[]>("/sources?requested=1"),
+    enabled: !!summary.data,
+    refetchInterval: (summary.data?.pendingPublishers ?? 0)>0 ? 60_000 : 21_600_000,
+  });
+  const availability = summary.data ?? sourceAvailability([]);
+  const filteredSources = query.data?.items ?? [];
+  const requestedSources = requested.data ?? [];
   return (
     <div className="page">
       <PageHeading
         eyebrow="TRANSPARENCY & PROVENANCE"
         title="Data Sources"
         description={
-          query.data
+          summary.data
             ? `${availability.availablePublishers}/${availability.totalPublishers} publishers available · ${availability.availableFeeds}/${availability.totalFeeds} feeds available. Unchecked feeds are not counted as available.`
             : "Real providers, their observed freshness and what each can support."
         }
@@ -458,7 +475,7 @@ export function SourcesPage() {
           counted as connected feeds.
         </p>
         {REQUIRED_PUBLISHERS.map((publisher) => {
-          const feeds = (query.data ?? []).filter(
+          const feeds = requestedSources.filter(
             (source) =>
               new URL(source.website).hostname.replace(/^www\./, "") ===
               publisher.domain,
@@ -485,7 +502,7 @@ export function SourcesPage() {
       <Panel title="Requested investment institutions" eyebrow="OFFICIAL SOURCES & COVERAGE">
         <p>Direct official feeds are identified below. Reference pages are excluded from connected-source totals; coverage links search reporting already collected across the site.</p>
         {institutionPublishers.map((institution) => {
-          const feeds = (query.data ?? []).filter(source => institution.sourceIds.includes(source.id));
+          const feeds = requestedSources.filter(source => institution.sourceIds.includes(source.id));
           const connected = feeds.some(source => feedCheckState(source).status === "available");
           const failed = feeds.some(source => feedCheckState(source).status === "failed");
           return <p key={institution.domain}>
@@ -500,7 +517,7 @@ export function SourcesPage() {
         <details>
           <summary>View all {middleEastPublishers.length} outlets and connection status</summary>
           {middleEastPublishers.map((publisher) => {
-            const feeds = (query.data ?? []).filter((source) => (publisher.sourceIds as string[]).includes(source.id));
+            const feeds = requestedSources.filter((source) => (publisher.sourceIds as string[]).includes(source.id));
             const available = feeds.some((source) => feedCheckState(source).status === "available");
             const failed = feeds.some((source) => feedCheckState(source).status === "failed");
             return <p key={publisher.number}>
@@ -511,14 +528,14 @@ export function SourcesPage() {
           })}
         </details>
       </Panel>
-      {query.isPending ? (
+      {summary.isError ? <ErrorState error={summary.error} retry={()=>summary.refetch()} /> : query.isPending ? (
         <Loading />
       ) : query.isError ? (
         <ErrorState error={query.error} />
       ) : (
         <>
           <label className="source-status-filter">Source status{" "}
-            <select aria-label="Source status" value={statusFilter} onChange={event => setStatusFilter(event.target.value)}>
+            <select aria-label="Source status" value={statusFilter} onChange={event => {setStatusFilter(event.target.value);setCursorHistory([]);}}>
               <option value="all">All feeds ({availability.totalFeeds})</option>
               <option value="failed">Failed only ({availability.failedFeeds})</option>
               <option value="pending">Awaiting check ({availability.pendingFeeds})</option>
@@ -526,7 +543,8 @@ export function SourcesPage() {
             </select>
           </label>
           <p>Availability checks run independently from news processing. “Feed reachable · news pending” means the feed passed a real fetch and parser check; its investment records have not yet been imported. Initial check status refreshes here every minute.</p>
-          {!filteredSources.length && <p role="status">No feeds match this filter.</p>}
+          {query.data?.initializing ? <p role="status">Preparing the complete source directory. Existing news remains available; this view refreshes automatically.</p> : !filteredSources.length && <p role="status">No feeds match this filter.</p>}
+          <p>Showing {filteredSources.length} of {statusFilter === "all" ? availability.totalFeeds : statusFilter === "failed" ? availability.failedFeeds : statusFilter === "pending" ? availability.pendingFeeds : availability.availableFeeds} feeds in this filter.</p>
           <div className="source-cards">
             {filteredSources.map((s) => (
               <Panel
@@ -596,15 +614,20 @@ export function SourcesPage() {
               </Panel>
             ))}
           </div>
+          <div className="pagination">
+            <button className="text-button" disabled={!cursorHistory.length || query.isFetching} onClick={()=>setCursorHistory(pages=>pages.slice(0,-1))}>Previous sources</button>
+            <span>Page {cursorHistory.length+1}</span>
+            <button className="text-button" disabled={!query.data?.nextCursor || query.isFetching} onClick={()=>query.data?.nextCursor && setCursorHistory(pages=>[...pages,query.data!.nextCursor!])}>Next sources</button>
+          </div>
           <Panel title="Coverage & methodology">
             <div className="prose">
               <p>
-                All {query.data.length} configured feed endpoints from{" "}
-                {new Set(query.data.map((s) => s.publisherId)).size} publishers
+                All {availability.totalFeeds} configured feed endpoints from{" "}
+                {availability.totalPublishers} publishers
                 are listed immediately. News is served from stored records.
                 Feeds refresh every 6 hours; the scheduler checks eligibility
                 internally and processes due batches back to back, with a
-                maximum of 240 news feeds per scheduler tick. A full initial sweep
+                maximum of 300 news feeds per scheduler tick. A full initial sweep
                 can span several minutes. Provider failures remain visible.
               </p>
               <p>
@@ -802,7 +825,7 @@ export function HealthPage() {
         runs: any[];
         fetches: any[];
         sources: SourceHealth[];
-      }>("/health"),
+      }>("/health?compact=1"),
   });
   return (
     <div className="page">
@@ -869,7 +892,8 @@ export function HealthPage() {
               )}
             </div>
           </Panel>
-          <Panel title="Provider fetch history">
+          <Panel title="Provider fetch diagnostics">
+            <p>Initial checks, failures and recoveries are recorded here. Routine successful checks update source status without duplicating log rows.</p>
             <div className="table-scroll">
               <table>
                 <thead>

@@ -111,6 +111,8 @@ test("scheduled handler persists a completed run and bounds extreme publisher re
   const { testDatabase } = await import("./helpers/sqlite");
   const { default: worker } = await import("../worker/index");
   const db = testDatabase();
+  const {Store}=await import("../worker/store");
+  await new Store(db).initializeSources();
   const original = globalThis.fetch;
   const pending: Promise<unknown>[] = [];
   globalThis.fetch = async () =>

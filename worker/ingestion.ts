@@ -9,7 +9,7 @@ import type {
 } from "../shared/types";
 import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import {
-  SOURCES,
+  SOURCES, SOURCE_BY_ID,
   fetchBounded,
   readBounded,
   type FetcherFn,
@@ -43,7 +43,7 @@ export async function ingest(
   const clock = () =>
     new Date(Date.parse(at) + Date.now() - started).toISOString();
   const db = databaseFor(env);
-  const store = new Store(db);
+  const store = new Store(db, env.ENVIRONMENT === "production");
   const owner = crypto.randomUUID();
   const result = {
     newEvents: 0,
@@ -54,24 +54,24 @@ export async function ingest(
   };
   if (!(await store.acquireLease(owner, at)))
     return { ...result, skipped: true };
+  let lastRenewedAt = Date.parse(at);
   const renew = async () => {
-    if (!(await store.renewLease(owner, clock())))
+    const current = clock();
+    if (Date.parse(current)-lastRenewedAt < 30_000) return;
+    if (!(await store.renewLease(owner, current)))
       throw new Error("Ingestion lease expired before persistence");
+    lastRenewedAt = Date.parse(current);
   };
   try {
-    await store.initializeSources();
+    if (!(await store.initializeSources())) return { ...result, skipped: true, preparing: true };
     await db
       .prepare("INSERT INTO ingestion_runs(id,started_at) VALUES(?,?)")
       .bind(owner, at)
       .run();
-    const selectedHealth = env.ENVIRONMENT === "production"
-      ? await store.dueSourceHealth(at, sourceLimit)
-      : await store.sourceHealth();
+    const selectedHealth = await store.dueSourceHealth(at, sourceLimit);
     const health = new Map(selectedHealth.map((s) => [s.id, s]));
-    const due = SOURCES.filter(
-      (s) => env.ENVIRONMENT === "production"
-        ? health.has(s.id) && newsRefreshDue(health.get(s.id), at)
-        : !health.get(s.id)?.nextFetch || health.get(s.id)!.nextFetch! <= at,
+    const due = selectedHealth.map(state=>SOURCE_BY_ID.get(state.id)!).filter(
+      (s) => s && (env.ENVIRONMENT !== "production" || newsRefreshDue(health.get(s.id), at)),
     )
       .sort((a, b) =>
         (health.get(a.id)?.nextFetch ?? "").localeCompare(
@@ -192,7 +192,10 @@ export async function ingest(
       const wave = settled.map(
         (r) => (r as PromiseFulfilledResult<FetchedSource>).value,
       );
-      const articles = wave.flatMap((s) => s.articles);
+      const observed = wave.flatMap((s) => s.articles);
+      const extracted = new Map(observed.map(article => [article, extractEvent(article)]));
+      const policies = new Map(wave.map(fetched => [fetched.source.id, fetched.source.investmentOnly]));
+      const articles = observed.filter(article => !policies.get(article.sourceId) || extracted.get(article));
       // Serialize bounded chunks across sources and waves. Existing matching sees
       // earlier chunks, so faster fetching cannot create duplicate deal alerts.
       for (
@@ -206,7 +209,7 @@ export async function ingest(
           db,
           chunk,
           chunk
-            .map(extractEvent)
+            .map(article => extracted.get(article) ?? null)
             .filter((e): e is NonNullable<typeof e> => e !== null),
         );
         result.newArticles += saved.articles;
@@ -300,7 +303,7 @@ export async function ingest(
             );
           }
         }
-        writes.push(
+        if (error || previous.failures > 0 || !previous.lastAttempt) writes.push(
           db
             .prepare(
               "INSERT INTO source_fetches(id,source_id,fetched_at,status,item_count,error,duration_ms) VALUES(?,?,?,?,?,?,?)",

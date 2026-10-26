@@ -60,7 +60,8 @@ export async function sweepSources(env: Env) {
       }),
     );
     if (!response.ok) throw Error("Source sweep batch failed");
-    const r = (await response.json()) as { checked: number; skipped: boolean };
+    const r = (await response.json()) as { checked: number; skipped: boolean; preparing?: boolean };
+    if (r.preparing) continue;
     if (r.skipped || !r.checked) break;
   }
 }

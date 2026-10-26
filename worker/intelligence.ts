@@ -1,5 +1,6 @@
+import { internationalInvestmentDomains } from "../shared/international-investment";
 import { XMLParser, XMLValidator } from "fast-xml-parser";
-import { SOURCES } from "./providers";
+import { SOURCE_BY_ID } from "./providers";
 import familyOfficeAliases from "./family-office-aliases.json";
 import { classificationRules } from "../shared/domains";
 import type {
@@ -82,8 +83,21 @@ export async function parseFeed(
     parseTagValue: false,
   }).parse(xml);
   const root = doc.rss?.channel ?? doc.feed ?? doc["rdf:RDF"];
-  if (!root) throw new Error("Response is not an RSS or Atom feed");
-  const entries = root.item ?? root.entry ?? doc["rdf:RDF"]?.item ?? [];
+  const sitemap = doc.urlset;
+  const newsNamespace = sitemap && Object.keys(sitemap).find(key =>
+    key.startsWith("@_xmlns:") && /^https?:\/\/www\.google\.com\/schemas\/sitemap-news\/0\.9\/?$/.test(sitemap[key]),
+  );
+  const newsPrefix = newsNamespace?.slice("@_xmlns:".length);
+  const isNewsSitemap = !!newsPrefix;
+  if (!root && !isNewsSitemap)
+    throw new Error("Response is not an RSS, Atom or publisher news-sitemap feed");
+  const urls = sitemap?.url ?? [];
+  const entries = root
+    ? root.item ?? root.entry ?? doc["rdf:RDF"]?.item ?? []
+    : (Array.isArray(urls) ? urls : [urls]).map((url: any) => {
+      const news = url[`${newsPrefix}:news`];
+      return { link: url.loc, title: news?.[`${newsPrefix}:title`], pubDate: news?.[`${newsPrefix}:publication_date`] };
+    });
   return (
     await Promise.all(
       (Array.isArray(entries) ? entries : [entries])
@@ -132,6 +146,7 @@ export async function parseFeed(
             date.getTime() <= Date.parse(at) + 86400000
               ? date.toISOString()
               : null;
+          if (isNewsSitemap && !publishedAt) return null;
           const summary = plainText(
             item.description ?? item.summary?.["#text"] ?? item.summary ?? "",
             Math.min(800, Math.max(0, source.excerptMaxCharacters ?? 800)),
@@ -215,6 +230,7 @@ export function extractEvent(article: Article): InvestmentEvent | null {
   const domains = classificationRules
     .filter(([, r]) => r.test(normalized))
     .map(([id]) => id);
+  domains.push(...internationalInvestmentDomains(normalized));
   const folded = ` ${normalized
     .toLowerCase()
     .replace(/[^\p{L}\p{N}]+/gu, " ")
@@ -234,7 +250,7 @@ export function extractEvent(article: Article): InvestmentEvent | null {
     domains.push("family-offices");
   // Verified publisher focus supplies context only for investment research and
   // substantive market developments, never generic hiring or awards stories.
-  const source = SOURCES.find((s) => s.id === article.sourceId);
+  const source = SOURCE_BY_ID.get(article.sourceId);
   if (
     /\b(invest(?:ment|ments|s|ed|ing|or|ors)?|fund(?:s|ing|raising)?|financ(?:e|ing)|capital|portfolio|acquir(?:es?|ed|ing)|acquisition|exit|buyout|market|credit|debt|equity|outlook|economic|interest rates?)\b/i.test(
       normalized,

@@ -3,6 +3,11 @@ import type { Article, InvestmentEvent } from "../shared/types";
 import { stableId } from "./intelligence";
 import { SOURCES } from "./providers";
 import { sameInvestment } from "./event-identity";
+const officialSources = JSON.stringify(
+    SOURCES.filter(
+      (s) => s.reliability === "official" || s.reliability === "issuer_release",
+    ).map((s) => ({ id: s.id, name: s.name, kind: s.reliability })),
+  );
 // Set-based inserts keep a full feed within D1's per-invocation query budget.
 // All inserts for a feed, including unread state, are one atomic transaction.
 export async function persistRecords(
@@ -138,11 +143,6 @@ export async function persistRecords(
       }),
   );
   const en = JSON.stringify(entities);
-  const officialSources = JSON.stringify(
-    SOURCES.filter(
-      (s) => s.reliability === "official" || s.reliability === "issuer_release",
-    ).map((s) => ({ id: s.id, name: s.name, kind: s.reliability })),
-  );
   const result = await db.batch([
     db
       .prepare(

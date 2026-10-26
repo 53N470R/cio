@@ -1,3 +1,5 @@
+import catalogueManifest from "./catalogue-manifest.json";
+import requestedSourceIds from "../shared/requested-source-ids.json";
 import { SOURCES } from "./providers";
 import { checkFeeds, checkPendingFeeds } from "./feed-checks";
 import { INGESTION_POLICY } from "../shared/ingestion-policy";
@@ -183,7 +185,7 @@ app.use("*", async (c, next) => {
   }
   c.set("userId", user);
   const db = databaseFor(c.env);
-  const store = new Store(db);
+  const store = new Store(db, c.env.ENVIRONMENT === "production");
   c.set("store", store);
   if (c.req.path.startsWith("/api/")) {
     if (!publicView) await store.ensureUser(user);
@@ -254,7 +256,7 @@ app.get("/api/dashboard", async (c) => {
     store.statistics(f, user),
     store.events(user, { ...f, limit: 12 }),
     store.unreadCounts(user),
-    c.req.query("compactSources") === "1" ? Promise.resolve([]) : store.sourceHealth(),
+    c.req.query("compactSources") === "1" || SOURCES.length > 12000 ? Promise.resolve([]) : store.sourceHealth(),
     store.db
       .prepare(
         "SELECT MAX(completed_at) lastUpdate,MIN(started_at) coverageStart FROM ingestion_runs",
@@ -397,12 +399,48 @@ app.get("/api/brief", async (c) => {
 });
 app.get("/api/source-summary", async (c) => {
   await c.get("store").initializeSources();
-  return c.json(await c.get("store").sourceSummary());
+  return c.json({ ...await c.get("store").sourceSummary(), revision: catalogueManifest.revision });
 });
 app.get("/api/sources", async (c) => {
-  await c.get("store").initializeSources();
-  return c.json(await c.get("store").sourceHealth());
+  const store = c.get("store");
+  const ready = await store.initializeSources();
+  if (c.req.query("requested") === "1") {
+    const items = [];
+    for (let start=0; start<Math.min(requestedSourceIds.length,1500); start+=100)
+      items.push(...await store.sourceHealth(requestedSourceIds.slice(start,start+100)));
+    return c.json(items);
+  }
+  if (c.req.query("ids")) {
+    const ids = c.req.query("ids")!.split(",");
+    if (!ids.length || ids.length > 100 || ids.some(id => !/^[a-z0-9-]{1,100}$/.test(id)))
+      return c.json({error:"Supply at most 100 valid source IDs."},400);
+    return c.json(await store.sourceHealth(ids));
+  }
+  const limitText = c.req.query("limit");
+  if (!limitText) {
+    if (SOURCES.length > 12000) return c.json({error:"Use /api/sources?limit=60 for this large catalogue."},400);
+    return c.json(await store.sourceHealth());
+  }
+  const limit=Number(limitText),status=c.req.query("status")??"all";
+  if(!/^\d+$/.test(limitText)||!Number.isSafeInteger(limit)||limit<1||limit>100||!["all","available","failed","pending"].includes(status))
+    return c.json({error:"Source pages require limit 1–100 and a valid status."},400);
+  let after="";
+  const cursor=c.req.query("cursor");
+  if(cursor){
+    try{
+      if(cursor.length>2000)throw Error();
+      const data=JSON.parse(atob(cursor));
+      if(typeof data.id!=="string"||!/^[a-z0-9-]{1,100}$/.test(data.id)||data.status!==status)throw Error();
+      if(data.revision!==catalogueManifest.revision)return c.json({error:"Source catalogue changed. Reload the first page."},409);
+      after=data.id;
+    }catch{return c.json({error:"Invalid source-page cursor."},400);}
+  }
+  const page=await store.sourcePage({limit,after,status});
+  return c.json({items:ready?page.items:[],revision:page.revision,total:page.total,
+    nextCursor:ready&&page.after?btoa(JSON.stringify({id:page.after,revision:page.revision,status})):null,
+    initializing:!ready});
 });
+
 app.get("/api/health", async (c) => {
   const s = c.get("store");
   return c.json({
@@ -415,7 +453,7 @@ app.get("/api/health", async (c) => {
           : "Signed Cloudflare Access JWT",
     pollSeconds: 60,
     providerIntervalSeconds: 300,
-    sources: await s.sourceHealth(),
+    sources: c.req.query("compact") === "1" || SOURCES.length > 12000 ? [] : await s.sourceHealth(),
     runs: await s.rows(
       "SELECT * FROM ingestion_runs ORDER BY started_at DESC LIMIT 20",
     ),

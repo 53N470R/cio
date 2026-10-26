@@ -1,7 +1,7 @@
 import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { testDatabase } from "./helpers/sqlite";
+import { testDatabase, resetQueryBudget } from "./helpers/sqlite";
 import { Store } from "../worker/store";
 import { SOURCES } from "../worker/providers";
 import { ingest } from "../worker/ingestion";
@@ -145,7 +145,11 @@ test("real ingestion persists classified records, throttles duplicate cycles and
   assert.equal((await store.events("alice", {})).total, 1);
 });
 test("sixteen distinct forty-item feeds fit within the free-tier fifty-query invocation budget", async () => {
-  const db = testDatabase(50);
+  const db = testDatabase();
+  await new Store(db).initializeSources();
+  await db.prepare("UPDATE sources SET next_fetch='2030-01-01T00:00:00Z'").run();
+  for(const source of SOURCES.filter(source=>!source.history).slice(0,16))await db.prepare('UPDATE sources SET next_fetch=NULL WHERE id=?').bind(source.id).run();
+  resetQueryBudget(db,50);
   let feed = 0;
   const result = await ingest(
     { DB: db } as Env,

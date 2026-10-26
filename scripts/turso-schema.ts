@@ -18,7 +18,7 @@ export async function initializeTursoSchema(
     throw Error("Unsupported schema migration; manual review required");
   await client.batch(
     statements.map((sql) => ({
-      sql: sql.replace(/^CREATE (TABLE|INDEX)\b/i, "CREATE $1 IF NOT EXISTS"),
+      sql: sql.replace(/^CREATE (TABLE|INDEX)\b(?!\s+IF\s+NOT\s+EXISTS\b)/i, "CREATE $1 IF NOT EXISTS"),
       args: [],
     })),
     "write",

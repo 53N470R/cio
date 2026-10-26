@@ -2,7 +2,7 @@
 // failure backoff still apply independently to every source.
 export const INGESTION_POLICY = {
   sourcesPerRun: 16,
-  concurrency: 8,
-  scheduledSourcesPerRun: 8,
+  concurrency: 6,
+  scheduledSourcesPerRun: 10,
   recordsPerBatch: 80,
 } as const;

@@ -68,6 +68,7 @@ export interface EventRecord extends InvestmentEvent {
   unread?: boolean;
 }
 export interface SourceDefinition {
+  investmentOnly?: boolean;
   history?: { endpoint: string; pathPrefix?: string; linkOrigins?: string[] };
   contextDomains?: string[];
   directHeadlineLink?: boolean;
@@ -101,6 +102,13 @@ export interface SourceHealth extends SourceDefinition {
   lastError: string | null;
   itemCount: number;
   etag: string | null;
+}
+export interface SourcePage {
+  items: SourceHealth[];
+  nextCursor: string | null;
+  revision: string;
+  total?: number;
+  initializing?: boolean;
 }
 export interface Watch {
   id: string;

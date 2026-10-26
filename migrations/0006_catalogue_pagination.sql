@@ -1,0 +1,2 @@
+CREATE INDEX IF NOT EXISTS sources_catalogue_status ON sources(json_extract(definition,'$._catalogueRevision'),CASE WHEN json_extract(definition,'$._probeAt') IS NOT NULL AND (last_attempt IS NULL OR json_extract(definition,'$._probeAt')>last_attempt) THEN CASE WHEN json_extract(definition,'$._probeOk')=1 THEN 'available' ELSE 'failed' END WHEN last_attempt IS NULL THEN 'pending' WHEN last_success IS NOT NULL AND failures=0 THEN 'available' ELSE 'failed' END,id);
+CREATE INDEX IF NOT EXISTS sources_catalogue_id ON sources(json_extract(definition,'$._catalogueRevision'),id);

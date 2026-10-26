@@ -9,7 +9,7 @@ test('parallel feed checks prove reachability without inventing articles or dela
   const db=testDatabase();const store=new Store(db);await store.initializeSources();
   let active=0,peak=0;
   const result=await checkFeeds({DB:db} as any,async()=>{peak=Math.max(peak,++active);await new Promise(r=>setImmediate(r));active--;return new Response('<rss><channel><item><title>Company announces investment</title><link>https://example.org/news</link><pubDate>Mon, 26 Oct 2026 01:00:00 GMT</pubDate></item></channel></rss>')},'2026-10-26T02:00:00.000Z');
-  assert.equal(result.checked,4);assert.equal(peak,4);
+  assert.equal(result.checked,12);assert.equal(peak,6);
   const checked=(await store.sourceHealth()).filter(s=>s.probeAt);assert.ok(checked.length);
   assert.ok(checked.every(s=>s.lastAttempt===null));
   assert.equal((await store.statistics({})).eventCount,0);
@@ -25,7 +25,7 @@ test('newer ingestion failures supersede earlier successful checks', () => {
 test('failed first-pass checks are visible and honor rate-limit backoff without marking news imported', async () => {
   const db=testDatabase();await checkFeeds({DB:db} as any,async()=>new Response('limited',{status:429,headers:{'retry-after':'86400'}}),'2026-10-26T02:00:00.000Z');
   const checked=(await new Store(db).sourceHealth()).filter(s=>s.probeAt);
-  assert.equal(checked.length,4);assert.ok(checked.every(s=>feedCheckState(s).status==='failed'&&s.lastAttempt===null));
+  assert.equal(checked.length,12);assert.ok(checked.every(s=>feedCheckState(s).status==='failed'&&s.lastAttempt===null));
   assert.ok(checked.every(s=>Date.parse(s.nextFetch!)>=Date.parse('2026-10-27T02:00:00.000Z')));
 });
 

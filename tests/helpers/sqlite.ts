@@ -1,5 +1,7 @@
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync, readdirSync } from "node:fs";
+const resetters = new WeakMap<D1Database,(limit:number)=>void>();
+export function resetQueryBudget(db:D1Database,limit=50){resetters.get(db)!(limit);}
 export function testDatabase(queryLimit = Infinity): D1Database {
   const sqlite = new DatabaseSync(":memory:");
   const directory = new URL("../../migrations/", import.meta.url);
@@ -48,7 +50,7 @@ export function testDatabase(queryLimit = Infinity): D1Database {
     };
     return statement;
   };
-  return {
+  const db = {
     prepare,
     async batch(statements: any[]) {
       // D1 counts a batch as one API call against its invocation query limit.
@@ -65,4 +67,6 @@ export function testDatabase(queryLimit = Infinity): D1Database {
       }
     },
   } as unknown as D1Database;
+  resetters.set(db,limit=>{queries=0;queryLimit=limit;});
+  return db;
 }

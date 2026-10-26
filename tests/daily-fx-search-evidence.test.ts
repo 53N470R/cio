@@ -136,6 +136,10 @@ test("production configuration schedules currency updates independently every da
 test("HTTP 200 empty feeds cannot be marked available", async () => {
   const { ingest } = await import("../worker/ingestion");
   const db = testDatabase();
+  const {SOURCES}=await import("../worker/providers");
+  await new Store(db).initializeSources();
+  await db.prepare("UPDATE sources SET next_fetch='2030-01-01T00:00:00Z'").run();
+  await db.prepare('UPDATE sources SET next_fetch=NULL WHERE id=?').bind(SOURCES[0].id).run();
   const result = await ingest(
     { DB: db } as import("../shared/types").Env,
     async () =>
