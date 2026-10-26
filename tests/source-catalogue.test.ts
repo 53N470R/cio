@@ -1,3 +1,4 @@
+import middleEastEvidence from "../docs/source-evidence/2026-10-26-middle-east.json";
 import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -134,6 +135,7 @@ test("new catalogue entries match successful dated production-parser evidence", 
       ...publishers.verifiedSources,
       ...availability.verifiedSources,
       ...doubled.verifiedSources,
+      ...middleEastEvidence.verifiedSources,
     ].map((x: any) => [x.id, x]),
   );
   for (const source of SOURCES.slice(9)) {
@@ -146,8 +148,8 @@ test("new catalogue entries match successful dated production-parser evidence", 
     assert.ok(check.bytes <= 1_500_000);
   }
 });
-test("expanded catalogue contains exactly 2198 publishers with distinct endpoints", () => {
-  assert.equal(new Set(SOURCES.map((s) => s.publisherId)).size, 2198);
+test("expanded catalogue includes verified Middle East additions with distinct endpoints", () => {
+  assert.equal(new Set(SOURCES.map((s) => s.publisherId)).size, middleEastEvidence.activePublishers);
   assert.equal(new Set(SOURCES.map((s) => s.url)).size, SOURCES.length);
   assert.ok(SOURCES.length > 2198);
 });

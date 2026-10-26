@@ -1,0 +1,4752 @@
+[
+  {
+    "number": 1,
+    "name": "Gulf News",
+    "website": "https://gulfnews.com",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 2,
+    "name": "Khaleej Times",
+    "website": "https://khaleejtimes.com",
+    "region": "United Arab Emirates",
+    "status": "existing",
+    "sourceIds": [
+      "feed-0767a41728"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 3,
+    "name": "The National",
+    "website": "https://thenationalnews.com",
+    "region": "United Arab Emirates",
+    "status": "reference_only",
+    "sourceIds": [],
+    "reason": "Publisher permission required for public reuse"
+  },
+  {
+    "number": 4,
+    "name": "Gulf Today",
+    "website": "https://gulftoday.ae",
+    "region": "United Arab Emirates",
+    "status": "existing",
+    "sourceIds": [
+      "feed-8ff465519c"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 5,
+    "name": "Al Bayan",
+    "website": "https://albayan.ae",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 6,
+    "name": "Al Ittihad",
+    "website": "https://alittihad.ae",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 7,
+    "name": "Al Khaleej",
+    "website": "https://alkhaleej.ae",
+    "region": "United Arab Emirates",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 8,
+    "name": "Emarat Al Youm",
+    "website": "https://emaratalyoum.com",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 9,
+    "name": "Al Watan UAE",
+    "website": "https://alwatan.ae",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 10,
+    "name": "Emirates 24/7",
+    "website": "https://emirates247.com",
+    "region": "United Arab Emirates",
+    "status": "existing",
+    "sourceIds": [
+      "feed-0c6833b69f"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 11,
+    "name": "WAM - Emirates News Agency",
+    "website": "https://wam.ae",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 12,
+    "name": "Sky News Arabia",
+    "website": "https://skynewsarabia.com",
+    "region": "United Arab Emirates",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-0965c6bb8738"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 13,
+    "name": "Al Aan TV",
+    "website": "https://alaan.tv",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 14,
+    "name": "Sharjah24",
+    "website": "https://sharjah24.ae",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 15,
+    "name": "24.ae",
+    "website": "https://24.ae",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 16,
+    "name": "Arabian Business",
+    "website": "https://arabianbusiness.com",
+    "region": "United Arab Emirates",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 17,
+    "name": "The Arabian Post",
+    "website": "https://thearabianpost.com",
+    "region": "United Arab Emirates",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-f050f2098ea2"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 18,
+    "name": "Dubai Chronicle",
+    "website": "https://dubaichronicle.com",
+    "region": "United Arab Emirates",
+    "status": "existing",
+    "sourceIds": [
+      "feed-f48e276f05"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 19,
+    "name": "The Filipino Times",
+    "website": "https://filipinotimes.net",
+    "region": "United Arab Emirates",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-46fc22e85a3d"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 20,
+    "name": "What's On Dubai",
+    "website": "https://whatson.ae",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 21,
+    "name": "Time Out Dubai",
+    "website": "https://timeoutdubai.com",
+    "region": "United Arab Emirates",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 22,
+    "name": "Lovin Dubai",
+    "website": "https://lovindubai.com",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 23,
+    "name": "Gulf Business",
+    "website": "https://gulfbusiness.com",
+    "region": "United Arab Emirates",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 24,
+    "name": "Construction Week Middle East",
+    "website": "https://constructionweekonline.com",
+    "region": "United Arab Emirates",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 25,
+    "name": "MEED",
+    "website": "https://meed.com",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 26,
+    "name": "Oil & Gas Middle East",
+    "website": "https://oilandgasmiddleeast.com",
+    "region": "United Arab Emirates",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 27,
+    "name": "Campaign Middle East",
+    "website": "https://campaignme.com",
+    "region": "United Arab Emirates",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-f429254631bf"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 28,
+    "name": "Economy Middle East",
+    "website": "https://economymiddleeast.com",
+    "region": "United Arab Emirates",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 29,
+    "name": "Arab News",
+    "website": "https://arabnews.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 30,
+    "name": "Saudi Gazette",
+    "website": "https://saudigazette.com.sa",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 31,
+    "name": "Asharq Al-Awsat",
+    "website": "https://aawsat.com",
+    "region": "Saudi Arabia",
+    "status": "existing",
+    "sourceIds": [
+      "feed-9b1d02f05c"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 32,
+    "name": "Okaz",
+    "website": "https://okaz.com.sa",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 33,
+    "name": "Al Riyadh",
+    "website": "https://alriyadh.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 34,
+    "name": "Al Jazirah",
+    "website": "https://al-jazirah.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 35,
+    "name": "Al Yaum",
+    "website": "https://alyaum.com",
+    "region": "Saudi Arabia",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 36,
+    "name": "Al Watan Saudi Arabia",
+    "website": "https://alwatan.com.sa",
+    "region": "Saudi Arabia",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-bb839670ab02"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 37,
+    "name": "Al Madina",
+    "website": "https://al-madina.com",
+    "region": "Saudi Arabia",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-8c5aa7d8fc94"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 38,
+    "name": "Al Bilad",
+    "website": "https://albiladdaily.com",
+    "region": "Saudi Arabia",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-81630f0d2a7f"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 39,
+    "name": "Makkah Newspaper",
+    "website": "https://makkahnewspaper.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 40,
+    "name": "Al Eqtisadiah",
+    "website": "https://aleqt.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 41,
+    "name": "Argaam",
+    "website": "https://argaam.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 42,
+    "name": "Maal",
+    "website": "https://maaal.com",
+    "region": "Saudi Arabia",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 43,
+    "name": "Sabq",
+    "website": "https://sabq.org",
+    "region": "Saudi Arabia",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 44,
+    "name": "Ajel",
+    "website": "https://ajel.sa",
+    "region": "Saudi Arabia",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-a3310590b7df"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 45,
+    "name": "Al Marsd",
+    "website": "https://al-marsd.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 46,
+    "name": "Akhbaar24",
+    "website": "https://akhbaar24.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 47,
+    "name": "Al Weeam",
+    "website": "https://alweeam.com.sa",
+    "region": "Saudi Arabia",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-82312e805f09"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 48,
+    "name": "Al Mowaten",
+    "website": "https://almowaten.net",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 49,
+    "name": "Slaati",
+    "website": "https://slaati.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 50,
+    "name": "Twasul",
+    "website": "https://twasul.info",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 51,
+    "name": "Al Saudi Al Youm",
+    "website": "https://alsaudialyaum.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 52,
+    "name": "Saudi Press Agency",
+    "website": "https://spa.gov.sa",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 53,
+    "name": "Al Arabiya",
+    "website": "https://alarabiya.net",
+    "region": "Saudi Arabia",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 54,
+    "name": "Al Hadath",
+    "website": "https://alhadath.net",
+    "region": "Saudi Arabia",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 55,
+    "name": "Al Ekhbariya Saudi",
+    "website": "https://alekhbariya.net",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 56,
+    "name": "Asharq News",
+    "website": "https://asharq.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 57,
+    "name": "Asharq Business with Bloomberg",
+    "website": "https://asharqbusiness.com",
+    "region": "Saudi Arabia",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 58,
+    "name": "Al Majalla",
+    "website": "https://majalla.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 59,
+    "name": "Arriyadiyah",
+    "website": "https://arriyadiyah.com",
+    "region": "Saudi Arabia",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 60,
+    "name": "Thmanyah",
+    "website": "https://thmanyah.com",
+    "region": "Saudi Arabia",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 429)"
+  },
+  {
+    "number": 61,
+    "name": "Riyadh Daily",
+    "website": "https://alriyadhdaily.com",
+    "region": "Saudi Arabia",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-d78dbcb9cc82"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 62,
+    "name": "Al Jazeera Arabic",
+    "website": "https://aljazeera.net",
+    "region": "Qatar",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-e36e684fd922"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 63,
+    "name": "Al Jazeera English",
+    "website": "https://aljazeera.com",
+    "region": "Qatar",
+    "status": "existing",
+    "sourceIds": [
+      "feed-6f22cb9d48"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 64,
+    "name": "Al Jazeera Mubasher",
+    "website": "https://mubasher.aljazeera.net",
+    "region": "Qatar",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 65,
+    "name": "AJ+",
+    "website": "https://ajplus.net",
+    "region": "Qatar",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 66,
+    "name": "Gulf Times",
+    "website": "https://gulf-times.com",
+    "region": "Qatar",
+    "status": "existing",
+    "sourceIds": [
+      "feed-d51ada0f02"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 67,
+    "name": "The Peninsula",
+    "website": "https://thepeninsulaqatar.com",
+    "region": "Qatar",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 68,
+    "name": "Qatar Tribune",
+    "website": "https://qatar-tribune.com",
+    "region": "Qatar",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 69,
+    "name": "Doha News",
+    "website": "https://dohanews.co",
+    "region": "Qatar",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 70,
+    "name": "Al Sharq Qatar",
+    "website": "https://al-sharq.com",
+    "region": "Qatar",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-09266e6fcbfe"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 71,
+    "name": "Al Raya",
+    "website": "https://raya.com",
+    "region": "Qatar",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 72,
+    "name": "Al Arab Qatar",
+    "website": "https://alarab.qa",
+    "region": "Qatar",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-fcf2c5c1de62"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 73,
+    "name": "Al Watan Qatar",
+    "website": "https://al-watan.com",
+    "region": "Qatar",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 74,
+    "name": "Lusail News",
+    "website": "https://lusailnews.net",
+    "region": "Qatar",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 75,
+    "name": "Qatar News Agency",
+    "website": "https://qna.org.qa",
+    "region": "Qatar",
+    "status": "existing",
+    "sourceIds": [
+      "feed-6927bc4927"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 76,
+    "name": "Qatar Day",
+    "website": "https://qatarday.com",
+    "region": "Qatar",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 77,
+    "name": "beIN Sports",
+    "website": "https://bein.com",
+    "region": "Qatar",
+    "status": "reference_only",
+    "sourceIds": [],
+    "reason": "Sports-only broadcaster; no business feed established"
+  },
+  {
+    "number": 78,
+    "name": "Gulf Daily News",
+    "website": "https://gdnonline.com",
+    "region": "Bahrain",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 79,
+    "name": "The Daily Tribune Bahrain",
+    "website": "https://newsofbahrain.com",
+    "region": "Bahrain",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-2c2d4a5b3d9e"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 80,
+    "name": "Akhbar Al Khaleej",
+    "website": "https://akhbar-alkhaleej.com",
+    "region": "Bahrain",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 81,
+    "name": "Al Ayam Bahrain",
+    "website": "https://alayam.com",
+    "region": "Bahrain",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 82,
+    "name": "Al Watan Bahrain",
+    "website": "https://alwatannews.net",
+    "region": "Bahrain",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 83,
+    "name": "Al Bilad Bahrain",
+    "website": "https://albiladpress.com",
+    "region": "Bahrain",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 84,
+    "name": "Bahrain News Agency",
+    "website": "https://bna.bh",
+    "region": "Bahrain",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 85,
+    "name": "Bahrain Mirror",
+    "website": "https://bahrainmirror.com",
+    "region": "Bahrain",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-992e0c17d304"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 86,
+    "name": "Gulf Insider",
+    "website": "https://gulfinsider.com",
+    "region": "Bahrain",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 87,
+    "name": "Bahrain This Week",
+    "website": "https://bahrainthisweek.com",
+    "region": "Bahrain",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-33efbfc44db4"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 88,
+    "name": "BizBahrain",
+    "website": "https://bizbahrain.com",
+    "region": "Bahrain",
+    "status": "existing",
+    "sourceIds": [
+      "feed-8f88b634f0"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 89,
+    "name": "Trade Arabia",
+    "website": "https://tradearabia.com",
+    "region": "Bahrain",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 90,
+    "name": "Kuwait Times",
+    "website": "https://kuwaittimes.com",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 91,
+    "name": "Arab Times Kuwait",
+    "website": "https://arabtimesonline.com",
+    "region": "Kuwait",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-17ac72682271"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 92,
+    "name": "Al Qabas",
+    "website": "https://alqabas.com",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 93,
+    "name": "Al Rai Kuwait",
+    "website": "https://alraimedia.com",
+    "region": "Kuwait",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-115c6e16e084"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 94,
+    "name": "Al Anbaa",
+    "website": "https://alanba.com.kw",
+    "region": "Kuwait",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 95,
+    "name": "Al Jarida",
+    "website": "https://aljarida.com",
+    "region": "Kuwait",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-dac1ed04f9ec"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 96,
+    "name": "Al Seyassah",
+    "website": "https://alseyassah.com",
+    "region": "Kuwait",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-f7ed4f5cd750"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 97,
+    "name": "Al Nahar Kuwait",
+    "website": "https://annaharkw.com",
+    "region": "Kuwait",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 98,
+    "name": "Al Sabah Kuwait",
+    "website": "https://alsabahpress.com",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 99,
+    "name": "Al Shahed Kuwait",
+    "website": "https://alshahedkw.com",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 100,
+    "name": "Al Watan Kuwait",
+    "website": "https://alwatan.kuwait.tt",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 101,
+    "name": "Al Wasat Kuwait",
+    "website": "https://alwasat.com.kw",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 102,
+    "name": "Kuwait News Agency (KUNA)",
+    "website": "https://kuna.net.kw",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 103,
+    "name": "Al Aan Kuwait",
+    "website": "https://alaan.cc",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 104,
+    "name": "Kuwait News",
+    "website": "https://kuwaitnews.com",
+    "region": "Kuwait",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-5b9cb3d33103"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 105,
+    "name": "248AM",
+    "website": "https://248am.com",
+    "region": "Kuwait",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 106,
+    "name": "Al Zebda",
+    "website": "https://alzebda.net",
+    "region": "Kuwait",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 107,
+    "name": "Times of Oman",
+    "website": "https://timesofoman.com",
+    "region": "Oman",
+    "status": "existing",
+    "sourceIds": [
+      "feed-f9650159e0"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 108,
+    "name": "Oman Observer",
+    "website": "https://omanobserver.om",
+    "region": "Oman",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-2745e42f96c1"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 109,
+    "name": "Muscat Daily",
+    "website": "https://muscatdaily.com",
+    "region": "Oman",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 110,
+    "name": "Oman Daily",
+    "website": "https://omandaily.om",
+    "region": "Oman",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-21431fee18b9"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 111,
+    "name": "Al Watan Oman",
+    "website": "https://alwatan.com",
+    "region": "Oman",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 112,
+    "name": "Al Roya Oman",
+    "website": "https://alroya.om",
+    "region": "Oman",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-16afad400aea"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 113,
+    "name": "Al Shabiba",
+    "website": "https://shabiba.com",
+    "region": "Oman",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 114,
+    "name": "Atheer",
+    "website": "https://atheer.om",
+    "region": "Oman",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 115,
+    "name": "The Arabian Stories",
+    "website": "https://thearabianstories.com",
+    "region": "Oman",
+    "status": "existing",
+    "sourceIds": [
+      "feed-9d040b9d08"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 116,
+    "name": "Oman News Agency",
+    "website": "https://omannews.gov.om",
+    "region": "Oman",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 117,
+    "name": "Oman Tribune",
+    "website": "https://omantribune.com",
+    "region": "Oman",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 118,
+    "name": "Oman Economic Review",
+    "website": "https://oeronline.com",
+    "region": "Oman",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 119,
+    "name": "Yemen Post",
+    "website": "https://yemenpost.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 120,
+    "name": "Yemen News Agency (SABA)",
+    "website": "https://saba.ye",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 121,
+    "name": "Mareb Press",
+    "website": "https://marebpress.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 122,
+    "name": "Almasdar Online",
+    "website": "https://almasdaronline.com",
+    "region": "Yemen",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 123,
+    "name": "Al Thawra Yemen",
+    "website": "https://althawranews.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 124,
+    "name": "Al Motamar Yemen",
+    "website": "https://almotamar.net",
+    "region": "Yemen",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-eaccab5db39d"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 125,
+    "name": "Al Mashhad Al Yemeni",
+    "website": "https://almashhadnews.com",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 126,
+    "name": "Sahafah24",
+    "website": "https://sahafah24.com",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 127,
+    "name": "Al Ayyam Aden",
+    "website": "https://alayyam.info",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 128,
+    "name": "Al Wahdawi",
+    "website": "https://alwahdawi.net",
+    "region": "Yemen",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-9d06ae95c25c"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 129,
+    "name": "Belqees TV",
+    "website": "https://belqees.tv",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 130,
+    "name": "Al Masirah TV",
+    "website": "https://almasirah.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 131,
+    "name": "Aden Al Ghad",
+    "website": "https://adengad.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 132,
+    "name": "26 September",
+    "website": "https://26sep.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 133,
+    "name": "Al Sahwa Net",
+    "website": "https://alsahwa-yemen.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 134,
+    "name": "News Yemen",
+    "website": "https://newsyemen.net",
+    "region": "Yemen",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-6ee5a2d2194b"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 135,
+    "name": "Yemen Shabab",
+    "website": "https://yemenshabab.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 136,
+    "name": "South24 Center",
+    "website": "https://south24.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 137,
+    "name": "Al Mahrah Post",
+    "website": "https://almahrahpost.com",
+    "region": "Yemen",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 138,
+    "name": "Crater Sky",
+    "website": "https://cratersky.net",
+    "region": "Yemen",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 139,
+    "name": "Yemen Monitor",
+    "website": "https://yemenmonitor.com",
+    "region": "Yemen",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-79c26979a4ff"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 140,
+    "name": "The Jordan Times",
+    "website": "https://jordantimes.com",
+    "region": "Jordan",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 141,
+    "name": "Al Rai Jordan",
+    "website": "https://alrai.com",
+    "region": "Jordan",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 142,
+    "name": "Al Dustour Jordan",
+    "website": "https://addustour.com",
+    "region": "Jordan",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 143,
+    "name": "Al Ghad Jordan",
+    "website": "https://alghad.com",
+    "region": "Jordan",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 144,
+    "name": "Al Sabeel Jordan",
+    "website": "https://assabeel.net",
+    "region": "Jordan",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 145,
+    "name": "Al Anbat",
+    "website": "https://alanbatnews.net",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 146,
+    "name": "Assawsana",
+    "website": "https://assawsana.com",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 147,
+    "name": "Ammon News",
+    "website": "https://ammonnews.net",
+    "region": "Jordan",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-be335c685705"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 148,
+    "name": "Khaberni",
+    "website": "https://khaberni.com",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 149,
+    "name": "Saraya News",
+    "website": "https://sarayanews.com",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 150,
+    "name": "Jo24",
+    "website": "https://jo24.net",
+    "region": "Jordan",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-1477b704bd19"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 151,
+    "name": "Roya News",
+    "website": "https://royanews.tv",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 152,
+    "name": "Al Mamlaka",
+    "website": "https://almamlakatv.com",
+    "region": "Jordan",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 153,
+    "name": "Jordan News Agency Petra",
+    "website": "https://petra.gov.jo",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 154,
+    "name": "Jarasa News",
+    "website": "https://jarasa.com",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 155,
+    "name": "Maraya News",
+    "website": "https://marayanews.com",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 156,
+    "name": "Amman Net",
+    "website": "https://ammannet.net",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 157,
+    "name": "Al Bawaba",
+    "website": "https://albawaba.com",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 158,
+    "name": "Al Wakeel News",
+    "website": "https://alwakeelnews.com",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 159,
+    "name": "Rum Online",
+    "website": "https://rumonline.net",
+    "region": "Jordan",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 160,
+    "name": "An-Nahar",
+    "website": "https://annahar.com",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 161,
+    "name": "Al Akhbar Lebanon",
+    "website": "https://al-akhbar.com",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 162,
+    "name": "Al Joumhouria",
+    "website": "https://aljoumhouria.com",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 163,
+    "name": "Al Liwaa",
+    "website": "https://al-liwaa.com",
+    "region": "Lebanon",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-ba2769ac5fa1"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 164,
+    "name": "Al Binaa",
+    "website": "https://al-binaa.com",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 165,
+    "name": "L'Orient-Le Jour",
+    "website": "https://lorientlejour.com",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 166,
+    "name": "L'Orient Today",
+    "website": "https://lorienttoday.com",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 167,
+    "name": "Ya Libnan",
+    "website": "https://yalibnan.com",
+    "region": "Lebanon",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-9559ad54aac8"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 168,
+    "name": "The961",
+    "website": "https://the961.com",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 169,
+    "name": "Elnashra",
+    "website": "https://elnashra.com",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 170,
+    "name": "Lebanon 24",
+    "website": "https://lebanon24.com",
+    "region": "Lebanon",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-d3f3a1621bc8"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 171,
+    "name": "Naharnet",
+    "website": "https://naharnet.com",
+    "region": "Lebanon",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-ecd1030b7775"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 172,
+    "name": "Al Modon",
+    "website": "https://almodon.com",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 173,
+    "name": "Megaphone News",
+    "website": "https://megaphone.news",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 174,
+    "name": "Al Jadeed TV",
+    "website": "https://aljadeed.tv",
+    "region": "Lebanon",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-de220dce2d10"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 175,
+    "name": "LBCI",
+    "website": "https://lbci.com",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 176,
+    "name": "MTV Lebanon",
+    "website": "https://mtv.com.lb",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 177,
+    "name": "OTV Lebanon",
+    "website": "https://otv.com.lb",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 178,
+    "name": "Al Mayadeen",
+    "website": "https://almayadeen.net",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 179,
+    "name": "Al Manar",
+    "website": "https://almanar.com.lb",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 180,
+    "name": "Tele Liban",
+    "website": "https://teleliban.com.lb",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 181,
+    "name": "NBN Lebanon",
+    "website": "https://nbntv.me",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 182,
+    "name": "Business News Lebanon",
+    "website": "https://businessnews.com.lb",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 183,
+    "name": "Executive Magazine",
+    "website": "https://executive-magazine.com",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 184,
+    "name": "National News Agency Lebanon",
+    "website": "https://nna-leb.gov.lb",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 185,
+    "name": "Al Diyar",
+    "website": "https://addiyar.com",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 186,
+    "name": "Lebanon Files",
+    "website": "https://lebanonfiles.com",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 187,
+    "name": "Beirut Today",
+    "website": "https://beirut-today.com",
+    "region": "Lebanon",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-2203f697f5e2"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 188,
+    "name": "Voice of Lebanon",
+    "website": "https://vdl.me",
+    "region": "Lebanon",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 189,
+    "name": "Radio Free Lebanon",
+    "website": "https://rll.com.lb",
+    "region": "Lebanon",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-a68d5126cb75"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 190,
+    "name": "Malaeb",
+    "website": "https://malaeb.com",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 191,
+    "name": "Le Commerce du Levant",
+    "website": "https://lecommercedulevant.com",
+    "region": "Lebanon",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 192,
+    "name": "Syrian Arab News Agency (SANA)",
+    "website": "https://sana.sy",
+    "region": "Syria",
+    "status": "existing",
+    "sourceIds": [
+      "feed-935ef579dc"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 193,
+    "name": "Syria TV",
+    "website": "https://syria.tv",
+    "region": "Syria",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-848b0b812264"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 194,
+    "name": "Enab Baladi",
+    "website": "https://enabbaladi.net",
+    "region": "Syria",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 195,
+    "name": "Syria Direct",
+    "website": "https://syriadirect.org",
+    "region": "Syria",
+    "status": "existing",
+    "sourceIds": [
+      "feed-268284ad25"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 196,
+    "name": "The Syrian Observer",
+    "website": "https://syrianobserver.com",
+    "region": "Syria",
+    "status": "existing",
+    "sourceIds": [
+      "feed-d28c104f08"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 197,
+    "name": "The Syria Report",
+    "website": "https://syria-report.com",
+    "region": "Syria",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-626e38aceac2"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 198,
+    "name": "Zaman Al Wasl",
+    "website": "https://zamanalwsl.net",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 199,
+    "name": "Aks Al Ser",
+    "website": "https://aksalser.com",
+    "region": "Syria",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 200,
+    "name": "Al Watan Syria",
+    "website": "https://alwatan.sy",
+    "region": "Syria",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-eb4c8f126972"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 201,
+    "name": "Tishreen",
+    "website": "https://tishreen.info",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 202,
+    "name": "Al Thawra Syria",
+    "website": "https://thawra.sy",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 203,
+    "name": "Syria News",
+    "website": "https://syria-news.com",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 204,
+    "name": "Souriyati",
+    "website": "https://souriyati.com",
+    "region": "Syria",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 205,
+    "name": "Qasioun",
+    "website": "https://qasioun.net",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 206,
+    "name": "Holl News",
+    "website": "https://7al.net",
+    "region": "Syria",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 207,
+    "name": "Smart News Agency",
+    "website": "https://smartnews-agency.com",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 208,
+    "name": "North Press Agency",
+    "website": "https://npasyria.com",
+    "region": "Syria",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-7ef71428fe50"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 209,
+    "name": "Hawar News Agency (ANHA)",
+    "website": "https://hawarnews.com",
+    "region": "Syria",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-63da8f77dd7a"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 210,
+    "name": "Syrian Observatory for Human Rights",
+    "website": "https://syriahr.com",
+    "region": "Syria",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 211,
+    "name": "Syrian Network for Human Rights",
+    "website": "https://snhr.org",
+    "region": "Syria",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 212,
+    "name": "Al Iqtisadi Syria",
+    "website": "https://aliqtisadi.net",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 213,
+    "name": "Syria Untold",
+    "website": "https://syriauntold.com",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 214,
+    "name": "Shaam News Network",
+    "website": "https://shaam.org",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 215,
+    "name": "Baladi News",
+    "website": "https://baladi-news.com",
+    "region": "Syria",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 216,
+    "name": "Al Quds Palestine",
+    "website": "https://alquds.com",
+    "region": "Palestine",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-45147ce8877f"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 217,
+    "name": "Al Ayyam Palestine",
+    "website": "https://al-ayyam.com",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 218,
+    "name": "Al Hayat Al Jadida",
+    "website": "https://alhayat-j.com",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 219,
+    "name": "Felesteen Newspaper",
+    "website": "https://felesteen.ps",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 220,
+    "name": "Palestine News Agency (WAFA)",
+    "website": "https://wafa.ps",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 221,
+    "name": "Ma'an News Agency",
+    "website": "https://maannews.net",
+    "region": "Palestine",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 222,
+    "name": "Quds News Network",
+    "website": "https://qudsnen.co",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 223,
+    "name": "Quds Net News",
+    "website": "https://qudsnet.com",
+    "region": "Palestine",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-06496e1e6bc1"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 224,
+    "name": "Dunia Al Watan",
+    "website": "https://alwatanvoice.com",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 225,
+    "name": "Al Hadath Palestine",
+    "website": "https://alhadath.ps",
+    "region": "Palestine",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 226,
+    "name": "Shasha News",
+    "website": "https://shasha.ps",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 227,
+    "name": "Arab48",
+    "website": "https://arab48.com",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 228,
+    "name": "Palestine TV",
+    "website": "https://pbc.ps",
+    "region": "Palestine",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-8a15829b4eb2"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 229,
+    "name": "Shehab News Agency",
+    "website": "https://shehabnews.com",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 230,
+    "name": "Palestine Today TV",
+    "website": "https://paltoday.tv",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 231,
+    "name": "Quds Press",
+    "website": "https://qudspress.com",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 232,
+    "name": "Safa News Agency",
+    "website": "https://safa.ps",
+    "region": "Palestine",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-5ac60ae4ea32"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 233,
+    "name": "Palestinian Information Center (PIC)",
+    "website": "https://palinfo.com",
+    "region": "Palestine",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 234,
+    "name": "Palestine Chronicle",
+    "website": "https://palestinechronicle.com",
+    "region": "Palestine",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 429)"
+  },
+  {
+    "number": 235,
+    "name": "Electronic Intifada",
+    "website": "https://electronicintifada.net",
+    "region": "Palestine",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 236,
+    "name": "Mondoweiss",
+    "website": "https://mondoweiss.net",
+    "region": "Palestine",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-3c4b2ac4ac19"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 237,
+    "name": "+972 Magazine",
+    "website": "https://972mag.com",
+    "region": "Palestine",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 238,
+    "name": "Palestine News Network (PNN)",
+    "website": "https://english.pnn.ps",
+    "region": "Palestine",
+    "status": "existing",
+    "sourceIds": [
+      "feed-e785b53157"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 239,
+    "name": "Wattan News",
+    "website": "https://wattan.net",
+    "region": "Palestine",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 240,
+    "name": "Al Sabaah Iraq",
+    "website": "https://alsabaah.iq",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 241,
+    "name": "Al Sabah Al Jadeed",
+    "website": "https://newsabah.com",
+    "region": "Iraq",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-ffa23d7d4520"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 242,
+    "name": "Azzaman",
+    "website": "https://azzaman.com",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 243,
+    "name": "Al Mada",
+    "website": "https://almadapaper.net",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 244,
+    "name": "Al Furat News",
+    "website": "https://alforatnews.iq",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 245,
+    "name": "Al Ghad Press",
+    "website": "https://alghadpress.com",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 246,
+    "name": "Baghdad Today",
+    "website": "https://baghdadtoday.news",
+    "region": "Iraq",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-f97901014a4a"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 247,
+    "name": "Al Masalah",
+    "website": "https://almasalah.com",
+    "region": "Iraq",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-3b3d9fe039df"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 248,
+    "name": "Iraqi News",
+    "website": "https://iraqinews.com",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 249,
+    "name": "Shafaq News",
+    "website": "https://shafaq.com",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 250,
+    "name": "Sotal Iraq",
+    "website": "https://sotaliraq.com",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 251,
+    "name": "Kitabat",
+    "website": "https://kitabat.info",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 252,
+    "name": "Al Sharqiya",
+    "website": "https://alsharqiya.com",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 253,
+    "name": "Alsumaria",
+    "website": "https://alsumaria.tv",
+    "region": "Iraq",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-edafa72f9b5d"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 254,
+    "name": "Al Iraqiya News",
+    "website": "https://imn.iq",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 255,
+    "name": "Dijlah TV",
+    "website": "https://dijlah.tv",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 256,
+    "name": "Rudaw",
+    "website": "https://rudaw.net",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 257,
+    "name": "Kurdistan24",
+    "website": "https://kurdistan24.net",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 258,
+    "name": "BasNews",
+    "website": "https://basnews.com",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 259,
+    "name": "Awene",
+    "website": "https://awene.com",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 260,
+    "name": "Xebat",
+    "website": "https://xebat.net",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 261,
+    "name": "NRT TV",
+    "website": "https://nrttv.com",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 262,
+    "name": "KNN Kurdistan",
+    "website": "https://knnc.net",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 263,
+    "name": "Hawlati",
+    "website": "https://hawlati.info",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 264,
+    "name": "Kurdistan TV",
+    "website": "https://kurdistantv.net",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 265,
+    "name": "Iraq Business News",
+    "website": "https://iraq-businessnews.com",
+    "region": "Iraq",
+    "status": "existing",
+    "sourceIds": [
+      "feed-iraq-businessnews-com-14a263b6f1"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 266,
+    "name": "Iraq Oil Report",
+    "website": "https://iraqoilreport.com",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 267,
+    "name": "Iraq News Agency (INA)",
+    "website": "https://ina.iq",
+    "region": "Iraq",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 268,
+    "name": "Al Rafidain TV",
+    "website": "https://alrafidain.org",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 269,
+    "name": "Al Rasheed TV",
+    "website": "https://alrasheedmedia.com",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 270,
+    "name": "Al Rabiaa TV",
+    "website": "https://alrabiaa.tv",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 271,
+    "name": "Kirkuk Now",
+    "website": "https://kirkuknow.com",
+    "region": "Iraq",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 272,
+    "name": "Islamic Republic News Agency (IRNA)",
+    "website": "https://irna.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 273,
+    "name": "Iranian Students News Agency (ISNA)",
+    "website": "https://isna.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 274,
+    "name": "Fars News Agency",
+    "website": "https://farsnews.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 275,
+    "name": "Tasnim News Agency",
+    "website": "https://tasnimnews.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 276,
+    "name": "Mehr News Agency",
+    "website": "https://mehrnews.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 277,
+    "name": "Iranian Labour News Agency (ILNA)",
+    "website": "https://ilna.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 278,
+    "name": "Borna News Agency",
+    "website": "https://bornanews.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 279,
+    "name": "Young Journalists Club",
+    "website": "https://yjc.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 280,
+    "name": "Student News Network (SNN)",
+    "website": "https://snn.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 281,
+    "name": "Iran's Metropolises News Agency (IMNA)",
+    "website": "https://imna.ir",
+    "region": "Iran",
+    "status": "existing",
+    "sourceIds": [
+      "feed-imna-ir-493231c5ab"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 282,
+    "name": "Mizan News Agency",
+    "website": "https://mizanonline.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 283,
+    "name": "Defa Press",
+    "website": "https://defapress.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 284,
+    "name": "ICANA Parliament News Agency",
+    "website": "https://icana.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 285,
+    "name": "Shana Energy News",
+    "website": "https://shana.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 286,
+    "name": "Securities & Exchange News Agency (SENA)",
+    "website": "https://sena.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 287,
+    "name": "Hamshahri",
+    "website": "https://hamshahrionline.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 288,
+    "name": "Ettelaat",
+    "website": "https://ettelaat.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 289,
+    "name": "Kayhan Iran",
+    "website": "https://kayhan.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 290,
+    "name": "Shargh Daily",
+    "website": "https://sharghdaily.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 291,
+    "name": "Etemad",
+    "website": "https://etemaad.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 292,
+    "name": "Khorasan Daily",
+    "website": "https://khorasannews.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 293,
+    "name": "Jame Jam",
+    "website": "https://jamejamonline.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 294,
+    "name": "Jomhouri Eslami",
+    "website": "https://jepress.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 295,
+    "name": "Donya-e Eqtesad",
+    "website": "https://donya-e-eqtesad.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 296,
+    "name": "Financial Tribune",
+    "website": "https://financialtribune.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 297,
+    "name": "Eghtesad Online",
+    "website": "https://eghtesadonline.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 298,
+    "name": "Tehran Times",
+    "website": "https://tehrantimes.com",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-ee3af25d366e"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 299,
+    "name": "Iran Front Page",
+    "website": "https://iranfrontpage.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 300,
+    "name": "Iran International",
+    "website": "https://iranintl.com",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 301,
+    "name": "IranWire",
+    "website": "https://iranwire.com",
+    "region": "Iran",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 302,
+    "name": "Radio Farda",
+    "website": "https://radiofarda.com",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-e84984d04b67"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 303,
+    "name": "BBC Persian",
+    "website": "https://bbc.com/persian",
+    "region": "Iran",
+    "status": "reference_only",
+    "sourceIds": [],
+    "reason": "Reuse permission has not been established"
+  },
+  {
+    "number": 304,
+    "name": "VOA Persian",
+    "website": "https://ir.voanews.com",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-c4ed3e52fcbc"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 305,
+    "name": "Press TV",
+    "website": "https://presstv.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 306,
+    "name": "Al Alam News Network",
+    "website": "https://alalam.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 307,
+    "name": "Pars Today",
+    "website": "https://parstoday.ir",
+    "region": "Iran",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 308,
+    "name": "Khabar Online",
+    "website": "https://khabaronline.ir",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-bb9710448a46"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 309,
+    "name": "Tabnak",
+    "website": "https://tabnak.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 310,
+    "name": "Asr Iran",
+    "website": "https://asriran.com",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-31d16d68f292"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 311,
+    "name": "Entekhab",
+    "website": "https://entekhab.ir",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-cb564396474a"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 312,
+    "name": "Fararu",
+    "website": "https://fararu.com",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-d2ddcba3e66a"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 313,
+    "name": "Aftab News",
+    "website": "https://aftabnews.ir",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-c9a164c89e53"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 314,
+    "name": "Mashregh News",
+    "website": "https://mashreghnews.ir",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-e46592a657ae"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 315,
+    "name": "Alef News",
+    "website": "https://alef.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 316,
+    "name": "Nour News",
+    "website": "https://nournews.ir",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-ca7fa521bd02"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 317,
+    "name": "Iran Diplomacy",
+    "website": "https://irdiplomacy.ir",
+    "region": "Iran",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 318,
+    "name": "Kayhan London",
+    "website": "https://kayhan.london",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-dc2a01cdd7a3"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 319,
+    "name": "Iran News Daily",
+    "website": "https://irannewsdaily.com",
+    "region": "Iran",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 320,
+    "name": "Gooya News",
+    "website": "https://news.gooya.com",
+    "region": "Iran",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-27f1bb708d4d"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 321,
+    "name": "Hürriyet",
+    "website": "https://hurriyet.com.tr",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 322,
+    "name": "Sabah",
+    "website": "https://sabah.com.tr",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-f9e13e236c66"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 323,
+    "name": "Milliyet",
+    "website": "https://milliyet.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 324,
+    "name": "Cumhuriyet",
+    "website": "https://cumhuriyet.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 325,
+    "name": "Türkiye Gazetesi",
+    "website": "https://turkiyegazetesi.com.tr",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-e47e662250e6"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 326,
+    "name": "Posta",
+    "website": "https://posta.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 327,
+    "name": "Yeni Şafak",
+    "website": "https://yenisafak.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 328,
+    "name": "Akşam",
+    "website": "https://aksam.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 329,
+    "name": "Karar",
+    "website": "https://karar.com",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-093cced367c5"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 330,
+    "name": "Takvim",
+    "website": "https://takvim.com.tr",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-e160c4498ffc"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 331,
+    "name": "Sözcü",
+    "website": "https://sozcu.com.tr",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-899e8d23d63a"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 332,
+    "name": "BirGün",
+    "website": "https://birgun.net",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 333,
+    "name": "T24",
+    "website": "https://t24.com.tr",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 334,
+    "name": "OdaTV",
+    "website": "https://odatv.com",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 335,
+    "name": "Ensonhaber",
+    "website": "https://ensonhaber.com",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 336,
+    "name": "Diken",
+    "website": "https://diken.com.tr",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-85595da250dd"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 337,
+    "name": "Gazete Duvar",
+    "website": "https://gazeteduvar.com.tr",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 338,
+    "name": "Bianet",
+    "website": "https://bianet.org",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 339,
+    "name": "Evrensel",
+    "website": "https://evrensel.net",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 340,
+    "name": "Yeniçağ",
+    "website": "https://yenicaggazetesi.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 341,
+    "name": "Aydınlık",
+    "website": "https://aydinlik.com.tr",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 342,
+    "name": "Milli Gazete",
+    "website": "https://milligazete.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 343,
+    "name": "Yeni Akit",
+    "website": "https://yeniakit.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 344,
+    "name": "Yeni Asya",
+    "website": "https://yeniasya.com.tr",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-ff16cb45f25d"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 345,
+    "name": "Diriliş Postası",
+    "website": "https://dirilispostasi.com",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-d16b6de34d32"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 346,
+    "name": "Haberler.com",
+    "website": "https://haberler.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 347,
+    "name": "Haber7",
+    "website": "https://haber7.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 348,
+    "name": "Haber Global",
+    "website": "https://haberglobal.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 349,
+    "name": "CNN Türk",
+    "website": "https://cnnturk.com",
+    "region": "Türkiye",
+    "status": "existing",
+    "sourceIds": [
+      "feed-a3be80bc4e"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 350,
+    "name": "NTV Türkiye",
+    "website": "https://ntv.com.tr",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 351,
+    "name": "TRT Haber",
+    "website": "https://trthaber.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 352,
+    "name": "Habertürk",
+    "website": "https://haberturk.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 353,
+    "name": "Halk TV",
+    "website": "https://halktv.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 354,
+    "name": "Tele1",
+    "website": "https://tele1.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 355,
+    "name": "TV100",
+    "website": "https://tv100.com",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 356,
+    "name": "TGRT Haber",
+    "website": "https://tgrthaber.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 357,
+    "name": "A Haber",
+    "website": "https://ahaber.com.tr",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-a147ed927f01"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 358,
+    "name": "KRT TV",
+    "website": "https://krttv.com.tr",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 359,
+    "name": "Anadolu Agency",
+    "website": "https://aa.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 360,
+    "name": "Demirören News Agency (DHA)",
+    "website": "https://dha.com.tr",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 361,
+    "name": "İhlas News Agency (İHA)",
+    "website": "https://iha.com.tr",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 362,
+    "name": "ANKA News Agency",
+    "website": "https://ankahaber.net",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 363,
+    "name": "Bloomberg HT",
+    "website": "https://bloomberght.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 364,
+    "name": "Dünya Gazetesi",
+    "website": "https://dunya.com",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 365,
+    "name": "Ekonomim",
+    "website": "https://ekonomim.com",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 366,
+    "name": "Borsa Gündem",
+    "website": "https://borsagundem.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 367,
+    "name": "Para Analiz",
+    "website": "https://paraanaliz.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 368,
+    "name": "Daily Sabah",
+    "website": "https://dailysabah.com",
+    "region": "Türkiye",
+    "status": "existing",
+    "sourceIds": [
+      "feed-e09696a07a"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 369,
+    "name": "Hürriyet Daily News",
+    "website": "https://hurriyetdailynews.com",
+    "region": "Türkiye",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 370,
+    "name": "Turkish Minute",
+    "website": "https://turkishminute.com",
+    "region": "Türkiye",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-74c2f28bb2fb"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 371,
+    "name": "Duvar English",
+    "website": "https://duvarenglish.com",
+    "region": "Türkiye",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 372,
+    "name": "Haaretz",
+    "website": "https://haaretz.com",
+    "region": "Israel",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-9e3c04d2899f"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 373,
+    "name": "Yedioth Ahronoth",
+    "website": "https://ynet.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 374,
+    "name": "Israel Hayom",
+    "website": "https://israelhayom.co.il",
+    "region": "Israel",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 375,
+    "name": "Maariv",
+    "website": "https://maariv.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 376,
+    "name": "The Jerusalem Post",
+    "website": "https://jpost.com",
+    "region": "Israel",
+    "status": "existing",
+    "sourceIds": [
+      "feed-0efd0b19cb"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 377,
+    "name": "The Times of Israel",
+    "website": "https://timesofisrael.com",
+    "region": "Israel",
+    "status": "existing",
+    "sourceIds": [
+      "feed-f37b883098"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 378,
+    "name": "Globes",
+    "website": "https://globes.co.il",
+    "region": "Israel",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-0fd438e24f45"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 379,
+    "name": "Calcalist",
+    "website": "https://calcalist.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 380,
+    "name": "TheMarker",
+    "website": "https://themarker.com",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 381,
+    "name": "Walla News",
+    "website": "https://walla.co.il",
+    "region": "Israel",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-bc7be43a93c7"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 382,
+    "name": "Mako",
+    "website": "https://mako.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 383,
+    "name": "N12",
+    "website": "https://n12.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 384,
+    "name": "Channel 13 News",
+    "website": "https://13tv.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 385,
+    "name": "Channel 14",
+    "website": "https://now14.co.il",
+    "region": "Israel",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 386,
+    "name": "Kan News",
+    "website": "https://kan.org.il",
+    "region": "Israel",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 387,
+    "name": "i24NEWS",
+    "website": "https://i24news.tv",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 388,
+    "name": "Arutz Sheva (Israel National News)",
+    "website": "https://israelnationalnews.com",
+    "region": "Israel",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-bd864c8f01ce"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 389,
+    "name": "Makor Rishon",
+    "website": "https://makorrishon.co.il",
+    "region": "Israel",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 390,
+    "name": "Davar",
+    "website": "https://davar1.co.il",
+    "region": "Israel",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 391,
+    "name": "Panet",
+    "website": "https://panet.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 392,
+    "name": "Al Arab Israel",
+    "website": "https://alarab.com",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 393,
+    "name": "As Sennara",
+    "website": "https://sonara.net",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 394,
+    "name": "Kikar HaShabbat",
+    "website": "https://kikar.co.il",
+    "region": "Israel",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-86a43be3ed9d"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 395,
+    "name": "Behadrei Haredim",
+    "website": "https://bhol.co.il",
+    "region": "Israel",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 396,
+    "name": "Hamodia",
+    "website": "https://hamodia.com",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 397,
+    "name": "Sicha Mekomit (Local Call)",
+    "website": "https://mekomit.co.il",
+    "region": "Israel",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 398,
+    "name": "Shomrim",
+    "website": "https://shomrim.news",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 399,
+    "name": "Israel21c",
+    "website": "https://israel21c.org",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 400,
+    "name": "Israel Defense",
+    "website": "https://israeldefense.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 401,
+    "name": "The Media Line",
+    "website": "https://themedialine.org",
+    "region": "Israel",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-4f8268fb4b7f"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 402,
+    "name": "NoCamels",
+    "website": "https://nocamels.com",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 403,
+    "name": "Geektime",
+    "website": "https://geektime.co.il",
+    "region": "Israel",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 404,
+    "name": "CTech",
+    "website": "https://calcalistech.com",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 405,
+    "name": "Vesty",
+    "website": "https://vesty.co.il",
+    "region": "Israel",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 406,
+    "name": "Al-Ahram",
+    "website": "https://ahram.org.eg",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 407,
+    "name": "Ahram Online",
+    "website": "https://english.ahram.org.eg",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 408,
+    "name": "Al-Ahram Weekly",
+    "website": "https://weekly.ahram.org.eg",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 409,
+    "name": "Al-Ahram Hebdo",
+    "website": "https://hebdo.ahram.org.eg",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 410,
+    "name": "Al Masry Al Youm",
+    "website": "https://almasryalyoum.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 411,
+    "name": "Egypt Independent",
+    "website": "https://egyptindependent.com",
+    "region": "Egypt",
+    "status": "existing",
+    "sourceIds": [
+      "feed-f622fe3bde"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 412,
+    "name": "Youm7",
+    "website": "https://youm7.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 413,
+    "name": "Akhbar El Yom",
+    "website": "https://akhbarelyom.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 414,
+    "name": "Al Akhbar Egypt",
+    "website": "https://akhbarelyom.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 415,
+    "name": "Al Shorouk",
+    "website": "https://shorouknews.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 416,
+    "name": "Al Watan Egypt",
+    "website": "https://elwatannews.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 417,
+    "name": "Al Wafd",
+    "website": "https://alwafd.news",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 418,
+    "name": "Al Dostor Egypt",
+    "website": "https://dostor.org",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 419,
+    "name": "Al Gomhuria",
+    "website": "https://gomhuriaonline.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 420,
+    "name": "Al Messa",
+    "website": "https://almessa.gomhuriaonline.com",
+    "region": "Egypt",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-31d20f2bb559"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 421,
+    "name": "Al Bawaba News",
+    "website": "https://albawabhnews.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 422,
+    "name": "Masrawy",
+    "website": "https://masrawy.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 423,
+    "name": "Mada Masr",
+    "website": "https://madamasr.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 424,
+    "name": "Daily News Egypt",
+    "website": "https://dailynewsegypt.com",
+    "region": "Egypt",
+    "status": "existing",
+    "sourceIds": [
+      "feed-9ae87f3c28"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 425,
+    "name": "Egypt Today",
+    "website": "https://egypttoday.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 426,
+    "name": "Egyptian Streets",
+    "website": "https://egyptianstreets.com",
+    "region": "Egypt",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-7be5fe0a0814"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 427,
+    "name": "Al Mal News",
+    "website": "https://almalnews.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 428,
+    "name": "Al Borsa",
+    "website": "https://alborsaanews.com",
+    "region": "Egypt",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-7caff3c67a3e"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 429,
+    "name": "Enterprise Egypt",
+    "website": "https://enterprise.news",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 430,
+    "name": "Amwal Al Ghad",
+    "website": "https://amwalalghad.com",
+    "region": "Egypt",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-5ea714c95dd6"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 431,
+    "name": "Business Today Egypt",
+    "website": "https://businesstodayegypt.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 432,
+    "name": "Egypt Oil & Gas",
+    "website": "https://egyptoil-gas.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 433,
+    "name": "MENAbytes",
+    "website": "https://menabytes.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 434,
+    "name": "Cairo 24",
+    "website": "https://cairo24.com",
+    "region": "Egypt",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-7e716638781c"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 435,
+    "name": "Sada El Balad",
+    "website": "https://elbalad.news",
+    "region": "Egypt",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-b14a320c5e32"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 436,
+    "name": "Veto Gate",
+    "website": "https://vetogate.com",
+    "region": "Egypt",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-c09417f8cfaf"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 437,
+    "name": "El Fagr",
+    "website": "https://elfagr.org",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 438,
+    "name": "Al Manassa",
+    "website": "https://almanassa.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 439,
+    "name": "Middle East News Agency Egypt",
+    "website": "https://mena.org.eg",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 440,
+    "name": "Al Qahera News",
+    "website": "https://alqaheranews.net",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 441,
+    "name": "Extra News Egypt",
+    "website": "https://extranews.tv",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 442,
+    "name": "ON TV Egypt",
+    "website": "https://ontvtime.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 443,
+    "name": "Al Ghad TV",
+    "website": "https://alghad.tv",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 444,
+    "name": "El Nahar TV Egypt",
+    "website": "https://alnahar.tv",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 445,
+    "name": "CBC Egypt",
+    "website": "https://cbc-eg.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 446,
+    "name": "El Osboa",
+    "website": "https://elaosboa.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 447,
+    "name": "Al Masryoon",
+    "website": "https://almesryoon.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 448,
+    "name": "Ahl Masr",
+    "website": "https://ahlmasrnews.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 449,
+    "name": "Al Nahar Egypt",
+    "website": "https://alnaharegypt.com",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 450,
+    "name": "FilGoal",
+    "website": "https://filgoal.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 451,
+    "name": "YallaKora",
+    "website": "https://yallakora.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 452,
+    "name": "Watani",
+    "website": "https://watani.net",
+    "region": "Egypt",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 453,
+    "name": "Rassd News Network",
+    "website": "https://rassd.com",
+    "region": "Egypt",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 454,
+    "name": "Cyprus Mail",
+    "website": "https://cyprus-mail.com",
+    "region": "Cyprus",
+    "status": "existing",
+    "sourceIds": [
+      "feed-f443607970"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 455,
+    "name": "Phileleftheros (Philenews)",
+    "website": "https://philenews.com",
+    "region": "Cyprus",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 456,
+    "name": "Politis Cyprus",
+    "website": "https://politis.com.cy",
+    "region": "Cyprus",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-68a9c7751113"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 457,
+    "name": "Alithia Cyprus",
+    "website": "https://alithia.com.cy",
+    "region": "Cyprus",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 458,
+    "name": "Haravgi (Dialogos)",
+    "website": "https://dialogos.com.cy",
+    "region": "Cyprus",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-43d0105492d8"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 459,
+    "name": "Kathimerini Cyprus",
+    "website": "https://kathimerini.com.cy",
+    "region": "Cyprus",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 460,
+    "name": "Financial Mirror Cyprus",
+    "website": "https://financialmirror.com",
+    "region": "Cyprus",
+    "status": "existing",
+    "sourceIds": [
+      "feed-financialmirror-com-518646e059"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 461,
+    "name": "StockWatch Cyprus",
+    "website": "https://stockwatch.com.cy",
+    "region": "Cyprus",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 462,
+    "name": "In-Cyprus",
+    "website": "https://in-cyprus.philenews.com",
+    "region": "Cyprus",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 463,
+    "name": "Famagusta Gazette",
+    "website": "https://famagusta-gazette.com",
+    "region": "Cyprus",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-81f7e4373243"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 464,
+    "name": "Cyprus Business News",
+    "website": "https://cbn.com.cy",
+    "region": "Cyprus",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 465,
+    "name": "Cyprus News Agency (CNA)",
+    "website": "https://cna.org.cy",
+    "region": "Cyprus",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 466,
+    "name": "Kibris Gazetesi",
+    "website": "https://kibrisgazetesi.com",
+    "region": "Cyprus",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-6befb30c0296"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 467,
+    "name": "Kıbrıs Postası",
+    "website": "https://kibrispostasi.com",
+    "region": "Cyprus",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 468,
+    "name": "Yenidüzen",
+    "website": "https://yeniduzen.com",
+    "region": "Cyprus",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-0bff7a59170d"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 469,
+    "name": "Al-Monitor",
+    "website": "https://al-monitor.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 470,
+    "name": "Middle East Eye",
+    "website": "https://middleeasteye.net",
+    "region": "Regional / pan-Arab",
+    "status": "existing",
+    "sourceIds": [
+      "feed-d265be0ddc"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 471,
+    "name": "Middle East Monitor (MEMO)",
+    "website": "https://middleeastmonitor.com",
+    "region": "Regional / pan-Arab",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-08dd52d97dbf"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 472,
+    "name": "The New Arab",
+    "website": "https://newarab.com",
+    "region": "Regional / pan-Arab",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-7ddeebd266a0"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 473,
+    "name": "Al-Araby Al-Jadeed",
+    "website": "https://alaraby.co.uk",
+    "region": "Regional / pan-Arab",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-3e5c79d6dd24"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 474,
+    "name": "Al Quds Al Arabi",
+    "website": "https://alquds.co.uk",
+    "region": "Regional / pan-Arab",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 475,
+    "name": "Elaph",
+    "website": "https://elaph.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 476,
+    "name": "The Arab Weekly",
+    "website": "https://thearabweekly.com",
+    "region": "Regional / pan-Arab",
+    "status": "blocked",
+    "sourceIds": [],
+    "reason": "Publisher refused automated access (HTTP 403)"
+  },
+  {
+    "number": 477,
+    "name": "Zawya",
+    "website": "https://zawya.com",
+    "region": "Regional / pan-Arab",
+    "status": "reference_only",
+    "sourceIds": [],
+    "reason": "No usable public publisher feed verified"
+  },
+  {
+    "number": 478,
+    "name": "AGBI (Arabian Gulf Business Insight)",
+    "website": "https://agbi.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 479,
+    "name": "CNBC Arabia",
+    "website": "https://cnbcarabia.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 480,
+    "name": "Forbes Middle East",
+    "website": "https://forbesmiddleeast.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 481,
+    "name": "Gulf Intelligence",
+    "website": "https://gulfintelligence.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 482,
+    "name": "Amwaj.media",
+    "website": "https://amwaj.media",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 483,
+    "name": "Al Hurra",
+    "website": "https://alhurra.com",
+    "region": "Regional / pan-Arab",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-4bf36ae67190"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 484,
+    "name": "Al Mashhad TV",
+    "website": "https://almashhad.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 485,
+    "name": "Alaraby TV",
+    "website": "https://alaraby.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 486,
+    "name": "Al Araby 2",
+    "website": "https://alaraby2.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 487,
+    "name": "TRT Arabi",
+    "website": "https://trtarabi.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 488,
+    "name": "TRT World",
+    "website": "https://trtworld.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 489,
+    "name": "CNN Arabic",
+    "website": "https://arabic.cnn.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 490,
+    "name": "BBC News Arabic",
+    "website": "https://bbc.com/arabic",
+    "region": "Regional / pan-Arab",
+    "status": "reference_only",
+    "sourceIds": [],
+    "reason": "Reuse permission has not been established"
+  },
+  {
+    "number": 491,
+    "name": "France 24 Arabic",
+    "website": "https://france24.com/ar",
+    "region": "Regional / pan-Arab",
+    "status": "existing",
+    "sourceIds": [
+      "feed-ac192a3921"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 492,
+    "name": "Euronews Arabic",
+    "website": "https://arabic.euronews.com",
+    "region": "Regional / pan-Arab",
+    "status": "existing",
+    "sourceIds": [
+      "feed-euronews-com-32ebd9d2fc"
+    ],
+    "reason": "Already configured in the active catalogue"
+  },
+  {
+    "number": 493,
+    "name": "Independent Arabia",
+    "website": "https://independentarabia.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No usable current publisher RSS/Atom feed passed verification"
+  },
+  {
+    "number": 494,
+    "name": "Raseef22",
+    "website": "https://raseef22.net",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 495,
+    "name": "Daraj",
+    "website": "https://daraj.media",
+    "region": "Regional / pan-Arab",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-803b4c19a75f"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  },
+  {
+    "number": 496,
+    "name": "ARIJ",
+    "website": "https://arij.net",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 497,
+    "name": "New Lines Magazine",
+    "website": "https://newlinesmag.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 498,
+    "name": "Middle East Online",
+    "website": "https://middle-east-online.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 499,
+    "name": "Gulf States News",
+    "website": "https://gulfstatesnews.com",
+    "region": "Regional / pan-Arab",
+    "status": "unresolved",
+    "sourceIds": [],
+    "reason": "No public feed discovered from publisher or existing feed directories"
+  },
+  {
+    "number": 500,
+    "name": "Middle East Economic Survey (MEES)",
+    "website": "https://mees.com",
+    "region": "Regional / pan-Arab",
+    "status": "verified",
+    "sourceIds": [
+      "middle-east-174dd83aea02"
+    ],
+    "reason": "Verified public feed; awaiting the next production ingestion check"
+  }
+]

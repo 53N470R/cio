@@ -1,3 +1,4 @@
+import middleEastPublishers from "../../shared/middle-east-publishers.json";
 import { REQUIRED_PUBLISHERS } from "../../shared/required-publishers";
 import { sourceAvailability } from "../../shared/source-availability";
 import { INGESTION_POLICY } from "../../shared/ingestion-policy";
@@ -476,6 +477,22 @@ export function SourcesPage() {
             </p>
           );
         })}
+      </Panel>
+      <Panel title="Requested Middle East outlets" eyebrow="500 REQUESTED ENTRIES">
+        <p>Only configured feeds contribute to source totals. Reference links do not ingest news. New feeds join the daily 06:00 IST cycle; local verification does not guarantee provider access from Cloudflare.</p>
+        <details>
+          <summary>View all 500 outlets and connection status</summary>
+          {middleEastPublishers.map((publisher) => {
+            const feeds = (query.data ?? []).filter((source) => publisher.sourceIds.includes(source.id));
+            const available = feeds.some((source) => source.lastSuccess && source.lastAttempt && source.failures === 0);
+            const failed = feeds.some((source) => source.failures > 0);
+            return <p key={publisher.number}>
+              <a href={publisher.website} target="_blank" rel="noreferrer">{publisher.name}</a>
+              {" · "}{publisher.region}{" · "}
+              {available ? "Connected" : failed ? "Configured; latest production fetch failed" : publisher.sourceIds.length ? "Configured; awaiting successful production check" : `Reference only: ${publisher.reason}`}
+            </p>;
+          })}
+        </details>
       </Panel>
       {query.isPending ? (
         <Loading />
