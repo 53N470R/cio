@@ -38,8 +38,9 @@ export async function ingest(
   fetcher: FetcherFn = fetch,
   at = new Date().toISOString(),
   sourceLimit: number = INGESTION_POLICY.sourcesPerRun,
-  options: { concurrency?: number; shouldStop?: () => boolean; database?: Database } = {},
+  options: { concurrency?: number; shouldStop?: () => boolean; database?: Database; sourceIds?: string[] } = {},
 ) {
+  if (options.sourceIds && (!options.sourceIds.length || options.sourceIds.length > 20 || options.sourceIds.some(id => !SOURCE_BY_ID.has(id)))) throw new Error("Invalid source selection");
   const concurrency = Math.max(1, Math.min(32, Math.floor(options.concurrency ?? INGESTION_POLICY.concurrency)));
   const started = Date.now();
   const clock = () =>
@@ -70,7 +71,9 @@ export async function ingest(
       .prepare("INSERT INTO ingestion_runs(id,started_at) VALUES(?,?)")
       .bind(owner, at)
       .run();
-    const selectedHealth = await store.dueSourceHealth(at, sourceLimit);
+    const selectedHealth = options.sourceIds
+      ? await store.sourceHealth([...new Set(options.sourceIds)])
+      : await store.dueSourceHealth(at, sourceLimit);
     const health = new Map(selectedHealth.map((s) => [s.id, s]));
     const due = selectedHealth.map(state=>SOURCE_BY_ID.get(state.id)!).filter(
       (s) => s && (env.ENVIRONMENT !== "production" || newsRefreshDue(health.get(s.id), at)),

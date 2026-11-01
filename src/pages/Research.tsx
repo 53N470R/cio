@@ -629,10 +629,7 @@ export function SourcesPage() {
                 All {availability.totalFeeds} configured feed endpoints from{" "}
                 {availability.totalPublishers} publishers
                 are available through the paginated directory. News is served from stored records.
-                Feeds refresh every 6 hours; the scheduler checks eligibility
-                internally and processes due batches back to back, with a
-                maximum of 300 news feeds per scheduler tick. A full initial sweep
-                can take hours at this scale; retries and backoff can extend it. Provider failures remain visible.
+                News fetching starts daily at 9 am IST. The bounded free job processes a portion of due feeds each run; a full catalogue rotation can take multiple days. “Next eligible request” is the earliest permitted retry, not a reserved execution time. Provider failures and their actual check dates remain visible.
               </p>
               <p>
                 Coverage is an observed sample of central banks, regulators,

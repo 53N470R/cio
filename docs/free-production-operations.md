@@ -46,3 +46,7 @@ Migration 0009 indexes only unattempted, unprobed sources so even an empty first
 ## Daily schedule — 1 November 2026
 
 The GitHub workflow now starts daily at 09:00 IST. The website badge uses the same daily schedule. Feed minimum intervals remain six hours as eligibility/backoff settings, but do not trigger fetching independently; production Worker scheduling is disabled in GitHub mode. The job preserves its nine-minute refresh / twelve-minute total limit, so updating every catalogue source each day is not guaranteed. Existing history is retained. A live events API check on 1 November returned an event fetched on 1 November, so an individual source showing 27 October does not establish a site-wide ingestion stop.
+
+## Targeted source retry
+
+For an overdue individual feed, manually dispatch the daily workflow with the configured source ID in `source_ids` (maximum 20). This checks only selected feeds, respects eligibility/backoff and the shared ingestion lease, and exits after their batch instead of rotating through the catalogue. Input is passed as an environment value, never interpolated into shell code. No new database credential is required.

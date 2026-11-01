@@ -4,6 +4,11 @@ on:
     # 03:30 UTC = 09:00 IST daily. GitHub may delay scheduled starts.
     - cron: '30 3 * * *'
   workflow_dispatch:
+    inputs:
+      source_ids:
+        description: 'Optional configured source IDs, comma-separated (maximum 20); blank runs the normal daily batch'
+        required: false
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -27,3 +32,4 @@ jobs:
         env:
           TURSO_DATABASE_URL: libsql://cio-atlas-mehnats.aws-ap-south-1.turso.io
           TURSO_AUTH_TOKEN: ${{ secrets.CIO_INGESTION_TOKEN }}
+          CIO_SOURCE_IDS: ${{ inputs.source_ids }}

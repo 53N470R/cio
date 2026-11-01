@@ -8,7 +8,7 @@ import type { Env } from '../shared/types';
 
 // Node performs feed XML parsing/classification; Cloudflare serves stored data.
 // Bound work, leave unfinished sources due, and never clear last good data.
-export async function refreshWithinBudget(env: Env, maxMs = 9 * 60_000) {
+export async function refreshWithinBudget(env: Env, maxMs = 9 * 60_000, sourceIds?: string[]) {
   const end = Date.now() + Math.min(Math.max(0, maxMs), 9 * 60_000);
   let stopped = false;
   const stop = () => { stopped = true; };
@@ -30,7 +30,7 @@ export async function refreshWithinBudget(env: Env, maxMs = 9 * 60_000) {
     await Promise.all(['USD', 'INR'].map(currency => marketSeries(store, currency, '1900-01-01', new Date().toISOString().slice(0,10))));
     while (!budgetReached()) {
       const batch = await ingest(env, fetch, new Date().toISOString(), 96, {
-        concurrency: 32, shouldStop: budgetReached, database: db,
+        concurrency: 32, shouldStop: budgetReached, database: db, sourceIds,
       });
       total.batches++; total.checked += batch.checked;
       total.articles += batch.newArticles; total.events += batch.newEvents; total.failures += batch.failures;
@@ -40,7 +40,7 @@ export async function refreshWithinBudget(env: Env, maxMs = 9 * 60_000) {
         await new Promise(resolve => setTimeout(resolve, 5000));
         continue;
       }
-      if (batch.checked === 0) break;
+      if (batch.checked === 0 || sourceIds) break;
     }
     if (!total.checked && budgetReached()) throw Error("No ingestion progress within budget");
     total.budgetReached = budgetReached();
@@ -58,7 +58,8 @@ if (process.argv[1]?.endsWith('scheduled-ingestion.ts')) {
   } as Env;
   try {
     if (!env.TURSO_AUTH_TOKEN) throw Error('Missing ingestion credential');
-    const summary = await refreshWithinBudget(env);
+    const sourceIds = process.env.CIO_SOURCE_IDS?.trim() ? process.env.CIO_SOURCE_IDS.split(',').map(id => id.trim()) : undefined;
+    const summary = await refreshWithinBudget(env, undefined, sourceIds);
     console.log(JSON.stringify(summary));
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY,
       `## News refresh\n\nChecked: ${summary.checked}; new articles: ${summary.articles}; events: ${summary.events}; source failures: ${summary.failures}.\n\n${summary.budgetReached ? 'Free run budget reached. Unprocessed sources remain due; stored news stays available.' : 'Run completed.'}\n`);
