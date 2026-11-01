@@ -50,3 +50,7 @@ The GitHub workflow now starts daily at 09:00 IST. The website badge uses the sa
 ## Targeted source retry
 
 For an overdue individual feed, manually dispatch the daily workflow with the configured source ID in `source_ids` (maximum 20). This checks only selected feeds, respects eligibility/backoff and the shared ingestion lease, and exits after their batch instead of rotating through the catalogue. Input is passed as an environment value, never interpolated into shell code. No new database credential is required.
+
+## Freshness priority
+
+Normal daily runs attempt the original 116 investment feeds, verified availability replacement feeds and explicitly requested source IDs before advancing the global oldest-due queue. This prevents the large never-imported directory from starving core coverage. Priority batches share the existing nine-minute / query / write budget and obey provider backoff; the full directory is still a rotation, not a daily completeness guarantee.

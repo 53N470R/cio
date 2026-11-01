@@ -4,7 +4,19 @@ import { databaseFor } from '../worker/database';
 import { Store } from '../worker/store';
 import { marketSeries } from '../worker/market';
 import { MeteredDatabase } from './ingestion-budget';
+import { SOURCES, SOURCE_BY_ID } from '../worker/providers';
+import requestedIds from '../shared/requested-source-ids.json';
 import type { Env } from '../shared/types';
+
+// Core verified investment feeds and explicitly requested outlets get the first
+// turn each day; the global directory still advances through its due queue.
+export function dailyPrioritySources(): string[] {
+  return [...new Set([
+    ...SOURCES.slice(0,116).map(s=>s.id),
+    ...SOURCES.filter(s=>s.id.startsWith('availability-')).map(s=>s.id),
+    ...requestedIds,
+  ])].filter(id=>SOURCE_BY_ID.has(id));
+}
 
 // Node performs feed XML parsing/classification; Cloudflare serves stored data.
 // Bound work, leave unfinished sources due, and never clear last good data.
@@ -28,9 +40,13 @@ export async function refreshWithinBudget(env: Env, maxMs = 9 * 60_000, sourceId
     ]);
     // marketSeries retains its 24-hour stored-data freshness guard.
     await Promise.all(['USD', 'INR'].map(currency => marketSeries(store, currency, '1900-01-01', new Date().toISOString().slice(0,10))));
+    const priority = sourceIds ? [] : dailyPrioritySources();
+    let priorityOffset = 0;
     while (!budgetReached()) {
+      const priorityChunk = priority.slice(priorityOffset, priorityOffset + 96);
+      const selectedIds = sourceIds ?? (priorityChunk.length ? priorityChunk : undefined);
       const batch = await ingest(env, fetch, new Date().toISOString(), 96, {
-        concurrency: 32, shouldStop: budgetReached, database: db, sourceIds,
+        concurrency: 32, shouldStop: budgetReached, database: db, sourceIds: selectedIds,
       });
       total.batches++; total.checked += batch.checked;
       total.articles += batch.newArticles; total.events += batch.newEvents; total.failures += batch.failures;
@@ -40,7 +56,9 @@ export async function refreshWithinBudget(env: Env, maxMs = 9 * 60_000, sourceId
         await new Promise(resolve => setTimeout(resolve, 5000));
         continue;
       }
-      if (batch.checked === 0 || sourceIds) break;
+      if (sourceIds) break;
+      if (selectedIds) { priorityOffset += selectedIds.length; continue; }
+      if (batch.checked === 0) break;
     }
     if (!total.checked && budgetReached()) throw Error("No ingestion progress within budget");
     total.budgetReached = budgetReached();
@@ -59,6 +77,7 @@ if (process.argv[1]?.endsWith('scheduled-ingestion.ts')) {
   try {
     if (!env.TURSO_AUTH_TOKEN) throw Error('Missing ingestion credential');
     const sourceIds = process.env.CIO_SOURCE_IDS?.trim() ? process.env.CIO_SOURCE_IDS.split(',').map(id => id.trim()) : undefined;
+    if (sourceIds && sourceIds.length > 20) throw Error('Manual source selection exceeds budget');
     const summary = await refreshWithinBudget(env, undefined, sourceIds);
     console.log(JSON.stringify(summary));
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY,

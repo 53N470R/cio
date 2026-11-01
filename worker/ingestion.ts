@@ -40,7 +40,7 @@ export async function ingest(
   sourceLimit: number = INGESTION_POLICY.sourcesPerRun,
   options: { concurrency?: number; shouldStop?: () => boolean; database?: Database; sourceIds?: string[] } = {},
 ) {
-  if (options.sourceIds && (!options.sourceIds.length || options.sourceIds.length > 20 || options.sourceIds.some(id => !SOURCE_BY_ID.has(id)))) throw new Error("Invalid source selection");
+  if (options.sourceIds && (!options.sourceIds.length || options.sourceIds.length > 100 || options.sourceIds.some(id => !SOURCE_BY_ID.has(id)))) throw new Error("Invalid source selection");
   const concurrency = Math.max(1, Math.min(32, Math.floor(options.concurrency ?? INGESTION_POLICY.concurrency)));
   const started = Date.now();
   const clock = () =>
