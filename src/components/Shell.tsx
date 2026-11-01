@@ -289,6 +289,9 @@ export function Shell() {
           <span>
             CIO ATLAS <b>·</b> PRIVATE INVESTMENT INTELLIGENCE
           </span>
+          <a className="strr-product" href="https://strr.tech" target="_blank" rel="noreferrer">
+            © {new Date().getFullYear()} · an <strong>strr</strong> product
+          </a>
           <span>
             Observed coverage. Source-backed facts. Measured interpretation.
           </span>
