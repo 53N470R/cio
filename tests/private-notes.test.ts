@@ -434,3 +434,13 @@ test("private storage failures return a generic unavailable error with no SQL or
   assert.equal(response.status, 503);
   assert.ok(!(await response.text()).includes("do-not-expose"));
 });
+
+test('account-wide logout revokes all own sessions, preserves other owners and rejects CSRF', async()=>{
+ const {request,login}=await fixture();
+ const first=await login('jatin'),second=await login('jatin'),other=await login('jayesh');
+ assert.equal((await request('auth/logout-all',{method:'POST',cookie:first,origin:'https://attacker.example',body:{}})).status,403);
+ assert.equal((await request('auth/logout-all',{method:'POST',cookie:first,body:{}})).status,200);
+ for(const cookie of [first,second])assert.equal((await request('notes',{cookie})).status,401);
+ assert.equal((await request('notes',{cookie:other})).status,200);
+ assert.equal((await request('auth/logout-all',{method:'POST',body:{}})).status,401);
+});

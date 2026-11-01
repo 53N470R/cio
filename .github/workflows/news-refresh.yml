@@ -1,0 +1,29 @@
+name: Six-hour news refresh
+on:
+  schedule:
+    # UTC: corresponds to 06:00, 12:00, 18:00 and 00:00 IST.
+    - cron: '30 0,6,12,18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cio-news-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && vars.CIO_INGESTION_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Refresh due sources within the free run budget
+        run: node --import tsx scripts/scheduled-ingestion.ts
+        env:
+          TURSO_DATABASE_URL: libsql://cio-atlas-mehnats.aws-ap-south-1.turso.io
+          TURSO_AUTH_TOKEN: ${{ secrets.CIO_INGESTION_TOKEN }}

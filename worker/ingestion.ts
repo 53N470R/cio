@@ -1,6 +1,6 @@
 import { newsRefreshDue } from "./news-schedule";
 import { databaseFor } from "./database";
-import type { DatabaseStatement } from "../shared/database";
+import type { Database, DatabaseStatement } from "../shared/database";
 import type {
   Article,
   Env,
@@ -38,11 +38,13 @@ export async function ingest(
   fetcher: FetcherFn = fetch,
   at = new Date().toISOString(),
   sourceLimit: number = INGESTION_POLICY.sourcesPerRun,
+  options: { concurrency?: number; shouldStop?: () => boolean; database?: Database } = {},
 ) {
+  const concurrency = Math.max(1, Math.min(32, Math.floor(options.concurrency ?? INGESTION_POLICY.concurrency)));
   const started = Date.now();
   const clock = () =>
     new Date(Date.parse(at) + Date.now() - started).toISOString();
-  const db = databaseFor(env);
+  const db = options.database ?? databaseFor(env);
   const store = new Store(db, env.ENVIRONMENT === "production");
   const owner = crypto.randomUUID();
   const result = {
@@ -79,7 +81,7 @@ export async function ingest(
         ),
       )
       .slice(0, sourceLimit);
-    result.checked = due.length;
+    result.checked = 0;
 
     const fetchSource = async (
       source: SourceDefinition,
@@ -181,17 +183,19 @@ export async function ingest(
       return fetched;
     };
 
-    for (let i = 0; i < due.length; i += INGESTION_POLICY.concurrency) {
+    for (let i = 0; i < due.length; i += concurrency) {
+      if (options.shouldStop?.()) break;
       // Fetches have no database side effects. Settle every sibling before
       // persistence or releasing the shared cross-source deduplication lease.
       const settled = await Promise.allSettled(
-        due.slice(i, i + INGESTION_POLICY.concurrency).map(fetchSource),
+        due.slice(i, i + concurrency).map(fetchSource),
       );
       const rejected = settled.find((r) => r.status === "rejected");
       if (rejected?.status === "rejected") throw rejected.reason;
       const wave = settled.map(
         (r) => (r as PromiseFulfilledResult<FetchedSource>).value,
       );
+      result.checked += wave.length;
       const observed = wave.flatMap((s) => s.articles);
       const extracted = new Map(observed.map(article => [article, extractEvent(article)]));
       const policies = new Map(wave.map(fetched => [fetched.source.id, fetched.source.investmentOnly]));
@@ -338,7 +342,7 @@ export async function ingest(
           owner,
         ),
       db
-        .prepare("DELETE FROM source_fetches WHERE fetched_at<?")
+        .prepare("DELETE FROM source_fetches WHERE id IN (SELECT id FROM source_fetches WHERE fetched_at<? LIMIT 500)")
         .bind(new Date(Date.parse(at) - 30 * 864e5).toISOString()),
     ]);
     return result;

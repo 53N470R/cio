@@ -76,6 +76,7 @@ async function body<T extends z.ZodType>(
   }
 }
 app.post("/internal/ingest", async (c) => {
+  if (c.env.INGESTION_RUNNER === "github") return c.json({ error: "Not found" }, 404);
   const secret = c.env.TURSO_AUTH_TOKEN;
   if (
     !secret ||
@@ -96,6 +97,7 @@ app.post("/internal/ingest", async (c) => {
   );
 });
 app.post("/internal/check-feeds", async (c) => {
+  if (c.env.INGESTION_RUNNER === "github") return c.json({ error: "Not found" }, 404);
   const secret = c.env.TURSO_AUTH_TOKEN;
   if (
     !secret ||
@@ -266,9 +268,12 @@ app.use("/api/*", async (c, next) => {
   url.searchParams.sort();
   url.searchParams.set(
     "_cio_edge_cache",
-    `public-research-v1-${c.env.DATABASE_PROVIDER ?? "d1"}`,
+    `public-research-v2-${c.env.DATABASE_PROVIDER ?? "d1"}`,
   );
   const key = new Request(url.toString());
+  const staleUrl = new URL(url);
+  staleUrl.searchParams.set("_cio_edge_cache", url.searchParams.get("_cio_edge_cache") + "-stale-copy");
+  const staleKey = new Request(staleUrl);
   try {
     const hit = await cache.match(key);
     if (hit) return new Response(hit.body, hit);
@@ -278,13 +283,25 @@ app.use("/api/*", async (c, next) => {
   await next();
   if (c.res.status === 200) {
     const copy = new Response(c.res.clone().body, c.res);
-    copy.headers.set("Cache-Control", "public, max-age=60");
+    copy.headers.set("Cache-Control", "public, max-age=300");
     copy.headers.delete("Set-Cookie");
     try {
-      await cache.put(key, copy);
+      await cache.put(key, copy.clone());
+      copy.headers.set("Cache-Control", "public, max-age=86400");
+      await cache.put(staleKey, copy);
     } catch {
       /* Optional edge cache. */
     }
+  } else if (c.res.status >= 500) {
+    try {
+      const saved = await cache.match(staleKey);
+      if (saved) {
+        const response = new Response(saved.body, saved);
+        response.headers.set("X-CIO-Data-Stale", "1");
+        c.res = response;
+        return;
+      }
+    } catch { /* Preserve the original failure when no saved copy exists. */ }
   }
 });
 app.get("/api/dashboard", async (c) => {
@@ -615,6 +632,7 @@ app.onError((err, c) => {
 export default {
   fetch: app.fetch,
   scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext) {
+    if (env.INGESTION_RUNNER === "github") return;
     ctx.waitUntil(
       controller.cron === DAILY_REFRESH_CRON
         ? refreshCurrencies(new Store(databaseFor(env))).then(() => undefined)

@@ -226,6 +226,7 @@ export interface DailyBrief {
   questions: string[];
 }
 export interface Env {
+  INGESTION_RUNNER?: "cloudflare" | "github";
   API_RATE_LIMITER?: {
     limit(input: { key: string }): Promise<{ success: boolean }>;
   };

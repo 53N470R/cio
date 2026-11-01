@@ -32,9 +32,16 @@ import {
   classificationRules,
 } from "../../shared/domains";
 import type { EventList, MarketSeries } from "../../shared/types";
-import { api, invalidate, params, write } from "../api";
+import { api, invalidate, params, write, researchDataIsStale } from "../api";
 import { formatTime, usePreferences } from "../preferences";
 export function Shell() {
+  const [savedResearch, setSavedResearch] = useState(researchDataIsStale);
+  useEffect(() => {
+    const saved = () => setSavedResearch(true);
+    window.addEventListener("cio-research-stale", saved);
+    if (researchDataIsStale) saved();
+    return () => window.removeEventListener("cio-research-stale", saved);
+  }, []);
   const { value, set, syncError } = usePreferences();
   const [collapsed, setCollapsed] = useState(false),
     [mobile, setMobile] = useState(false),
@@ -232,15 +239,18 @@ export function Shell() {
             <AccountMenu />
           </div>
         </header>
+        {savedResearch && <div className="system-strip" role="status">
+          Showing saved research while updates are unavailable. Check the displayed publication and update dates.
+        </div>}
         <div className="system-strip">
           <span>
             <span
               className={`status-light ${healthy === availability.totalPublishers && healthy > 0 ? "" : "warning"}`}
             />
-            {sources.isError
+            {sources.isError && !sources.data
               ? "Source status unavailable — database request failed"
               : sources.data?.totalPublishers
-                ? `${healthy}/${availability.totalPublishers} publishers available`
+                ? `${healthy}/${availability.totalPublishers} publishers available${sources.isError ? " · saved status; refresh failed" : ""}`
                 : "Checking sources"}
             <span className="strip-divider">|</span>6h refresh
           </span>

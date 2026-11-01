@@ -18,7 +18,7 @@ type AccountContext = {
   openLogin: () => void;
   refresh: () => Promise<void>;
   registerFlush: (flush: (() => Promise<void>) | null) => void;
-  logout: () => Promise<void>;
+  logout: (everywhere?: boolean) => Promise<void>;
   busy: boolean;
   error: string;
 };
@@ -139,7 +139,7 @@ export function AccountProvider({ children }: { children: ReactNode }) {
       setBusy(false);
     }
   }
-  async function logout() {
+  async function logout(everywhere = false) {
     if (mutating.current) return;
     mutating.current = true;
     setBusy(true);
@@ -156,7 +156,7 @@ export function AccountProvider({ children }: { children: ReactNode }) {
           throw e;
       }
       ++generation.current;
-      await api("/auth/logout", { method: "POST", body: "{}" });
+      await api(everywhere ? "/auth/logout-all" : "/auth/logout", { method: "POST", body: "{}" });
       ++generation.current;
       assign(null);
       setChecking(false);
@@ -267,6 +267,9 @@ export function AccountMenu() {
             <button disabled={busy} onClick={() => void logout()}>
               {busy ? "Saving & logging out…" : "Log out"}
             </button>
+            <button disabled={busy} onClick={() => {
+              if (window.confirm("Log out of this account on every browser and device?")) void logout(true);
+            }}>Log out all devices</button>
             {error && (
               <p role="alert" className="account-error">
                 {error}

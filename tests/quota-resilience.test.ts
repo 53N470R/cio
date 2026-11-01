@@ -72,7 +72,7 @@ test("public research responses share a short edge cache while private mode neve
   const request = () => new Request("https://cio.example.org/api/sources?limit=60&status=all");
   const first = await worker.fetch(request(), env, {} as ExecutionContext);
   assert.equal(first.status, 200);
-  assert.equal(puts, 1);
+  assert.equal(puts, 2);
   const broken = {
     DB: {
       prepare() {
@@ -110,4 +110,22 @@ test("stored URLs can gain an event or a newly supported section without new ale
   const result = await new Store(db).events("", { domain: "family-offices" });
   assert.equal(result.total, 1);
   assert.ok(result.items[0].domains.includes("family-offices"));
+});
+
+test('public research falls back to marked saved data on database failure and never caches notebooks', async(t)=>{
+ const entries=new Map<string,Response>();
+ Object.defineProperty(globalThis,'caches',{configurable:true,value:{default:{
+  async match(r:Request){return entries.get(r.url)?.clone()},
+  async put(r:Request,res:Response){entries.set(r.url,res.clone())}
+ }}});t.after(()=>Reflect.deleteProperty(globalThis,'caches'));
+ const env={DB:testDatabase(),AUTH_MODE:'public',ENVIRONMENT:'production'} as Env;
+ const request=()=>new Request('https://cio.example.org/api/events?limit=1');
+ assert.equal((await worker.fetch(request(),env,{} as ExecutionContext)).status,200);
+ for(const key of entries.keys())if(!key.includes('stale-copy'))entries.delete(key);
+ const broken={...env,DB:{prepare(){throw Error('database offline')}}} as unknown as Env;
+ const fallback=await worker.fetch(request(),broken,{} as ExecutionContext);
+ assert.equal(fallback.status,200);assert.equal(fallback.headers.get('X-CIO-Data-Stale'),'1');
+ const before=entries.size;
+ assert.equal((await worker.fetch(new Request('https://cio.example.org/api/notes'),env,{} as ExecutionContext)).status,401);
+ assert.equal(entries.size,before);
 });

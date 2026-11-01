@@ -149,10 +149,10 @@ export class Store {
         limit,
         (page - 1) * limit,
       ),
-      this.db
+      Promise.resolve().then(() => this.db
         .prepare(`SELECT COUNT(*) total FROM events e WHERE ${sql}`)
         .bind(...args)
-        .first<number>("total"),
+        .first<number>("total")),
     ]);
     return { items: records(items), total: total ?? 0, page, limit };
   }

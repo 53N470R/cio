@@ -528,9 +528,12 @@ export function SourcesPage() {
           })}
         </details>
       </Panel>
-      {summary.isError ? <ErrorState error={summary.error} retry={()=>summary.refetch()} /> : query.isPending ? (
+      {((summary.isError && summary.data) || (query.isError && query.data)) && (
+        <p role="status" className="inline-alert">Showing saved source status because the latest refresh failed. Availability may have changed. <button className="text-button" onClick={() => {void summary.refetch(); void query.refetch();}}>Retry source refresh</button></p>
+      )}
+      {summary.isError && !summary.data ? <ErrorState error={summary.error} retry={()=>summary.refetch()} /> : query.isPending ? (
         <Loading />
-      ) : query.isError ? (
+      ) : query.isError && !query.data ? (
         <ErrorState error={query.error} />
       ) : (
         <>

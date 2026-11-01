@@ -18,6 +18,7 @@ export class ApiError extends Error {
     super(message);
   }
 }
+export let researchDataIsStale = false;
 export async function api<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(`/api${path}`, {
     credentials: "same-origin",
@@ -34,6 +35,10 @@ export async function api<T>(path: string, init?: RequestInit): Promise<T> {
         ((await response.json()) as { error?: string }).error ?? message;
     } catch {}
     throw new ApiError(response.status, message);
+  }
+  if (response.headers.get("X-CIO-Data-Stale") === "1") {
+    researchDataIsStale = true;
+    window.dispatchEvent(new Event("cio-research-stale"));
   }
   return response.json();
 }

@@ -10,12 +10,23 @@ export type FetcherFn = (
   input: string | URL | Request,
   init?: RequestInit,
 ) => Promise<Response>;
+// Static provider definitions are still untrusted network input. Never allow
+// a catalogue mistake to reach local services or leak URL credentials.
+export function publicProviderUrl(value: string): boolean {
+  try {
+    const u = new URL(value), host = u.hostname.toLowerCase().replace(/\.$/, "");
+    return ["http:", "https:"].includes(u.protocol) && !u.username && !u.password && !u.port &&
+      host.includes(".") && !/^[\d.]+$/.test(host) && !host.includes(":") &&
+      !/(?:^|\.)(?:localhost|local|internal|test|invalid)$/.test(host);
+  } catch { return false; }
+}
 export async function fetchBounded(
   url: string,
   init: RequestInit = {},
   fetcher: FetcherFn = fetch,
   attempts = 2,
 ): Promise<Response> {
+  if (!publicProviderUrl(url)) throw new Error("Unsafe provider URL");
   for (let i = 0; i < attempts; i++) {
     try {
       const r = await fetcher(url, {
@@ -46,6 +57,7 @@ export async function fetchBounded(
 export async function readBounded(
   response: Response,
   maxBytes = 1_500_000,
+  timeoutMs = 12000,
 ): Promise<string> {
   if (Number(response.headers.get("content-length") ?? 0) > maxBytes) {
     await response.body?.cancel();
@@ -53,10 +65,18 @@ export async function readBounded(
   }
   const reader = response.body?.getReader();
   if (!reader) return "";
+  let timer: ReturnType<typeof setTimeout>;
+  const deadline = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => {
+      reject(new Error("Provider response body timed out"));
+      void reader.cancel().catch(() => {});
+    }, timeoutMs);
+  });
+  try {
   const chunks: Uint8Array[] = [];
   let total = 0;
   for (;;) {
-    const { done, value } = await reader.read();
+    const { done, value } = await Promise.race([reader.read(), deadline]);
     if (done) break;
     total += value.byteLength;
     if (total > maxBytes) {
@@ -72,4 +92,5 @@ export async function readBounded(
     offset += chunk.length;
   }
   return new TextDecoder().decode(bytes);
+  } finally { clearTimeout(timer!); reader.releaseLock(); }
 }

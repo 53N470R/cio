@@ -354,6 +354,13 @@ export function createPrivateWorkspace(definitions: readonly NoteAccount[]) {
     setCookie(c, "", 0);
     return c.json({ ok: true });
   });
+  app.post("/api/auth/logout-all", async (c) => {
+    const s = (await session(c))!;
+    await body(c, 4096);
+    await databaseFor(c.env).prepare("DELETE FROM private_note_sessions WHERE user_id=?").bind(s.user_id).run();
+    setCookie(c, "", 0);
+    return c.json({ ok: true });
+  });
   app.get("/api/notes", async (c) => {
     const s = (await session(c))!,
       db = databaseFor(c.env);
