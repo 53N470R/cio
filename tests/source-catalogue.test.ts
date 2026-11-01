@@ -6,12 +6,14 @@ import { INGESTION_POLICY } from "../shared/ingestion-policy";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { SOURCES } from "../worker/providers";
+import { ARCHIVE_SOURCES } from "./helpers/archive-catalogue";
 import { Store } from "../worker/store";
 import { testDatabase } from "./helpers/sqlite";
 import { ingest } from "../worker/ingestion";
 import type { Env } from "../shared/types";
 
 test("catalogue has over ninety distinct publishers, unique endpoints and discovery evidence", () => {
+  const SOURCES = ARCHIVE_SOURCES;
   assert.ok(new Set(SOURCES.map((s) => s.publisherId)).size >= 91);
   assert.equal(new Set(SOURCES.map((s) => s.id)).size, SOURCES.length);
   assert.equal(new Set(SOURCES.map((s) => s.url)).size, SOURCES.length);
@@ -75,6 +77,7 @@ test("a publisher's teaser limit applies to stored excerpts while full-content f
 });
 
 test("historical catalogue entries retain successful dated production-parser evidence", async () => {
+  const SOURCES = ARCHIVE_SOURCES;
   const { readFile } = await import("node:fs/promises");
   const evidence = JSON.parse(
     await readFile(
@@ -156,6 +159,7 @@ test("historical catalogue entries retain successful dated production-parser evi
   }
 });
 test("expanded catalogue includes verified Middle East additions with distinct endpoints", () => {
+  const SOURCES = ARCHIVE_SOURCES;
   assert.ok(new Set(SOURCES.map((s) => s.publisherId)).size >= expansionEvidence.activePublishers);
   assert.equal(new Set(SOURCES.map((s) => s.url)).size, SOURCES.length);
   assert.ok(SOURCES.length > 2198);
@@ -262,6 +266,7 @@ test("source health reads mutable state without transferring static definitions 
 });
 
 test("new publisher evidence has one fresh, business-relevant primary feed per publisher", async () => {
+  const SOURCES = ARCHIVE_SOURCES;
   const { readFile } = await import("node:fs/promises");
   const { verifiedSources: checks } = JSON.parse(
     await readFile(

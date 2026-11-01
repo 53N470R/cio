@@ -1,21 +1,16 @@
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-const index=JSON.parse(await readFile(new URL('../worker/source-catalogue-index.json',import.meta.url),'utf8'));
-const sources=[];
-for(const file of index.files){
-  if(!/^\.\/source-catalogue(?:\/world-\d{3})?\.json$/.test(file))throw Error('Invalid catalogue shard path');
-  sources.push(...JSON.parse(await readFile(new URL('../worker/'+file,import.meta.url),'utf8')));
-}
-// The canonical metadata/export stays complete. The runtime shares policy and
-// discovery strings instead of repeating them in tens of thousands of literals.
-const world=sources.filter(source=>source.investmentOnly);
-const base=sources.filter(source=>!source.investmentOnly);
-if(base.length!==JSON.parse(await readFile(new URL('../worker/source-catalogue.json',import.meta.url),'utf8')).length)throw Error('Unexpected non-world catalogue shard');
+import {readActiveCatalogue} from './catalogue-input.mjs';
+const sources=await readActiveCatalogue();
+const baseIds=new Set(JSON.parse(await readFile(new URL('../worker/source-catalogue.json',import.meta.url),'utf8')).map(s=>s.id));
+const world=sources.filter(source=>!baseIds.has(source.id) && !source.id.startsWith('focus-'));
+const base=sources.filter(source=>baseIds.has(source.id) || source.id.startsWith('focus-'));
 const runtimeRoot=new URL('../worker/source-runtime/',import.meta.url);await mkdir(runtimeRoot,{recursive:true});
+await writeFile(new URL('base.json',runtimeRoot),JSON.stringify(base)+'\n');
 const variable=['id','publisherId','name','url','website','verifiedAt','discoveryUrl'];
 const defaults=Object.fromEntries(Object.entries(world[0]??{}).filter(([key])=>!variable.includes(key)));
 const discoveries=[],discoveryIds=new Map();
-const imports=['import type {SourceDefinition} from "../shared/types";','import base from "./source-catalogue.json";','import discoveries from "./source-runtime/discoveries.json";'];
+const imports=['import type {SourceDefinition} from "../shared/types";','import base from "./source-runtime/base.json";','import discoveries from "./source-runtime/discoveries.json";'];
 const expansions=[];
 for(let start=0;start<world.length;start+=1000){
  const rows=world.slice(start,start+1000).map(source=>{

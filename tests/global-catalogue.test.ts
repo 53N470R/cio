@@ -3,13 +3,16 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {SOURCES,SOURCE_BY_ID} from '../worker/providers';
+import {ARCHIVE_SOURCES,ARCHIVE_SOURCE_BY_ID} from './helpers/archive-catalogue';
 const read=async(path:string)=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'));
 test('global inventory has one real dated proof per added domain and retains the existing catalogue',async()=>{
  const evidence=await read('docs/source-evidence/2026-10-26-global-catalogue.json');
+ const SOURCES=ARCHIVE_SOURCES,SOURCE_BY_ID=ARCHIVE_SOURCE_BY_ID;
  assert.equal(new Set(SOURCES.map(s=>s.publisherId)).size,evidence.activePublishers);
  assert.equal(SOURCES.length,evidence.activeFeeds);
  const manifest=await read('worker/catalogue-manifest.json');
- assert.equal(createHash('sha256').update(JSON.stringify({registrationVersion:3,sources:SOURCES})).digest('hex'),manifest.revision,'Runtime reconstruction must preserve canonical registration order and values');
+ const active=await import('../worker/providers');
+ assert.equal(createHash('sha256').update(JSON.stringify({registrationVersion:3,sources:active.SOURCES})).digest('hex'),manifest.revision,'Active runtime reconstruction must preserve canonical order and values');
  assert.ok(evidence.activePublishers>48000&&evidence.activePublishers<50000);
  assert.equal(evidence.targetAchieved,false);
  assert.equal(evidence.basePublishers+evidence.addedPublishers,evidence.activePublishers);

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "focus-private-equity-wire",
+    "publisherId": "private-equity-wire",
+    "name": "Private Equity Wire",
+    "url": "https://www.privateequitywire.co.uk/feed/",
+    "website": "https://www.privateequitywire.co.uk/",
+    "discoveryUrl": "https://www.privateequitywire.co.uk/",
+    "verifiedAt": "2026-11-01T05:50:40.501Z",
+    "reliability": "editorial",
+    "intervalSeconds": 21600,
+    "contentPolicy": "Publicly distributed feed headlines, dates and original links only. Investment observations only; no feed excerpts, full article bodies or images. Editorial reporting is not official confirmation; access and reuse permissions can change.",
+    "excerptMaxCharacters": 0,
+    "directHeadlineLink": true,
+    "investmentOnly": true
+  }
+]

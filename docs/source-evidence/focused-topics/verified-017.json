@@ -1,0 +1,3875 @@
+[
+  {
+    "id": "feed-a757862513",
+    "publisherId": "publisher-phys-org-a757862513",
+    "name": "Phys.org - latest science and technology news stories",
+    "url": "https://phys.org/rss-feed/",
+    "website": "https://phys.org/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 721,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-a757862513",
+      "publisherId": "publisher-phys-org-a757862513",
+      "name": "Phys.org - latest science and technology news stories",
+      "url": "https://phys.org/rss-feed/",
+      "checkedAt": "2026-11-01T05:49:26.813Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T00:30:01.000Z",
+      "samples": [
+        {
+          "headline": "This oddball reflective lava world is challenging to understand",
+          "url": "https://phys.org/news/2026-10-oddball-lava-world.html",
+          "publishedAt": "2026-11-01T00:30:01.000Z"
+        },
+        {
+          "headline": "Looking for bats after dark can help science—and change how we see",
+          "url": "https://phys.org/news/2026-10-dark-science.html",
+          "publishedAt": "2026-10-31T22:30:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-93980e1413a4",
+    "publisherId": "publisher-globalnews-ca",
+    "name": ": Canada",
+    "url": "https://globalnews.ca/canada/feed/",
+    "website": "https://globalnews.ca",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1165,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-5000-93980e1413a4",
+      "publisherId": "publisher-globalnews-ca",
+      "name": ": Canada",
+      "url": "https://globalnews.ca/canada/feed/",
+      "checkedAt": "2026-11-01T05:37:03.612Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T23:35:43.000Z",
+      "samples": [
+        {
+          "headline": "Lions roar back, oust Roughriders from playoffs",
+          "url": "https://globalnews.ca/news/12128931/lions-roar-back-oust-roughriders-from-playoffs/",
+          "publishedAt": "2026-10-31T23:35:43.000Z"
+        },
+        {
+          "headline": "Canada echoes U.S. &#8216;mass casualty event&#8217; warning for Moscow",
+          "url": "https://globalnews.ca/news/12128764/mass-casualty-threat-russia/",
+          "publishedAt": "2026-10-31T18:16:50.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-f37b883098",
+    "publisherId": "publisher-timesofisrael-com-f37b883098",
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/feed/",
+    "website": "https://www.timesofisrael.com",
+    "topics": [],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 1176,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-f37b883098",
+      "publisherId": "publisher-timesofisrael-com-f37b883098",
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/feed/",
+      "checkedAt": "2026-11-01T05:37:03.784Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-11-01T04:31:13.000Z",
+      "samples": [
+        {
+          "headline": "FBI blames North Korea for stealing billions from world’s largest crypto firm",
+          "url": "https://www.timesofisrael.com/fbi-blames-north-korea-for-stealing-billions-from-worlds-largest-crypto-firm/",
+          "publishedAt": "2026-11-01T04:31:13.000Z"
+        },
+        {
+          "headline": "&#8216;Grasping at straws&#8217;: US judge throws out Trump suit against WSJ over",
+          "url": "https://www.timesofisrael.com/grasping-at-straws-us-judge-throws-out-trump-suit-against-wsj-over-epstein-letter/",
+          "publishedAt": "2026-11-01T04:13:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-ef83149dbb",
+    "publisherId": "publisher-allafrica-com-ef83149dbb",
+    "name": "AllAfrica Cameroon",
+    "url": "https://allafrica.com/tools/headlines/rdf/cameroon/headlines.rdf",
+    "website": "https://allafrica.com/cameroon/",
+    "topics": [
+      "venture-capital",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3172,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-ef83149dbb",
+      "publisherId": "publisher-allafrica-com-ef83149dbb",
+      "name": "AllAfrica Cameroon",
+      "url": "https://allafrica.com/tools/headlines/rdf/cameroon/headlines.rdf",
+      "checkedAt": "2026-11-01T05:37:04.013Z",
+      "ok": true,
+      "status": 200,
+      "items": 8,
+      "datedItems": 8,
+      "latest": "2026-10-29T05:23:00.000Z",
+      "samples": [
+        {
+          "headline": "Using Protective Orders to Prevent Gender-Based Violence in Cameroon",
+          "url": "https://allafrica.com/stories/202610290145.html",
+          "publishedAt": "2026-10-29T05:23:00.000Z"
+        },
+        {
+          "headline": "All of Africa Today - October 22, 2026",
+          "url": "https://allafrica.com/stories/202610220117.html",
+          "publishedAt": "2026-10-22T07:03:20.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-698ee14591",
+    "publisherId": "publisher-standard-co-uk-698ee14591",
+    "name": "Evening Standard",
+    "url": "https://www.standard.co.uk/rss",
+    "website": "https://www.standard.co.uk/rss",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1267,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-698ee14591",
+      "publisherId": "publisher-standard-co-uk-698ee14591",
+      "name": "Evening Standard",
+      "url": "https://www.standard.co.uk/rss",
+      "checkedAt": "2026-11-01T05:37:04.024Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T00:26:11.000Z",
+      "samples": [
+        {
+          "headline": "Healey hints manifesto pledge on young worker pay not certain before election",
+          "url": "https://www.standard.co.uk/news/politics/labour-john-healey-government-prime-minister-institute-for-fiscal-studies-b1303095.html",
+          "publishedAt": "2026-11-01T00:26:11.000Z"
+        },
+        {
+          "headline": "Burnham’s Government ‘failing’ to deliver change, SNP Westminster leader claims",
+          "url": "https://www.standard.co.uk/news/politics/andy-burnham-government-john-healey-wes-streeting-b1303115.html",
+          "publishedAt": "2026-11-01T00:01:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "availability-679a2bb6d471",
+    "publisherId": "publisher-techfundingnews-com-9524a0577d",
+    "name": "Tech Funding News",
+    "url": "https://techfundingnews.com/feed/",
+    "website": "https://techfundingnews.com/",
+    "topics": [
+      "venture-capital",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 29499,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "availability-679a2bb6d471",
+      "publisherId": "publisher-techfundingnews-com-9524a0577d",
+      "name": "Tech Funding News",
+      "url": "https://techfundingnews.com/feed/",
+      "checkedAt": "2026-11-01T05:49:26.847Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T12:29:21.000Z",
+      "samples": [
+        {
+          "headline": "20 DACH startups to watch, according to top European VCs",
+          "url": "https://techfundingnews.com/20-dach-startups-to-watch-according-to-top-european-vcs/",
+          "publishedAt": "2026-10-30T12:29:21.000Z"
+        },
+        {
+          "headline": "We have a non-compete. We’ll scrap it the day the law changes",
+          "url": "https://techfundingnews.com/uk-non-compete-ban-tem-ceo-joe-mcdonald/",
+          "publishedAt": "2026-10-30T10:36:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-94a5343795",
+    "publisherId": "publisher-producthunt-com-94a5343795",
+    "name": "Product Hunt — The best new products, every day",
+    "url": "https://www.producthunt.com/feed",
+    "website": "https://www.producthunt.com",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1347,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-94a5343795",
+      "publisherId": "publisher-producthunt-com-94a5343795",
+      "name": "Product Hunt — The best new products, every day",
+      "url": "https://www.producthunt.com/feed",
+      "checkedAt": "2026-11-01T05:37:04.346Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T04:20:01.000Z",
+      "samples": [
+        {
+          "headline": "WinnerAdSpy",
+          "url": "https://www.producthunt.com/products/winneradspy",
+          "publishedAt": "2026-09-22T08:35:26.000Z"
+        },
+        {
+          "headline": "CubbyPad",
+          "url": "https://www.producthunt.com/products/cubbypad",
+          "publishedAt": "2026-10-19T12:08:31.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-esquire-com-a740535058",
+    "publisherId": "publisher-esquire-com-d72bf05cbe",
+    "name": "News-Politics - Esquire",
+    "url": "https://www.esquire.com/rss/news-politics.xml",
+    "website": "https://www.esquire.com/news-politics/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1403,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-esquire-com-a740535058",
+      "publisherId": "publisher-esquire-com-d72bf05cbe",
+      "name": "News-Politics - Esquire",
+      "url": "https://www.esquire.com/rss/news-politics.xml",
+      "checkedAt": "2026-11-01T05:37:04.703Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T22:18:09.000Z",
+      "samples": [
+        {
+          "headline": "We’re Entering Election “Silly Season,” and It Sure Feels Especially Stupid This",
+          "url": "https://www.esquire.com/news-politics/politics/a74299737/midterms-silly-season-stupid-season-elections/",
+          "publishedAt": "2026-10-30T22:18:09.000Z"
+        },
+        {
+          "headline": "What Happens When You Take a Major GOP Donor and a Liberal",
+          "url": "https://www.esquire.com/news-politics/a74275941/texas-midterms-fly-fishing/",
+          "publishedAt": "2026-10-30T11:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-bf5ffcadf58af9ee",
+    "publisherId": "publisher-world-acf8a435cb430744cf9a",
+    "name": "Portland Oregon startups, tech, news, events, jobs, and community",
+    "url": "https://siliconflorist.com/feed/",
+    "website": "https://siliconflorist.com",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 33478,
+    "discoveryCategory": "Opinion",
+    "currentCheck": {
+      "id": "feed-world-bf5ffcadf58af9ee",
+      "publisherId": "publisher-world-acf8a435cb430744cf9a",
+      "name": "Portland Oregon startups, tech, news, events, jobs, and community",
+      "url": "https://siliconflorist.com/feed/",
+      "checkedAt": "2026-11-01T05:37:04.815Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T23:27:36.000Z",
+      "samples": [
+        {
+          "headline": "Oregon startup news for the week ending October 30, 2026",
+          "url": "https://siliconflorist.com/2026/10/30/oregon-startup-news-for-the-week-ending-october-30-2026/",
+          "publishedAt": "2026-10-30T23:27:36.000Z"
+        },
+        {
+          "headline": "Silicon Florist links arrangement for October 30, 2026",
+          "url": "https://siliconflorist.com/2026/10/30/silicon-florist-links-arrangement-for-october-30-2026/",
+          "publishedAt": "2026-10-30T17:23:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-9c4c3b10c0",
+    "publisherId": "publisher-upi-com-9c4c3b10c0",
+    "name": "UPI World News",
+    "url": "https://rss.upi.com/news/news.rss",
+    "website": "https://www.upi.com/",
+    "topics": [],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1453,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-9c4c3b10c0",
+      "publisherId": "publisher-upi-com-9c4c3b10c0",
+      "name": "UPI World News",
+      "url": "https://rss.upi.com/news/news.rss",
+      "checkedAt": "2026-11-01T05:37:04.859Z",
+      "ok": true,
+      "status": 200,
+      "items": 24,
+      "datedItems": 24,
+      "latest": "2026-11-01T02:34:26.000Z",
+      "samples": [
+        {
+          "headline": "Calif. Botox doctor gets 15 years for $45 million Medicare fraud",
+          "url": "https://www.upi.com/Top_News/US/2026/10/31/botox-medicare-fraud-sentenced/4251793499641/",
+          "publishedAt": "2026-11-01T02:34:26.000Z"
+        },
+        {
+          "headline": "Former Army contractor charged with leaking military information",
+          "url": "https://www.upi.com/Top_News/US/2026/10/31/military-leaked-information-charged/1461793497257/",
+          "publishedAt": "2026-11-01T01:49:26.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-093e6e4821",
+    "publisherId": "publisher-premiumtimesng-com-093e6e4821",
+    "name": "Premium Times Nigeria",
+    "url": "https://www.premiumtimesng.com/feed",
+    "website": "https://premiumtimesng.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3732,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-093e6e4821",
+      "publisherId": "publisher-premiumtimesng-com-093e6e4821",
+      "name": "Premium Times Nigeria",
+      "url": "https://www.premiumtimesng.com/feed",
+      "checkedAt": "2026-11-01T05:37:04.861Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-11-01T04:00:25.000Z",
+      "samples": [
+        {
+          "headline": "All you need to know about proposed law to regulate house rent",
+          "url": "https://www.premiumtimesng.com/features-and-interviews/921834-all-you-need-to-know-about-proposed-law-to-regulate-house-rent-in-abuja.html",
+          "publishedAt": "2026-11-01T04:00:25.000Z"
+        },
+        {
+          "headline": "Ebola: No new cases in Nigeria as two suspected cases in North-east",
+          "url": "https://www.premiumtimesng.com/health/health-news/921844-ebola-no-new-cases-in-nigeria-as-two-suspected-cases-in-north-east-test-negative.html",
+          "publishedAt": "2026-10-31T22:49:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-6286628d31",
+    "publisherId": "publisher-9to5mac-com-6286628d31",
+    "name": "9to5Mac",
+    "url": "https://9to5mac.com/feed/",
+    "website": "https://9to5mac.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1537,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-6286628d31",
+      "publisherId": "publisher-9to5mac-com-6286628d31",
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/feed/",
+      "checkedAt": "2026-11-01T05:37:05.014Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T19:49:44.000Z",
+      "samples": [
+        {
+          "headline": "Here’s how the new MacBook Pro and macOS 27 are optimized for",
+          "url": "https://9to5mac.com/2026/10/31/macbook-pro-touch-optimizations-macos-27-golden-gate/",
+          "publishedAt": "2026-10-31T19:49:44.000Z"
+        },
+        {
+          "headline": "Indie App Spotlight: &#8216;Pumpkin Lights&#8217; adds a fun jack-o-lantern to your Mac&#8217;s",
+          "url": "https://9to5mac.com/2026/10/31/pumpkin-lights-adds-a-fun-jack-o-lantern-to-your-macs-menu-bar/",
+          "publishedAt": "2026-10-31T19:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-geekwire-com-119694678a",
+    "publisherId": "publisher-geekwire-com-5f6c88e7e1",
+    "name": "GeekWire",
+    "url": "https://www.geekwire.com/feed/",
+    "website": "https://www.geekwire.com/",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2476,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-geekwire-com-119694678a",
+      "publisherId": "publisher-geekwire-com-5f6c88e7e1",
+      "name": "GeekWire",
+      "url": "https://www.geekwire.com/feed/",
+      "checkedAt": "2026-11-01T05:37:05.015Z",
+      "ok": true,
+      "status": 200,
+      "items": 35,
+      "datedItems": 35,
+      "latest": "2026-10-31T15:45:58.000Z",
+      "samples": [
+        {
+          "headline": "Microsoft’s big buyout, Amazon’s trillion-dollar future, and an AI wearable reviews our",
+          "url": "https://www.geekwire.com/2026/microsofts-big-buyout-amazons-trillion-dollar-future-and-an-ai-wearable-reviews-our-show/",
+          "publishedAt": "2026-10-31T15:45:58.000Z"
+        },
+        {
+          "headline": "Washington governor rips Microsoft over TV ad in leaked audio",
+          "url": "https://www.geekwire.com/2026/washington-governor-rips-microsoft-over-tv-ad-in-leaked-audio/",
+          "publishedAt": "2026-10-31T00:21:33.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-394b55bba5",
+    "publisherId": "publisher-businessnews-com-au-394b55bba5",
+    "name": "Business News - Latest Headlines",
+    "url": "https://www.businessnews.com.au/rssfeed/latest.rss",
+    "website": "https://www.businessnews.com.au/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 58520,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-394b55bba5",
+      "publisherId": "publisher-businessnews-com-au-394b55bba5",
+      "name": "Business News - Latest Headlines",
+      "url": "https://www.businessnews.com.au/rssfeed/latest.rss",
+      "checkedAt": "2026-11-01T05:49:26.867Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T04:35:37.000Z",
+      "samples": [
+        {
+          "headline": "Hancock pockets $2.8b as Rinehart slams ‘woke propaganda’",
+          "url": "https://www.businessnews.com.au/article/Hancock-pockets-28b-as-Rinehart-slams-woke-propaganda",
+          "publishedAt": "2026-10-31T04:35:37.000Z"
+        },
+        {
+          "headline": "At Close of Business podcast October 30 2026",
+          "url": "https://www.businessnews.com.au/article/At-Close-of-Business-podcast-October-30-2026",
+          "publishedAt": "2026-10-30T07:45:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-e785b53157",
+    "publisherId": "publisher-pnn-ps-e785b53157",
+    "name": "Palestine News Network",
+    "url": "https://english.pnn.ps/feed",
+    "website": "https://english.pnn.ps/feed",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Palestinian Territories",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 97018,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-e785b53157",
+      "publisherId": "publisher-pnn-ps-e785b53157",
+      "name": "Palestine News Network",
+      "url": "https://english.pnn.ps/feed",
+      "checkedAt": "2026-11-01T05:49:27.026Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T14:59:00.000Z",
+      "samples": [
+        {
+          "headline": "Despite Attacks and Obstacles, Palestinians Harvest 57% of Targeted Olive-Growing Land",
+          "url": "https://english.pnn.ps/news/48376",
+          "publishedAt": "2026-10-29T14:59:00.000Z"
+        },
+        {
+          "headline": "Israeli Military Operation Displaces 537 Families in Hebron, Causing Millions in Daily",
+          "url": "https://english.pnn.ps/news/48375",
+          "publishedAt": "2026-10-29T12:08:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "availability-c053addcb473",
+    "publisherId": "publisher-suntimes-com-2518d8ef16",
+    "name": "Chicago Sun-Times",
+    "url": "https://chicago.suntimes.com/rss/index.xml",
+    "website": "https://chicago.suntimes.com/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1740,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "availability-c053addcb473",
+      "publisherId": "publisher-suntimes-com-2518d8ef16",
+      "name": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/rss/index.xml",
+      "checkedAt": "2026-11-01T05:37:05.396Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:01:00.000Z",
+      "samples": [
+        {
+          "headline": "Horoscope for Sunday, November 01, 2026",
+          "url": "https://chicago.suntimes.com/horoscopes/2026/11/01/horoscopes-today-sunday-november-01-2026",
+          "publishedAt": "2026-11-01T05:01:00.000Z"
+        },
+        {
+          "headline": "1 killed, two wounded in North Lawndale shooting",
+          "url": "https://chicago.suntimes.com/crime/2026/10/31/1-killed-two-wounded-in-north-lawndale-shooting",
+          "publishedAt": "2026-11-01T03:11:15.192Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-384397b2a964",
+    "publisherId": "publisher-newsru-co-il",
+    "name": "Newsru Израиль :: Все новости",
+    "url": "https://www.newsru.co.il/il/www/news/all",
+    "website": "https://www.newsru.co.il",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 26071,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-expand-384397b2a964",
+      "publisherId": "publisher-newsru-co-il",
+      "name": "Newsru Израиль :: Все новости",
+      "url": "https://www.newsru.co.il/il/www/news/all",
+      "checkedAt": "2026-11-01T05:49:27.250Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-11-01T05:46:35.000Z",
+      "samples": [
+        {
+          "headline": "Бензин в Израиле подешевел на 42 агоры, но уже 5 ноября подорожает",
+          "url": "https://www.newsru.co.il/finance/1nov2026/benzin_115.html",
+          "publishedAt": "2026-11-01T05:46:35.000Z"
+        },
+        {
+          "headline": "Забастовки против поставок оружия Израилю прошли более чем в 100 портах мира",
+          "url": "https://www.newsru.co.il/finance/1nov2026/ports_114.html",
+          "publishedAt": "2026-11-01T05:32:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5331659d83",
+    "publisherId": "publisher-indiatoday-in-5331659d83",
+    "name": "India Today",
+    "url": "https://www.indiatoday.in/rss/home",
+    "website": "https://www.indiatoday.in",
+    "topics": [
+      "gcc-india",
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1802,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-5331659d83",
+      "publisherId": "publisher-indiatoday-in-5331659d83",
+      "name": "India Today",
+      "url": "https://www.indiatoday.in/rss/home",
+      "checkedAt": "2026-11-01T05:49:27.287Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:41:00.000Z",
+      "samples": [
+        {
+          "headline": "After meeting Mamata, Dipke says CJP to skip INDIA bloc rally: We're",
+          "url": "https://www.indiatoday.in/india/story/cjp-abhijeet-dipke-meets-mamata-banerjee-delhi-backs-india-bloc-vote-chori-rally-but-refuses-to-join-protest-at-ramlila-maidan-3029609-2026-10-31",
+          "publishedAt": "2026-10-31T17:24:12.000Z"
+        },
+        {
+          "headline": "40 villas, Rs 1.8 crore rent: Rajasthan IAS-IPS couple faces corruption probe",
+          "url": "https://www.indiatoday.in/india/story/rajasthan-ias-ips-couple-corruption-probe-40-villas-cottages-deal-3029624-2026-10-31",
+          "publishedAt": "2026-10-31T18:02:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e57863a013dc05cc",
+    "publisherId": "publisher-world-1134e072db8b01478235",
+    "name": "Office of the Governor of Georgia",
+    "url": "https://gov.georgia.gov/rss.xml",
+    "website": "https://gov.georgia.gov/",
+    "topics": [
+      "sovereign-wealth",
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2895,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-e57863a013dc05cc",
+      "publisherId": "publisher-world-1134e072db8b01478235",
+      "name": "Office of the Governor of Georgia",
+      "url": "https://gov.georgia.gov/rss.xml",
+      "checkedAt": "2026-11-01T05:49:27.308Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-24T12:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Gov. Kemp: Audi AG Selects Georgia to Invest $4 Billion in First",
+          "url": "https://gov.georgia.gov/press-releases/2026-10-24/gov-kemp-audi-ag-selects-georgia-invest-4-billion-first-us-manufacturing",
+          "publishedAt": "2026-10-24T12:00:00.000Z"
+        },
+        {
+          "headline": "Gov. Kemp Extends Suspension of State Gas Tax",
+          "url": "https://gov.georgia.gov/press-releases/2026-10-24/gov-kemp-extends-suspension-state-gas-tax",
+          "publishedAt": "2026-10-24T12:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0e2bbddadc573116",
+    "publisherId": "publisher-world-fd51713b32cec0c52fab",
+    "name": "Hello UAE",
+    "url": "https://helloo.ae/feed/",
+    "website": "https://helloo.ae",
+    "topics": [
+      "gcc-india",
+      "real-estate-infrastructure",
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Opinion",
+    "currentCheck": {
+      "id": "feed-world-0e2bbddadc573116",
+      "publisherId": "publisher-world-fd51713b32cec0c52fab",
+      "name": "Hello UAE",
+      "url": "https://helloo.ae/feed/",
+      "checkedAt": "2026-11-01T05:49:27.331Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T06:05:50.000Z",
+      "samples": [
+        {
+          "headline": "Guest Posting for Ecommerce SEO: where it fits",
+          "url": "https://helloo.ae/guest-posting-for-ecommerce-seo-where-it-fits/",
+          "publishedAt": "2026-10-28T06:05:50.000Z"
+        },
+        {
+          "headline": "Best Cat Calming Pheromone Sprays and Diffusers for Stress Relief",
+          "url": "https://helloo.ae/best-cat-calming-pheromone-sprays-and-diffusers-for-stress-relief/",
+          "publishedAt": "2026-10-28T05:58:46.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-c87d4ffe36",
+    "publisherId": "publisher-newrepublic-com-c87d4ffe36",
+    "name": "New Republic",
+    "url": "https://newrepublic.com/rss.xml",
+    "website": "https://newrepublic.com",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1871,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-c87d4ffe36",
+      "publisherId": "publisher-newrepublic-com-c87d4ffe36",
+      "name": "New Republic",
+      "url": "https://newrepublic.com/rss.xml",
+      "checkedAt": "2026-11-01T05:49:27.506Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T10:00:00.000Z",
+      "samples": [
+        {
+          "headline": "The Clear, Obvious Lesson for Democrats in Lula’s Victory in Brazil",
+          "url": "https://newrepublic.com/post/217405/lesson-democrats-lula-victory-brazil",
+          "publishedAt": "2026-10-31T10:00:00.000Z"
+        },
+        {
+          "headline": "What’s the Secret to These Southern Democrats’ Success?",
+          "url": "https://newrepublic.com/article/217382/cooper-ossoff-big-leads-midterms",
+          "publishedAt": "2026-10-31T10:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4667e64c2431728d",
+    "publisherId": "publisher-world-32274e32b6fbbb73f933",
+    "name": "capitalandmain.com",
+    "url": "https://capitalandmain.com/feed",
+    "website": "https://capitalandmain.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 43831,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-4667e64c2431728d",
+      "publisherId": "publisher-world-32274e32b6fbbb73f933",
+      "name": "capitalandmain.com",
+      "url": "https://capitalandmain.com/feed",
+      "checkedAt": "2026-11-01T05:49:27.827Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T18:06:54.000Z",
+      "samples": [
+        {
+          "headline": "Can an Independent State Senate Candidate Turn Pennsylvania Blue?",
+          "url": "https://capitalandmain.com/can-an-independent-state-senate-candidate-turn-pennsylvania-blue",
+          "publishedAt": "2026-10-30T18:06:54.000Z"
+        },
+        {
+          "headline": "Where The Candidates for New Mexico Governor Stand on Oil and Gas",
+          "url": "https://capitalandmain.com/where-the-candidates-for-new-mexico-governor-stand-on-oil-and-gas",
+          "publishedAt": "2026-10-29T18:31:46.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-4bdd1b6b9e",
+    "publisherId": "publisher-theage-com-au-4bdd1b6b9e",
+    "name": "The Age",
+    "url": "https://www.theage.com.au/rss/feed.xml",
+    "website": "https://www.theage.com.au/rss/feed.xml",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1889,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-4bdd1b6b9e",
+      "publisherId": "publisher-theage-com-au-4bdd1b6b9e",
+      "name": "The Age",
+      "url": "https://www.theage.com.au/rss/feed.xml",
+      "checkedAt": "2026-11-01T05:49:27.933Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:46:00.000Z",
+      "samples": [
+        {
+          "headline": "Walters insists Latrell isn’t the Kangaroos’ forgotten man",
+          "url": "https://www.theage.com.au/sport/nrl/walters-insists-latrell-isn-t-the-kangaroos-forgotten-man-20261101-p61adg.html?ref=rss",
+          "publishedAt": "2026-11-01T05:46:00.000Z"
+        },
+        {
+          "headline": "Soaring jet fuel prices are a headwind for Australia’s newest airport",
+          "url": "https://www.theage.com.au/business/companies/soaring-jet-fuel-prices-are-a-headwind-for-australia-s-newest-airport-20261101-p61a2j.html?ref=rss",
+          "publishedAt": "2026-11-01T05:44:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-93359a8d97c607df",
+    "publisherId": "publisher-world-0d82da86eb21ca87bb58",
+    "name": "Osgoode Digital Commons",
+    "url": "https://digitalcommons.osgoode.yorku.ca/recent.rss",
+    "website": "https://digitalcommons.osgoode.yorku.ca",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1900,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-93359a8d97c607df",
+      "publisherId": "publisher-world-0d82da86eb21ca87bb58",
+      "name": "Osgoode Digital Commons",
+      "url": "https://digitalcommons.osgoode.yorku.ca/recent.rss",
+      "checkedAt": "2026-11-01T05:49:28.349Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T17:18:22.000Z",
+      "samples": [
+        {
+          "headline": "The 'Canada Brand' in Africa: Human Rights and Environmental Conflict in Extractive",
+          "url": "https://digitalcommons.osgoode.yorku.ca/all_papers/430",
+          "publishedAt": "2026-10-30T17:18:22.000Z"
+        },
+        {
+          "headline": "A Vision for Access to Justice: Towards Justice as a Common Good",
+          "url": "https://digitalcommons.osgoode.yorku.ca/all_papers/429",
+          "publishedAt": "2026-10-28T15:28:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2b273c1989749901",
+    "publisherId": "publisher-world-a59636b3865e803c9dd6",
+    "name": "Food+Tech Connect",
+    "url": "https://foodtechconnect.com/feed/",
+    "website": "https://foodtechconnect.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 27965,
+    "discoveryCategory": "Opinion",
+    "currentCheck": {
+      "id": "feed-world-2b273c1989749901",
+      "publisherId": "publisher-world-a59636b3865e803c9dd6",
+      "name": "Food+Tech Connect",
+      "url": "https://foodtechconnect.com/feed/",
+      "checkedAt": "2026-11-01T05:49:28.378Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-31T20:34:39.000Z",
+      "samples": [
+        {
+          "headline": "Gewinnreiche Kombinationen mit chicken-road-slot.com.de führen zu mehr Küken, während Raubtiere lauern",
+          "url": "https://foodtechconnect.com/2026/10/31/gewinnreiche-kombinationen-mit-chicken-road-58179/",
+          "publishedAt": "2026-10-31T20:34:39.000Z"
+        },
+        {
+          "headline": "Avventura e nervi dacciaio con ChickenRoad Game, la sfida che mette alla",
+          "url": "https://foodtechconnect.com/2026/10/31/avventura-e-nervi-dacciaio-con-chickenroad-g-79059/",
+          "publishedAt": "2026-10-31T20:33:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-ea7a3ac057",
+    "publisherId": "publisher-sbs-com-au-ea7a3ac057",
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/feed",
+    "website": "https://www.sbs.com.au/news",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1917,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-ea7a3ac057",
+      "publisherId": "publisher-sbs-com-au-ea7a3ac057",
+      "name": "SBS News",
+      "url": "https://www.sbs.com.au/news/feed",
+      "checkedAt": "2026-11-01T05:49:28.379Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-08-26T02:04:02.000Z",
+      "samples": [
+        {
+          "headline": "Meta touted its teen safety tool. What it didn't mention was that",
+          "url": "https://www.sbs.com.au/news/article/meta-touted-teen-safety-tool-barely-anyone-using-it/brm5k3tng",
+          "publishedAt": "2026-08-26T02:04:02.000Z"
+        },
+        {
+          "headline": "The Queen of Country: Dolly Parton's life in pictures",
+          "url": "https://www.sbs.com.au/news/article/dolly-parton-life-in-pictures/oyicxx2mn",
+          "publishedAt": "2026-08-26T00:13:30.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-eeb27cd523",
+    "publisherId": "publisher-follow-it-eeb27cd523",
+    "name": "Ambergris Today",
+    "url": "https://follow.it/ambergris-today/rss",
+    "website": "https://follow.it/ambergris-today",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3055,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-eeb27cd523",
+      "publisherId": "publisher-follow-it-eeb27cd523",
+      "name": "Ambergris Today",
+      "url": "https://follow.it/ambergris-today/rss",
+      "checkedAt": "2026-11-01T05:49:28.435Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T01:44:04.000Z",
+      "samples": [
+        {
+          "headline": "Mayor Wally Makes Clarification About New San Pedro Airport",
+          "url": "https://api.follow.it/track-rss-story-click/v3/wT6NEu6YK0pt8De714btpLwVIRwe573-",
+          "publishedAt": "2026-10-30T01:44:04.000Z"
+        },
+        {
+          "headline": "New Publics Development to Bring Shopping, Business Spaces and Apartments to San",
+          "url": "https://api.follow.it/track-rss-story-click/v3/wT6NEu6YK0r-L6UM6jCu5OPQMlms_CDK",
+          "publishedAt": "2026-10-28T18:18:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-1d5e4da17f",
+    "publisherId": "publisher-androidauthority-com-1d5e4da17f",
+    "name": "Android Authority",
+    "url": "https://www.androidauthority.com/feed/",
+    "website": "https://www.androidauthority.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1951,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-1d5e4da17f",
+      "publisherId": "publisher-androidauthority-com-1d5e4da17f",
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/feed/",
+      "checkedAt": "2026-11-01T05:49:28.436Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T11:30:29.000Z",
+      "samples": [
+        {
+          "headline": "The Anker MagGo Power Bank 2 Pro is brilliant, but not for",
+          "url": "https://www.androidauthority.com/anker-maggo-power-bank-2-pro-review-3725445/",
+          "publishedAt": "2026-10-31T11:30:29.000Z"
+        },
+        {
+          "headline": "This Niagara-inspired launcher could (eventually) be better than the original",
+          "url": "https://www.androidauthority.com/niagara-launcher-vs-victoria-launcher-3728983/",
+          "publishedAt": "2026-10-31T11:00:58.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-haproxy-com-5540fe227d",
+    "publisherId": "publisher-haproxy-com-8bbbb9825f",
+    "name": "HAProxy Technologies",
+    "url": "https://www.haproxy.com/feed",
+    "website": "https://www.haproxy.com/feed",
+    "topics": [
+      "real-estate-infrastructure",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1952,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-haproxy-com-5540fe227d",
+      "publisherId": "publisher-haproxy-com-8bbbb9825f",
+      "name": "HAProxy Technologies",
+      "url": "https://www.haproxy.com/feed",
+      "checkedAt": "2026-11-01T05:49:28.507Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 7,
+      "latest": "2026-10-28T03:00:00.000Z",
+      "samples": [
+        {
+          "headline": "HAProxy is not vulnerable to HTTP2Shell (CVE-2026-111497)",
+          "url": "https://www.haproxy.com/blog/haproxy-is-not-vulnerable-to-http2shell-cve-2026-111497",
+          "publishedAt": "2026-10-28T03:00:00.000Z"
+        },
+        {
+          "headline": "October 2026 - CVE Security Bulletin",
+          "url": "https://www.haproxy.com/blog/october-2026-cve-security-bulletin",
+          "publishedAt": "2026-10-27T14:43:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-home-blog-205acc1ddb",
+    "publisherId": "publisher-home-blog-56a16e1a92",
+    "name": "Fixator Press",
+    "url": "https://fixatorpress.home.blog/feed/",
+    "website": "https://fixatorpress.home.blog",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1961,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-home-blog-205acc1ddb",
+      "publisherId": "publisher-home-blog-56a16e1a92",
+      "name": "Fixator Press",
+      "url": "https://fixatorpress.home.blog/feed/",
+      "checkedAt": "2026-11-01T05:49:28.546Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-26T20:40:29.000Z",
+      "samples": [
+        {
+          "headline": "National Boulevard by James Croal Jackson",
+          "url": "https://fixatorpress.home.blog/2026/10/26/national-boulevard-by-james-croal-jackson/",
+          "publishedAt": "2026-10-26T20:40:29.000Z"
+        },
+        {
+          "headline": "Shapes by Tazeen Erum",
+          "url": "https://fixatorpress.home.blog/2026/10/26/shapes-by-tazeen-erum/",
+          "publishedAt": "2026-10-26T20:16:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-risky-biz-23bcea87ba",
+    "publisherId": "publisher-risky-biz-d057f9032f",
+    "name": "Risky Business Media",
+    "url": "https://risky.biz/rss.xml",
+    "website": "https://risky.biz/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 46491,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-risky-biz-23bcea87ba",
+      "publisherId": "publisher-risky-biz-d057f9032f",
+      "name": "Risky Business Media",
+      "url": "https://risky.biz/rss.xml",
+      "checkedAt": "2026-11-01T05:49:28.651Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T02:07:09.000Z",
+      "samples": [
+        {
+          "headline": "Billions stolen in Binance hack",
+          "url": "https://risky.biz/RBNEWS627/",
+          "publishedAt": "2026-10-30T02:07:09.000Z"
+        },
+        {
+          "headline": "Snake Oilers: Minimal.dev, Request Rocket and TRM Labs",
+          "url": "https://risky.biz/SNAKEOILERS24PT2/",
+          "publishedAt": "2026-10-30T00:34:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-d265be0ddc",
+    "publisherId": "publisher-middleeasteye-net-d265be0ddc",
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/rss",
+    "website": "https://www.middleeasteye.net/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 3192,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-d265be0ddc",
+      "publisherId": "publisher-middleeasteye-net-d265be0ddc",
+      "name": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/rss",
+      "checkedAt": "2026-11-01T05:49:28.660Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:42:17.000Z",
+      "samples": [
+        {
+          "headline": "Iran to receive Russian Su-35 jets after war ends, IRGC says",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-receive-russian-su-35-jets-after-war-ends-irgc-says",
+          "publishedAt": "2026-11-01T05:42:17.000Z"
+        },
+        {
+          "headline": "Three civilians injured in Saudi-coalition air raids on Hodeidah, Houthis say",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-civilians-injured-saudi-coalition-air-raids-hodeidah-houthis-say",
+          "publishedAt": "2026-11-01T05:06:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c91eb15af6d10e39",
+    "publisherId": "publisher-world-848e325291f171fd0dae",
+    "name": "الإخبارية السورية",
+    "url": "https://alikhbariah.com/feed/",
+    "website": "https://alikhbariah.com/",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": true,
+    "country": "Syria",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 690545,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-c91eb15af6d10e39",
+      "publisherId": "publisher-world-848e325291f171fd0dae",
+      "name": "الإخبارية السورية",
+      "url": "https://alikhbariah.com/feed/",
+      "checkedAt": "2026-11-01T05:49:28.758Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:20:29.000Z",
+      "samples": [
+        {
+          "headline": "حالة عدم استقرار جوي تؤثر في البلاد وهطولات غزيرة في مناطق متفرقة",
+          "url": "https://alikhbariah.com/%d8%ad%d8%a7%d9%84%d8%a9-%d8%b9%d8%af%d9%85-%d8%a7%d8%b3%d8%aa%d9%82%d8%b1%d8%a7%d8%b1-%d8%ac%d9%88%d9%8a-%d8%aa%d8%a4%d8%ab%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%a8%d9%84%d8%a7%d8%af-%d9%88%d9%87%d8%b7/",
+          "publishedAt": "2026-11-01T05:20:29.000Z"
+        },
+        {
+          "headline": "إنجاز 44 بالمئة من أعمال إعادة تأهيل جسر السياسية في دير الزور",
+          "url": "https://alikhbariah.com/%d8%a5%d9%86%d8%ac%d8%a7%d8%b2-44-%d8%a8%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d9%85%d9%86-%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a5%d8%b9%d8%a7%d8%af%d8%a9-%d8%aa%d8%a3%d9%87%d9%8a%d9%84-%d8%ac%d8%b3%d8%b1/",
+          "publishedAt": "2026-11-01T02:21:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5bad11419d",
+    "publisherId": "publisher-sandiegouniontribune-com-5bad11419d",
+    "name": "The San Diego Union-Tribune",
+    "url": "https://www.sandiegouniontribune.com/feed/atom/",
+    "website": "https://www.sandiegouniontribune.com",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2056,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-5bad11419d",
+      "publisherId": "publisher-sandiegouniontribune-com-5bad11419d",
+      "name": "The San Diego Union-Tribune",
+      "url": "https://www.sandiegouniontribune.com/feed/atom/",
+      "checkedAt": "2026-11-01T05:49:28.852Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T03:30:24.000Z",
+      "samples": [
+        {
+          "headline": "Tom Krasovic: Stone Saunders solid as a rock in win over Washington",
+          "url": "https://www.sandiegouniontribune.com/2026/10/31/tom-krasovic-stone-saunders-solid-as-a-rock-in-win-over-washington-state/",
+          "publishedAt": "2026-11-01T03:30:24.000Z"
+        },
+        {
+          "headline": "Aztecs scare up a win over Washington State",
+          "url": "https://www.sandiegouniontribune.com/2026/10/31/aztecs-find-a-way-to-scare-up-a-win-over-washington-state/",
+          "publishedAt": "2026-11-01T02:22:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-f07eb9d862",
+    "publisherId": "publisher-architecturaldigest-com-f07eb9d862",
+    "name": "Architectural Digest",
+    "url": "https://www.architecturaldigest.com/feed/rss",
+    "website": "https://www.architecturaldigest.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2089,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-f07eb9d862",
+      "publisherId": "publisher-architecturaldigest-com-f07eb9d862",
+      "name": "Architectural Digest",
+      "url": "https://www.architecturaldigest.com/feed/rss",
+      "checkedAt": "2026-11-01T05:49:29.036Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T16:57:07.000Z",
+      "samples": [
+        {
+          "headline": "11 Best Love Seats for Small Spaces That Are Stylish (2026)",
+          "url": "https://www.architecturaldigest.com/story/best-loveseats-for-small-spaces",
+          "publishedAt": "2026-10-31T16:57:07.000Z"
+        },
+        {
+          "headline": "Where to Buy Vintage Lamps (2026): 1stDibs, Etsy, and More",
+          "url": "https://www.architecturaldigest.com/story/where-to-buy-vintage-lamp",
+          "publishedAt": "2026-10-31T16:31:34.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-2424acde8a",
+    "publisherId": "publisher-laist-com-2424acde8a",
+    "name": "LAist",
+    "url": "https://laist.com/index.atom",
+    "website": "https://laist.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 5255,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-2424acde8a",
+      "publisherId": "publisher-laist-com-2424acde8a",
+      "name": "LAist",
+      "url": "https://laist.com/index.atom",
+      "checkedAt": "2026-11-01T05:49:29.108Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 39,
+      "latest": "2026-10-31T20:34:45.000Z",
+      "samples": [
+        {
+          "headline": "Los Angeles mayor: Who's running Nov. 3 and why it matters",
+          "url": "https://laist.com/news/politics/voter-guides/2026-election-california-general-los-angeles-mayor",
+          "publishedAt": "2026-09-14T20:13:36.000Z"
+        },
+        {
+          "headline": "Los Angeles City Attorney: Who's running Nov. 3 and why it matters",
+          "url": "https://laist.com/news/politics/voter-guides/2026-election-california-general-los-angeles-city-attorney",
+          "publishedAt": "2026-09-11T12:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-news-az-4255e904e9",
+    "publisherId": "publisher-news-az-8ed7019a97",
+    "name": "Economic news",
+    "url": "https://news.az/rss.xml",
+    "website": "https://news.az",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Azerbaijan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 31545,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-news-az-4255e904e9",
+      "publisherId": "publisher-news-az-8ed7019a97",
+      "name": "Economic news",
+      "url": "https://news.az/rss.xml",
+      "checkedAt": "2026-11-01T05:49:29.110Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T09:40:00.000Z",
+      "samples": [
+        {
+          "headline": "LIVE: France protests draw 320,000 as clashes erupt in Paris and Lyon",
+          "url": "https://news.az/news/live-france-protests-draw-320-000-as-clashes-erupt-in-paris-and-lyon",
+          "publishedAt": "2026-11-01T09:40:00.000Z"
+        },
+        {
+          "headline": "LIVE: Yemen conflict escalates as UN reports rising civilian casualties",
+          "url": "https://news.az/news/live-yemen-conflict-escalates-as-un-reports-rising-civilian-casualties",
+          "publishedAt": "2026-11-01T09:40:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-375956c7aa",
+    "publisherId": "publisher-yna-co-kr-375956c7aa",
+    "name": "Yonhap News",
+    "url": "https://en.yna.co.kr/RSS/news.xml",
+    "website": "https://en.yna.co.kr/news",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2158,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-375956c7aa",
+      "publisherId": "publisher-yna-co-kr-375956c7aa",
+      "name": "Yonhap News",
+      "url": "https://en.yna.co.kr/RSS/news.xml",
+      "checkedAt": "2026-11-01T05:49:29.148Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:36:19.000Z",
+      "samples": [
+        {
+          "headline": "(LEAD) HD Hyundai Robotics partners with Palantir on AI solutions",
+          "url": "https://en.yna.co.kr/view/AEN20261101001351320",
+          "publishedAt": "2026-11-01T05:36:19.000Z"
+        },
+        {
+          "headline": "Tigers manager sticks to same lineup in KBO postseason elimination game",
+          "url": "https://en.yna.co.kr/view/AEN20261101002800315",
+          "publishedAt": "2026-11-01T05:13:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-722021b348",
+    "publisherId": "publisher-independent-ie-722021b348",
+    "name": "Irish Independent",
+    "url": "https://www.independent.ie/irish-news/rss/",
+    "website": "https://www.independent.ie/irish-news/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2181,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-722021b348",
+      "publisherId": "publisher-independent-ie-722021b348",
+      "name": "Irish Independent",
+      "url": "https://www.independent.ie/irish-news/rss/",
+      "checkedAt": "2026-11-01T05:49:29.231Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:30:00.000Z",
+      "samples": [
+        {
+          "headline": "November’s Sunday Independent/Ireland Thinks poll at a glance: We reveal your thoughts",
+          "url": "https://www.independent.ie/irish-news/novembers-sunday-independentireland-thinks-poll-at-a-glance-we-reveal-your-thoughts-on-the-triple-lock-public-sector-strikes-simon-harriss-future-and-hugging-your-granny/a/163907217.html",
+          "publishedAt": "2026-11-01T05:30:00.000Z"
+        },
+        {
+          "headline": "‘We were very lucky to be loved by this beautiful man,’ say",
+          "url": "https://www.independent.ie/irish-news/we-were-very-lucky-to-be-loved-by-this-beautiful-man-say-donal-lunnys-family-as-trad-giant-laid-to-rest/a/163900866.html",
+          "publishedAt": "2026-11-01T05:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-f8622e67cf",
+    "publisherId": "publisher-punchng-com-f8622e67cf",
+    "name": "Punch",
+    "url": "https://rss.punchng.com/v1/category/latest_news",
+    "website": "https://rss.punchng.com",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3463,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-f8622e67cf",
+      "publisherId": "publisher-punchng-com-f8622e67cf",
+      "name": "Punch",
+      "url": "https://rss.punchng.com/v1/category/latest_news",
+      "checkedAt": "2026-11-01T05:49:29.295Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T06:25:16.000Z",
+      "samples": [
+        {
+          "headline": "US still has ‘one or two targets’ in Iran — Trump",
+          "url": "https://punchng.com/us-still-has-one-or-two-targets-in-iran-trump/",
+          "publishedAt": "2026-11-01T06:25:16.000Z"
+        },
+        {
+          "headline": "My brother was beaten to death by step-siblings over bag theft allegation",
+          "url": "https://punchng.com/my-brother-was-beaten-to-death-by-step-siblings-over-bag-theft-allegation-sister/",
+          "publishedAt": "2026-11-01T04:05:42.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-55e433d659f56f0a",
+    "publisherId": "publisher-world-1bc0fcf9260540d7eec2",
+    "name": "Foreign Affairs",
+    "url": "https://www.foreignaffairs.com/rss.xml",
+    "website": "https://www.foreignaffairs.com/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2205,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-55e433d659f56f0a",
+      "publisherId": "publisher-world-1bc0fcf9260540d7eec2",
+      "name": "Foreign Affairs",
+      "url": "https://www.foreignaffairs.com/rss.xml",
+      "checkedAt": "2026-11-01T05:49:29.304Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T08:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Can the Nordic Model Save NATO?",
+          "url": "https://www.foreignaffairs.com/northern-europe/can-nordic-model-save-nato",
+          "publishedAt": "2026-10-30T08:00:00.000Z"
+        },
+        {
+          "headline": "North Korea’s Enemies Within",
+          "url": "https://www.foreignaffairs.com/north-korea/north-koreas-enemies-within",
+          "publishedAt": "2026-10-30T08:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-982e09a03e",
+    "publisherId": "publisher-wbur-org-982e09a03e",
+    "name": "WBUR",
+    "url": "https://rss.wbur.org/wbur/rss",
+    "website": "https://www.wbur.org/news",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2238,
+    "discoveryCategory": "Podcasts: Local News",
+    "currentCheck": {
+      "id": "feed-982e09a03e",
+      "publisherId": "publisher-wbur-org-982e09a03e",
+      "name": "WBUR",
+      "url": "https://rss.wbur.org/wbur/rss",
+      "checkedAt": "2026-11-01T05:49:29.457Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T21:03:10.000Z",
+      "samples": [
+        {
+          "headline": "American Federation of Teachers again sues Education Department over public service loan",
+          "url": "https://www.wbur.org/news/2026/10/30/american-federation-of-teachers-lawsuit-education-department-public-service-loan-forgiveness",
+          "publishedAt": "2026-10-30T21:03:10.000Z"
+        },
+        {
+          "headline": "How a secret Chicago abortion network inspired a Boston rocker’s opera",
+          "url": "https://www.wbur.org/news/2026/10/30/1972-rock-opera-art-chadwick-stokes",
+          "publishedAt": "2026-10-30T20:16:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-31d16d68f292",
+    "publisherId": "middle-east-asriran-com",
+    "name": "Asr Iran",
+    "url": "https://www.asriran.com/fa/rss/allnews",
+    "website": "https://asriran.com",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 32954,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "middle-east-31d16d68f292",
+      "publisherId": "middle-east-asriran-com",
+      "name": "Asr Iran",
+      "url": "https://www.asriran.com/fa/rss/allnews",
+      "checkedAt": "2026-11-01T05:49:29.527Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:32:25.000Z",
+      "samples": [
+        {
+          "headline": "ایوان شولتسه؛ نقاش جادوگر نور که مناظر برفی را به شکلی خیره‌کننده",
+          "url": "https://www.asriran.com/fa/news/1202980/%D8%A7%DB%8C%D9%88%D8%A7%D9%86-%D8%B4%D9%88%D9%84%D8%AA%D8%B3%D9%87-%D9%86%D9%82%D8%A7%D8%B4-%D8%AC%D8%A7%D8%AF%D9%88%DA%AF%D8%B1-%D9%86%D9%88%D8%B1-%DA%A9%D9%87-%D9%85%D9%86%D8%A7%D8%B8%D8%B1-%D8%A8%D8%B1%D9%81%DB%8C-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B4%DA%A9%D9%84%DB%8C-%D8%AE%DB%8C%D8%B1%D9%87-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%85%DB%8C-%DA%A9%D8%B4%DB%8C%D8%AF",
+          "publishedAt": "2026-11-01T05:32:25.000Z"
+        },
+        {
+          "headline": "قوه قضاییه سامانه گزارش نقض حقوق شهروندی را راه‌اندازی کرد",
+          "url": "https://www.asriran.com/fa/news/1202978/%D9%82%D9%88%D9%87-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C%D9%87-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%86%D9%82%D8%B6-%D8%AD%D9%82%D9%88%D9%82-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF%DB%8C-%D8%B1%D8%A7-%D8%B1%D8%A7%D9%87-%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DA%A9%D8%B1%D8%AF",
+          "publishedAt": "2026-11-01T05:29:52.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6290a5cdd9588cef",
+    "publisherId": "publisher-world-88c16fa485ae6f763ac6",
+    "name": "Radikal",
+    "url": "https://www.radikal.com.tr/feed/",
+    "website": "https://www.radikal.com.tr/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 35022,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-6290a5cdd9588cef",
+      "publisherId": "publisher-world-88c16fa485ae6f763ac6",
+      "name": "Radikal",
+      "url": "https://www.radikal.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:49:29.587Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T14:22:51.000Z",
+      "samples": [
+        {
+          "headline": "Cumhurbaşkanı Erdoğan, Zelenskiy ile görüştü",
+          "url": "https://www.radikal.com.tr/gundem/cumhurbaskani-erdogan-zelenskiy-ile-gorustu-39416/",
+          "publishedAt": "2026-10-31T14:22:51.000Z"
+        },
+        {
+          "headline": "Rusya dizel ihracatına frene bastı! Yasak 2027&#8217;ye kadar uzatıldı",
+          "url": "https://www.radikal.com.tr/dunya/rusya-dizel-ihracatina-frene-basti-yasak-2027ye-kadar-uzatildi-39414/",
+          "publishedAt": "2026-10-31T12:28:49.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-devdiscourse-com-cebaf003e1",
+    "publisherId": "publisher-devdiscourse-com-518a84ade7",
+    "name": "Devdiscourse News",
+    "url": "https://www.devdiscourse.com/rss/website",
+    "website": "https://www.devdiscourse.com",
+    "topics": [
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 9564,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-devdiscourse-com-cebaf003e1",
+      "publisherId": "publisher-devdiscourse-com-518a84ade7",
+      "name": "Devdiscourse News",
+      "url": "https://www.devdiscourse.com/rss/website",
+      "checkedAt": "2026-11-01T05:49:29.626Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T04:58:07.000Z",
+      "samples": [
+        {
+          "headline": "Reuters Health News Summary",
+          "url": "https://www.devdiscourse.com/article/international/4000259-reuters-health-news-summary",
+          "publishedAt": "2026-11-01T04:58:07.000Z"
+        },
+        {
+          "headline": "Reuters Science News Summary",
+          "url": "https://www.devdiscourse.com/article/international/4000258-reuters-science-news-summary",
+          "publishedAt": "2026-11-01T04:56:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-mtu-edu-c3234f1213",
+    "publisherId": "publisher-mtu-edu-895cfc9505",
+    "name": "Michigan Tech News and Stories",
+    "url": "https://www.mtu.edu/mtu_resources/php/news/rss/?site=news",
+    "website": "https://www.mtu.edu/mtu_resources/php/news/rss/?site=news",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3813,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-mtu-edu-c3234f1213",
+      "publisherId": "publisher-mtu-edu-895cfc9505",
+      "name": "Michigan Tech News and Stories",
+      "url": "https://www.mtu.edu/mtu_resources/php/news/rss/?site=news",
+      "checkedAt": "2026-11-01T05:49:29.651Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-27T15:31:49.000Z",
+      "samples": [
+        {
+          "headline": "DOE Selects Michigan Tech for $1M Critical Minerals Workforce Prize",
+          "url": "https://www.mtu.edu/news/2026/10/doe-selects-michigan-tech-for-1m-critical-minerals-workforce-prize.html",
+          "publishedAt": "2026-10-27T15:31:49.000Z"
+        },
+        {
+          "headline": "North American Power Symposium Brings Energy Experts Across the Continent to Michigan",
+          "url": "https://www.mtu.edu/news/2026/10/north-american-power-symposium-brings-energy-experts-across-the-continent-to-michigan-tech.html",
+          "publishedAt": "2026-10-19T18:58:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-a563c0dcee",
+    "publisherId": "publisher-themoscowtimes-com-a563c0dcee",
+    "name": "The Moscow Times - Independent News From Russia",
+    "url": "https://www.themoscowtimes.com/rss/news",
+    "website": "https://www.themoscowtimes.com/news",
+    "topics": [],
+    "middleEast": false,
+    "country": "Russia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2434,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-a563c0dcee",
+      "publisherId": "publisher-themoscowtimes-com-a563c0dcee",
+      "name": "The Moscow Times - Independent News From Russia",
+      "url": "https://www.themoscowtimes.com/rss/news",
+      "checkedAt": "2026-11-01T05:49:29.664Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T17:25:00.000Z",
+      "samples": [
+        {
+          "headline": "U.S. Embassy Warns of Potential 'Mass Casualty Event' in Moscow",
+          "url": "https://www.themoscowtimes.com/2026/10/31/us-embassy-warns-of-potential-mass-casualty-event-in-moscow-2-a94144",
+          "publishedAt": "2026-10-31T17:25:00.000Z"
+        },
+        {
+          "headline": "Oleshky Evacuees Arrive in Ukraine",
+          "url": "https://www.themoscowtimes.com/2026/10/31/oleshky-evacuees-arrive-in-belarus-before-heading-to-ukraine-a94142",
+          "publishedAt": "2026-10-31T13:05:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-asiatimes-com-67128987fe",
+    "publisherId": "publisher-asiatimes-com-35018664f2",
+    "name": "Asia Times",
+    "url": "https://asiatimes.com/feed/",
+    "website": "https://asiatimes.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6157,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-asiatimes-com-67128987fe",
+      "publisherId": "publisher-asiatimes-com-35018664f2",
+      "name": "Asia Times",
+      "url": "https://asiatimes.com/feed/",
+      "checkedAt": "2026-11-01T05:49:29.664Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:17:50.000Z",
+      "samples": [
+        {
+          "headline": "Are Americans gloomy about the economy or is something else afoot?",
+          "url": "https://asiatimes.com/2026/11/are-americans-gloomy-about-the-economy-or-is-something-else-afoot/",
+          "publishedAt": "2026-11-01T05:17:50.000Z"
+        },
+        {
+          "headline": "Empty arsenal, empty threat: how to fix America&#8217;s arms deficit",
+          "url": "https://asiatimes.com/2026/11/empty-arsenal-empty-threat-how-to-fix-americas-arms-deficit/",
+          "publishedAt": "2026-11-01T04:01:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-70361ba2aeec2f34",
+    "publisherId": "publisher-world-95225facadfa8c8d1b9d",
+    "name": "روزنامه دنیای اقتصاد | پرمخاطب ترین روزنامه اقتصادی کشور",
+    "url": "https://donya-e-eqtesad.com/feeds",
+    "website": "https://donya-e-eqtesad.com",
+    "topics": [],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 36274,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-70361ba2aeec2f34",
+      "publisherId": "publisher-world-95225facadfa8c8d1b9d",
+      "name": "روزنامه دنیای اقتصاد | پرمخاطب ترین روزنامه اقتصادی کشور",
+      "url": "https://donya-e-eqtesad.com/feeds",
+      "checkedAt": "2026-11-01T05:49:29.686Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:45:14.000Z",
+      "samples": [
+        {
+          "headline": "پیش‌بینی قیمت طلا، دلار و سکه امروز یکشنبه ۱۰ آبان ۱۴۰۵/ طلا",
+          "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4305517-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D8%AF%D9%84%D8%A7%D8%B1-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-%D8%A2%D8%A8%D8%A7%D9%86-%D8%B7%D9%84%D8%A7-%D8%B3%DA%A9%D9%87-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7",
+          "publishedAt": "2026-11-01T05:45:14.000Z"
+        },
+        {
+          "headline": "بازار و بانک مرکزی در عصر هوش مصنوعی",
+          "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%B1%D9%85%D9%82%D8%A7%D9%84%D9%87-28/4305516-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%B9%D8%B5%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C",
+          "publishedAt": "2026-11-01T05:40:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-exeter-ac-uk-61890150d7",
+    "publisherId": "publisher-exeter-ac-uk-d2a45f1fb0",
+    "name": "University of Exeter News",
+    "url": "https://news.exeter.ac.uk/feed/",
+    "website": "https://news.exeter.ac.uk/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2474,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-exeter-ac-uk-61890150d7",
+      "publisherId": "publisher-exeter-ac-uk-d2a45f1fb0",
+      "name": "University of Exeter News",
+      "url": "https://news.exeter.ac.uk/feed/",
+      "checkedAt": "2026-11-01T05:49:29.781Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T16:44:00.000Z",
+      "samples": [
+        {
+          "headline": "Why 2026 could be the most consequential midterm election in 20 years",
+          "url": "https://news.exeter.ac.uk/uncategorized/why-2026-could-be-the-most-consequential-midterm-election-in-20-years/",
+          "publishedAt": "2026-10-30T16:44:00.000Z"
+        },
+        {
+          "headline": "Consequential Brazil Supreme Court decision has boosted efforts to prevent social media",
+          "url": "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/consequential-brazil-supreme-court-decision-has-boosted-efforts-to-prevent-social-media-risks/",
+          "publishedAt": "2026-10-30T16:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-ef9e7f2c14e3",
+    "publisherId": "publisher-newstatesman-com",
+    "name": "New Statesman",
+    "url": "https://www.newstatesman.com/feed",
+    "website": "https://www.newstatesman.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2486,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-5000-ef9e7f2c14e3",
+      "publisherId": "publisher-newstatesman-com",
+      "name": "New Statesman",
+      "url": "https://www.newstatesman.com/feed",
+      "checkedAt": "2026-11-01T05:49:29.837Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T17:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Andy Burnham’s first 100 days in power",
+          "url": "https://www.newstatesman.com/podcasts/sketch-podcast/2026/10/andy-burnhams-first-100-days-in-power",
+          "publishedAt": "2026-10-31T17:30:00.000Z"
+        },
+        {
+          "headline": "How the left betrayed the Jarrow Marchers",
+          "url": "https://www.newstatesman.com/culture/history/2026/10/how-the-left-betrayed-the-jarrow-marchers",
+          "publishedAt": "2026-10-31T05:05:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-baa29bad321c5647",
+    "publisherId": "publisher-world-b7cbfb6adf11539bb0fc",
+    "name": "J and K News: Read Lastest News Updates from Jammu & Kashmir | Tribune India",
+    "url": "https://publish.tribuneindia.com/state/j-k/feed/",
+    "website": "https://publish.tribuneindia.com",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3976,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-baa29bad321c5647",
+      "publisherId": "publisher-world-b7cbfb6adf11539bb0fc",
+      "name": "J and K News: Read Lastest News Updates from Jammu & Kashmir | Tribune India",
+      "url": "https://publish.tribuneindia.com/state/j-k/feed/",
+      "checkedAt": "2026-11-01T05:49:29.991Z",
+      "ok": true,
+      "status": 200,
+      "items": 29,
+      "datedItems": 29,
+      "latest": "2026-10-31T20:29:08.000Z",
+      "samples": [
+        {
+          "headline": "780 terrorists eliminated since 2020, J&#038;K witnessing historic security transformation: L-G Sinha",
+          "url": "https://www.tribuneindia.com/news/j-k/780-terrorists-eliminated-since-2020-jk-witnessing-historic-security-transformation-l-g-sinha",
+          "publishedAt": "2026-10-31T19:55:55.000Z"
+        },
+        {
+          "headline": "Expelled NC leader and former hill council chief joins BJP; 2 prominent",
+          "url": "https://www.tribuneindia.com/news/j-k/expelled-nc-leader-and-former-hill-council-chief-joins-bjp-2-prominent-faces-join-cong-in-kargil",
+          "publishedAt": "2026-10-31T20:03:08.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-e5e4015a44",
+    "publisherId": "publisher-cgtn-com-e5e4015a44",
+    "name": "CGTN",
+    "url": "https://www.cgtn.com/subscribe/rss/section/world.xml",
+    "website": "https://www.cgtn.com",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2542,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-e5e4015a44",
+      "publisherId": "publisher-cgtn-com-e5e4015a44",
+      "name": "CGTN",
+      "url": "https://www.cgtn.com/subscribe/rss/section/world.xml",
+      "checkedAt": "2026-11-01T05:49:30.101Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T02:38:10.000Z",
+      "samples": [
+        {
+          "headline": "Russia, Ukraine discuss trilateral talks amid continued fighting",
+          "url": "https://news.cgtn.com/news/2026-10-31/Russia-Ukraine-discuss-trilateral-talks-amid-continued-fighting-1RGwD9LzDd6/p.html",
+          "publishedAt": "2026-10-31T04:36:02.000Z"
+        },
+        {
+          "headline": "Top scientists debate AI at World Laureates Forum",
+          "url": "https://news.cgtn.com/news/2026-10-31/Top-scientists-debate-AI-at-World-Laureates-Forum-1RGZet71MIg/p.html",
+          "publishedAt": "2026-10-31T12:17:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-d13b29cd17",
+    "publisherId": "publisher-carscoops-com-d13b29cd17",
+    "name": "Carscoops",
+    "url": "https://www.carscoops.com/feed/",
+    "website": "https://www.carscoops.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6406,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-d13b29cd17",
+      "publisherId": "publisher-carscoops-com-d13b29cd17",
+      "name": "Carscoops",
+      "url": "https://www.carscoops.com/feed/",
+      "checkedAt": "2026-11-01T05:49:30.168Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T20:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Why You Might Need To Use Neutral On An Automatic Transmission",
+          "url": "https://www.carscoops.com/2298319/why-neutral-automatic-transmission/",
+          "publishedAt": "2026-10-31T20:00:00.000Z"
+        },
+        {
+          "headline": "How To Charge Your Car Battery Without Unhooking The Terminals",
+          "url": "https://www.carscoops.com/2298279/how-to-charge-car-battery-without-unhooking-terminals/",
+          "publishedAt": "2026-10-31T17:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-ca4bd05c49",
+    "publisherId": "publisher-taipeitimes-com-ca4bd05c49",
+    "name": "Taipei Times",
+    "url": "https://www.taipeitimes.com/xml/index.rss",
+    "website": "https://www.taipeitimes.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Taiwan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4104,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-ca4bd05c49",
+      "publisherId": "publisher-taipeitimes-com-ca4bd05c49",
+      "name": "Taipei Times",
+      "url": "https://www.taipeitimes.com/xml/index.rss",
+      "checkedAt": "2026-11-01T05:49:30.229Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "MAC details stark Taiwan-China divide",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/11/01/2003866944",
+          "publishedAt": "2026-11-01T00:00:00.000Z"
+        },
+        {
+          "headline": "Taiwan thanks allies for supporting Strait peace",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/11/01/2003866945",
+          "publishedAt": "2026-11-01T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-c0ac455c74",
+    "publisherId": "publisher-thediplomat-com-c0ac455c74",
+    "name": "The Diplomat - Central Asia",
+    "url": "https://thediplomat.com/regions/central-asia/feed/",
+    "website": "https://thediplomat.com",
+    "topics": [
+      "real-estate-infrastructure",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2593,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-c0ac455c74",
+      "publisherId": "publisher-thediplomat-com-c0ac455c74",
+      "name": "The Diplomat - Central Asia",
+      "url": "https://thediplomat.com/regions/central-asia/feed/",
+      "checkedAt": "2026-11-01T05:49:30.286Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T17:29:00.000Z",
+      "samples": [
+        {
+          "headline": "Will Islamic Finance Expand Financial Inclusion in Uzbekistan?",
+          "url": "https://thediplomat.com/2026/10/will-islamic-finance-expand-financial-inclusion-in-uzbekistan/",
+          "publishedAt": "2026-10-30T17:29:00.000Z"
+        },
+        {
+          "headline": "What Tokayev’s Economic Agenda Means for Kazakhstan’s International Partnerships",
+          "url": "https://thediplomat.com/2026/10/what-tokayevs-economic-agenda-means-for-kazakhstans-international-partnerships/",
+          "publishedAt": "2026-10-30T15:04:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-aacb5f8807",
+    "publisherId": "publisher-timesnownews-com-aacb5f8807",
+    "name": "Times Now",
+    "url": "https://www.timesnownews.com/feeds/gns-en-latest.xml",
+    "website": "https://www.timesnownews.com/latest",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4155,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-aacb5f8807",
+      "publisherId": "publisher-timesnownews-com-aacb5f8807",
+      "name": "Times Now",
+      "url": "https://www.timesnownews.com/feeds/gns-en-latest.xml",
+      "checkedAt": "2026-11-01T05:49:30.305Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:30:12.000Z",
+      "samples": [
+        {
+          "headline": "Priyanka Chopra Turns 'King Kylie' For Halloween With 'Cowboy' Nick Jonas; Malti's",
+          "url": "https://www.timesnownews.com/entertainment-news/bollywood/priyanka-chopra-turns-king-kylie-for-halloween-with-cowboy-nick-jonas-maltis-look-is-unmissable-article-156444733",
+          "publishedAt": "2026-11-01T05:30:12.000Z"
+        },
+        {
+          "headline": "'Live And Let Live': Arshdeep Singh's Fiery Message To Trolls Targeting Girlfriend",
+          "url": "https://www.timesnownews.com/sports/cricket/live-and-let-live-arshdeep-singhs-fiery-message-to-trolls-targeting-girlfriend-samreen-article-156444732",
+          "publishedAt": "2026-11-01T05:21:23.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-kqed-org-509e1ac73a",
+    "publisherId": "publisher-kqed-org-103211177a",
+    "name": "KQED News",
+    "url": "https://ww2.kqed.org/news/feed/",
+    "website": "https://ww2.kqed.org/news/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2630,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-kqed-org-509e1ac73a",
+      "publisherId": "publisher-kqed-org-103211177a",
+      "name": "KQED News",
+      "url": "https://ww2.kqed.org/news/feed/",
+      "checkedAt": "2026-11-01T05:49:30.379Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T00:15:50.000Z",
+      "samples": [
+        {
+          "headline": "‘The Bay Area is Magical Right Now’: Valkyries Fans Rejoice After Championship",
+          "url": "https://ww2.kqed.org/news/2026/10/31/ballhalla-is-going-to-show-up-valkyries-fans-rally-for-wnba-finals-game-7/",
+          "publishedAt": "2026-11-01T00:15:50.000Z"
+        },
+        {
+          "headline": "Pregnant Woman Identified as Victim Killed at Fairfield Halloween Store",
+          "url": "https://ww2.kqed.org/news/2026/10/31/shooting-at-spirit-halloween-store-in-fairfield-leaves-1-dead-and-6-wounded/",
+          "publishedAt": "2026-10-31T16:06:44.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-4d3a8793852d",
+    "publisherId": "publisher-zerohedge-com",
+    "name": "ZeroHedge News",
+    "url": "https://cms.zerohedge.com/fullrss2.xml",
+    "website": "https://www.zerohedge.com",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2691,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-expand-4d3a8793852d",
+      "publisherId": "publisher-zerohedge-com",
+      "name": "ZeroHedge News",
+      "url": "https://cms.zerohedge.com/fullrss2.xml",
+      "checkedAt": "2026-11-01T05:49:30.380Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-11-01T03:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Europeans Can't Even Die In Their Own Coffins?",
+          "url": "https://www.zerohedge.com/geopolitical/europeans-cant-even-die-their-own-coffins",
+          "publishedAt": "2026-11-01T03:30:00.000Z"
+        },
+        {
+          "headline": "Rubio Calls Out China's \"Coercive Behavior\" In West Sea As Japan, South",
+          "url": "https://www.zerohedge.com/geopolitical/rubio-calls-out-chinas-coercive-behavior-west-sea-japan-south-korea-sign-arctic-pact",
+          "publishedAt": "2026-11-01T03:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-5c676ee9116d",
+    "publisherId": "publisher-electrek-co",
+    "name": "Electrek",
+    "url": "https://electrek.co/feed/",
+    "website": "https://electrek.co/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2733,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-5000-5c676ee9116d",
+      "publisherId": "publisher-electrek-co",
+      "name": "Electrek",
+      "url": "https://electrek.co/feed/",
+      "checkedAt": "2026-11-01T05:49:30.394Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T20:19:39.000Z",
+      "samples": [
+        {
+          "headline": "BYD reveals a flashy new feature on its upcoming luxury EV",
+          "url": "https://electrek.co/2026/10/30/byd-reveals-flashy-new-feature-upcoming-luxury-ev/",
+          "publishedAt": "2026-10-30T20:19:39.000Z"
+        },
+        {
+          "headline": "Podcast: Rivian earnings, Waymo partners with Toyota, Ford bets on V2H for",
+          "url": "https://electrek.co/2026/10/30/podcast-rivian-earnings-waymo-partners-with-toyota-ford-bets-on-v2h-for-fathom-and-more/",
+          "publishedAt": "2026-10-30T19:30:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-e160c4498ffc",
+    "publisherId": "middle-east-takvim-com-tr",
+    "name": "Takvim",
+    "url": "https://www.takvim.com.tr/rss/anasayfa",
+    "website": "https://takvim.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 40849,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "middle-east-e160c4498ffc",
+      "publisherId": "middle-east-takvim-com-tr",
+      "name": "Takvim",
+      "url": "https://www.takvim.com.tr/rss/anasayfa",
+      "checkedAt": "2026-11-01T05:49:30.541Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:34:51.000Z",
+      "samples": [
+        {
+          "headline": "Emir Sarıgül’ün ifadesi ortaya çıktı! 350 bin dolarlık itiraf: Babam Özel’in arabasına",
+          "url": "https://www.takvim.com.tr/guncel/2026/11/01/emir-sarigulden-350-bin-dolarlik-itiraf",
+          "publishedAt": "2026-11-01T04:00:01.000Z"
+        },
+        {
+          "headline": "330 milyon hesaba e-Devlet doğrulaması! 10 soruda sosyal medyada 15 yaş düzenlemesi",
+          "url": "https://www.takvim.com.tr/guncel/2026/11/01/10-soruda-sosyal-medyada-yas-dogrulama-donemi",
+          "publishedAt": "2026-11-01T04:00:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ecbac5040eb00021",
+    "publisherId": "publisher-world-8e87b504ca9b7e726d41",
+    "name": "Mining Engineering Online – Official Publication of SME",
+    "url": "https://me.smenet.org/feed/",
+    "website": "https://me.smenet.org/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 64791,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-ecbac5040eb00021",
+      "publisherId": "publisher-world-8e87b504ca9b7e726d41",
+      "name": "Mining Engineering Online – Official Publication of SME",
+      "url": "https://me.smenet.org/feed/",
+      "checkedAt": "2026-11-01T05:49:30.725Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T12:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Mining Engineering&#8217;s Weekly Rundown: Episode 76",
+          "url": "https://me.smenet.org/mining-engineerings-weekly-rundown-episode-76/",
+          "publishedAt": "2026-10-30T12:30:00.000Z"
+        },
+        {
+          "headline": "DOE’s Office of Critical Minerals and Energy Innovation Unveils New Strategy and",
+          "url": "https://me.smenet.org/does-office-of-critical-minerals-and-energy-innovation-unveils-new-strategy-and-initiative-to-strengthen-american-battery-leadership/",
+          "publishedAt": "2026-10-29T16:19:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5fb27ecf48753208",
+    "publisherId": "publisher-world-b8b5acecdcb79b429ac6",
+    "name": "Good Food",
+    "url": "https://www.bbcgoodfood.com/feed",
+    "website": "https://www.bbcgoodfood.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2789,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-5fb27ecf48753208",
+      "publisherId": "publisher-world-b8b5acecdcb79b429ac6",
+      "name": "Good Food",
+      "url": "https://www.bbcgoodfood.com/feed",
+      "checkedAt": "2026-11-01T05:49:30.770Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 4,
+      "latest": "2026-10-30T14:37:11.000Z",
+      "samples": [
+        {
+          "headline": "The best casserole dishes for baking, roasting and serving in style",
+          "url": "https://www.bbcgoodfood.com/review/test-best-casserole-dishes",
+          "publishedAt": "2026-10-30T14:37:11.000Z"
+        },
+        {
+          "headline": "9 of the best slow cookers for delicious faff-free meals",
+          "url": "https://www.bbcgoodfood.com/howto/guide/slow-cookers-and-how-use-them",
+          "publishedAt": "2026-10-30T13:39:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-4a80d8b48d",
+    "publisherId": "publisher-dailymaverick-co-za-4a80d8b48d",
+    "name": "Daily Maverick",
+    "url": "https://www.dailymaverick.co.za/dmrss/",
+    "website": "https://www.dailymaverick.co.za",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7054,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-4a80d8b48d",
+      "publisherId": "publisher-dailymaverick-co-za-4a80d8b48d",
+      "name": "Daily Maverick",
+      "url": "https://www.dailymaverick.co.za/dmrss/",
+      "checkedAt": "2026-11-01T05:49:30.797Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T18:25:34.000Z",
+      "samples": [
+        {
+          "headline": "SA VICTORY : Proteas battle back to claim epic series win over",
+          "url": "https://www.dailymaverick.co.za/article/2026-10-31-proteas-battle-back-to-claim-epic-series-win-over-australia-at-newlands/",
+          "publishedAt": "2026-10-31T18:25:34.000Z"
+        },
+        {
+          "headline": "THEATRE REVIEW: Into the Woods brings Sondheim’s dark, unhinged fairy tales to",
+          "url": "https://www.dailymaverick.co.za/article/2026-10-31-into-the-woods-brings-sondheims-dark-unhinged-fairy-tales-to-cape-town/",
+          "publishedAt": "2026-10-31T13:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-edweek-org-e10d6a40f6",
+    "publisherId": "publisher-edweek-org-cf89164346",
+    "name": "Education Week - K-12 education news and information",
+    "url": "https://www.edweek.org/index.rss",
+    "website": "https://www.edweek.org/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2849,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-edweek-org-e10d6a40f6",
+      "publisherId": "publisher-edweek-org-cf89164346",
+      "name": "Education Week - K-12 education news and information",
+      "url": "https://www.edweek.org/index.rss",
+      "checkedAt": "2026-11-01T05:49:30.798Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 3,
+      "latest": "2026-11-01T04:01:00.000Z",
+      "samples": [
+        {
+          "headline": "November 1, 2026",
+          "url": "https://www.edweek.org/issue/2026/11/01",
+          "publishedAt": "2026-11-01T04:01:00.000Z"
+        },
+        {
+          "headline": "Choosing the Right Interactive Display for K-12 Classrooms - SPONSOR CONTENT",
+          "url": "https://www.edweek.org/sponsor/viewsonic/choosing-the-right-interactive-display-for-k-12-classrooms",
+          "publishedAt": "2026-11-01T04:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-cb6f89582154ea9e",
+    "publisherId": "publisher-world-0df1ec5031559f958edd",
+    "name": "Wine Industry Advisor",
+    "url": "https://wineindustryadvisor.com/feed/",
+    "website": "https://wineindustryadvisor.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 66838,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-cb6f89582154ea9e",
+      "publisherId": "publisher-world-0df1ec5031559f958edd",
+      "name": "Wine Industry Advisor",
+      "url": "https://wineindustryadvisor.com/feed/",
+      "checkedAt": "2026-11-01T05:49:30.920Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T23:09:54.000Z",
+      "samples": [
+        {
+          "headline": "Francis Ford Coppola Winery Expands Diamond Collection with New Signature Tier",
+          "url": "https://wineindustryadvisor.com/2026/10/30/francis-ford-coppola-winery-expands-diamond-collection-with-new-signature-tier/",
+          "publishedAt": "2026-10-30T23:09:54.000Z"
+        },
+        {
+          "headline": "📺A Busy Week on a South African Wine Farm &#124; Fixing the",
+          "url": "https://wineindustryadvisor.com/2026/10/30/a-busy-week-on-a-south-african-wine-farm-fixing-the-flow/",
+          "publishedAt": "2026-10-30T21:06:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-327d6e9018",
+    "publisherId": "publisher-deseret-com-327d6e9018",
+    "name": "Deseret News",
+    "url": "https://www.deseret.com/rss/latest.rss",
+    "website": "https://www.deseret.com",
+    "topics": [],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2885,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-327d6e9018",
+      "publisherId": "publisher-deseret-com-327d6e9018",
+      "name": "Deseret News",
+      "url": "https://www.deseret.com/rss/latest.rss",
+      "checkedAt": "2026-11-01T05:49:31.218Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T04:08:51.000Z",
+      "samples": [
+        {
+          "headline": "Analysis: No. 8 BYU doesn’t look the part of a nationally ranked",
+          "url": "https://www.deseret.com/sports/2026/10/31/byu-asu-analysis-provo-big-12-race-les-bachmeier-bear-quarterback-wins/",
+          "publishedAt": "2026-11-01T01:28:08.000Z"
+        },
+        {
+          "headline": "What Arizona State coach Kenny Dillingham said after losing to BYU",
+          "url": "https://www.deseret.com/sports/2026/10/31/kenny-dillingham-arizona-state-byu-postgame-comments-2026/",
+          "publishedAt": "2026-11-01T03:13:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-d7b0fd544a",
+    "publisherId": "publisher-readwrite-com-d7b0fd544a",
+    "name": "ReadWrite",
+    "url": "https://readwrite.com/feed/",
+    "website": "https://readwrite.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2918,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-d7b0fd544a",
+      "publisherId": "publisher-readwrite-com-d7b0fd544a",
+      "name": "ReadWrite",
+      "url": "https://readwrite.com/feed/",
+      "checkedAt": "2026-11-01T05:49:31.254Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T07:18:41.000Z",
+      "samples": [
+        {
+          "headline": "Oklahoma sweepstakes ban takes effect November 1, putting suppliers and affiliates at",
+          "url": "https://readwrite.com/oklahoma-sweepstakes-ban-takes-effect-november-1-putting-suppliers-and-affiliates-at-felony-risk/",
+          "publishedAt": "2026-10-31T07:18:41.000Z"
+        },
+        {
+          "headline": "BetRivers owner Rush Street grows revenue 39% but sees October at low",
+          "url": "https://readwrite.com/betrivers-owner-rush-street-grows-revenue-39-but-sees-october-at-low-end-of-2026-guidance/",
+          "publishedAt": "2026-10-30T07:18:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e158b08c8f56c4c4",
+    "publisherId": "publisher-world-8d11fbd63429252ac297",
+    "name": "Posts feed",
+    "url": "https://goodmorningdubai.ae/feed/posts",
+    "website": "https://goodmorningdubai.ae/feed/posts",
+    "topics": [
+      "gcc-india",
+      "real-estate-infrastructure"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-e158b08c8f56c4c4",
+      "publisherId": "publisher-world-8d11fbd63429252ac297",
+      "name": "Posts feed",
+      "url": "https://goodmorningdubai.ae/feed/posts",
+      "checkedAt": "2026-11-01T05:49:31.275Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T11:21:41.000Z",
+      "samples": [
+        {
+          "headline": "Crucifer Academy sets out Knowledge Guarantee model to make learners prove understanding",
+          "url": "https://goodmorningdubai.ae/crucifer-academy-sets-out-knowledge-guarantee-model-to-make-learners-prove-understanding-before-progressing",
+          "publishedAt": "2026-10-29T11:21:41.000Z"
+        },
+        {
+          "headline": "Abu Dhabi Crown Prince Arrives in Ottawa as UAE Steps Up Diplomatic",
+          "url": "https://goodmorningdubai.ae/abu-dhabi-crown-prince-arrives-in-ottawa-as-uae-steps-up-diplomatic-outreach",
+          "publishedAt": "2026-10-27T16:38:20.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0804a494043e9aba",
+    "publisherId": "publisher-world-bbe9321c7f2bc99085f9",
+    "name": "Pantime Arabia — Latest",
+    "url": "https://pantimearabia.com/rss/",
+    "website": "https://pantimearabia.com/",
+    "topics": [
+      "gcc-india",
+      "real-estate-infrastructure",
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-0804a494043e9aba",
+      "publisherId": "publisher-world-bbe9321c7f2bc99085f9",
+      "name": "Pantime Arabia — Latest",
+      "url": "https://pantimearabia.com/rss/",
+      "checkedAt": "2026-11-01T05:49:31.303Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T10:35:40.000Z",
+      "samples": [
+        {
+          "headline": "ISD Dubai Sports City launches free sessions for people of determination as",
+          "url": "https://pantimearabia.com/isd-dubai-sports-city-launches-free-sessions-for-people-of-determination-as-part-of-dubai-fitness-challenge-2026/",
+          "publishedAt": "2026-10-31T10:35:40.000Z"
+        },
+        {
+          "headline": "Titan Blends Artistic Creativity with Engineering Precision, Ushering in a New Era",
+          "url": "https://pantimearabia.com/titan-blends-artistic-creativity-with-engineering-precision-ushering-in-a-new-era-of-watchmaking-with-the-launch-of-vetra/",
+          "publishedAt": "2026-10-31T10:29:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e7bf5fc14390558f",
+    "publisherId": "publisher-world-e59c012d15e6733ecf72",
+    "name": "פתח תקווה NEWS",
+    "url": "https://www.ptnews.co.il/feed",
+    "website": "https://www.ptnews.co.il/",
+    "topics": [
+      "real-estate-infrastructure",
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-e7bf5fc14390558f",
+      "publisherId": "publisher-world-e59c012d15e6733ecf72",
+      "name": "פתח תקווה NEWS",
+      "url": "https://www.ptnews.co.il/feed",
+      "checkedAt": "2026-11-01T05:49:31.304Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T17:49:18.000Z",
+      "samples": [
+        {
+          "headline": "התחתית של התחתית: הפועל &#039;מבנה&#039; פ&#034;ת ירדה למקום האחרון אחרי 2:1 מול",
+          "url": "https://www.ptnews.co.il/63590",
+          "publishedAt": "2026-10-31T17:49:18.000Z"
+        },
+        {
+          "headline": "תאונה קשה בצומת אבשלום גיסין-משה דיין פתח תקווה: פצוע קשה ושלושה פצועים",
+          "url": "https://www.ptnews.co.il/63580",
+          "publishedAt": "2026-10-31T16:35:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b2da945738f9280d",
+    "publisherId": "publisher-world-1444068224b3811ece93",
+    "name": "חדשות ראשון לציון",
+    "url": "https://www.rishonnews.co.il/feed/",
+    "website": "https://www.rishonnews.co.il/",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-b2da945738f9280d",
+      "publisherId": "publisher-world-1444068224b3811ece93",
+      "name": "חדשות ראשון לציון",
+      "url": "https://www.rishonnews.co.il/feed/",
+      "checkedAt": "2026-11-01T05:49:31.315Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 2,
+      "latest": "2026-10-06T06:44:00.000Z",
+      "samples": [
+        {
+          "headline": "מלונות בטורונטו: 6 בתי מלון מומלצים בטורונטו",
+          "url": "https://www.rishonnews.co.il/2769/%d7%9e%d7%9c%d7%95%d7%a0%d7%95%d7%aa-%d7%91%d7%98%d7%95%d7%a8%d7%95%d7%a0%d7%98%d7%95-6-%d7%91%d7%aa%d7%99-%d7%9e%d7%9c%d7%95%d7%9f-%d7%9e%d7%95%d7%9e%d7%9c%d7%a6%d7%99%d7%9d-%d7%91%d7%98%d7%95%d7%a8/",
+          "publishedAt": "2026-10-06T06:44:00.000Z"
+        },
+        {
+          "headline": "ניו יורק בחורף: המקומות החמים בעיר לעונה הקרה",
+          "url": "https://www.rishonnews.co.il/2766/%d7%a0%d7%99%d7%95-%d7%99%d7%95%d7%a8%d7%a7-%d7%91%d7%97%d7%95%d7%a8%d7%a3-%d7%94%d7%9e%d7%a7%d7%95%d7%9e%d7%95%d7%aa-%d7%94%d7%97%d7%9e%d7%99%d7%9d-%d7%91%d7%a2%d7%99%d7%a8-%d7%9c%d7%a2%d7%95%d7%a0/",
+          "publishedAt": "2026-10-05T16:17:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-b245d7f3d8",
+    "publisherId": "publisher-malaymail-com-b245d7f3d8",
+    "name": "Malay Mail",
+    "url": "https://www.malaymail.com/feed/rss",
+    "website": "https://www.malaymail.com/feed/rss",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7366,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-b245d7f3d8",
+      "publisherId": "publisher-malaymail-com-b245d7f3d8",
+      "name": "Malay Mail",
+      "url": "https://www.malaymail.com/feed/rss",
+      "checkedAt": "2026-11-01T05:49:31.431Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:45:33.000Z",
+      "samples": [
+        {
+          "headline": "No registration needed: STR recipients 40 and above automatically qualify for PeKa",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/01/no-registration-needed-str-recipients-40-and-above-automatically-qualify-for-peka-sihat-says-teo-nie-ching/241564",
+          "publishedAt": "2026-11-01T05:45:33.000Z"
+        },
+        {
+          "headline": "Hakim Danish fights through the pack but narrowly misses home Moto3 podium",
+          "url": "https://www.malaymail.com/news/sports/2026/11/01/hakim-danish-fights-through-the-pack-but-narrowly-misses-home-moto3-podium/241562",
+          "publishedAt": "2026-11-01T05:32:19.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8c41bf72cc335864",
+    "publisherId": "publisher-world-84825506c1a966280916",
+    "name": "Business2Community",
+    "url": "https://www.business2community.com/feed/",
+    "website": "https://www.business2community.com/feed/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2974,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-8c41bf72cc335864",
+      "publisherId": "publisher-world-84825506c1a966280916",
+      "name": "Business2Community",
+      "url": "https://www.business2community.com/feed/",
+      "checkedAt": "2026-11-01T05:49:31.437Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-09-03T18:09:16.000Z",
+      "samples": [
+        {
+          "headline": "Amazon Ad Auction Lawsuit Puts Small-Business Budgets Under Scrutiny",
+          "url": "https://www.business2community.com/small-business/amazon-ad-auction-lawsuit/",
+          "publishedAt": "2026-09-03T18:09:16.000Z"
+        },
+        {
+          "headline": "Arizona Small Businesses Weigh AI Savings Against Worker Loyalty and Cyber Risk",
+          "url": "https://www.business2community.com/artificial-intelligence/arizona-small-businesses-ai/",
+          "publishedAt": "2026-09-02T18:50:34.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-icij-org-a784767fd6",
+    "publisherId": "publisher-icij-org-2a95b48545",
+    "name": "ICIJ",
+    "url": "https://www.icij.org/feed/",
+    "website": "https://www.icij.org",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4739,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-icij-org-a784767fd6",
+      "publisherId": "publisher-icij-org-2a95b48545",
+      "name": "ICIJ",
+      "url": "https://www.icij.org/feed/",
+      "checkedAt": "2026-11-01T05:49:31.476Z",
+      "ok": true,
+      "status": 200,
+      "items": 11,
+      "datedItems": 10,
+      "latest": "2026-10-30T14:02:55.000Z",
+      "samples": [
+        {
+          "headline": "Egyptian court orders closure of news site Mada Masr and fines editor",
+          "url": "https://www.icij.org/news/2026/10/egyptian-court-orders-closure-of-news-site-mada-masr-and-fines-editor-lina-attalah-sparking-international-outcry/",
+          "publishedAt": "2026-10-30T14:02:55.000Z"
+        },
+        {
+          "headline": "Amazon mining boss wanted by Brazil for sheltering Jair Bolsonaro’s spy chief",
+          "url": "https://www.icij.org/news/2026/10/amazon-mining-boss-wanted-by-brazil-for-sheltering-jair-bolsonaros-spy-chief-has-businesses-properties-in-florida/",
+          "publishedAt": "2026-10-29T21:43:47.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-ee43e94ee2",
+    "publisherId": "publisher-texastribune-org-ee43e94ee2",
+    "name": "The Texas Tribune",
+    "url": "https://feeds.texastribune.org/feeds/main/",
+    "website": "https://www.texastribune.org/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3044,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-ee43e94ee2",
+      "publisherId": "publisher-texastribune-org-ee43e94ee2",
+      "name": "The Texas Tribune",
+      "url": "https://feeds.texastribune.org/feeds/main/",
+      "checkedAt": "2026-11-01T05:49:31.488Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T22:51:16.000Z",
+      "samples": [
+        {
+          "headline": "Ken Paxton appears to cancel final rally of his “Come and Take",
+          "url": "https://feeds.texastribune.org/link/16799/17512198/ken-paxton-alamo-election-2026-james-talarico",
+          "publishedAt": "2026-10-31T22:51:16.000Z"
+        },
+        {
+          "headline": "More than 7.5 million Texans voted early in 2026 election, matching 2018",
+          "url": "https://feeds.texastribune.org/link/16799/17512169/texas-early-voting-turnout-rate-election-2026",
+          "publishedAt": "2026-10-31T20:02:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-95f461205d110550",
+    "publisherId": "publisher-world-ad104d363f52abdf57f7",
+    "name": "Finance and Development",
+    "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+    "website": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 45535,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-95f461205d110550",
+      "publisherId": "publisher-world-ad104d363f52abdf57f7",
+      "name": "Finance and Development",
+      "url": "https://www.insidehousing.co.uk/Syndication/DF.cfm?f=6&ft=10",
+      "checkedAt": "2026-11-01T05:49:31.589Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-30T16:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Major London housing association launches five-year sustainability strategy",
+          "url": "https://www.insidehousing.co.uk/home/major-london-housing-association-launches-five-year-sustainability-strategy-99324",
+          "publishedAt": "2026-10-30T16:30:00.000Z"
+        },
+        {
+          "headline": "The Week in Housing: Tragic death in London block, Autumn Budget response",
+          "url": "https://www.insidehousing.co.uk/home/the-week-in-housing-tragic-death-in-london-block-autumn-budget-response-and-gateway-3-insight-99353",
+          "publishedAt": "2026-10-30T15:51:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-a722224007",
+    "publisherId": "publisher-adn-com-a722224007",
+    "name": "Anchorage Daily News",
+    "url": "https://www.adn.com/arc/outboundfeeds/rss/",
+    "website": "https://www.adn.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4919,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-a722224007",
+      "publisherId": "publisher-adn-com-a722224007",
+      "name": "Anchorage Daily News",
+      "url": "https://www.adn.com/arc/outboundfeeds/rss/",
+      "checkedAt": "2026-11-01T05:49:31.751Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-11-01T04:02:00.000Z",
+      "samples": [
+        {
+          "headline": "Letter: Thank you, Gov. Dunleavy",
+          "url": "https://www.adn.com/opinions/letters/2026/10/31/letter-thank-you-gov-dunleavy/",
+          "publishedAt": "2026-11-01T02:05:19.000Z"
+        },
+        {
+          "headline": "Letter: It’s time to reassess the cow moose hunt",
+          "url": "https://www.adn.com/opinions/letters/2026/10/31/letter-its-time-to-reassess-the-cow-moose-hunt/",
+          "publishedAt": "2026-11-01T02:02:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-adcfc3564b",
+    "publisherId": "publisher-meduza-io-adcfc3564b",
+    "name": "Meduza",
+    "url": "https://meduza.io/rss/en/all",
+    "website": "https://meduza.io",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3126,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-adcfc3564b",
+      "publisherId": "publisher-meduza-io-adcfc3564b",
+      "name": "Meduza",
+      "url": "https://meduza.io/rss/en/all",
+      "checkedAt": "2026-11-01T05:49:31.752Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T16:43:32.000Z",
+      "samples": [
+        {
+          "headline": "U.S. Embassy warns of ‘mass casualty’ threat at Moscow’s Tsaritsyno museum. FSB",
+          "url": "https://meduza.io/en/news/2026/10/31/u-s-embassy-warns-of-mass-casualty-threat-at-moscow-s-tsaritsyno-museum-fsb-confirms-receiving-the-warning",
+          "publishedAt": "2026-10-31T16:43:32.000Z"
+        },
+        {
+          "headline": "Poland’s constitutional court chief suspended amid escalating judicial standoff between Prime Minister",
+          "url": "https://meduza.io/en/news/2026/10/31/poland-s-constitutional-court-chief-suspended-amid-escalating-judicial-standoff-between-prime-minister-donald-tusk-and-the-opposition",
+          "publishedAt": "2026-10-30T23:16:46.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-b14a320c5e32",
+    "publisherId": "middle-east-elbalad-news",
+    "name": "Sada El Balad",
+    "url": "https://www.elbalad.news/rss.aspx",
+    "website": "https://elbalad.news",
+    "topics": [
+      "gcc-india",
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Egypt",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 45986,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "middle-east-b14a320c5e32",
+      "publisherId": "middle-east-elbalad-news",
+      "name": "Sada El Balad",
+      "url": "https://www.elbalad.news/rss.aspx",
+      "checkedAt": "2026-11-01T05:49:31.883Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:48:47.000Z",
+      "samples": [
+        {
+          "headline": "مؤسسة هند رجب تطادر جنديًا إسرائيليًا في شوارع بريطانيا وتقدّم شكوى جنائية",
+          "url": "https://www.elbalad.news/7163288",
+          "publishedAt": "2026-11-01T05:48:47.000Z"
+        },
+        {
+          "headline": "عمليات تهجير قسرية واسعة .. الاحتلال يُواصل إجرامه بتهجير فلسطينيي الضفة",
+          "url": "https://www.elbalad.news/7163287",
+          "publishedAt": "2026-11-01T05:46:50.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-88eef58529",
+    "publisherId": "publisher-india-com-88eef58529",
+    "name": "India.com",
+    "url": "https://www.india.com/feed/",
+    "website": "https://www.india.com",
+    "topics": [
+      "gcc-india",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3180,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-88eef58529",
+      "publisherId": "publisher-india-com-88eef58529",
+      "name": "India.com",
+      "url": "https://www.india.com/feed/",
+      "checkedAt": "2026-11-01T05:49:32.006Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:29:45.000Z",
+      "samples": [
+        {
+          "headline": "Indian bowling lineup trouble Virat Kohli in nets ahead of 1st ODI",
+          "url": "https://www.india.com/sports/cricket/indian-bowling-lineup-trouble-virat-kohli-in-nets-ahead-of-1st-odi-vs-new-zealand-report-8541240/",
+          "publishedAt": "2026-11-01T05:29:45.000Z"
+        },
+        {
+          "headline": "India vs New Zealand, 5th T20I Live Score: Shreyas Iyer and co",
+          "url": "https://www.india.com/sports/cricket/india-vs-new-zealand-2026-live-score-5th-t20i-match-1-nov-ind-vs-nz-squad-players-list-shreyas-iyer-mitchell-santner-seddon-park-hamilton-8541237/",
+          "publishedAt": "2026-11-01T05:22:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-10595b85674b",
+    "publisherId": "publisher-gazzettadelsud-it",
+    "name": "Gazzetta del Sud - Cosenza",
+    "url": "https://cosenza.gazzettadelsud.it/upload/assets/rss/producer-cosenza-homepage.xml",
+    "website": "https://cosenza.gazzettadelsud.it/",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Italy",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 46685,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-expand-10595b85674b",
+      "publisherId": "publisher-gazzettadelsud-it",
+      "name": "Gazzetta del Sud - Cosenza",
+      "url": "https://cosenza.gazzettadelsud.it/upload/assets/rss/producer-cosenza-homepage.xml",
+      "checkedAt": "2026-11-01T05:49:32.073Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T02:32:57.000Z",
+      "samples": [
+        {
+          "headline": "Cosenza, il centrodestra bacchetta Caruso e traccia le prospettive di rilancio",
+          "url": "https://cosenza.gazzettadelsud.it/articoli/politica/2026/11/01/cosenza-il-centrodestra-bacchetta-caruso-e-traccia-le-prospettive-di-rilancio-19fab053-8aab-4398-8a21-dede1f4d363b/",
+          "publishedAt": "2026-11-01T02:32:57.000Z"
+        },
+        {
+          "headline": "Falsi braccianti, la “cassaforte” delle cosche della Sibaritide",
+          "url": "https://cosenza.gazzettadelsud.it/articoli/cronaca/2026/11/01/falsi-braccianti-la-cassaforte-delle-cosche-della-sibaritide-5955ec1f-8c80-4a77-83a5-1ec11bf2b6e6/",
+          "publishedAt": "2026-11-01T02:32:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-e4aa46d71a",
+    "publisherId": "publisher-iol-co-za-e4aa46d71a",
+    "name": "IOL",
+    "url": "https://iol.co.za/rss/",
+    "website": "https://iol.co.za",
+    "topics": [],
+    "middleEast": false,
+    "country": "South Africa",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3237,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-e4aa46d71a",
+      "publisherId": "publisher-iol-co-za-e4aa46d71a",
+      "name": "IOL",
+      "url": "https://iol.co.za/rss/",
+      "checkedAt": "2026-11-01T05:49:32.249Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:45:00.000Z",
+      "samples": [
+        {
+          "headline": "Childline KZN marks 40 years with gala dinner",
+          "url": "https://iol.co.za/thepost/features/2026-11-01-childline-kzn-marks-40-years-with-gala-dinner/",
+          "publishedAt": "2026-11-01T05:45:00.000Z"
+        },
+        {
+          "headline": "Craig Jacobs gives discarded clothing a new life with Fundudzi’s latest collection",
+          "url": "https://iol.co.za/lifestyle/style-beauty/2026-11-01-craig-jacobs-gives-discarded-clothing-a-new-life-with-fundudzis-latest-collection/",
+          "publishedAt": "2026-11-01T05:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-thebusinessjournal-com-4d1053a3d2",
+    "publisherId": "publisher-thebusinessjournal-com-a040b69c56",
+    "name": "The Business Journal",
+    "url": "https://thebusinessjournal.com/feed/",
+    "website": "https://thebusinessjournal.com",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 75853,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-thebusinessjournal-com-4d1053a3d2",
+      "publisherId": "publisher-thebusinessjournal-com-a040b69c56",
+      "name": "The Business Journal",
+      "url": "https://thebusinessjournal.com/feed/",
+      "checkedAt": "2026-11-01T05:49:32.366Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T22:21:45.000Z",
+      "samples": [
+        {
+          "headline": "AI won’t take your factory job, Valley manufacturing leaders say",
+          "url": "https://thebusinessjournal.com/ai-factory-jobs-valley-made-manufacturing-summit/",
+          "publishedAt": "2026-10-30T22:21:45.000Z"
+        },
+        {
+          "headline": "Want a piece of Fresno State football history? Fans can soon buy",
+          "url": "https://thebusinessjournal.com/fresno-state-football-stadium-turf-memorabilia/",
+          "publishedAt": "2026-10-30T21:28:41.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-6c3c13925b",
+    "publisherId": "publisher-bostonherald-com-6c3c13925b",
+    "name": "Boston Herald",
+    "url": "https://www.bostonherald.com/feed/atom/",
+    "website": "https://www.bostonherald.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3273,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-6c3c13925b",
+      "publisherId": "publisher-bostonherald-com-6c3c13925b",
+      "name": "Boston Herald",
+      "url": "https://www.bostonherald.com/feed/atom/",
+      "checkedAt": "2026-11-01T05:49:32.571Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T04:01:45.000Z",
+      "samples": [
+        {
+          "headline": "Dear Abby: Done with maintaining derelict property",
+          "url": "https://www.bostonherald.com/2026/11/01/dear-abby-done-with-maintaining-derelict-property/",
+          "publishedAt": "2026-11-01T04:01:45.000Z"
+        },
+        {
+          "headline": "Police Blotter: Feds bust man using stolen ID for welfare fraud",
+          "url": "https://www.bostonherald.com/2026/10/31/police-blotter-feds-bust-man-using-stolen-id-for-welfare-fraud/",
+          "publishedAt": "2026-11-01T00:41:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7f1c72c187c23c51",
+    "publisherId": "publisher-world-505aadec12321d72d448",
+    "name": "Databricks",
+    "url": "https://www.databricks.com/feed",
+    "website": "https://www.databricks.com",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3283,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-7f1c72c187c23c51",
+      "publisherId": "publisher-world-505aadec12321d72d448",
+      "name": "Databricks",
+      "url": "https://www.databricks.com/feed",
+      "checkedAt": "2026-11-01T05:49:32.707Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T21:25:00.000Z",
+      "samples": [
+        {
+          "headline": "Lakebase branching for CI/CD: lessons from 100 PR databases",
+          "url": "https://www.databricks.com/blog/lakebase-branching-cicd-lessons-100-pr-databases",
+          "publishedAt": "2026-10-31T21:25:00.000Z"
+        },
+        {
+          "headline": "Databricks and SAP unleash end-to-end data & AI capabilities to level up",
+          "url": "https://www.databricks.com/blog/databricks-and-sap-unleash-end-end-data-ai-capabilities-level-enterprise-ai-transformation",
+          "publishedAt": "2026-10-30T21:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-4727640874",
+    "publisherId": "publisher-err-ee-4727640874",
+    "name": "ERR News Estonia",
+    "url": "https://news.err.ee/rss",
+    "website": "https://news.err.ee",
+    "topics": [
+      "real-estate-infrastructure",
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 5289,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-4727640874",
+      "publisherId": "publisher-err-ee-4727640874",
+      "name": "ERR News Estonia",
+      "url": "https://news.err.ee/rss",
+      "checkedAt": "2026-11-01T05:49:32.827Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T12:34:00.000Z",
+      "samples": [
+        {
+          "headline": "Prime minister: I will not remain silent about Russia",
+          "url": "https://news.err.ee/1610182324/prime-minister-i-will-not-remain-silent-about-russia",
+          "publishedAt": "2026-10-31T12:34:00.000Z"
+        },
+        {
+          "headline": "Police catch teenagers who deliberately left scooters on 70 km/h road",
+          "url": "https://news.err.ee/1610182297/police-catch-teenagers-who-deliberately-left-scooters-on-70-km-h-road",
+          "publishedAt": "2026-10-31T11:40:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-f1af857d53",
+    "publisherId": "publisher-rnz-co-nz-f1af857d53",
+    "name": "RNZ",
+    "url": "https://www.rnz.co.nz/rss/national.xml",
+    "website": "https://www.rnz.co.nz/news/national",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3350,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-f1af857d53",
+      "publisherId": "publisher-rnz-co-nz-f1af857d53",
+      "name": "RNZ",
+      "url": "https://www.rnz.co.nz/rss/national.xml",
+      "checkedAt": "2026-11-01T05:49:32.850Z",
+      "ok": true,
+      "status": 200,
+      "items": 37,
+      "datedItems": 37,
+      "latest": "2026-11-01T05:10:49.000Z",
+      "samples": [
+        {
+          "headline": "Police warn league fans after Tauranga convoys",
+          "url": "https://www.rnz.co.nz/news/regional/2289110/police-warn-league-fans-after-tauranga-convoys",
+          "publishedAt": "2026-11-01T05:10:49.000Z"
+        },
+        {
+          "headline": "Learning support demand 'outpacing what the system can provide' - Ministry",
+          "url": "https://www.rnz.co.nz/news/education/2289052/learning-support-demand-outpacing-what-the-system-can-provide-ministry",
+          "publishedAt": "2026-11-01T04:59:48.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-dd15990d33",
+    "publisherId": "publisher-wral-com-dd15990d33",
+    "name": "WRAL-TV",
+    "url": "https://www.wral.com/news/rss/48/",
+    "website": "https://www.wral.com/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3373,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-dd15990d33",
+      "publisherId": "publisher-wral-com-dd15990d33",
+      "name": "WRAL-TV",
+      "url": "https://www.wral.com/news/rss/48/",
+      "checkedAt": "2026-11-01T05:49:32.926Z",
+      "ok": true,
+      "status": 200,
+      "items": 18,
+      "datedItems": 17,
+      "latest": "2026-11-01T01:44:05.000Z",
+      "samples": [
+        {
+          "headline": "Halloween shooting in Raleigh neighborhood sends 1 to hospital",
+          "url": "https://www.wral.com/news/local/raleigh-shooting-halloween-october-2026/",
+          "publishedAt": "2026-11-01T01:44:05.000Z"
+        },
+        {
+          "headline": "No. 1 Miami holds off North Carolina's historic upset bid with 38-35",
+          "url": "https://www.wral.com/sports/northcarolina-football-bill-belichick-tar-heels-take-on-no1-miami-halloween-october-2026/",
+          "publishedAt": "2026-11-01T00:15:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-6853f23b10",
+    "publisherId": "publisher-newindianexpress-com-6853f23b10",
+    "name": "The New Indian Express",
+    "url": "https://www.newindianexpress.com/stories.rss",
+    "website": "https://www.newindianexpress.com",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3393,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-6853f23b10",
+      "publisherId": "publisher-newindianexpress-com-6853f23b10",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/stories.rss",
+      "checkedAt": "2026-11-01T05:49:32.979Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:27:56.000Z",
+      "samples": [
+        {
+          "headline": "INDIA bloc rally LIVE updates | Supporters gather at Ramlila Maidan for",
+          "url": "https://www.newindianexpress.com/live/2026/Nov/01/india-bloc-rally-live-updates",
+          "publishedAt": "2026-11-01T03:36:50.000Z"
+        },
+        {
+          "headline": "Sri Lanka's war widows and the long search for the missing",
+          "url": "https://www.newindianexpress.com/world/2026/Nov/01/sri-lankas-war-widows-and-the-long-search-for-the-missing",
+          "publishedAt": "2026-11-01T05:27:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-2f18aefd8390",
+    "publisherId": "publisher-truthout-org",
+    "name": "Truthout",
+    "url": "https://truthout.org/feed/?withoutcomments=1",
+    "website": "https://truthout.org",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3412,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-expand-2f18aefd8390",
+      "publisherId": "publisher-truthout-org",
+      "name": "Truthout",
+      "url": "https://truthout.org/feed/?withoutcomments=1",
+      "checkedAt": "2026-11-01T05:49:33.180Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T18:29:07.000Z",
+      "samples": [
+        {
+          "headline": "AI Techno-Utopianism and Doomsday Threats Distract From Big Tech&#8217;s Current Harms",
+          "url": "https://truthout.org/articles/ai-techno-utopianism-and-doomsday-threats-distract-from-big-techs-current-harms/",
+          "publishedAt": "2026-10-31T18:29:07.000Z"
+        },
+        {
+          "headline": "As Trump Claims to Bring Drug Prices Down, Medicare Drug Plans Hike",
+          "url": "https://truthout.org/articles/as-trump-claims-to-bring-drug-prices-down-medicare-drug-plans-hike-premiums/",
+          "publishedAt": "2026-10-31T18:27:49.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-0588937e8a23",
+    "publisherId": "publisher-inbusiness-kz",
+    "name": "Новости Казахстана на inbusiness.kz",
+    "url": "https://inbusiness.kz/ru/rss",
+    "website": "https://inbusiness.kz/ru/rss",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Kazakhstan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 50988,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-5000-0588937e8a23",
+      "publisherId": "publisher-inbusiness-kz",
+      "name": "Новости Казахстана на inbusiness.kz",
+      "url": "https://inbusiness.kz/ru/rss",
+      "checkedAt": "2026-11-01T05:49:33.325Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:46:00.000Z",
+      "samples": [
+        {
+          "headline": "Взрыв в пылающем кафе предотвратили спасатели в Алматы",
+          "url": "https://inbusiness.kz/ru/last/vzryv-v-pylayushem-kafe-predotvratili-spasateli-v-almaty",
+          "publishedAt": "2026-11-01T05:46:00.000Z"
+        },
+        {
+          "headline": "Магнитный шторм затянулся: ученые предупредили о новой буре 1 ноября",
+          "url": "https://inbusiness.kz/ru/last/magnitnyj-shtorm-zatyanulsya-uchenye-predupredili-o-novoj-bure-1-noyabrya",
+          "publishedAt": "2026-11-01T05:11:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-47b8fd2238",
+    "publisherId": "publisher-silive-com-47b8fd2238",
+    "name": "Staten Island Advance",
+    "url": "https://www.silive.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+    "website": "https://www.silive.com",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8830,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-47b8fd2238",
+      "publisherId": "publisher-silive-com-47b8fd2238",
+      "name": "Staten Island Advance",
+      "url": "https://www.silive.com/arc/outboundfeeds/rss/category/news/?outputType=xml",
+      "checkedAt": "2026-11-01T05:49:33.394Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T01:08:22.000Z",
+      "samples": [
+        {
+          "headline": "'Boo Bash' draws thousands to Staten Island park (200 photos)",
+          "url": "https://www.silive.com/news/2026/11/halloween-on-staten-island-boo-bash-draws-thousands-to-princes-bay-mariners-harbor-church-hosts-trunk-or-treat-200-photos.html",
+          "publishedAt": "2026-11-01T01:08:22.000Z"
+        },
+        {
+          "headline": "1 taken to hospital following crash on Staten Island",
+          "url": "https://www.silive.com/news/2026/10/1-taken-to-hospital-following-crash-on-staten-island.html",
+          "publishedAt": "2026-10-31T21:46:27.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5945e50d6a0f38ed",
+    "publisherId": "publisher-world-abfe552fd2bcdb3d22b0",
+    "name": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/feed",
+    "website": "https://www.carbonbrief.org/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3516,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-5945e50d6a0f38ed",
+      "publisherId": "publisher-world-abfe552fd2bcdb3d22b0",
+      "name": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/feed",
+      "checkedAt": "2026-11-01T05:49:33.415Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-10-31T13:30:22.000Z",
+      "samples": [
+        {
+          "headline": "COP17: Key outcomes agreed at the UN biodiversity conference in Yerevan",
+          "url": "https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan",
+          "publishedAt": "2026-10-31T13:30:22.000Z"
+        },
+        {
+          "headline": "Experts: What China wants from the COP31 climate talks",
+          "url": "https://www.carbonbrief.org/experts-what-china-wants-from-the-cop31-climate-talks",
+          "publishedAt": "2026-10-29T14:25:40.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0aa7abc5972bb1e8",
+    "publisherId": "publisher-world-cc1b87b7f4497355a731",
+    "name": "domain-b.com: The first online Indian business magazine",
+    "url": "https://www.domain-b.com/feeds/latest-articles",
+    "website": "https://www.domain-b.com",
+    "topics": [
+      "gcc-india",
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 81955,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-0aa7abc5972bb1e8",
+      "publisherId": "publisher-world-cc1b87b7f4497355a731",
+      "name": "domain-b.com: The first online Indian business magazine",
+      "url": "https://www.domain-b.com/feeds/latest-articles",
+      "checkedAt": "2026-11-01T05:49:33.455Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-16T15:01:12.000Z",
+      "samples": [
+        {
+          "headline": "Houthi missile ambitions challenge Saudi air defenses and infrastructure",
+          "url": "https://www.domain-b.com/defence/arms-munitions/houthi-missile-ambitions-saudi-air-defence-infrastructure-2026",
+          "publishedAt": "2026-10-16T15:01:12.000Z"
+        },
+        {
+          "headline": "Telangana woos Hyundai for car plant as ₹8,528 crore R&D hub advances",
+          "url": "https://www.domain-b.com/technology/engineering/telangana-hyundai-car-plant-zaheerabad-rd-hub-2026",
+          "publishedAt": "2026-10-16T14:04:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-anews-com-tr-6c79310539",
+    "publisherId": "publisher-anews-com-tr-516527fab0",
+    "name": "ANEWS",
+    "url": "https://www.anews.com.tr/rss/economy.xml",
+    "website": "https://www.anews.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 52016,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-anews-com-tr-6c79310539",
+      "publisherId": "publisher-anews-com-tr-516527fab0",
+      "name": "ANEWS",
+      "url": "https://www.anews.com.tr/rss/economy.xml",
+      "checkedAt": "2026-11-01T05:49:33.527Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T13:56:04.000Z",
+      "samples": [
+        {
+          "headline": "Turkmenistan calls for stronger economic cooperation among Turkic states",
+          "url": "https://www.anews.com.tr/world/2026/10/30/turkmenistan-calls-for-stronger-economic-cooperation-among-turkic-states",
+          "publishedAt": "2026-10-30T13:56:04.000Z"
+        },
+        {
+          "headline": "Trump's tariffs fail to cut US trade deficit, IW report shows",
+          "url": "https://www.anews.com.tr/economy/2026/10/30/trumps-tariffs-fail-to-cut-us-trade-deficit-iw-report-shows",
+          "publishedAt": "2026-10-30T08:28:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-d1f9de9d03",
+    "publisherId": "publisher-deccanherald-com-d1f9de9d03",
+    "name": "Deccan Herald",
+    "url": "https://www.deccanherald.com/stories.rss",
+    "website": "https://www.deccanherald.com",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3594,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-d1f9de9d03",
+      "publisherId": "publisher-deccanherald-com-d1f9de9d03",
+      "name": "Deccan Herald",
+      "url": "https://www.deccanherald.com/stories.rss",
+      "checkedAt": "2026-11-01T05:49:33.539Z",
+      "ok": true,
+      "status": 200,
+      "items": 22,
+      "datedItems": 22,
+      "latest": "2026-11-01T05:30:44.000Z",
+      "samples": [
+        {
+          "headline": "Global criticism during COVID-19 hardened China's attitude towards world: Foreign Secretary Vikram",
+          "url": "https://www.deccanherald.com/india/global-criticism-during-covid-19-hardened-chinas-attitude-towards-world-foreign-secretary-vikram-misri-4203052",
+          "publishedAt": "2026-11-01T05:30:44.000Z"
+        },
+        {
+          "headline": "Egg Chops Curry: Make this Delicious Curry Today with Prabhu Shetty!",
+          "url": "https://www.deccanherald.com/lifestyle/food-and-drink/cuisines-of-karnataka/egg-chops-curry-make-this-delicious-curry-today-with-prabhu-shetty-4203106",
+          "publishedAt": "2026-11-01T05:27:48.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-65d3b27104",
+    "publisherId": "publisher-standardmedia-co-ke-65d3b27104",
+    "name": "The Standard (Kenya)",
+    "url": "https://www.standardmedia.co.ke/rss/headlines.php",
+    "website": "https://www.standardmedia.co.ke/rss/headlines.php",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 9190,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-65d3b27104",
+      "publisherId": "publisher-standardmedia-co-ke-65d3b27104",
+      "name": "The Standard (Kenya)",
+      "url": "https://www.standardmedia.co.ke/rss/headlines.php",
+      "checkedAt": "2026-11-01T05:49:33.579Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T04:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Of a pale shadow flogging a dead horse: Scramble to inherit Baba's",
+          "url": "https://www.standardmedia.co.ke/article/2001561261/of-a-pale-shadow-flogging-a-dead-horse-scramble-to-inherit-baba-s-mantle-leaves-odm-at-war",
+          "publishedAt": "2026-11-01T04:00:00.000Z"
+        },
+        {
+          "headline": "Sifuna rallies opposition leaders to unite against Ruto in 2027",
+          "url": "https://www.standardmedia.co.ke/article/2001561270/sifuna-rallies-opposition-leaders-to-unite-against-ruto-in-2027",
+          "publishedAt": "2026-10-31T16:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1a4d0053f723294d",
+    "publisherId": "publisher-world-920c8b0035fca2d10035",
+    "name": "JGU Press [ EN ]",
+    "url": "https://press.uni-mainz.de/feed/",
+    "website": "https://press.uni-mainz.de",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3667,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-1a4d0053f723294d",
+      "publisherId": "publisher-world-920c8b0035fca2d10035",
+      "name": "JGU Press [ EN ]",
+      "url": "https://press.uni-mainz.de/feed/",
+      "checkedAt": "2026-11-01T05:49:33.602Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T12:06:05.000Z",
+      "samples": [
+        {
+          "headline": "International LITMUS study compares 30 blood tests for the accurate diagnosis of",
+          "url": "https://press.uni-mainz.de/international-litmus-study-compares-30-blood-tests-for-the-accurate-diagnosis-of-fatty-liver-diseases/",
+          "publishedAt": "2026-10-30T12:06:05.000Z"
+        },
+        {
+          "headline": "Rhine-Main Universities are presenting the 2026 RMU Awards",
+          "url": "https://press.uni-mainz.de/rhine-main-universities-are-presenting-the-2026-rmu-awards/",
+          "publishedAt": "2026-10-28T11:50:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-49c671592d3e11c4",
+    "publisherId": "publisher-world-461e2c7e9039a7e8d734",
+    "name": "News – UKRI",
+    "url": "https://www.ukri.org/news/feed/",
+    "website": "https://www.ukri.org",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3712,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-49c671592d3e11c4",
+      "publisherId": "publisher-world-461e2c7e9039a7e8d734",
+      "name": "News – UKRI",
+      "url": "https://www.ukri.org/news/feed/",
+      "checkedAt": "2026-11-01T05:49:33.602Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-27T09:00:02.000Z",
+      "samples": [
+        {
+          "headline": "UK-wide celebration to engage people with research and innovation",
+          "url": "https://www.ukri.org/news/uk-wide-celebration-to-engage-people-with-research-and-innovation/",
+          "publishedAt": "2026-10-27T09:00:02.000Z"
+        },
+        {
+          "headline": "New centre will unlock secrets of early brain development",
+          "url": "https://www.ukri.org/news/new-centre-will-unlock-secrets-of-early-brain-development/",
+          "publishedAt": "2026-10-23T08:00:57.000Z"
+        }
+      ]
+    }
+  }
+]

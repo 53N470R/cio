@@ -1,0 +1,3946 @@
+[
+  {
+    "id": "feed-world-ac48ae33501d710e",
+    "publisherId": "publisher-world-b528e0a8f9692686a4bb",
+    "name": "wam.ae",
+    "url": "https://www.wam.ae/ar/sitemap/news.xml",
+    "website": "https://www.wam.ae",
+    "topics": [],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9673,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-ac48ae33501d710e",
+      "publisherId": "publisher-world-b528e0a8f9692686a4bb",
+      "name": "wam.ae",
+      "url": "https://www.wam.ae/ar/sitemap/news.xml",
+      "checkedAt": "2026-11-01T05:35:09.134Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T03:01:14.000Z",
+      "samples": [
+        {
+          "headline": "بوليفيا تعلن حالة الطوارئ لمواجهة تداعيات ظاهرة \"النينيو\"",
+          "url": "https://www.wam.ae/ar/article/17i4rmb-%D8%A8%D9%88%D9%84%D9%8A%D9%81%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%B8%D8%A7%D9%87%D8%B1%D8%A9",
+          "publishedAt": "2026-11-01T03:01:14.000Z"
+        },
+        {
+          "headline": "115.3 مليار دولار صادرات كوريا الجنوبية في أكتوبر بدعم من الرقائق",
+          "url": "https://www.wam.ae/ar/article/17i4rm0-1153-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%A8%D8%AF%D8%B9%D9%85",
+          "publishedAt": "2026-11-01T02:30:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-03deadca0e8b",
+    "publisherId": "publisher-moneyweb-co-za",
+    "name": "Moneyweb",
+    "url": "https://www.moneyweb.co.za/feed/",
+    "website": "https://www.moneyweb.co.za",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 18196,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-expand-03deadca0e8b",
+      "publisherId": "publisher-moneyweb-co-za",
+      "name": "Moneyweb",
+      "url": "https://www.moneyweb.co.za/feed/",
+      "checkedAt": "2026-11-01T05:35:09.151Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T02:00:55.000Z",
+      "samples": [
+        {
+          "headline": "Here’s how many people receive a Sassa grant",
+          "url": "https://www.moneyweb.co.za/news/south-africa/heres-how-many-people-receive-a-sassa-grant/",
+          "publishedAt": "2026-11-01T02:00:55.000Z"
+        },
+        {
+          "headline": "African countries face rising economic risks",
+          "url": "https://www.moneyweb.co.za/news/africa/african-countries-face-rising-economic-risks/",
+          "publishedAt": "2026-11-01T02:00:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-adf8c15cf4824ee7",
+    "publisherId": "publisher-world-2a3d7191da267f7db383",
+    "name": "Saudi Gazette",
+    "url": "https://saudigazette.com.sa/rssFeed/74",
+    "website": "https://saudigazette.com.sa",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 13276,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-adf8c15cf4824ee7",
+      "publisherId": "publisher-world-2a3d7191da267f7db383",
+      "name": "Saudi Gazette",
+      "url": "https://saudigazette.com.sa/rssFeed/74",
+      "checkedAt": "2026-11-01T05:35:09.220Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T04:47:04.000Z",
+      "samples": [
+        {
+          "headline": "Saudi Arabia issues red and orange alerts as thunderstorms, dense fog affect",
+          "url": "https://saudigazette.com.sa/article/665897/saudi-arabia/saudi-arabia-issues-red-and-orange-alerts-as-thunderstorms-dense-fog-affect-several-regions",
+          "publishedAt": "2026-11-01T04:47:04.000Z"
+        },
+        {
+          "headline": "Prince Fahd bin Jalawi represents Saudi Crown Prince at Dakar 2026 Youth",
+          "url": "https://saudigazette.com.sa/article/665896/saudi-arabia/prince-fahd-bin-jalawi-represents-saudi-crown-prince-at-dakar-2026-youth-olympics-opening-ceremony",
+          "publishedAt": "2026-11-01T04:23:16.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-e5d312bb68",
+    "publisherId": "publisher-df-cl-e5d312bb68",
+    "name": "Diario Financiero",
+    "url": "https://www.df.cl/noticias/site/list/port/rss.xml",
+    "website": "https://www.df.cl",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 22772,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-e5d312bb68",
+      "publisherId": "publisher-df-cl-e5d312bb68",
+      "name": "Diario Financiero",
+      "url": "https://www.df.cl/noticias/site/list/port/rss.xml",
+      "checkedAt": "2026-11-01T05:35:09.366Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T00:03:55.000Z",
+      "samples": [
+        {
+          "headline": "La tragedia del Callejón Rabat: Kast, al borde de su voto duro",
+          "url": "http://www.df.cl/df-mas/politica/la-tragedia-del-callejon-rabat-kast-al-borde-de-su-voto-duro",
+          "publishedAt": "2026-10-31T16:36:05.000Z"
+        },
+        {
+          "headline": "Columna de J.J. Jinks: La primera víctima",
+          "url": "http://www.df.cl/columna-de-j-j-jinks-la-primera-victima",
+          "publishedAt": "2026-10-31T14:51:20.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-91320c8a0b984f05",
+    "publisherId": "publisher-world-dbbbe82e44275c30d86e",
+    "name": "wealthmanagement",
+    "url": "https://www.wealthmanagement.com/rss.xml",
+    "website": "https://www.wealthmanagement.com",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 14734,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-91320c8a0b984f05",
+      "publisherId": "publisher-world-dbbbe82e44275c30d86e",
+      "name": "wealthmanagement",
+      "url": "https://www.wealthmanagement.com/rss.xml",
+      "checkedAt": "2026-11-01T05:35:09.409Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T19:16:36.000Z",
+      "samples": [
+        {
+          "headline": "Wealth Firms Urge Patience on Anthropic IPO",
+          "url": "https://www.wealthmanagement.com/investing-strategies/advisors-urge-patience-on-anthropic-ipo-shares",
+          "publishedAt": "2026-10-30T19:16:36.000Z"
+        },
+        {
+          "headline": "Snowden Lane Settles SEC Charges Over Fee Disclosures",
+          "url": "https://www.wealthmanagement.com/regulation-compliance/snowden-lane-settles-sec-charges-over-fee-disclosures",
+          "publishedAt": "2026-10-30T18:27:31.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-6927bc4927",
+    "publisherId": "publisher-qna-org-qa-6927bc4927",
+    "name": "Qatar News Agency",
+    "url": "https://qna.org.qa/en/Pages/RSS-Feeds/General",
+    "website": "https://qna.org.qa",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 37081,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-6927bc4927",
+      "publisherId": "publisher-qna-org-qa-6927bc4927",
+      "name": "Qatar News Agency",
+      "url": "https://qna.org.qa/en/Pages/RSS-Feeds/General",
+      "checkedAt": "2026-11-01T05:35:09.578Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T07:55:17.000Z",
+      "samples": [
+        {
+          "headline": "Ebola Death Toll in DR Congo Rises to 5,340",
+          "url": "https://qna.org.qa/en/News-Area/News/2026-11/1/ebola-death-toll-in-dr-congo-rises-to-5340",
+          "publishedAt": "2026-11-01T07:55:17.000Z"
+        },
+        {
+          "headline": "Bolivia Declares State of Emergency Due to El Nino Phenomenon",
+          "url": "https://qna.org.qa/en/News-Area/News/2026-11/1/bolivia-declares-state-of-emergency-due-to-el-nino-phenomenon",
+          "publishedAt": "2026-11-01T07:47:40.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-fc9fcd753a",
+    "publisherId": "publisher-gestion-pe-fc9fcd753a",
+    "name": "Gestión",
+    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
+    "website": "https://gestion.pe",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 16240,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-fc9fcd753a",
+      "publisherId": "publisher-gestion-pe-fc9fcd753a",
+      "name": "Gestión",
+      "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
+      "checkedAt": "2026-11-01T05:35:09.671Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T04:31:00.000Z",
+      "samples": [
+        {
+          "headline": "¿Piensa usar su CTS para prevenir efectos de El Niño? Los riesgos",
+          "url": "https://gestion.pe/tu-dinero/finanzas-personales/cts-ante-el-fenomeno-de-el-nino-los-riesgos-que-debe-evaluar-antes-de-usar-el-ahorro-para-el-despido-o-renuncia-noticia/",
+          "publishedAt": "2026-11-01T04:31:00.000Z"
+        },
+        {
+          "headline": "Invierten S/ 100,000 y ganan más de S/ 20,000: las 14 alternativas",
+          "url": "https://gestion.pe/tu-dinero/invierten-s-100000-y-ganan-mas-de-s-20000-las-14-alternativas-mas-rentables-en-peru-noticia/",
+          "publishedAt": "2026-11-01T03:31:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d2b4f9b3c29e0892",
+    "publisherId": "publisher-world-7e1e441c943c055cf107",
+    "name": "vccircle.com",
+    "url": "https://www.vccircle.com/sitemap/news-sitemap.xml",
+    "website": "https://www.vccircle.com",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 31087,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-d2b4f9b3c29e0892",
+      "publisherId": "publisher-world-7e1e441c943c055cf107",
+      "name": "vccircle.com",
+      "url": "https://www.vccircle.com/sitemap/news-sitemap.xml",
+      "checkedAt": "2026-11-01T05:35:09.861Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T18:26:24.000Z",
+      "samples": [
+        {
+          "headline": "How to Choose the Best PDF Editor in 2026 for Your Business",
+          "url": "https://www.vccircle.com/howto-choose-the-best-pdf-editor-in-2026-for-your-business",
+          "publishedAt": "2026-10-31T18:26:24.000Z"
+        },
+        {
+          "headline": "Deals Digest: PE-VC deal count jumps even as funding value nearly halves",
+          "url": "https://www.vccircle.com/dealsdigest-pe-vc-deal-count-jumps-even-as-funding-value-nearly-halves",
+          "publishedAt": "2026-10-30T13:46:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-da8d434f259d4fae",
+    "publisherId": "publisher-world-a902aa139c63c8ca48f3",
+    "name": "investmentweek.co.uk",
+    "url": "https://www.investmentweek.co.uk/news-sitemap.xml",
+    "website": "https://www.investmentweek.co.uk",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 56662,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-da8d434f259d4fae",
+      "publisherId": "publisher-world-a902aa139c63c8ca48f3",
+      "name": "investmentweek.co.uk",
+      "url": "https://www.investmentweek.co.uk/news-sitemap.xml",
+      "checkedAt": "2026-11-01T05:35:09.892Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Market Movers blog: Investor fears wipe $3trn from tech-heavy Nasdaq in October",
+          "url": "https://www.investmentweek.co.uk/blog/4080428/market-movers-blog",
+          "publishedAt": "2026-10-30T00:00:00.000Z"
+        },
+        {
+          "headline": "The Big Question: Where do you expect 10-Year US Treasury and UK",
+          "url": "https://www.investmentweek.co.uk/analysis/4538152/big-question-expect-us-treasury-uk-gilt-yields-end-2026",
+          "publishedAt": "2026-10-30T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-86ea64c97f6d",
+    "publisherId": "publisher-international-adviser-com",
+    "name": "International Adviser",
+    "url": "https://www.international-adviser.com/feed/",
+    "website": "https://www.international-adviser.com/",
+    "topics": [
+      "sovereign-wealth"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 157490,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-5000-86ea64c97f6d",
+      "publisherId": "publisher-international-adviser-com",
+      "name": "International Adviser",
+      "url": "https://www.international-adviser.com/feed/",
+      "checkedAt": "2026-11-01T05:35:10.007Z",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "datedItems": 5,
+      "latest": "2026-10-29T15:50:37.000Z",
+      "samples": [
+        {
+          "headline": "Jersey signs tax treaty with Oman",
+          "url": "https://www.international-adviser.com/jersey-signs-tax-treaty-with-oman/",
+          "publishedAt": "2026-10-29T15:50:37.000Z"
+        },
+        {
+          "headline": "Paul Kopec – Speyside Capital: Investing in Scotch whisky",
+          "url": "https://www.international-adviser.com/paul-kopec-speyside-capital-investing-in-scotch-whisky/",
+          "publishedAt": "2026-10-29T15:42:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-79d9e90cea7a1c29",
+    "publisherId": "publisher-world-19386ae1b04253c211f5",
+    "name": "Qatar Tribune",
+    "url": "https://www.qatar-tribune.com/rssFeed/0",
+    "website": "https://www.qatar-tribune.com",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 56257,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-79d9e90cea7a1c29",
+      "publisherId": "publisher-world-19386ae1b04253c211f5",
+      "name": "Qatar Tribune",
+      "url": "https://www.qatar-tribune.com/rssFeed/0",
+      "checkedAt": "2026-11-01T05:35:10.079Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T09:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Qatar positioned to shape future of Arab media as AI advances towards",
+          "url": "https://www.qatar-tribune.com/article/261849/nation/qatar-positioned-to-shape-future-of-arab-media-as-ai-advances-towards-superintelligence-expert",
+          "publishedAt": "2026-11-01T09:30:00.000Z"
+        },
+        {
+          "headline": "Rethinking who shapes learning in the classroom",
+          "url": "https://www.qatar-tribune.com/article/261842/nation/rethinking-who-shapes-learning-in-the-classroom",
+          "publishedAt": "2026-11-01T09:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3faf8048f3741d61",
+    "publisherId": "publisher-world-c03704064c8d744f830f",
+    "name": "Mingtiandi",
+    "url": "https://www.mingtiandi.com/feed/",
+    "website": "https://www.mingtiandi.com/",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 169856,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-3faf8048f3741d61",
+      "publisherId": "publisher-world-c03704064c8d744f830f",
+      "name": "Mingtiandi",
+      "url": "https://www.mingtiandi.com/feed/",
+      "checkedAt": "2026-11-01T05:35:10.118Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T10:25:05.000Z",
+      "samples": [
+        {
+          "headline": "Japan Post Insurance Anchors Star Asia&#8217;s $190M Domestic Property Fund",
+          "url": "https://www.mingtiandi.com/real-estate/finance/japan-post-insurance-anchors-star-asias-190m-domestic-property-fund/",
+          "publishedAt": "2026-10-30T10:25:05.000Z"
+        },
+        {
+          "headline": "PAG to Buy Control of Evergrande Property Management Arm for $514M",
+          "url": "https://www.mingtiandi.com/real-estate/finance/pag-to-buy-control-of-evergrande-property-management-arm-for-514m/",
+          "publishedAt": "2026-10-30T07:25:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-59a32496d2ad55ce",
+    "publisherId": "publisher-world-715863e951f845597229",
+    "name": "professionalpensions.com",
+    "url": "https://www.professionalpensions.com/news-sitemap.xml",
+    "website": "https://www.professionalpensions.com",
+    "topics": [
+      "sovereign-wealth"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 234454,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-59a32496d2ad55ce",
+      "publisherId": "publisher-world-715863e951f845597229",
+      "name": "professionalpensions.com",
+      "url": "https://www.professionalpensions.com/news-sitemap.xml",
+      "checkedAt": "2026-11-01T05:35:10.193Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Dashboard deadline imminent with schemes told to be operationally ready",
+          "url": "https://www.professionalpensions.com/news/4538157/dashboard-deadline-imminent-schemes-told-operationally-ready",
+          "publishedAt": "2026-10-30T00:00:00.000Z"
+        },
+        {
+          "headline": "PensionPay rebrands and begins decumulation app build",
+          "url": "https://www.professionalpensions.com/news/4538155/pensionpay-rebrands-begins-decumulation-app-build",
+          "publishedAt": "2026-10-30T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-1a9e6a4a8079",
+    "publisherId": "publisher-meconstructionnews-com",
+    "name": "Middle East Construction News",
+    "url": "https://meconstructionnews.com/feed",
+    "website": "https://meconstructionnews.com",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 247728,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-5000-1a9e6a4a8079",
+      "publisherId": "publisher-meconstructionnews-com",
+      "name": "Middle East Construction News",
+      "url": "https://meconstructionnews.com/feed",
+      "checkedAt": "2026-11-01T05:35:10.277Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T05:54:42.000Z",
+      "samples": [
+        {
+          "headline": "Specialities Construction wins US $78mn construction contract for Al Mutlaa City",
+          "url": "https://meconstructionnews.com/69607/specialties-construction-wins-us-78mn-construction-contract-for-al-mutlaa-city",
+          "publishedAt": "2026-10-29T05:54:42.000Z"
+        },
+        {
+          "headline": "DEWA and Acwa Power sign US $478mn water purchase agreement",
+          "url": "https://meconstructionnews.com/69606/dewa-and-acwa-power-sign-us-478mn-water-purchase-agreement",
+          "publishedAt": "2026-10-29T05:43:57.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-finance-gov-tt-fa1f1b20d4",
+    "publisherId": "publisher-finance-gov-tt-084024ae87",
+    "name": "Ministry of Finance",
+    "url": "https://www.finance.gov.tt/feed/",
+    "website": "https://www.finance.gov.tt",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Trinidad & Tobago",
+    "selectionBasis": "official institutional source",
+    "majesticRank": 391840,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-finance-gov-tt-fa1f1b20d4",
+      "publisherId": "publisher-finance-gov-tt-084024ae87",
+      "name": "Ministry of Finance",
+      "url": "https://www.finance.gov.tt/feed/",
+      "checkedAt": "2026-11-01T05:35:10.352Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T21:46:17.000Z",
+      "samples": [
+        {
+          "headline": "Media Release: Customs and Excise Division Seizes Cocaine at Piarco International Airport",
+          "url": "https://www.finance.gov.tt/media-release-customs-and-excise-division-seizes-cocaine-at-piarco-international-airport/",
+          "publishedAt": "2026-10-30T21:46:17.000Z"
+        },
+        {
+          "headline": "“Beyond the Budget Speech: What Happens Next?”",
+          "url": "https://www.finance.gov.tt/beyond-the-budget-speech-what-happens-next/",
+          "publishedAt": "2026-10-14T21:29:33.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-dof-gov-ph-cf63627fb9",
+    "publisherId": "publisher-dof-gov-ph-c113b7412d",
+    "name": "Department of Finance",
+    "url": "https://www.dof.gov.ph/feed/",
+    "website": "https://www.dof.gov.ph/",
+    "topics": [
+      "energy-commodities",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Philippines",
+    "selectionBasis": "official institutional source",
+    "majesticRank": 154583,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-dof-gov-ph-cf63627fb9",
+      "publisherId": "publisher-dof-gov-ph-c113b7412d",
+      "name": "Department of Finance",
+      "url": "https://www.dof.gov.ph/feed/",
+      "checkedAt": "2026-11-01T05:35:10.481Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T03:41:17.000Z",
+      "samples": [
+        {
+          "headline": "Philippines-EU Reaffirm Partnership on Governance, Green Transition, Digital Economy, and Mindanao Development",
+          "url": "https://www.dof.gov.ph/philippines-eu-reaffirm-partnership-on-governance-green-transition-digital-economy-and-mindanao-development/",
+          "publishedAt": "2026-10-29T03:41:17.000Z"
+        },
+        {
+          "headline": "Mindanao’s Davao-Samal bridge project secures Investment Coordination Committee approval",
+          "url": "https://www.dof.gov.ph/mindanaos-davao-samal-bridge-project-secures-investment-coordination-committee-approval/",
+          "publishedAt": "2026-10-28T04:16:58.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-investlaos-gov-la-d632468837",
+    "publisherId": "publisher-investlaos-gov-la-eeb789fe4e",
+    "name": "Investment Promotion and Management Committee",
+    "url": "https://investlaos.gov.la/feed/",
+    "website": "https://investlaos.gov.la",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Laos",
+    "selectionBasis": "official institutional source",
+    "majesticRank": 770351,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-investlaos-gov-la-d632468837",
+      "publisherId": "publisher-investlaos-gov-la-eeb789fe4e",
+      "name": "Investment Promotion and Management Committee",
+      "url": "https://investlaos.gov.la/feed/",
+      "checkedAt": "2026-11-01T05:35:10.563Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-24T00:35:06.000Z",
+      "samples": [
+        {
+          "headline": "Investment Promotion Conference on the Agricultural Sector in the Lao PDR",
+          "url": "https://investlaos.gov.la/investment-promotion-conference-on-the-agricultural-sector-in-the-lao-pdr/",
+          "publishedAt": "2026-10-24T00:35:06.000Z"
+        },
+        {
+          "headline": "Investment Promotion and Management Committee Office and KLICEA Host Second Lao–Korea Investment",
+          "url": "https://investlaos.gov.la/investment-promotion-and-management-committee-office-and-klicea-host-second-lao-korea-investment-and-business-promotion-forum-to-expand-investment-opportunities/",
+          "publishedAt": "2026-10-21T03:24:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-nib-gov-sl-9b69f9f337",
+    "publisherId": "publisher-nib-gov-sl-b91dc02b3e",
+    "name": "National Investment Board",
+    "url": "https://nib.gov.sl/feed/",
+    "website": "https://nib.gov.sl",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Sierra Leone",
+    "selectionBasis": "official institutional source",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-nib-gov-sl-9b69f9f337",
+      "publisherId": "publisher-nib-gov-sl-b91dc02b3e",
+      "name": "National Investment Board",
+      "url": "https://nib.gov.sl/feed/",
+      "checkedAt": "2026-11-01T05:35:10.737Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 2,
+      "latest": "2026-08-15T14:17:44.000Z",
+      "samples": [
+        {
+          "headline": "NIB, UNDP Forge Stronger Ties to Boost Sierra Leone’s Investment Reforms",
+          "url": "https://nib.gov.sl/nib-undp-forge-stronger-ties-to-boost-sierra-leones-investment-reforms/",
+          "publishedAt": "2026-08-15T14:17:44.000Z"
+        },
+        {
+          "headline": "NIB Executive Director Re-Elected President of ECOWAS -TPO Network",
+          "url": "https://nib.gov.sl/nib-executive-director-re-elected-president-of-ecowas-tpo-network/",
+          "publishedAt": "2026-08-06T19:22:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-kdipa-gov-kw-e9216d01dd",
+    "publisherId": "publisher-kdipa-gov-kw-e672dc8715",
+    "name": "Kuwait Direct Investment Promotion Authority",
+    "url": "https://kdipa.gov.kw/feed/",
+    "website": "https://kdipa.gov.kw/",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Kuwait",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 599356,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-kdipa-gov-kw-e9216d01dd",
+      "publisherId": "publisher-kdipa-gov-kw-e672dc8715",
+      "name": "Kuwait Direct Investment Promotion Authority",
+      "url": "https://kdipa.gov.kw/feed/",
+      "checkedAt": "2026-11-01T05:35:10.643Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T09:27:33.000Z",
+      "samples": [
+        {
+          "headline": "KDIPA Receives H.E. Deputy Minister of Foreign Affairs of the Republic of",
+          "url": "https://kdipa.gov.kw/kdipa-receives-h-e-deputy-minister-of-foreign-affairs-of-the-republic-of-kazakhstan/",
+          "publishedAt": "2026-10-28T09:27:33.000Z"
+        },
+        {
+          "headline": "KDIPA organized a cultural visit for its new employees to Al-Salam Palace",
+          "url": "https://kdipa.gov.kw/kdipa-organized-a-cultural-visit-for-its-new-employees-to-al-salam-palace-museum/",
+          "publishedAt": "2026-10-26T10:32:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-miic-gov-jm-1a420ae046",
+    "publisherId": "publisher-miic-gov-jm-dff359f549",
+    "name": "Ministry of Industry, Investment & Commerce",
+    "url": "https://www.miic.gov.jm/feed/",
+    "website": "https://www.miic.gov.jm",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Jamaica",
+    "selectionBasis": "official institutional source",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-miic-gov-jm-1a420ae046",
+      "publisherId": "publisher-miic-gov-jm-dff359f549",
+      "name": "Ministry of Industry, Investment & Commerce",
+      "url": "https://www.miic.gov.jm/feed/",
+      "checkedAt": "2026-11-01T05:35:10.865Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-26T16:03:49.000Z",
+      "samples": [
+        {
+          "headline": "Chief Executive Officer (Level 12)",
+          "url": "https://www.miic.gov.jm/chief-executive-officer-level-12/",
+          "publishedAt": "2026-10-26T16:03:49.000Z"
+        },
+        {
+          "headline": "Chief Executive Officer (GMG/CTD1) (Pay Band 13) &#8211; VACANT",
+          "url": "https://www.miic.gov.jm/chief-executive-officer-gmg-ctd1-pay-band-13-vacant/",
+          "publishedAt": "2026-10-26T16:02:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-mof-gov-jm-77fff29679",
+    "publisherId": "publisher-mof-gov-jm-31493a942f",
+    "name": "Ministry of Finance & Public Service",
+    "url": "https://www.mof.gov.jm/feed/",
+    "website": "https://www.mof.gov.jm",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Jamaica",
+    "selectionBasis": "official institutional source",
+    "majesticRank": 502981,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-mof-gov-jm-77fff29679",
+      "publisherId": "publisher-mof-gov-jm-31493a942f",
+      "name": "Ministry of Finance & Public Service",
+      "url": "https://www.mof.gov.jm/feed/",
+      "checkedAt": "2026-11-01T05:35:10.822Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 4,
+      "latest": "2026-09-18T16:52:22.000Z",
+      "samples": [
+        {
+          "headline": "GOVERNMENT OF JAMAICA ISSUES US$1.0 BILLION IN INTERNATIONAL CAPITAL MARKETS",
+          "url": "https://www.mof.gov.jm/government-of-jamaica-issues-us1-0-billion-in-international-capital-markets-35131/",
+          "publishedAt": "2026-09-18T16:52:22.000Z"
+        },
+        {
+          "headline": "DR. BRIAN LANGRIN APPOINTED GOVERNOR OF THE BANK OF JAMAICA SUCCEEDING OUTGOING",
+          "url": "https://www.mof.gov.jm/dr-brian-langrin-appointed-governor-of-the-bank-of-jamaica-succeeding-outgoing-governor-richard-byles/",
+          "publishedAt": "2026-08-17T20:48:34.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-met-gov-bz-8717650378",
+    "publisherId": "publisher-met-gov-bz-71df2db11b",
+    "name": "Ministry of Economic Transformation",
+    "url": "https://met.gov.bz/feed/",
+    "website": "https://met.gov.bz",
+    "topics": [
+      "venture-capital",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Belize",
+    "selectionBasis": "official institutional source",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-met-gov-bz-8717650378",
+      "publisherId": "publisher-met-gov-bz-71df2db11b",
+      "name": "Ministry of Economic Transformation",
+      "url": "https://met.gov.bz/feed/",
+      "checkedAt": "2026-11-01T05:35:11.028Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T00:52:18.000Z",
+      "samples": [
+        {
+          "headline": "Consultancy Service For “M&#038;E Specialist for development of MEALS System – Ministry",
+          "url": "https://met.gov.bz/consultancy-service-for-me-specialist-for-development-of-meals-system-ministry-of-economic-transformation/",
+          "publishedAt": "2026-10-31T00:52:18.000Z"
+        },
+        {
+          "headline": "Purchase of Equipment for Science Lab, Workshops and Maker Studio at Six",
+          "url": "https://met.gov.bz/purchase-of-equipment-for-science-lab-workshops-and-maker-studio-at-six-existing-secondary-school-extended/",
+          "publishedAt": "2026-10-26T15:28:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-nsf-gov-9816183432",
+    "publisherId": "publisher-nsf-gov-fb9da68a31",
+    "name": "NSF News",
+    "url": "https://www.nsf.gov/rss/rss_www_news.xml",
+    "website": "https://www.nsf.gov/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "official institutional source",
+    "majesticRank": 1260,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-nsf-gov-9816183432",
+      "publisherId": "publisher-nsf-gov-fb9da68a31",
+      "name": "NSF News",
+      "url": "https://www.nsf.gov/rss/rss_www_news.xml",
+      "checkedAt": "2026-11-01T05:35:10.665Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-27T20:23:58.000Z",
+      "samples": [
+        {
+          "headline": "Podcast: The future of electronics goes beyond circuit boards",
+          "url": "https://www.nsf.gov/news/podcast-future-electronics-goes-beyond-circuit-boards",
+          "publishedAt": "2026-10-27T20:23:58.000Z"
+        },
+        {
+          "headline": "New dwarf planet candidate discovered by NSF–DOE Rubin Observatory",
+          "url": "https://www.nsf.gov/news/new-dwarf-planet-candidate-discovered-nsf-doe-rubin",
+          "publishedAt": "2026-10-27T18:51:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-liberiasp-gov-lr-2353d375bc",
+    "publisherId": "publisher-liberiasp-gov-lr-0160587f40",
+    "name": "REALISE",
+    "url": "https://realise.liberiasp.gov.lr/feed/",
+    "website": "https://realise.liberiasp.gov.lr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Liberia",
+    "selectionBasis": "official institutional source",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-liberiasp-gov-lr-2353d375bc",
+      "publisherId": "publisher-liberiasp-gov-lr-0160587f40",
+      "name": "REALISE",
+      "url": "https://realise.liberiasp.gov.lr/feed/",
+      "checkedAt": "2026-11-01T05:35:10.908Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T02:55:49.000Z",
+      "samples": [
+        {
+          "headline": "Life in Gbor-Gar Village: A Community Where Social Cash Transfers Are Making",
+          "url": "https://realise.liberiasp.gov.lr/2026/10/28/life-in-gbor-gar-village-a-community-where-social-cash-transfers-are-making-a-difference/",
+          "publishedAt": "2026-10-28T02:55:49.000Z"
+        },
+        {
+          "headline": "From a Plank Table to a 20-Foot Container: Justina Kiazolu&#8217;s Market Success",
+          "url": "https://realise.liberiasp.gov.lr/2026/10/14/from-a-plank-table-to-a-20-foot-container-justina-kiazolus-market-success-story/",
+          "publishedAt": "2026-10-14T21:22:43.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-food-standards-agency-bc69faac971d",
+    "publisherId": "uk-food-standards-agency",
+    "name": "Food Standards Agency",
+    "url": "https://www.gov.uk/government/organisations/food-standards-agency.atom",
+    "website": "https://www.gov.uk/government/organisations/food-standards-agency",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "uk-food-standards-agency-bc69faac971d",
+      "publisherId": "uk-food-standards-agency",
+      "name": "Food Standards Agency",
+      "url": "https://www.gov.uk/government/organisations/food-standards-agency.atom",
+      "checkedAt": "2026-11-01T05:35:10.866Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T10:19:32.000Z",
+      "samples": [
+        {
+          "headline": "Research: Consumer insights tracker",
+          "url": "https://www.gov.uk/government/publications/consumer-insights-tracker",
+          "publishedAt": "2026-10-30T10:19:32.000Z"
+        },
+        {
+          "headline": "Transparency data: Food Standards Agency register of senior civil servants' secondary paid",
+          "url": "https://www.gov.uk/government/publications/food-standards-agency-register-of-senior-civil-servant-secondary-paid-employment",
+          "publishedAt": "2026-10-30T09:30:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-jprs-gov-iq-8aa53f734d",
+    "publisherId": "publisher-jprs-gov-iq-cfe498750c",
+    "name": "Journal of Petroleum Research and Studies",
+    "url": "https://jprs.gov.iq/index.php/jprs/gateway/plugin/WebFeedGatewayPlugin/rss",
+    "website": "https://jprs.gov.iq",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Iraq",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-jprs-gov-iq-8aa53f734d",
+      "publisherId": "publisher-jprs-gov-iq-cfe498750c",
+      "name": "Journal of Petroleum Research and Studies",
+      "url": "https://jprs.gov.iq/index.php/jprs/gateway/plugin/WebFeedGatewayPlugin/rss",
+      "checkedAt": "2026-11-01T05:35:10.895Z",
+      "ok": true,
+      "status": 200,
+      "items": 13,
+      "datedItems": 13,
+      "latest": "2026-09-21T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Iraq Crude Oil Exports – July, August, September/ 2025",
+          "url": "https://jprs.gov.iq/index.php/jprs/article/view/1338",
+          "publishedAt": "2026-09-21T00:00:00.000Z"
+        },
+        {
+          "headline": "Separator Control of Tuba Degassing Using Model Predictive Control (MPC)",
+          "url": "https://jprs.gov.iq/index.php/jprs/article/view/889",
+          "publishedAt": "2026-09-21T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-british-business-bank-7472d159bba9",
+    "publisherId": "uk-british-business-bank",
+    "name": "British Business Bank",
+    "url": "https://www.gov.uk/government/organisations/british-business-bank.atom",
+    "website": "https://www.gov.uk/government/organisations/british-business-bank",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-british-business-bank-7472d159bba9",
+      "publisherId": "uk-british-business-bank",
+      "name": "British Business Bank",
+      "url": "https://www.gov.uk/government/organisations/british-business-bank.atom",
+      "checkedAt": "2026-11-01T05:35:11.680Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 4,
+      "latest": "2026-09-04T08:00:01.000Z",
+      "samples": [
+        {
+          "headline": "Transparency data: COVID-19 loan guarantee schemes repayment data: June 2026",
+          "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-june-2026",
+          "publishedAt": "2026-09-04T08:00:01.000Z"
+        },
+        {
+          "headline": "Venture capital access expanded for early-stage companies in UK",
+          "url": "https://www.gov.uk/government/news/venture-capital-access-expanded-for-early-stage-companies-in-uk",
+          "publishedAt": "2026-08-07T08:28:58.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-news-gov-hk-dd9dafe545",
+    "publisherId": "publisher-news-gov-hk-668a59350c",
+    "name": "news.gov.hk - Business & Finance",
+    "url": "https://www.news.gov.hk/en/categories/finance/html/articlelist.rss.xml",
+    "website": "https://www.news.gov.hk",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 24547,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-news-gov-hk-dd9dafe545",
+      "publisherId": "publisher-news-gov-hk-668a59350c",
+      "name": "news.gov.hk - Business & Finance",
+      "url": "https://www.news.gov.hk/en/categories/finance/html/articlelist.rss.xml",
+      "checkedAt": "2026-11-01T05:35:13.244Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T16:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Building repair reforms unveiled",
+          "url": "https://www.news.gov.hk/eng/2026/10/20261030/20261030_121247_837.html",
+          "publishedAt": "2026-10-29T16:00:00.000Z"
+        },
+        {
+          "headline": "New measures to combat bid-rigging",
+          "url": "https://www.news.gov.hk/eng/2026/10/20261030/20261030_153129_783.html",
+          "publishedAt": "2026-10-29T16:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-megid-gov-jm-08f883a38e",
+    "publisherId": "publisher-megid-gov-jm-32d1752ee9",
+    "name": "Ministry of Economic Growth and Infrastructure Development (MEGID)",
+    "url": "https://megid.gov.jm/feed/",
+    "website": "https://megid.gov.jm",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": "Jamaica",
+    "selectionBasis": "official institutional source",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-megid-gov-jm-08f883a38e",
+      "publisherId": "publisher-megid-gov-jm-32d1752ee9",
+      "name": "Ministry of Economic Growth and Infrastructure Development (MEGID)",
+      "url": "https://megid.gov.jm/feed/",
+      "checkedAt": "2026-11-01T05:35:13.508Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T19:17:20.000Z",
+      "samples": [
+        {
+          "headline": "Public Advisory: Chief Executive Officer National Works Agency",
+          "url": "https://megid.gov.jm/chief-executive-officer-national-works-agency/",
+          "publishedAt": "2026-10-28T19:17:20.000Z"
+        },
+        {
+          "headline": "Building for the Future: Minister Montague Inspects Housing Sites in St. Elizabeth",
+          "url": "https://megid.gov.jm/building-for-the-future-minister-montague-inspects-housing-sites-in-st-elizabeth/",
+          "publishedAt": "2026-10-26T19:52:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-the-national-lottery-community-fund-69270e8c8c58",
+    "publisherId": "uk-the-national-lottery-community-fund",
+    "name": "The National Lottery Community Fund",
+    "url": "https://www.gov.uk/government/organisations/the-national-lottery-community-fund.atom",
+    "website": "https://www.gov.uk/government/organisations/the-national-lottery-community-fund",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-the-national-lottery-community-fund-69270e8c8c58",
+      "publisherId": "uk-the-national-lottery-community-fund",
+      "name": "The National Lottery Community Fund",
+      "url": "https://www.gov.uk/government/organisations/the-national-lottery-community-fund.atom",
+      "checkedAt": "2026-11-01T05:35:12.044Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 3,
+      "latest": "2026-10-12T11:00:00.000Z",
+      "samples": [
+        {
+          "headline": "New Member appointed to The National Lottery Community Fund Board",
+          "url": "https://www.gov.uk/government/news/new-member-appointed-to-the-national-lottery-community-fund-board",
+          "publishedAt": "2026-10-12T11:00:00.000Z"
+        },
+        {
+          "headline": "Two new Members appointed to The National Lottery Community Fund Board",
+          "url": "https://www.gov.uk/government/news/two-new-members-appointed-to-the-national-lottery-community-fund-board",
+          "publishedAt": "2026-08-07T11:00:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-covent-garden-market-authority-f2d85113c8ad",
+    "publisherId": "uk-covent-garden-market-authority",
+    "name": "Covent Garden Market Authority",
+    "url": "https://www.gov.uk/government/organisations/covent-garden-market-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/covent-garden-market-authority",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-covent-garden-market-authority-f2d85113c8ad",
+      "publisherId": "uk-covent-garden-market-authority",
+      "name": "Covent Garden Market Authority",
+      "url": "https://www.gov.uk/government/organisations/covent-garden-market-authority.atom",
+      "checkedAt": "2026-11-01T05:35:12.045Z",
+      "ok": true,
+      "status": 200,
+      "items": 14,
+      "datedItems": 2,
+      "latest": "2026-08-18T11:22:09.000Z",
+      "samples": [
+        {
+          "headline": "Research: New Covent Garden Market research 2026",
+          "url": "https://www.gov.uk/government/publications/new-covent-garden-market-research-2026",
+          "publishedAt": "2026-08-18T11:22:09.000Z"
+        },
+        {
+          "headline": "Corporate report: Covent Garden Market Authority annual report and accounts: April 2025",
+          "url": "https://www.gov.uk/government/publications/covent-garden-market-authority-annual-report-and-accounts-april-2025-to-march-2026",
+          "publishedAt": "2026-07-14T10:57:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-business-innovation-science-and-trade-c1a67006ab6b",
+    "publisherId": "uk-department-for-business-innovation-science-and-trade",
+    "name": "Department for Business, Innovation, Science and Trade",
+    "url": "https://www.gov.uk/government/organisations/department-for-business-innovation-science-and-trade.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-business-innovation-science-and-trade",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-business-innovation-science-and-trade-c1a67006ab6b",
+      "publisherId": "uk-department-for-business-innovation-science-and-trade",
+      "name": "Department for Business, Innovation, Science and Trade",
+      "url": "https://www.gov.uk/government/organisations/department-for-business-innovation-science-and-trade.atom",
+      "checkedAt": "2026-11-01T05:35:13.839Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T15:32:00.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: Military goods, software and technology undertaking template",
+          "url": "https://www.gov.uk/government/publications/military-goods-ogel-undertaking-template",
+          "publishedAt": "2026-10-30T15:32:00.000Z"
+        },
+        {
+          "headline": "New action to tackle harassment at work",
+          "url": "https://www.gov.uk/government/news/new-action-to-tackle-harassment-at-work",
+          "publishedAt": "2026-10-30T10:18:31.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-great-british-energy-nuclear-54518eb12ad0",
+    "publisherId": "uk-great-british-energy-nuclear",
+    "name": "Great British Energy – Nuclear",
+    "url": "https://www.gov.uk/government/organisations/great-british-energy-nuclear.atom",
+    "website": "https://www.gov.uk/government/organisations/great-british-energy-nuclear",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-great-british-energy-nuclear-54518eb12ad0",
+      "publisherId": "uk-great-british-energy-nuclear",
+      "name": "Great British Energy – Nuclear",
+      "url": "https://www.gov.uk/government/organisations/great-british-energy-nuclear.atom",
+      "checkedAt": "2026-11-01T05:35:12.555Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 3,
+      "latest": "2026-10-27T11:26:12.000Z",
+      "samples": [
+        {
+          "headline": "Gwyndod supply chain mobilised to deliver UK’s first SMRs",
+          "url": "https://www.gov.uk/government/news/gwyndod-supply-chain-mobilised-to-deliver-uks-first-smrs",
+          "publishedAt": "2026-10-27T11:26:12.000Z"
+        },
+        {
+          "headline": "The Spark September",
+          "url": "https://www.gov.uk/government/news/the-spark-september",
+          "publishedAt": "2026-09-24T14:17:31.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-great-british-energy-eecfd17af6d8",
+    "publisherId": "uk-great-british-energy",
+    "name": "Great British Energy",
+    "url": "https://www.gov.uk/government/organisations/great-british-energy.atom",
+    "website": "https://www.gov.uk/government/organisations/great-british-energy",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-great-british-energy-eecfd17af6d8",
+      "publisherId": "uk-great-british-energy",
+      "name": "Great British Energy",
+      "url": "https://www.gov.uk/government/organisations/great-british-energy.atom",
+      "checkedAt": "2026-11-01T05:35:12.848Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 4,
+      "latest": "2026-09-29T13:45:20.000Z",
+      "samples": [
+        {
+          "headline": "Great British Grid to speed up connections and cut bills",
+          "url": "https://www.gov.uk/government/news/great-british-grid-to-speed-up-connections-and-cut-bills",
+          "publishedAt": "2026-09-29T13:45:20.000Z"
+        },
+        {
+          "headline": "Welsh communities given support to build local energy projects to tackle climate",
+          "url": "https://www.gov.uk/government/news/welsh-communities-given-support-to-build-local-energy-projects-to-tackle-climate-change",
+          "publishedAt": "2026-09-23T14:43:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-financial-conduct-authority-1c6e6452062a",
+    "publisherId": "uk-financial-conduct-authority",
+    "name": "Financial Conduct Authority",
+    "url": "https://www.gov.uk/government/organisations/financial-conduct-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/financial-conduct-authority",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-financial-conduct-authority-1c6e6452062a",
+      "publisherId": "uk-financial-conduct-authority",
+      "name": "Financial Conduct Authority",
+      "url": "https://www.gov.uk/government/organisations/financial-conduct-authority.atom",
+      "checkedAt": "2026-11-01T05:35:12.919Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 2,
+      "latest": "2026-09-25T10:56:34.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: Competition Act 1998 cases in the sectors regulated by UKCN members",
+          "url": "https://www.gov.uk/government/publications/competition-act-1998-cases-in-the-sectors-regulated-by-ukcn-members",
+          "publishedAt": "2026-09-25T10:56:34.000Z"
+        },
+        {
+          "headline": "Corporate report: Financial Conduct Authority (FCA) Annual Report and Accounts 2025/26 (for",
+          "url": "https://www.gov.uk/government/publications/financial-conduct-authority-fca-annual-report-and-accounts-202526-for-the-year-ended-31-march-2026",
+          "publishedAt": "2026-08-26T09:53:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-oil-and-pipelines-agency-6a4672736701",
+    "publisherId": "uk-oil-and-pipelines-agency",
+    "name": "The Oil and Pipelines Agency",
+    "url": "https://www.gov.uk/government/organisations/oil-and-pipelines-agency.atom",
+    "website": "https://www.gov.uk/government/organisations/oil-and-pipelines-agency",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-oil-and-pipelines-agency-6a4672736701",
+      "publisherId": "uk-oil-and-pipelines-agency",
+      "name": "The Oil and Pipelines Agency",
+      "url": "https://www.gov.uk/government/organisations/oil-and-pipelines-agency.atom",
+      "checkedAt": "2026-11-01T05:35:13.230Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 3,
+      "latest": "2026-09-18T13:15:55.000Z",
+      "samples": [
+        {
+          "headline": "Transparency data: Register of Oil and Pipelines Agency board member interests: 1",
+          "url": "https://www.gov.uk/government/publications/register-of-oil-and-pipelines-agency-board-member-interests-from-1-april-2024",
+          "publishedAt": "2026-09-18T13:15:55.000Z"
+        },
+        {
+          "headline": "Thanckes tank farm project",
+          "url": "https://www.gov.uk/guidance/thanckes-fuel-jetty-project",
+          "publishedAt": "2026-08-17T14:59:48.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-nhs-business-services-authority-e0840310e6dc",
+    "publisherId": "uk-nhs-business-services-authority",
+    "name": "NHS Business Services Authority",
+    "url": "https://www.gov.uk/government/organisations/nhs-business-services-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/nhs-business-services-authority",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-nhs-business-services-authority-e0840310e6dc",
+      "publisherId": "uk-nhs-business-services-authority",
+      "name": "NHS Business Services Authority",
+      "url": "https://www.gov.uk/government/organisations/nhs-business-services-authority.atom",
+      "checkedAt": "2026-11-01T05:45:38.632Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 4,
+      "latest": "2026-10-14T15:37:18.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: Reciprocal healthcare privacy notice",
+          "url": "https://www.gov.uk/government/publications/reciprocal-healthcare-privacy-notice",
+          "publishedAt": "2026-10-14T15:37:18.000Z"
+        },
+        {
+          "headline": "Upfront help cuts placement costs for healthcare students",
+          "url": "https://www.gov.uk/government/news/upfront-help-cuts-placement-costs-for-healthcare-students",
+          "publishedAt": "2026-08-31T23:05:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-infrastructure-northern-ireland-1db52659ea43",
+    "publisherId": "uk-department-for-infrastructure-northern-ireland",
+    "name": "Department for Infrastructure (Northern Ireland)",
+    "url": "https://www.gov.uk/government/organisations/department-for-infrastructure-northern-ireland.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-infrastructure-northern-ireland",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-infrastructure-northern-ireland-1db52659ea43",
+      "publisherId": "uk-department-for-infrastructure-northern-ireland",
+      "name": "Department for Infrastructure (Northern Ireland)",
+      "url": "https://www.gov.uk/government/organisations/department-for-infrastructure-northern-ireland.atom",
+      "checkedAt": "2026-11-01T05:35:13.231Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 14,
+      "latest": "2026-10-22T08:30:06.000Z",
+      "samples": [
+        {
+          "headline": "Accredited official statistics: Northern Ireland planning statistics: April to June 2026",
+          "url": "https://www.gov.uk/government/statistics/northern-ireland-planning-statistics-april-to-june-2026",
+          "publishedAt": "2026-10-22T08:30:06.000Z"
+        },
+        {
+          "headline": "Official Statistics: DVA Monthly Tests Conducted Statistics: September 2026",
+          "url": "https://www.gov.uk/government/statistics/dva-monthly-tests-conducted-statistics-september-2026",
+          "publishedAt": "2026-10-16T08:30:08.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-ca-gov-358d75f5e1",
+    "publisherId": "publisher-ca-gov-c560308450",
+    "name": "California Attorney General Xavier Becerra - Press Releases",
+    "url": "https://oag.ca.gov/news/feed",
+    "website": "https://oag.ca.gov/news",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 216,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-ca-gov-358d75f5e1",
+      "publisherId": "publisher-ca-gov-c560308450",
+      "name": "California Attorney General Xavier Becerra - Press Releases",
+      "url": "https://oag.ca.gov/news/feed",
+      "checkedAt": "2026-11-01T05:35:13.259Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T18:59:08.000Z",
+      "samples": [
+        {
+          "headline": "Attorney General Bonta Secures Third Legal Victory in One Week Against Trump",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-third-legal-victory-one-week-against-trump",
+          "publishedAt": "2026-10-30T18:59:08.000Z"
+        },
+        {
+          "headline": "Attorney General Bonta Files Felony Charges Against Former Lassen Superior Court Executive",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-felony-charges-against-former-lassen-superior-court",
+          "publishedAt": "2026-10-29T18:34:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-ciic-gov-ck-c898b9f17b",
+    "publisherId": "publisher-ciic-gov-ck-da6569c113",
+    "name": "Cook Islands Investment Corporation (CIIC)",
+    "url": "https://www.ciic.gov.ck/feed/",
+    "website": "https://www.ciic.gov.ck",
+    "topics": [
+      "real-estate-infrastructure",
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": "Cook Islands",
+    "selectionBasis": "official institutional source",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-ciic-gov-ck-c898b9f17b",
+      "publisherId": "publisher-ciic-gov-ck-da6569c113",
+      "name": "Cook Islands Investment Corporation (CIIC)",
+      "url": "https://www.ciic.gov.ck/feed/",
+      "checkedAt": "2026-11-01T05:35:13.460Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T20:50:03.000Z",
+      "samples": [
+        {
+          "headline": "CINews: CIIC flags national housing pressure as major challenge",
+          "url": "https://www.ciic.gov.ck/cinews-ciic-flags-national-housing-pressure-as-major-challenge/",
+          "publishedAt": "2026-10-28T20:50:03.000Z"
+        },
+        {
+          "headline": "Pokoinu Meeting House Strengthened as a Community Safety Shelter",
+          "url": "https://www.ciic.gov.ck/pokoinu-meeting-house-strengthened-as-a-community-safety-shelter/",
+          "publishedAt": "2026-10-22T19:07:30.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-mofbe-gov-sc-e562ec176e",
+    "publisherId": "publisher-mofbe-gov-sc-1bd63292cc",
+    "name": "Ministry of Fisheries, Agriculture and Blue Economy",
+    "url": "https://mofbe.gov.sc/feed/",
+    "website": "https://mofbe.gov.sc/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Seychelles",
+    "selectionBasis": "official institutional source",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-mofbe-gov-sc-e562ec176e",
+      "publisherId": "publisher-mofbe-gov-sc-1bd63292cc",
+      "name": "Ministry of Fisheries, Agriculture and Blue Economy",
+      "url": "https://mofbe.gov.sc/feed/",
+      "checkedAt": "2026-11-01T05:35:14.792Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T09:08:20.000Z",
+      "samples": [
+        {
+          "headline": "Young People Turn to Digital Storytelling to Promote Fisheries Transparency in Seychelles.",
+          "url": "https://mofbe.gov.sc/young-people-turn-to-digital-storytelling-to-promote-fisheries-transparency-in-seychelles/",
+          "publishedAt": "2026-10-28T09:08:20.000Z"
+        },
+        {
+          "headline": "Strengthening Regional Cooperation in Tuna Fisheries: Seychelles Chairs the 14th Meeting of",
+          "url": "https://mofbe.gov.sc/strengthening-regional-cooperation-in-tuna-fisheries-seychelles-chairs-the-14th-meeting-of-the-swiofc-working-party-on-collaboration-and-cooperation-in-tuna-fisheries/",
+          "publishedAt": "2026-10-21T14:31:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-blog-gov-uk-d59c98dced",
+    "publisherId": "publisher-blog-gov-uk-e2e7c67135",
+    "name": "Digital trade",
+    "url": "https://digitaltrade.blog.gov.uk/feed/",
+    "website": "https://digitaltrade.blog.gov.uk",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 3335,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-blog-gov-uk-d59c98dced",
+      "publisherId": "publisher-blog-gov-uk-e2e7c67135",
+      "name": "Digital trade",
+      "url": "https://digitaltrade.blog.gov.uk/feed/",
+      "checkedAt": "2026-11-01T05:35:13.601Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T11:05:36.000Z",
+      "samples": [
+        {
+          "headline": "Building digital services around business needs",
+          "url": "https://digitaltrade.blog.gov.uk/2026/10/28/building-digital-services-around-business-needs/",
+          "publishedAt": "2026-10-28T11:05:36.000Z"
+        },
+        {
+          "headline": "Want to automate your work? Start with a data spring clean",
+          "url": "https://digitaltrade.blog.gov.uk/2026/10/20/want-to-automate-your-work-start-with-a-data-spring-clean/",
+          "publishedAt": "2026-10-20T12:45:45.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-scotland-office-83ba8a701eaa",
+    "publisherId": "uk-scotland-office",
+    "name": "Scotland Office",
+    "url": "https://www.gov.uk/government/organisations/scotland-office.atom",
+    "website": "https://www.gov.uk/government/organisations/scotland-office",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-scotland-office-83ba8a701eaa",
+      "publisherId": "uk-scotland-office",
+      "name": "Scotland Office",
+      "url": "https://www.gov.uk/government/organisations/scotland-office.atom",
+      "checkedAt": "2026-11-01T05:35:13.625Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-28T14:40:17.000Z",
+      "samples": [
+        {
+          "headline": "Breathing space for Scottish families and businesses at Budget",
+          "url": "https://www.gov.uk/government/news/breathing-space-for-scottish-families-and-businesses-at-budget",
+          "publishedAt": "2026-10-28T14:40:17.000Z"
+        },
+        {
+          "headline": "Scottish Secretary welcomes apprenticeships at Navantia Fife yard",
+          "url": "https://www.gov.uk/government/news/scottish-secretary-welcomes-apprenticeships-at-navantia-fife-yard",
+          "publishedAt": "2026-10-28T11:10:09.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-the-pensions-regulator-3396f46bc257",
+    "publisherId": "uk-the-pensions-regulator",
+    "name": "The Pensions Regulator",
+    "url": "https://www.gov.uk/government/organisations/the-pensions-regulator.atom",
+    "website": "https://www.gov.uk/government/organisations/the-pensions-regulator",
+    "topics": [
+      "venture-capital",
+      "sovereign-wealth",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-the-pensions-regulator-3396f46bc257",
+      "publisherId": "uk-the-pensions-regulator",
+      "name": "The Pensions Regulator",
+      "url": "https://www.gov.uk/government/organisations/the-pensions-regulator.atom",
+      "checkedAt": "2026-11-01T05:35:13.698Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 2,
+      "latest": "2026-08-13T12:32:21.000Z",
+      "samples": [
+        {
+          "headline": "Official Statistics: Occupational defined benefit scheme funding analysis 2026",
+          "url": "https://www.gov.uk/government/statistics/announcements/occupational-defined-benefit-scheme-funding-analysis-2026",
+          "publishedAt": "2026-08-13T12:32:21.000Z"
+        },
+        {
+          "headline": "Policy paper: TPR Regulation Action Plan: Growth Goals 2026 to 2027",
+          "url": "https://www.gov.uk/government/publications/tpr-regulation-action-plan-growth-goals-2026-to-2027",
+          "publishedAt": "2026-07-10T13:06:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-trade-remedies-authority-cc76535b8ef7",
+    "publisherId": "uk-trade-remedies-authority",
+    "name": "Trade Remedies Authority",
+    "url": "https://www.gov.uk/government/organisations/trade-remedies-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/trade-remedies-authority",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-trade-remedies-authority-cc76535b8ef7",
+      "publisherId": "uk-trade-remedies-authority",
+      "name": "Trade Remedies Authority",
+      "url": "https://www.gov.uk/government/organisations/trade-remedies-authority.atom",
+      "checkedAt": "2026-11-01T05:35:13.840Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-23T13:26:27.000Z",
+      "samples": [
+        {
+          "headline": "Research: UK Import Trends Monitor",
+          "url": "https://www.gov.uk/government/publications/import-trends-monitor",
+          "publishedAt": "2026-10-23T13:26:27.000Z"
+        },
+        {
+          "headline": "Transparency data: TRA register of board members’ interests",
+          "url": "https://www.gov.uk/government/publications/tra-register-of-board-members-interests",
+          "publishedAt": "2026-10-13T11:00:08.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-regulatory-policy-committee-af6060595931",
+    "publisherId": "uk-regulatory-policy-committee",
+    "name": "Regulatory Policy Committee",
+    "url": "https://www.gov.uk/government/organisations/regulatory-policy-committee.atom",
+    "website": "https://www.gov.uk/government/organisations/regulatory-policy-committee",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-regulatory-policy-committee-af6060595931",
+      "publisherId": "uk-regulatory-policy-committee",
+      "name": "Regulatory Policy Committee",
+      "url": "https://www.gov.uk/government/organisations/regulatory-policy-committee.atom",
+      "checkedAt": "2026-11-01T05:35:13.850Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-22T09:11:16.000Z",
+      "samples": [
+        {
+          "headline": "Transparency data: Regulatory Policy Committee: register of interests",
+          "url": "https://www.gov.uk/government/publications/regulatory-policy-committee-register-of-interests",
+          "publishedAt": "2026-10-22T09:11:16.000Z"
+        },
+        {
+          "headline": "Research: RPC opinion: impact of private parking code of practice",
+          "url": "https://www.gov.uk/government/publications/private-parking-code-of-practice-oa-rpc-opinion-green-rated",
+          "publishedAt": "2026-10-20T10:35:58.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-government-office-for-science-e2b2677c1fdf",
+    "publisherId": "uk-government-office-for-science",
+    "name": "Government Office for Science",
+    "url": "https://www.gov.uk/government/organisations/government-office-for-science.atom",
+    "website": "https://www.gov.uk/government/organisations/government-office-for-science",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-government-office-for-science-e2b2677c1fdf",
+      "publisherId": "uk-government-office-for-science",
+      "name": "Government Office for Science",
+      "url": "https://www.gov.uk/government/organisations/government-office-for-science.atom",
+      "checkedAt": "2026-11-01T05:35:13.851Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T11:21:53.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: Implementing the Concordat to Support Research Integrity within government",
+          "url": "https://www.gov.uk/government/publications/implementing-the-concordat-to-support-research-integrity-within-government",
+          "publishedAt": "2026-10-29T11:21:53.000Z"
+        },
+        {
+          "headline": "Research: Contributory benefit models and public attitudes",
+          "url": "https://www.gov.uk/government/publications/contributory-benefit-models-and-public-attitudes",
+          "publishedAt": "2026-10-29T10:30:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-office-of-the-regulator-of-community-interest-companies-eea6da796148",
+    "publisherId": "uk-office-of-the-regulator-of-community-interest-companies",
+    "name": "Office of the Regulator of Community Interest Companies",
+    "url": "https://www.gov.uk/government/organisations/office-of-the-regulator-of-community-interest-companies.atom",
+    "website": "https://www.gov.uk/government/organisations/office-of-the-regulator-of-community-interest-companies",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-office-of-the-regulator-of-community-interest-companies-eea6da796148",
+      "publisherId": "uk-office-of-the-regulator-of-community-interest-companies",
+      "name": "Office of the Regulator of Community Interest Companies",
+      "url": "https://www.gov.uk/government/organisations/office-of-the-regulator-of-community-interest-companies.atom",
+      "checkedAt": "2026-11-01T05:35:13.851Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 3,
+      "latest": "2026-10-09T09:10:50.000Z",
+      "samples": [
+        {
+          "headline": "Research: Community Interest Companies registered in September 2026",
+          "url": "https://www.gov.uk/government/publications/community-interest-companies-new-cics-registered",
+          "publishedAt": "2026-10-09T09:10:50.000Z"
+        },
+        {
+          "headline": "CIC Accounts User Feedback",
+          "url": "https://www.gov.uk/government/news/cic-accounts-user-feedback",
+          "publishedAt": "2026-08-11T11:51:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-digital-culture-media-and-sport-ec49504ffe26",
+    "publisherId": "uk-department-for-digital-culture-media-and-sport",
+    "name": "Department for Digital, Culture, Media & Sport",
+    "url": "https://www.gov.uk/government/organisations/department-for-digital-culture-media-and-sport.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-digital-culture-media-and-sport",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-digital-culture-media-and-sport-ec49504ffe26",
+      "publisherId": "uk-department-for-digital-culture-media-and-sport",
+      "name": "Department for Digital, Culture, Media & Sport",
+      "url": "https://www.gov.uk/government/organisations/department-for-digital-culture-media-and-sport.atom",
+      "checkedAt": "2026-11-01T05:35:13.943Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T19:31:23.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: DCMS framework documents",
+          "url": "https://www.gov.uk/government/publications/dcms-framework-documents",
+          "publishedAt": "2026-10-30T19:31:23.000Z"
+        },
+        {
+          "headline": "Government gives Northern Olympics and Paralympics hopes a chance",
+          "url": "https://www.gov.uk/government/news/government-gives-northern-olympics-and-paralympics-hopes-a-chance",
+          "publishedAt": "2026-10-30T14:33:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-teaching-regulation-agency-f21f7064b698",
+    "publisherId": "uk-teaching-regulation-agency",
+    "name": "Teaching Regulation Agency",
+    "url": "https://www.gov.uk/government/organisations/teaching-regulation-agency.atom",
+    "website": "https://www.gov.uk/government/organisations/teaching-regulation-agency",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-teaching-regulation-agency-f21f7064b698",
+      "publisherId": "uk-teaching-regulation-agency",
+      "name": "Teaching Regulation Agency",
+      "url": "https://www.gov.uk/government/organisations/teaching-regulation-agency.atom",
+      "checkedAt": "2026-11-01T05:35:13.984Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T10:52:29.000Z",
+      "samples": [
+        {
+          "headline": "Decision: Teacher misconduct panel outcome: Mr Mark Fletcher",
+          "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-mark-fletcher",
+          "publishedAt": "2026-10-29T10:52:29.000Z"
+        },
+        {
+          "headline": "Decision: Teacher misconduct panel outcome: Mr Michael Duodu",
+          "url": "https://www.gov.uk/government/publications/teacher-misconduct-panel-outcome-mr-michael-duodu",
+          "publishedAt": "2026-10-29T09:54:47.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-office-for-nuclear-regulation-0ddd0d69572a",
+    "publisherId": "uk-office-for-nuclear-regulation",
+    "name": "Office for Nuclear Regulation",
+    "url": "https://www.gov.uk/government/organisations/office-for-nuclear-regulation.atom",
+    "website": "https://www.gov.uk/government/organisations/office-for-nuclear-regulation",
+    "topics": [
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-office-for-nuclear-regulation-0ddd0d69572a",
+      "publisherId": "uk-office-for-nuclear-regulation",
+      "name": "Office for Nuclear Regulation",
+      "url": "https://www.gov.uk/government/organisations/office-for-nuclear-regulation.atom",
+      "checkedAt": "2026-11-01T05:35:14.056Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 5,
+      "latest": "2026-10-21T15:28:00.000Z",
+      "samples": [
+        {
+          "headline": "Nuclear collaboration completes its mission",
+          "url": "https://www.gov.uk/government/news/nuclear-collaboration-completes-its-mission",
+          "publishedAt": "2026-10-21T15:28:00.000Z"
+        },
+        {
+          "headline": "Corporate report: Geological disposal: scrutiny of Nuclear Waste Services' work – annual",
+          "url": "https://www.gov.uk/government/publications/geological-disposal-scrutiny-of-rwms-work-annual-reports",
+          "publishedAt": "2026-10-19T09:00:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-civil-aviation-authority-34cead1456b4",
+    "publisherId": "uk-civil-aviation-authority",
+    "name": "Civil Aviation Authority",
+    "url": "https://www.gov.uk/government/organisations/civil-aviation-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/civil-aviation-authority",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-civil-aviation-authority-34cead1456b4",
+      "publisherId": "uk-civil-aviation-authority",
+      "name": "Civil Aviation Authority",
+      "url": "https://www.gov.uk/government/organisations/civil-aviation-authority.atom",
+      "checkedAt": "2026-11-01T05:35:14.116Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 5,
+      "latest": "2026-09-25T10:56:34.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: Competition Act 1998 cases in the sectors regulated by UKCN members",
+          "url": "https://www.gov.uk/government/publications/competition-act-1998-cases-in-the-sectors-regulated-by-ukcn-members",
+          "publishedAt": "2026-09-25T10:56:34.000Z"
+        },
+        {
+          "headline": "Aviation statistics: data tables (AVI)",
+          "url": "https://www.gov.uk/government/statistical-data-sets/aviation-statistics-data-tables-avi",
+          "publishedAt": "2026-08-26T08:30:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-disabled-persons-transport-advisory-committee-dd406f86f454",
+    "publisherId": "uk-disabled-persons-transport-advisory-committee",
+    "name": "Disabled Persons Transport Advisory Committee",
+    "url": "https://www.gov.uk/government/organisations/disabled-persons-transport-advisory-committee.atom",
+    "website": "https://www.gov.uk/government/organisations/disabled-persons-transport-advisory-committee",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-disabled-persons-transport-advisory-committee-dd406f86f454",
+      "publisherId": "uk-disabled-persons-transport-advisory-committee",
+      "name": "Disabled Persons Transport Advisory Committee",
+      "url": "https://www.gov.uk/government/organisations/disabled-persons-transport-advisory-committee.atom",
+      "checkedAt": "2026-11-01T05:35:14.136Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 2,
+      "latest": "2026-10-30T09:30:18.000Z",
+      "samples": [
+        {
+          "headline": "Corporate report: The Disabled Persons Transport Advisory Committee: annual report 2025 to",
+          "url": "https://www.gov.uk/government/publications/the-disabled-persons-transport-advisory-committee-annual-report-2025-to-2026",
+          "publishedAt": "2026-10-30T09:30:18.000Z"
+        },
+        {
+          "headline": "Sue Sharp’s appointment as Interim Chair of the Disabled Persons Transport Advisory",
+          "url": "https://www.gov.uk/government/news/sue-sharps-appointment-as-interim-chair-of-the-disabled-persons-transport-advisory-committee-dptac-has-been-extended",
+          "publishedAt": "2026-10-23T08:30:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-health-and-safety-executive-373201fb090f",
+    "publisherId": "uk-health-and-safety-executive",
+    "name": "Health and Safety Executive",
+    "url": "https://www.gov.uk/government/organisations/health-and-safety-executive.atom",
+    "website": "https://www.gov.uk/government/organisations/health-and-safety-executive",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-health-and-safety-executive-373201fb090f",
+      "publisherId": "uk-health-and-safety-executive",
+      "name": "Health and Safety Executive",
+      "url": "https://www.gov.uk/government/organisations/health-and-safety-executive.atom",
+      "checkedAt": "2026-11-01T05:35:14.330Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 19,
+      "latest": "2026-10-30T09:30:02.000Z",
+      "samples": [
+        {
+          "headline": "Corporate report: UK competent authority for pesticide residues in food 2025 report",
+          "url": "https://www.gov.uk/government/publications/uk-competent-authority-for-pesticide-residues-in-food-2025-report",
+          "publishedAt": "2026-10-30T09:30:02.000Z"
+        },
+        {
+          "headline": "Official Statistics: Annual offshore statistics and regulatory activity report 2025",
+          "url": "https://www.gov.uk/government/statistics/annual-offshore-statistics-and-regulatory-activity-report-2025",
+          "publishedAt": "2026-10-30T09:30:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-medicines-and-healthcare-products-regulatory-agency-0ebd0514272a",
+    "publisherId": "uk-medicines-and-healthcare-products-regulatory-agency",
+    "name": "Medicines and Healthcare products Regulatory Agency",
+    "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency.atom",
+    "website": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-medicines-and-healthcare-products-regulatory-agency-0ebd0514272a",
+      "publisherId": "uk-medicines-and-healthcare-products-regulatory-agency",
+      "name": "Medicines and Healthcare products Regulatory Agency",
+      "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency.atom",
+      "checkedAt": "2026-11-01T05:35:14.330Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T14:55:53.000Z",
+      "samples": [
+        {
+          "headline": "Triheptanoin (Dojolvi) approved to treat adults and children with a group of",
+          "url": "https://www.gov.uk/government/news/triheptanoin-dojolvi-approved-to-treat-adults-and-children-with-a-group-of-rare-inherited-disorders",
+          "publishedAt": "2026-10-30T14:55:53.000Z"
+        },
+        {
+          "headline": "MHRA Safety Roundup: October 2026",
+          "url": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-october-2026",
+          "publishedAt": "2026-10-30T10:59:20.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-payment-systems-regulator-72eb4db04e45",
+    "publisherId": "uk-payment-systems-regulator",
+    "name": "Payment Systems Regulator",
+    "url": "https://www.gov.uk/government/organisations/payment-systems-regulator.atom",
+    "website": "https://www.gov.uk/government/organisations/payment-systems-regulator",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-payment-systems-regulator-72eb4db04e45",
+      "publisherId": "uk-payment-systems-regulator",
+      "name": "Payment Systems Regulator",
+      "url": "https://www.gov.uk/government/organisations/payment-systems-regulator.atom",
+      "checkedAt": "2026-11-01T05:35:14.392Z",
+      "ok": true,
+      "status": 200,
+      "items": 16,
+      "datedItems": 2,
+      "latest": "2026-09-25T10:56:34.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: Competition Act 1998 cases in the sectors regulated by UKCN members",
+          "url": "https://www.gov.uk/government/publications/competition-act-1998-cases-in-the-sectors-regulated-by-ukcn-members",
+          "publishedAt": "2026-09-25T10:56:34.000Z"
+        },
+        {
+          "headline": "Corporate report: The Payment Systems Regulator Annual Report and Accounts 2025 to",
+          "url": "https://www.gov.uk/government/publications/the-payment-systems-regulator-annual-report-and-accounts-2025-to-2026",
+          "publishedAt": "2026-07-09T10:05:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-forensic-science-regulator-87182e607b2f",
+    "publisherId": "uk-forensic-science-regulator",
+    "name": "Forensic Science Regulator",
+    "url": "https://www.gov.uk/government/organisations/forensic-science-regulator.atom",
+    "website": "https://www.gov.uk/government/organisations/forensic-science-regulator",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-forensic-science-regulator-87182e607b2f",
+      "publisherId": "uk-forensic-science-regulator",
+      "name": "Forensic Science Regulator",
+      "url": "https://www.gov.uk/government/organisations/forensic-science-regulator.atom",
+      "checkedAt": "2026-11-01T05:35:14.423Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-23T11:01:59.000Z",
+      "samples": [
+        {
+          "headline": "FOI release: FOI-0008: redacted response",
+          "url": "https://www.gov.uk/government/publications/foi-0008-redacted-response",
+          "publishedAt": "2026-10-23T11:01:59.000Z"
+        },
+        {
+          "headline": "FOI release: FOI-0029: redacted response",
+          "url": "https://www.gov.uk/government/publications/foi-0029-redacted-response",
+          "publishedAt": "2026-10-23T11:01:16.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-defence-science-and-technology-laboratory-980f1326e9ba",
+    "publisherId": "uk-defence-science-and-technology-laboratory",
+    "name": "Defence Science and Technology Laboratory",
+    "url": "https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory.atom",
+    "website": "https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-defence-science-and-technology-laboratory-980f1326e9ba",
+      "publisherId": "uk-defence-science-and-technology-laboratory",
+      "name": "Defence Science and Technology Laboratory",
+      "url": "https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory.atom",
+      "checkedAt": "2026-11-01T05:35:14.477Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-21T16:06:59.000Z",
+      "samples": [
+        {
+          "headline": "International experts convene in London to tackle evolving chemical weapons threats",
+          "url": "https://www.gov.uk/government/news/international-experts-convene-in-london-to-tackle-evolving-chemical-weapons-threats",
+          "publishedAt": "2026-10-21T16:06:59.000Z"
+        },
+        {
+          "headline": "SAPIENT networked autonomous sensing",
+          "url": "https://www.gov.uk/guidance/sapient-autonomous-sensor-system",
+          "publishedAt": "2026-10-14T13:15:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-single-source-regulations-office-6dc225147f4c",
+    "publisherId": "uk-single-source-regulations-office",
+    "name": "Single Source Regulations Office",
+    "url": "https://www.gov.uk/government/organisations/single-source-regulations-office.atom",
+    "website": "https://www.gov.uk/government/organisations/single-source-regulations-office",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-single-source-regulations-office-6dc225147f4c",
+      "publisherId": "uk-single-source-regulations-office",
+      "name": "Single Source Regulations Office",
+      "url": "https://www.gov.uk/government/organisations/single-source-regulations-office.atom",
+      "checkedAt": "2026-11-01T05:35:14.532Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 5,
+      "latest": "2026-10-06T15:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Corporate report: Board minutes: 17 June 2026",
+          "url": "https://www.gov.uk/government/publications/board-minutes-17-june-2026",
+          "publishedAt": "2026-10-06T15:00:00.000Z"
+        },
+        {
+          "headline": "Transparency data: SSRO Transparency reports 2026",
+          "url": "https://www.gov.uk/government/publications/ssro-transparency-reports-2026",
+          "publishedAt": "2026-10-06T14:32:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-veterans-advisory-and-pensions-committees-x13-e32145252e89",
+    "publisherId": "uk-veterans-advisory-and-pensions-committees-x13",
+    "name": "Veterans Advisory and Pensions Committees",
+    "url": "https://www.gov.uk/government/organisations/veterans-advisory-and-pensions-committees-x13.atom",
+    "website": "https://www.gov.uk/government/organisations/veterans-advisory-and-pensions-committees-x13",
+    "topics": [
+      "sovereign-wealth"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-veterans-advisory-and-pensions-committees-x13-e32145252e89",
+      "publisherId": "uk-veterans-advisory-and-pensions-committees-x13",
+      "name": "Veterans Advisory and Pensions Committees",
+      "url": "https://www.gov.uk/government/organisations/veterans-advisory-and-pensions-committees-x13.atom",
+      "checkedAt": "2026-11-01T05:35:14.545Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 7,
+      "latest": "2026-10-27T11:16:07.000Z",
+      "samples": [
+        {
+          "headline": "Armed forces pensions",
+          "url": "https://www.gov.uk/guidance/pensions-and-compensation-for-veterans",
+          "publishedAt": "2026-10-27T11:16:07.000Z"
+        },
+        {
+          "headline": "Guidance: VAPC south east England: meeting minutes",
+          "url": "https://www.gov.uk/government/publications/vapc-south-east-england-meeting-minutes",
+          "publishedAt": "2026-10-23T09:07:23.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-building-safety-regulator-64edab8e0028",
+    "publisherId": "uk-building-safety-regulator",
+    "name": "Building Safety Regulator",
+    "url": "https://www.gov.uk/government/organisations/building-safety-regulator.atom",
+    "website": "https://www.gov.uk/government/organisations/building-safety-regulator",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-building-safety-regulator-64edab8e0028",
+      "publisherId": "uk-building-safety-regulator",
+      "name": "Building Safety Regulator",
+      "url": "https://www.gov.uk/government/organisations/building-safety-regulator.atom",
+      "checkedAt": "2026-11-01T05:35:14.595Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-27T10:18:30.000Z",
+      "samples": [
+        {
+          "headline": "Have your say on the future of Part K of the building",
+          "url": "https://www.gov.uk/government/news/have-your-say-on-the-future-of-part-k-of-the-building-regulations",
+          "publishedAt": "2026-10-27T10:18:30.000Z"
+        },
+        {
+          "headline": "Policy paper: Building Safety Regulator disciplinary panels",
+          "url": "https://www.gov.uk/government/publications/building-safety-regulator-disciplinary-panels",
+          "publishedAt": "2026-10-21T09:11:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-regulator-of-social-housing-3d0eed5eb7a6",
+    "publisherId": "uk-regulator-of-social-housing",
+    "name": "Regulator of Social Housing",
+    "url": "https://www.gov.uk/government/organisations/regulator-of-social-housing.atom",
+    "website": "https://www.gov.uk/government/organisations/regulator-of-social-housing",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-regulator-of-social-housing-3d0eed5eb7a6",
+      "publisherId": "uk-regulator-of-social-housing",
+      "name": "Regulator of Social Housing",
+      "url": "https://www.gov.uk/government/organisations/regulator-of-social-housing.atom",
+      "checkedAt": "2026-11-01T05:35:14.595Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T09:30:03.000Z",
+      "samples": [
+        {
+          "headline": "Accredited official statistics: Private registered provider social housing stock and rents in",
+          "url": "https://www.gov.uk/government/statistics/private-registered-provider-social-housing-stock-and-rents-in-england-2025-to-2026",
+          "publishedAt": "2026-10-30T09:30:03.000Z"
+        },
+        {
+          "headline": "RSH warns council to make fundamental changes for tenants",
+          "url": "https://www.gov.uk/government/news/rsh-warns-council-to-make-fundamental-changes-for-tenants",
+          "publishedAt": "2026-10-28T09:30:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-council-for-science-and-technology-b770d48f06f4",
+    "publisherId": "uk-council-for-science-and-technology",
+    "name": "Council for Science and Technology",
+    "url": "https://www.gov.uk/government/organisations/council-for-science-and-technology.atom",
+    "website": "https://www.gov.uk/government/organisations/council-for-science-and-technology",
+    "topics": [
+      "sovereign-wealth",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-council-for-science-and-technology-b770d48f06f4",
+      "publisherId": "uk-council-for-science-and-technology",
+      "name": "Council for Science and Technology",
+      "url": "https://www.gov.uk/government/organisations/council-for-science-and-technology.atom",
+      "checkedAt": "2026-11-01T05:35:14.624Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 5,
+      "latest": "2026-10-19T09:30:05.000Z",
+      "samples": [
+        {
+          "headline": "Correspondence: AI sovereignty: preserving UK agency in an AI-enabled world",
+          "url": "https://www.gov.uk/government/publications/ai-sovereignty-preserving-uk-agency-in-an-ai-enabled-world",
+          "publishedAt": "2026-10-19T09:30:05.000Z"
+        },
+        {
+          "headline": "Transparency data: CST register of members' interests",
+          "url": "https://www.gov.uk/government/publications/register-of-members-interests--2",
+          "publishedAt": "2026-09-24T14:54:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-communities-northern-ireland-d1c48adc74a8",
+    "publisherId": "uk-department-for-communities-northern-ireland",
+    "name": "Department for Communities (Northern Ireland)",
+    "url": "https://www.gov.uk/government/organisations/department-for-communities-northern-ireland.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-communities-northern-ireland",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-communities-northern-ireland-d1c48adc74a8",
+      "publisherId": "uk-department-for-communities-northern-ireland",
+      "name": "Department for Communities (Northern Ireland)",
+      "url": "https://www.gov.uk/government/organisations/department-for-communities-northern-ireland.atom",
+      "checkedAt": "2026-11-01T05:35:14.651Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-28T09:55:57.000Z",
+      "samples": [
+        {
+          "headline": "Accredited official statistics: Personal Independence Payment Statistics - August 2027",
+          "url": "https://www.gov.uk/government/statistics/announcements/personal-independence-payment-statistics-august-2027",
+          "publishedAt": "2026-10-28T09:55:57.000Z"
+        },
+        {
+          "headline": "Accredited official statistics: Northern Ireland Benefit Statistics Summary: August 2027",
+          "url": "https://www.gov.uk/government/statistics/announcements/northern-ireland-benefit-statistics-summary-august-2027",
+          "publishedAt": "2026-10-28T09:51:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-calderdale-gov-uk-c20b513d1c",
+    "publisherId": "publisher-calderdale-gov-uk-bd5073a48b",
+    "name": "News Centre – Official news site of Calderdale Council",
+    "url": "https://news.calderdale.gov.uk/feed/",
+    "website": "https://news.calderdale.gov.uk",
+    "topics": [
+      "venture-capital",
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "official institutional source",
+    "majesticRank": 66089,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-calderdale-gov-uk-c20b513d1c",
+      "publisherId": "publisher-calderdale-gov-uk-bd5073a48b",
+      "name": "News Centre – Official news site of Calderdale Council",
+      "url": "https://news.calderdale.gov.uk/feed/",
+      "checkedAt": "2026-11-01T05:35:14.756Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T16:49:14.000Z",
+      "samples": [
+        {
+          "headline": "Council launches first stage of budget process",
+          "url": "https://news.calderdale.gov.uk/council-launches-first-stage-of-budget-process/",
+          "publishedAt": "2026-10-30T16:49:14.000Z"
+        },
+        {
+          "headline": "Recognition of commitment to children and families in Calderdale",
+          "url": "https://news.calderdale.gov.uk/recognition-of-commitment-to-children-and-families-in-calderdale/",
+          "publishedAt": "2026-10-19T18:08:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-highland-gov-uk-0c9213dcbd",
+    "publisherId": "publisher-highland-gov-uk-7e3448b77f",
+    "name": "www.highland.gov.uk",
+    "url": "https://www.highland.gov.uk/rss/news",
+    "website": "https://www.highland.gov.uk/news",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "official institutional source",
+    "majesticRank": 50243,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-highland-gov-uk-0c9213dcbd",
+      "publisherId": "publisher-highland-gov-uk-7e3448b77f",
+      "name": "www.highland.gov.uk",
+      "url": "https://www.highland.gov.uk/rss/news",
+      "checkedAt": "2026-11-01T05:35:14.768Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T12:48:00.000Z",
+      "samples": [
+        {
+          "headline": "Chief Social Work Officer 2025/26 annual report",
+          "url": "https://www.highland.gov.uk/news/article/17535/chief-social-work-officer-2025-26-annual-report",
+          "publishedAt": "2026-10-30T12:48:00.000Z"
+        },
+        {
+          "headline": "Council backs plans for a new Highland Growth Deal",
+          "url": "https://www.highland.gov.uk/news/article/17534/council-backs-plans-for-a-new-highland-growth-deal",
+          "publishedAt": "2026-10-29T16:26:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-dpi-gov-gy-70d8e48fc5",
+    "publisherId": "publisher-dpi-gov-gy-7a39ba7c0d",
+    "name": "Department of Public Information, Guyana",
+    "url": "https://dpi.gov.gy/feed/",
+    "website": "https://dpi.gov.gy",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Guyana",
+    "selectionBasis": "official institutional source",
+    "majesticRank": 182594,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-dpi-gov-gy-70d8e48fc5",
+      "publisherId": "publisher-dpi-gov-gy-7a39ba7c0d",
+      "name": "Department of Public Information, Guyana",
+      "url": "https://dpi.gov.gy/feed/",
+      "checkedAt": "2026-11-01T05:35:14.779Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T23:35:27.000Z",
+      "samples": [
+        {
+          "headline": "China joins Global Biodiversity Alliance, now representing two-thirds of the world&#8217;s people",
+          "url": "https://dpi.gov.gy/china-joins-global-biodiversity-alliance-now-representing-two-thirds-of-the-worlds-people-pres-ali/",
+          "publishedAt": "2026-10-31T23:35:27.000Z"
+        },
+        {
+          "headline": "Press Release: President Ali calls for shift from declaration to investment at",
+          "url": "https://dpi.gov.gy/press-release-president-ali-calls-for-shift-from-declaration-to-investment-at-second-biodiversity-summit/",
+          "publishedAt": "2026-10-31T23:30:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-4db304456d24",
+    "publisherId": "publisher-finews-ch",
+    "name": "finews.ch: Treffpunkt der Finanzwelt",
+    "url": "https://www.finews.ch/?format=feed&type=rss",
+    "website": "https://www.finews.ch/",
+    "topics": [
+      "private-equity",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Switzerland",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 86109,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-4db304456d24",
+      "publisherId": "publisher-finews-ch",
+      "name": "finews.ch: Treffpunkt der Finanzwelt",
+      "url": "https://www.finews.ch/?format=feed&type=rss",
+      "checkedAt": "2026-11-01T05:35:14.861Z",
+      "ok": true,
+      "status": 200,
+      "items": 18,
+      "datedItems": 18,
+      "latest": "2026-10-30T18:19:10.000Z",
+      "samples": [
+        {
+          "headline": "Partners Group: Ein Befreiungsschlag mit Risiken",
+          "url": "https://www.finews.ch/news/finanzplatz/74205-partners-group-evergreen-fonds-aufspaltung-liquiditaetsprobleme",
+          "publishedAt": "2026-10-30T14:00:36.000Z"
+        },
+        {
+          "headline": "Luzerner Kantonalbank: Gewinn steigt – Anlagegeschäft gewinnt an Bedeutung",
+          "url": "https://www.finews.ch/news/banken/74258-luzerner-kantonalbank-lukb-gewinn-2026-vermoegensverwaltung-daniel-salzmann",
+          "publishedAt": "2026-10-30T18:19:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c428d9fcd7bccaea",
+    "publisherId": "publisher-world-1c06017424c0a52dd200",
+    "name": "Financial Standard",
+    "url": "https://www.financialstandard.com.au/feed/latest",
+    "website": "https://www.financialstandard.com.au/feed/latest",
+    "topics": [
+      "private-equity",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Australia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 235208,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-c428d9fcd7bccaea",
+      "publisherId": "publisher-world-1c06017424c0a52dd200",
+      "name": "Financial Standard",
+      "url": "https://www.financialstandard.com.au/feed/latest",
+      "checkedAt": "2026-11-01T05:35:14.870Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T01:42:00.000Z",
+      "samples": [
+        {
+          "headline": "Australia, UK partner to procure well-regulated financial markets",
+          "url": "https://www.financialstandard.com.au/news/australia-uk-partner-to-procure-well-regulated-financial-markets-179814441",
+          "publishedAt": "2026-10-30T01:42:00.000Z"
+        },
+        {
+          "headline": "State Super farewells investment strategy chief",
+          "url": "https://www.financialstandard.com.au/news/state-super-farewells-investment-strategy-chief-179814440",
+          "publishedAt": "2026-10-30T01:39:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-cityam-com-b3a5b23798",
+    "publisherId": "publisher-cityam-com-dbf12a184f",
+    "name": "City AM",
+    "url": "https://www.cityam.com/feed/",
+    "website": "https://www.cityam.com/",
+    "topics": [
+      "private-equity",
+      "venture-capital",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4330,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-cityam-com-b3a5b23798",
+      "publisherId": "publisher-cityam-com-dbf12a184f",
+      "name": "City AM",
+      "url": "https://www.cityam.com/feed/",
+      "checkedAt": "2026-11-01T05:35:14.986Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "HMRC coming for footballers and will scour Instagram for tax intel",
+          "url": "https://www.cityam.com/hmrc-coming-for-footballers-and-will-scour-instagram-for-tax-intel/",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        },
+        {
+          "headline": "Is the court the new pub? New data shows Brits are swapping",
+          "url": "https://www.cityam.com/is-the-court-the-new-pub-new-data-shows-brits-are-swapping-post-work-pint-for-padel/",
+          "publishedAt": "2026-10-31T07:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6a30e6e0be5410c3",
+    "publisherId": "publisher-world-687a6a6773dec6fb02f8",
+    "name": "Legal Business",
+    "url": "https://www.legalbusiness.co.uk/feed/",
+    "website": "https://www.legalbusiness.co.uk",
+    "topics": [
+      "private-equity",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 253761,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-6a30e6e0be5410c3",
+      "publisherId": "publisher-world-687a6a6773dec6fb02f8",
+      "name": "Legal Business",
+      "url": "https://www.legalbusiness.co.uk/feed/",
+      "checkedAt": "2026-11-01T05:35:15.147Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T16:53:35.000Z",
+      "samples": [
+        {
+          "headline": "Culture kills: how Weil&#8217;s greatest asset became its greatest vulnerability",
+          "url": "https://www.legalbusiness.co.uk/law-firms/culture-kills-how-weils-greatest-asset-became-its-greatest-vulnerability/",
+          "publishedAt": "2026-10-30T16:53:35.000Z"
+        },
+        {
+          "headline": "Simpson Thacher set to hire London PE partner as Weil fallout continues",
+          "url": "https://www.legalbusiness.co.uk/law-firms/simpson-thacher-set-to-hire-london-pe-partner-as-weil-fallout-continues/",
+          "publishedAt": "2026-10-30T11:51:40.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-coinlaw-io-634dc747b4",
+    "publisherId": "publisher-coinlaw-io-61fd1bf595",
+    "name": "CoinLaw",
+    "url": "https://coinlaw.io/feed/",
+    "website": "https://coinlaw.io/",
+    "topics": [
+      "private-equity",
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 43528,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-coinlaw-io-634dc747b4",
+      "publisherId": "publisher-coinlaw-io-61fd1bf595",
+      "name": "CoinLaw",
+      "url": "https://coinlaw.io/feed/",
+      "checkedAt": "2026-11-01T05:35:14.905Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T16:28:10.000Z",
+      "samples": [
+        {
+          "headline": "GoMining Cuts Instant Funds Fee for Users With BTC Collateral",
+          "url": "https://coinlaw.io/gomining-cuts-instant-funds-fee-stablecoin-draws/",
+          "publishedAt": "2026-10-30T16:28:10.000Z"
+        },
+        {
+          "headline": "Coinbase Q3 Profit Rises as Transaction Revenue Falls 44%",
+          "url": "https://coinlaw.io/coinbase-q3-profit-rises-transaction-revenue-falls/",
+          "publishedAt": "2026-10-30T12:39:31.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-finews-com-1b870009be",
+    "publisherId": "publisher-finews-com-fd02803231",
+    "name": "finews.com: Latest Headlines, Breaking News and Top Stories",
+    "url": "https://www.finews.com/news/english-news?format=feed&type=rss",
+    "website": "https://www.finews.com/news/english-news",
+    "topics": [
+      "family-offices",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 78780,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-finews-com-1b870009be",
+      "publisherId": "publisher-finews-com-fd02803231",
+      "name": "finews.com: Latest Headlines, Breaking News and Top Stories",
+      "url": "https://www.finews.com/news/english-news?format=feed&type=rss",
+      "checkedAt": "2026-11-01T05:35:14.965Z",
+      "ok": true,
+      "status": 200,
+      "items": 19,
+      "datedItems": 19,
+      "latest": "2026-10-30T12:12:00.000Z",
+      "samples": [
+        {
+          "headline": "Partners Group: A High-Stakes Test for Evergreen Funds",
+          "url": "https://www.finews.com/news/english-news/74256-partners-group-evergreen-fund-split-liquidity-crisis",
+          "publishedAt": "2026-10-30T12:04:57.000Z"
+        },
+        {
+          "headline": "Personnel Changes: Where Wealth Managers Are Heading Most Right Now",
+          "url": "https://www.finews.com/news/english-news/74252-personal-changes-wealth-managers-switzerland-align-private-wealth-aquila-asset-managers-2026",
+          "publishedAt": "2026-10-30T09:14:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-593ac5d6a3ac34be",
+    "publisherId": "publisher-world-41045c73cd5dfecdb5e9",
+    "name": "Wall Street Italia",
+    "url": "https://www.wallstreetitalia.com/feed/",
+    "website": "https://www.wallstreetitalia.com/",
+    "topics": [
+      "family-offices",
+      "sovereign-wealth",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Italy",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 67399,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-593ac5d6a3ac34be",
+      "publisherId": "publisher-world-41045c73cd5dfecdb5e9",
+      "name": "Wall Street Italia",
+      "url": "https://www.wallstreetitalia.com/feed/",
+      "checkedAt": "2026-11-01T05:35:15.022Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T16:05:30.000Z",
+      "samples": [
+        {
+          "headline": "Family Office: in Italia 267 strutture e 20,2 miliardi gestiti. Lombardia in",
+          "url": "https://www.wallstreetitalia.com/family-office-in-italia-267-strutture-e-202-miliardi-gestiti-lombardia-in-testa-per-numero/",
+          "publishedAt": "2026-10-30T16:05:30.000Z"
+        },
+        {
+          "headline": "Investire in società non quotate: la visura camerale e come leggerla, prima",
+          "url": "https://www.wallstreetitalia.com/investire-in-societa-non-quotate-la-visura-camerale-e-come-leggerla-prima-di-entrare-nel-capitale/",
+          "publishedAt": "2026-10-30T15:33:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-1cfbea49bad8",
+    "publisherId": "publisher-businessjournalism-org",
+    "name": "The Reynolds Center",
+    "url": "https://businessjournalism.org/feed/",
+    "website": "https://businessjournalism.org",
+    "topics": [
+      "private-equity",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 214883,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-1cfbea49bad8",
+      "publisherId": "publisher-businessjournalism-org",
+      "name": "The Reynolds Center",
+      "url": "https://businessjournalism.org/feed/",
+      "checkedAt": "2026-11-01T05:45:38.635Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 9,
+      "latest": "2026-10-28T15:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Behind the curtain of medical debt, here’s where reporters can look for",
+          "url": "https://businessjournalism.org/2026/10/medical-debt/",
+          "publishedAt": "2026-10-28T15:00:00.000Z"
+        },
+        {
+          "headline": "From Maine to Arizona, public libraries are rethinking the workplace",
+          "url": "https://businessjournalism.org/2026/10/public-libraries/",
+          "publishedAt": "2026-10-27T15:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-aaeed4eead950848",
+    "publisherId": "publisher-world-bab8c4ebb99d735849af",
+    "name": "Economyup",
+    "url": "https://www.economyup.it/feed/",
+    "website": "https://www.economyup.it/",
+    "topics": [
+      "family-offices",
+      "venture-capital",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Italy",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 93888,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-aaeed4eead950848",
+      "publisherId": "publisher-world-bab8c4ebb99d735849af",
+      "name": "Economyup",
+      "url": "https://www.economyup.it/feed/",
+      "checkedAt": "2026-11-01T05:35:15.333Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T11:01:55.000Z",
+      "samples": [
+        {
+          "headline": "Iannacone: “Un’AI che aiuti lo studente a pensare, invece di sostituirsi a",
+          "url": "https://www.economyup.it/blog/iannacone-unai-che-aiuti-lo-studente-a-pensare-invece-di-sostituirsi-a-lui/",
+          "publishedAt": "2026-10-30T11:01:55.000Z"
+        },
+        {
+          "headline": "Come Unipol porta l&#8217;open innovation nel business e ne misura il valore",
+          "url": "https://www.economyup.it/innovazione/come-unipol-porta-lopen-innovation-nel-business-e-ne-misura-il-valore/",
+          "publishedAt": "2026-10-30T10:47:18.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-89e95d080ae232b7",
+    "publisherId": "publisher-world-448278dc414bb17cafec",
+    "name": "Global Competition Review",
+    "url": "https://globalcompetitionreview.com/rss",
+    "website": "https://globalcompetitionreview.com/rss",
+    "topics": [
+      "private-equity",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 147859,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-89e95d080ae232b7",
+      "publisherId": "publisher-world-448278dc414bb17cafec",
+      "name": "Global Competition Review",
+      "url": "https://globalcompetitionreview.com/rss",
+      "checkedAt": "2026-11-01T05:35:15.144Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T21:41:52.000Z",
+      "samples": [
+        {
+          "headline": "NFL Sunday Ticket litigation revived based on expert testimony",
+          "url": "https://globalcompetitionreview.com/gcr-usa/article/nfl-sunday-ticket-litigation-revived-based-expert-testimony",
+          "publishedAt": "2026-10-30T21:41:52.000Z"
+        },
+        {
+          "headline": "Cooley defends Kroger’s outreach to states",
+          "url": "https://globalcompetitionreview.com/gcr-usa/article/cooley-defends-krogers-outreach-states",
+          "publishedAt": "2026-10-30T21:35:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-af404e87ee379b3c",
+    "publisherId": "publisher-world-d9c836fcb876aca6a896",
+    "name": "The Tech Buzz - Latest Articles",
+    "url": "https://www.techbuzz.ai/api/rss/articles",
+    "website": "https://www.techbuzz.ai",
+    "topics": [
+      "private-credit",
+      "venture-capital",
+      "real-estate-infrastructure",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 47313,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-af404e87ee379b3c",
+      "publisherId": "publisher-world-d9c836fcb876aca6a896",
+      "name": "The Tech Buzz - Latest Articles",
+      "url": "https://www.techbuzz.ai/api/rss/articles",
+      "checkedAt": "2026-11-01T05:35:14.888Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T21:58:56.000Z",
+      "samples": [
+        {
+          "headline": "Judge Greenlights NAACP Suit Against xAI Over Data Center Pollution",
+          "url": "https://www.techbuzz.ai/articles/judge-greenlights-naacp-suit-against-xai-over-data-center-pollution",
+          "publishedAt": "2026-10-31T21:58:56.000Z"
+        },
+        {
+          "headline": "Binance Restores 90% of $6.3B Hack Losses, Eyes Sunday Reopen",
+          "url": "https://www.techbuzz.ai/articles/binance-restores-90-of-6-3b-hack-losses-eyes-sunday-reopen",
+          "publishedAt": "2026-10-31T18:28:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-healthcaredive-com-a2b585e0d1",
+    "publisherId": "publisher-healthcaredive-com-6879682675",
+    "name": "Healthcare Dive - Latest News",
+    "url": "https://www.healthcaredive.com/feeds/news/",
+    "website": "https://www.healthcaredive.com/news/",
+    "topics": [
+      "private-equity",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 14891,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-healthcaredive-com-a2b585e0d1",
+      "publisherId": "publisher-healthcaredive-com-6879682675",
+      "name": "Healthcare Dive - Latest News",
+      "url": "https://www.healthcaredive.com/feeds/news/",
+      "checkedAt": "2026-11-01T05:35:15.173Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T14:23:00.000Z",
+      "samples": [
+        {
+          "headline": "High-acuity strategy helped Tenet weather surgery, uninsured headwinds in Q3",
+          "url": "https://www.healthcaredive.com/news/high-acuity-strategy-helped-tenet-weather-surgery-uninsured-headwinds-q3/873305/",
+          "publishedAt": "2026-10-30T14:23:00.000Z"
+        },
+        {
+          "headline": "Labor Department finalizes sweeping PBM disclosure rule",
+          "url": "https://www.healthcaredive.com/news/pbm-transparency-final-rule-labor-department-employer/873089/",
+          "publishedAt": "2026-10-29T18:26:30.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-grocerydive-com-96af2eb4eb",
+    "publisherId": "publisher-grocerydive-com-a385f8bc8d",
+    "name": "Grocery Dive - Latest News",
+    "url": "https://www.grocerydive.com/feeds/news/",
+    "website": "https://www.grocerydive.com/news/",
+    "topics": [
+      "private-equity",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 25036,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-grocerydive-com-96af2eb4eb",
+      "publisherId": "publisher-grocerydive-com-a385f8bc8d",
+      "name": "Grocery Dive - Latest News",
+      "url": "https://www.grocerydive.com/feeds/news/",
+      "checkedAt": "2026-11-01T05:35:15.174Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T15:36:00.000Z",
+      "samples": [
+        {
+          "headline": "Grocery e-commerce and in-store sales head in opposite directions",
+          "url": "https://www.grocerydive.com/news/food-beverage-sales-ecommerce-physical-stores-grocery-supermarkets/873303/",
+          "publishedAt": "2026-10-30T15:36:00.000Z"
+        },
+        {
+          "headline": "FTC orders Target, Walmart to provide details in personalized pricing inquiry",
+          "url": "https://www.grocerydive.com/news/ftc-orders-target-walmart-personalized-pricing-inquiry/873199/",
+          "publishedAt": "2026-10-30T15:06:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-mcvuk-com-0c3de4898f",
+    "publisherId": "publisher-mcvuk-com-f926a66981",
+    "name": "MCV/DEVELOP",
+    "url": "https://mcvuk.com/feed/",
+    "website": "https://mcvuk.com",
+    "topics": [
+      "private-equity",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 22807,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-mcvuk-com-0c3de4898f",
+      "publisherId": "publisher-mcvuk-com-f926a66981",
+      "name": "MCV/DEVELOP",
+      "url": "https://mcvuk.com/feed/",
+      "checkedAt": "2026-11-01T05:35:15.197Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T17:40:15.000Z",
+      "samples": [
+        {
+          "headline": "[Industry news] Studio Atelico Launches the First AI Engine Built to Run",
+          "url": "https://mcvuk.com/business-news/industry-news-studio-atelico-launches-the-first-ai-engine-built-to-run-on-device-inside-games/",
+          "publishedAt": "2026-10-29T17:40:15.000Z"
+        },
+        {
+          "headline": "[Industry news] TIGA responds to the Autumn Budget statement",
+          "url": "https://mcvuk.com/business-news/industry-news-tiga-responds-to-the-autumn-budget-statement/",
+          "publishedAt": "2026-10-29T11:17:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-b3f1cab6108c",
+    "publisherId": "publisher-thenewswheel-com",
+    "name": "The News Wheel",
+    "url": "https://thenewswheel.com/feed/",
+    "website": "https://thenewswheel.com",
+    "topics": [
+      "private-equity",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 67579,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-b3f1cab6108c",
+      "publisherId": "publisher-thenewswheel-com",
+      "name": "The News Wheel",
+      "url": "https://thenewswheel.com/feed/",
+      "checkedAt": "2026-11-01T05:35:15.332Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 10,
+      "latest": "2026-07-07T11:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Audi Is Abandoning the Idea That One Vehicle Can Satisfy Every Market",
+          "url": "https://thenewswheel.com/audi-abandoning-idea-one-vehicle-can-satisfy-every-market/",
+          "publishedAt": "2026-07-07T11:30:00.000Z"
+        },
+        {
+          "headline": "Honda Says a Major Nissan Agreement Is Near, Despite the Collapse of",
+          "url": "https://thenewswheel.com/honda-nissan-agreement-near-despite-collapse-merger-plan/",
+          "publishedAt": "2026-07-06T12:35:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1245234c622d4200",
+    "publisherId": "publisher-world-93884b2fee377bc5df82",
+    "name": "BMI : Latest Posts",
+    "url": "https://bestmediainfo.com/rss",
+    "website": "https://bestmediainfo.com",
+    "topics": [
+      "private-equity",
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 64155,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-1245234c622d4200",
+      "publisherId": "publisher-world-93884b2fee377bc5df82",
+      "name": "BMI : Latest Posts",
+      "url": "https://bestmediainfo.com/rss",
+      "checkedAt": "2026-11-01T05:45:38.636Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T04:37:37.000Z",
+      "samples": [
+        {
+          "headline": "Aishwarya Rai Bachchan turns 53: From Pepsi’s ‘Sanju’ to a global brand",
+          "url": "https://bestmediainfo.com/ad-craft/aishwarya-rai-bachchan-turns-53-from-pepsis-sanju-to-a-global-brand-face-12769071",
+          "publishedAt": "2026-11-01T04:37:37.000Z"
+        },
+        {
+          "headline": "‘They don't choose us as per ratings or numbers’: Punit Goenka amid",
+          "url": "https://bestmediainfo.com/mediainfo/television/they-dont-choose-us-as-per-ratings-or-numbers-punit-goenka-amid-tv-ratings-blackout-12770313",
+          "publishedAt": "2026-10-31T04:47:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-cryptobriefing-com-011825db95",
+    "publisherId": "publisher-cryptobriefing-com-95272e4d80",
+    "name": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/feed/",
+    "website": "https://cryptobriefing.com/",
+    "topics": [
+      "private-equity",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7547,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-cryptobriefing-com-011825db95",
+      "publisherId": "publisher-cryptobriefing-com-95272e4d80",
+      "name": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/feed/",
+      "checkedAt": "2026-11-01T05:35:15.113Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:33:04.000Z",
+      "samples": [
+        {
+          "headline": "OneKey founder warns older iPhones have unpatchable chip vulnerabilities",
+          "url": "https://cryptobriefing.com/onekey-founder-older-iphone-chip-vulnerabilities/",
+          "publishedAt": "2026-11-01T05:33:04.000Z"
+        },
+        {
+          "headline": "AI token spending jumps 122% to 160% as prices fall 67%, a16z",
+          "url": "https://cryptobriefing.com/a16z-ai-token-spending-surges-prices-fall/",
+          "publishedAt": "2026-11-01T03:34:49.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-medicaldialogues-in-888c150eed",
+    "publisherId": "publisher-medicaldialogues-in-24fb2c716b",
+    "name": "Medical News, Health News Latest, Medical News Today - Medical Dialogues |",
+    "url": "https://medicaldialogues.in/google_feeds.xml",
+    "website": "https://medicaldialogues.in",
+    "topics": [
+      "private-equity",
+      "gcc-india",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 41171,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-medicaldialogues-in-888c150eed",
+      "publisherId": "publisher-medicaldialogues-in-24fb2c716b",
+      "name": "Medical News, Health News Latest, Medical News Today - Medical Dialogues |",
+      "url": "https://medicaldialogues.in/google_feeds.xml",
+      "checkedAt": "2026-11-01T05:35:15.318Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:31:05.000Z",
+      "samples": [
+        {
+          "headline": "PCI Honours 100 Veteran Pharmacy Educators with Bheshji Siksha Ratan Award",
+          "url": "https://medicaldialogues.in/news/industry/pharmacy-education/pci-honours-100-veteran-pharmacy-educators-with-bheshji-siksha-ratan-award-182372",
+          "publishedAt": "2026-11-01T05:31:05.000Z"
+        },
+        {
+          "headline": "NMC considering revised proposal of 5-year rotation for medical college HoDs: Report",
+          "url": "https://medicaldialogues.in/health-news/nmc/nmc-considering-revised-proposal-of-5-year-rotation-for-medical-college-hods-report-182431",
+          "publishedAt": "2026-11-01T05:30:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-investingnews-com-2dbebe79eb",
+    "publisherId": "publisher-investingnews-com-6b598fef49",
+    "name": "Investing News Network (INN)",
+    "url": "https://investingnews.com/feeds/resource-investing/critical-metals-investing/rare-earth-investing.rss",
+    "website": "https://investingnews.com/",
+    "topics": [
+      "private-equity",
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 14976,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-investingnews-com-2dbebe79eb",
+      "publisherId": "publisher-investingnews-com-6b598fef49",
+      "name": "Investing News Network (INN)",
+      "url": "https://investingnews.com/feeds/resource-investing/critical-metals-investing/rare-earth-investing.rss",
+      "checkedAt": "2026-11-01T05:35:15.358Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-30T17:47:00.000Z",
+      "samples": [
+        {
+          "headline": "CoTec Holdings Corp. Comments on Share Trading",
+          "url": "https://investingnews.com/cotec-holdings-corp-comments-on-share-trading/",
+          "publishedAt": "2026-10-30T17:47:00.000Z"
+        },
+        {
+          "headline": "Steadright Closes First Tranche Of Financing",
+          "url": "https://investingnews.com/steadright-closes-first-tranche-of-financing/",
+          "publishedAt": "2026-10-28T18:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3e6c9f2e43277f2d",
+    "publisherId": "publisher-world-faa1457764c355835f9b",
+    "name": "News – Finance Magnates | Financial and business news",
+    "url": "https://www.financemagnates.com/feed",
+    "website": "https://www.financemagnates.com/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 10565,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-3e6c9f2e43277f2d",
+      "publisherId": "publisher-world-faa1457764c355835f9b",
+      "name": "News – Finance Magnates | Financial and business news",
+      "url": "https://www.financemagnates.com/feed",
+      "checkedAt": "2026-11-01T05:35:16.358Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T19:56:30.000Z",
+      "samples": [
+        {
+          "headline": "XTB CEO Says Broker Was “a Bit Late” to the UK as",
+          "url": "https://www.financemagnates.com/forex/brokers/xtb-ceo-says-broker-was-a-bit-late-to-the-uk-as-indonesia-trails-only-poland/",
+          "publishedAt": "2026-10-31T19:56:30.000Z"
+        },
+        {
+          "headline": "Weekly Recap: FTMO Founders Discuss Futures Expansion; Plus500 Pushes Guidance Higher",
+          "url": "https://www.financemagnates.com/forex/weekly-recap-ftmo-founders-discuss-futures-expansion-plus500-pushes-guidance-higher/",
+          "publishedAt": "2026-10-30T21:25:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-aa9b6b5852c690e0",
+    "publisherId": "publisher-world-3cb6b2a38c8a4b70421c",
+    "name": "서울경제 | 뉴스 | 마켓시그널",
+    "url": "https://www.sedaily.com/rss/market",
+    "website": "https://www.sedaily.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "South Korea",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 5844,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-aa9b6b5852c690e0",
+      "publisherId": "publisher-world-3cb6b2a38c8a4b70421c",
+      "name": "서울경제 | 뉴스 | 마켓시그널",
+      "url": "https://www.sedaily.com/rss/market",
+      "checkedAt": "2026-11-01T05:35:21.851Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T03:00:05.000Z",
+      "samples": [
+        {
+          "headline": "‘저PBR 기업’ 첫 공표…코스피·코스닥 151개사",
+          "url": "https://www.sedaily.com/article/20108667",
+          "publishedAt": "2026-11-01T03:00:05.000Z"
+        },
+        {
+          "headline": "한국성장금융, 출자·관리 전담조직 나눈다…새 대표 체제 첫 조직 개편",
+          "url": "https://www.sedaily.com/article/20108675",
+          "publishedAt": "2026-11-01T02:14:39.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-thailand-business-news-com-3d6e6c4114",
+    "publisherId": "publisher-thailand-business-news-com-eeaaa2abff",
+    "name": "Thailand Business News",
+    "url": "https://www.thailand-business-news.com/feed",
+    "website": "https://www.thailand-business-news.com",
+    "topics": [
+      "energy-commodities",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 82403,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-thailand-business-news-com-3d6e6c4114",
+      "publisherId": "publisher-thailand-business-news-com-eeaaa2abff",
+      "name": "Thailand Business News",
+      "url": "https://www.thailand-business-news.com/feed",
+      "checkedAt": "2026-11-01T05:35:38.261Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T23:26:00.000Z",
+      "samples": [
+        {
+          "headline": "Bank of Thailand Raises Growth Forecasts but Warns Recovery Remains Concentrated",
+          "url": "https://www.thailand-business-news.com/banking/337755-bank-of-thailand-raises-growth-forecasts-but-warns-recovery-remains-concentrated",
+          "publishedAt": "2026-10-31T23:26:00.000Z"
+        },
+        {
+          "headline": "Secondhand Homes Set to Lead Bangkok’s Housing Market Through 2027",
+          "url": "https://www.thailand-business-news.com/real-estate/336863-secondhand-homes-set-to-lead-bangkoks-housing-market-through-2027",
+          "publishedAt": "2026-10-31T21:42:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-oilandgas360-com-caafcc7a73",
+    "publisherId": "publisher-oilandgas360-com-b8269a9e54",
+    "name": "Oil & Gas 360",
+    "url": "https://www.oilandgas360.com/feed/",
+    "website": "https://www.oilandgas360.com/",
+    "topics": [
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 125771,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-oilandgas360-com-caafcc7a73",
+      "publisherId": "publisher-oilandgas360-com-b8269a9e54",
+      "name": "Oil & Gas 360",
+      "url": "https://www.oilandgas360.com/feed/",
+      "checkedAt": "2026-11-01T05:35:16.203Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-30T21:30:36.000Z",
+      "samples": [
+        {
+          "headline": "360 Energy Pulse: What mattered this week in energy",
+          "url": "https://www.oilandgas360.com/360-energy-pulse-what-mattered-this-week-in-energy-32/",
+          "publishedAt": "2026-10-30T21:30:36.000Z"
+        },
+        {
+          "headline": "Chevron Reports Third Quarter 2026 Results",
+          "url": "https://www.oilandgas360.com/chevron-reports-third-quarter-2026-results/",
+          "publishedAt": "2026-10-30T20:30:08.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-bed5410d97534229",
+    "publisherId": "publisher-world-ee13520ce6486a5f06bf",
+    "name": "ET Now: Latest Business News, Finance News, Today's Business News and Updates",
+    "url": "https://www.etnownews.com/feeds/gns-etn-latest.xml",
+    "website": "https://www.etnownews.com",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 64137,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-bed5410d97534229",
+      "publisherId": "publisher-world-ee13520ce6486a5f06bf",
+      "name": "ET Now: Latest Business News, Finance News, Today's Business News and Updates",
+      "url": "https://www.etnownews.com/feeds/gns-etn-latest.xml",
+      "checkedAt": "2026-11-01T05:35:21.289Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:32:22.000Z",
+      "samples": [
+        {
+          "headline": "Festive shopping gets smarter: How AI is changing the way consumers discover",
+          "url": "https://www.etnownews.com/technology/festive-shopping-gets-smarter-how-ai-is-changing-the-way-consumers-discover-products-track-orders-and-shop-article-156444836",
+          "publishedAt": "2026-11-01T05:32:22.000Z"
+        },
+        {
+          "headline": "Windfall tax changes from October 31: Diesel export duty at Rs 11.50,",
+          "url": "https://www.etnownews.com/news/windfall-tax-changes-from-october-31-diesel-export-duty-at-rs-11-50-atf-at-rs-11-petrol-at-zero-article-156444713",
+          "publishedAt": "2026-11-01T05:12:31.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e7754312340478fd",
+    "publisherId": "publisher-world-3445079a064334a30f80",
+    "name": "World Finance",
+    "url": "https://www.worldfinance.com/feed",
+    "website": "https://www.worldfinance.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 34512,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-e7754312340478fd",
+      "publisherId": "publisher-world-3445079a064334a30f80",
+      "name": "World Finance",
+      "url": "https://www.worldfinance.com/feed",
+      "checkedAt": "2026-11-01T05:35:18.405Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-19T08:04:41.000Z",
+      "samples": [
+        {
+          "headline": "EBC director: How the future of trade may be less efficient but",
+          "url": "https://www.worldfinance.com/markets/fx-and-brokerage/ebc-director-how-the-future-of-trade-may-be-less-efficient-but-more-resilient",
+          "publishedAt": "2026-10-19T08:04:41.000Z"
+        },
+        {
+          "headline": "Safe haven gold: what are investors and central banks seeking protection from?",
+          "url": "https://www.worldfinance.com/markets/fx-and-brokerage/safe-haven-gold-what-are-investors-and-central-banks-seeking-protection-from",
+          "publishedAt": "2026-10-19T08:03:41.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6418b309beefec5b",
+    "publisherId": "publisher-world-a752107876b8b7fa8bac",
+    "name": "Finance.cz - články",
+    "url": "https://www.finance.cz/rss/clanky/",
+    "website": "https://www.finance.cz/clanky/",
+    "topics": [
+      "sovereign-wealth",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Czechia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 95297,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-6418b309beefec5b",
+      "publisherId": "publisher-world-a752107876b8b7fa8bac",
+      "name": "Finance.cz - články",
+      "url": "https://www.finance.cz/rss/clanky/",
+      "checkedAt": "2026-11-01T05:35:16.272Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T03:44:44.000Z",
+      "samples": [
+        {
+          "headline": "Šperky Aranys až o 85 % levněji, CCC zlevňuje kufry a batohy",
+          "url": "https://www.finance.cz/clanky/sperky-aranys-az-o-85-levneji-ccc-zlevnuje-kufry-a-batohy-o-40/",
+          "publishedAt": "2026-10-31T03:44:44.000Z"
+        },
+        {
+          "headline": "Který přivýdělek v roce 2027 vám zvýší důchod?",
+          "url": "https://www.finance.cz/clanky/ktery-privydelek-v-roce-2027-vam-zvysi-duchod/",
+          "publishedAt": "2026-10-29T23:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-68ea545e459490b6",
+    "publisherId": "publisher-world-97c9e71c473c6265e6fa",
+    "name": "Discover - Latest Finance and Business News on TheStreet.com",
+    "url": "https://www.thestreet.com/.rss/feed/a386f542-9b65-4245-9e22-e3cfd33d7d34.xml",
+    "website": "https://www.thestreet.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1809,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-68ea545e459490b6",
+      "publisherId": "publisher-world-97c9e71c473c6265e6fa",
+      "name": "Discover - Latest Finance and Business News on TheStreet.com",
+      "url": "https://www.thestreet.com/.rss/feed/a386f542-9b65-4245-9e22-e3cfd33d7d34.xml",
+      "checkedAt": "2026-11-01T05:35:21.290Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Amazon has a 3-drawer mini dresser with a built-in charging station for",
+          "url": "https://www.thestreet.com/deals/furnulem-3-drawer-mini-dresser-charging-station-amazon-sale-november-2026",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        },
+        {
+          "headline": "Walmart is selling an expandable pull-out cabinet organizer on sliders for just",
+          "url": "https://www.thestreet.com/deals/homtell-expandable-cabinet-organizer-walmart-flash-sale-november-2026",
+          "publishedAt": "2026-11-01T04:15:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-financial-news-co-uk-fbddbda61a",
+    "publisherId": "publisher-financial-news-co-uk-548c79775d",
+    "name": "Financial News",
+    "url": "https://www.financial-news.co.uk/feed/",
+    "website": "https://www.financial-news.co.uk/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 184175,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-financial-news-co-uk-fbddbda61a",
+      "publisherId": "publisher-financial-news-co-uk-548c79775d",
+      "name": "Financial News",
+      "url": "https://www.financial-news.co.uk/feed/",
+      "checkedAt": "2026-11-01T05:35:19.183Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T11:07:29.000Z",
+      "samples": [
+        {
+          "headline": "Jim Cramer’s IPO Market Warning Is the One Wall Street Doesn’t Want",
+          "url": "https://www.financial-news.co.uk/jim-cramers-ipo-market-warning-is-the-one-wall-street-doesnt-want-to-hear-right-now/",
+          "publishedAt": "2026-10-30T11:07:29.000Z"
+        },
+        {
+          "headline": "Costco Stock Has Fallen 20% Four Times in a Decade — Long-Term",
+          "url": "https://www.financial-news.co.uk/costco-stock-has-fallen-20-four-times-in-a-decade-long-term-holders-still-made-a-fortune/",
+          "publishedAt": "2026-10-30T11:00:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e63afabbd6e5a89e",
+    "publisherId": "publisher-world-7ceee15cc2ea037add13",
+    "name": "Oil & Gas News Headlines | BOE Report",
+    "url": "https://boereport.com/category/oil-and-gas-news-headlines/feed/",
+    "website": "https://boereport.com",
+    "topics": [
+      "real-estate-infrastructure",
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 92669,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-e63afabbd6e5a89e",
+      "publisherId": "publisher-world-7ceee15cc2ea037add13",
+      "name": "Oil & Gas News Headlines | BOE Report",
+      "url": "https://boereport.com/category/oil-and-gas-news-headlines/feed/",
+      "checkedAt": "2026-11-01T05:35:16.271Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-10-30T18:20:11.000Z",
+      "samples": [
+        {
+          "headline": "US orders non-emergency staff to leave Saudi Arabia over security risks",
+          "url": "https://boereport.com/2026/10/30/us-orders-non-emergency-staff-to-leave-saudi-arabia-over-security-risks/",
+          "publishedAt": "2026-10-30T18:20:11.000Z"
+        },
+        {
+          "headline": "US energy firms hold total rig count unchanged for third week in",
+          "url": "https://boereport.com/2026/10/30/us-energy-firms-hold-total-rig-count-unchanged-for-third-week-in-a-row-says-baker-hughes/",
+          "publishedAt": "2026-10-30T17:45:39.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ff9507df60b976fd",
+    "publisherId": "publisher-world-5bcc2ba54a10cb9d2193",
+    "name": "Finance",
+    "url": "https://www.finance.si/xml-servis/finance.rss",
+    "website": "https://www.finance.si",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Slovenia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 98495,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-ff9507df60b976fd",
+      "publisherId": "publisher-world-5bcc2ba54a10cb9d2193",
+      "name": "Finance",
+      "url": "https://www.finance.si/xml-servis/finance.rss",
+      "checkedAt": "2026-11-01T05:35:19.807Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T02:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Volkovi z Wall Streeta: v Evropi iščite finančne, infrastrukturne in industrijske delnice",
+          "url": "https://www.finance.si/finance-vlagatelj/volkovi-z-wall-streeta-v-evropi-iscite-financne-infrastrukturne-in-industrijske-delnice/a/9052836?src=rss",
+          "publishedAt": "2026-11-01T02:00:00.000Z"
+        },
+        {
+          "headline": "Volil je Trumpa, zdaj v pomembni zvezni državi občuti val odpora proti",
+          "url": "https://www.finance.si/volil-je-trumpa-zdaj-v-pomembni-zvezni-drzavi-obcuti-val-odpora-proti-gibanju-maga/a/9052830?src=rss",
+          "publishedAt": "2026-10-31T14:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1fdf4ebaa5af040a",
+    "publisherId": "publisher-world-dd157bc000cb5df39655",
+    "name": "Dienas Bizness",
+    "url": "https://db.lv/rss",
+    "website": "https://db.lv",
+    "topics": [
+      "real-estate-infrastructure",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Latvia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 71732,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-1fdf4ebaa5af040a",
+      "publisherId": "publisher-world-dd157bc000cb5df39655",
+      "name": "Dienas Bizness",
+      "url": "https://db.lv/rss",
+      "checkedAt": "2026-11-01T05:35:29.092Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T14:29:00.000Z",
+      "samples": [
+        {
+          "headline": "Projektā Promenādes mājas atzīmēti spāru svētki",
+          "url": "https://db.lv/zinas/projekta-ipromenades-majasi-atzimeti-sparu-svetki",
+          "publishedAt": "2026-10-30T14:29:00.000Z"
+        },
+        {
+          "headline": "Zelta cena nokritusies līdz trīsarpus mēnešos zemākajam līmenim",
+          "url": "https://db.lv/zinas/zelta-cena-nokritusies-lidz-trisarpus-menesos-zemakajam-limenim",
+          "publishedAt": "2026-10-30T14:10:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-93001f3aa2848b03",
+    "publisherId": "publisher-world-9ec63d76d30f27c6a895",
+    "name": "Property Investor Today",
+    "url": "https://www.propertyinvestortoday.co.uk/feed/",
+    "website": "https://www.propertyinvestortoday.co.uk/",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 269873,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-93001f3aa2848b03",
+      "publisherId": "publisher-world-9ec63d76d30f27c6a895",
+      "name": "Property Investor Today",
+      "url": "https://www.propertyinvestortoday.co.uk/feed/",
+      "checkedAt": "2026-11-01T05:35:16.584Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T12:54:18.000Z",
+      "samples": [
+        {
+          "headline": "Why the cheap bathroom refit is now a false economy for landlords",
+          "url": "https://www.propertyinvestortoday.co.uk/article/2026/10/why-the-cheap-bathroom-refit-is-now-a-false-economy-for-landlords/",
+          "publishedAt": "2026-10-30T12:54:18.000Z"
+        },
+        {
+          "headline": "The Party Wall Trap Catching Out London Landlords Mid-Renovation",
+          "url": "https://www.propertyinvestortoday.co.uk/article/2026/10/the-party-wall-trap-catching-out-london-landlords-mid-renovation-2/",
+          "publishedAt": "2026-10-29T19:57:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-096eab1c88438fac",
+    "publisherId": "publisher-world-78e845d52be491759409",
+    "name": "Business Cool",
+    "url": "https://business-cool.com/feed/",
+    "website": "https://business-cool.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 273793,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-096eab1c88438fac",
+      "publisherId": "publisher-world-78e845d52be491759409",
+      "name": "Business Cool",
+      "url": "https://business-cool.com/feed/",
+      "checkedAt": "2026-11-01T05:45:38.638Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T11:00:27.000Z",
+      "samples": [
+        {
+          "headline": "KEDGE lance un nouvel MSc Sales &#038; Business Development avec 14 multinationales",
+          "url": "https://business-cool.com/actualites/actu-ecoles/kedge-msc-sales-business-development-2027/",
+          "publishedAt": "2026-10-30T11:00:27.000Z"
+        },
+        {
+          "headline": "GEM s&#8217;associe à une université chinoise pour former les futurs managers de",
+          "url": "https://business-cool.com/actualites/actu-ecoles/gem-msc-intelligence-artificielle-chine-universite-chinoise-uestc/",
+          "publishedAt": "2026-10-29T11:00:22.000Z"
+        }
+      ]
+    }
+  }
+]

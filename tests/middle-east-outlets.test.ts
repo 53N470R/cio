@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import directory from '../shared/middle-east-publishers.json';
+import directory from '../shared/middle-east-publishers-archive.json';
 import csvEvidence from '../docs/source-evidence/2026-10-26-csv-outlets.json';
 import latest from '../docs/source-evidence/2026-10-26-five-thousand.json';
 import evidence from '../docs/source-evidence/2026-10-26-middle-east.json';
-import { SOURCES } from '../worker/providers';
+import { ARCHIVE_SOURCES as SOURCES } from './helpers/archive-catalogue';
 
 test('all requested rows have explicit connection outcomes without reference inflation', () => {
   assert.equal(directory.length, csvEvidence.requestedDirectoryEntries);

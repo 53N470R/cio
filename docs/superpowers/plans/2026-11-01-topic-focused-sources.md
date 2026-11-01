@@ -1,0 +1,7 @@
+# Topic-focused active source catalogue
+
+Latest user instruction supersedes the fixed 1,100 target: select by relevance to Institutional Capital, Strategic Sectors and Markets; add comprehensive verifiable Middle East publishers plus established global publishers. No artificial target count, no claim of discovering literally every publisher or access to restricted endpoints. Preserve the canonical discovery archive, old records, accounts and notes.
+
+Use existing feed evidence, current public-feed checks, recognizable-domain priorities and attributed Majestic domain-establishment signals. Expand Middle East candidates independently of popularity rank; retain general Middle East news only where business/economic/sector coverage is demonstrated. Ingestion should retain topic-related observations rather than unrelated general news. Explicitly distinguish connected feeds from reference-only and failed outlets. Keep actual dates and source errors.
+
+Filter canonical metadata into a small generated runtime, matching manifest and active directory. Preserve historical discovery metadata and move evidence tests to that archive. Budget daily 09:00 IST ingestion within free quotas, but do not guarantee complete rotations before measuring. Run meaningful active-selection, archive-preservation, private-note and ingestion tests; one final build after the selection settles. Publish only explicit files, verify activation and a real refresh.

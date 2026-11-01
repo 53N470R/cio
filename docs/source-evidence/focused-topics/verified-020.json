@@ -1,0 +1,3843 @@
+[
+  {
+    "id": "feed-expand-406f77c4ba3e",
+    "publisherId": "publisher-shahravand-ir",
+    "name": "پایگاه خبری شهرآوند|شهراوند",
+    "url": "https://shahravand.ir/feed/",
+    "website": "https://shahravand.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-expand-406f77c4ba3e",
+      "publisherId": "publisher-shahravand-ir",
+      "name": "پایگاه خبری شهرآوند|شهراوند",
+      "url": "https://shahravand.ir/feed/",
+      "checkedAt": "2026-11-01T05:49:49.754Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T17:29:29.000Z",
+      "samples": [
+        {
+          "headline": "نظارت مستمر بر نانوایی‌های اسلامشهر در دستور کار تعزیرات است",
+          "url": "https://shahravand.ir/%d9%86%d8%b8%d8%a7%d8%b1%d8%aa-%d9%85%d8%b3%d8%aa%d9%85%d8%b1-%d8%a8%d8%b1-%d9%86%d8%a7%d9%86%d9%88%d8%a7%db%8c%db%8c%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d9%84%d8%a7%d9%85%d8%b4%d9%87%d8%b1-%d8%af/",
+          "publishedAt": "2026-10-31T17:29:29.000Z"
+        },
+        {
+          "headline": "۶ هزار انشعاب غیرمجاز گاز در شهریار شناسایی و جمع‌آوری شد",
+          "url": "https://shahravand.ir/%db%b6-%d9%87%d8%b2%d8%a7%d8%b1-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%ba%db%8c%d8%b1%d9%85%d8%ac%d8%a7%d8%b2-%da%af%d8%a7%d8%b2-%d8%af%d8%b1-%d8%b4%d9%87%d8%b1%db%8c%d8%a7%d8%b1-%d8%b4%d9%86%d8%a7/",
+          "publishedAt": "2026-10-31T12:33:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-2c357cd5b20f",
+    "publisherId": "publisher-uaebarq-ae",
+    "name": "برق الإمارات",
+    "url": "https://www.uaebarq.ae/ar/feed/",
+    "website": "https://www.uaebarq.ae/ar/",
+    "topics": [
+      "gcc-india",
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-expand-2c357cd5b20f",
+      "publisherId": "publisher-uaebarq-ae",
+      "name": "برق الإمارات",
+      "url": "https://www.uaebarq.ae/ar/feed/",
+      "checkedAt": "2026-11-01T05:49:49.778Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T16:36:25.000Z",
+      "samples": [
+        {
+          "headline": "\"حشيم 153\" يحصد لقب الجولة الثانية من سباق القوارب الشراعية 43 قدماً",
+          "url": "https://www.uaebarq.ae/ar/2026/10/31/%d8%ad%d8%b4%d9%8a%d9%85-153-%d9%8a%d8%ad%d8%b5%d8%af-%d9%84%d9%82%d8%a8-%d8%a7%d9%84%d8%ac%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a%d8%a9-%d9%85%d9%86-%d8%b3%d8%a8%d8%a7%d9%82/",
+          "publishedAt": "2026-10-31T16:36:25.000Z"
+        },
+        {
+          "headline": "الشيخة فاطمة بنت مبارك تهنئ الأعضاء الجدد في البرلمان الإماراتي للطفل",
+          "url": "https://www.uaebarq.ae/ar/2026/10/31/%d8%a7%d9%84%d8%b4%d9%8a%d8%ae%d8%a9-%d9%81%d8%a7%d8%b7%d9%85%d8%a9-%d8%a8%d9%86%d8%aa-%d9%85%d8%a8%d8%a7%d8%b1%d9%83-%d8%aa%d9%87%d9%86%d8%a6-%d8%a7%d9%84%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84/",
+          "publishedAt": "2026-10-31T16:34:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-995c7cfb7dfd",
+    "publisherId": "publisher-typos-com-cy",
+    "name": "Typos",
+    "url": "https://typos.com.cy/feed/",
+    "website": "https://typos.com.cy/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-expand-995c7cfb7dfd",
+      "publisherId": "publisher-typos-com-cy",
+      "name": "Typos",
+      "url": "https://typos.com.cy/feed/",
+      "checkedAt": "2026-11-01T05:49:50.021Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:33:55.000Z",
+      "samples": [
+        {
+          "headline": "Έξι συλλήψεις και σωρεία καταγγελιών από την Αστυνομία",
+          "url": "https://typos.com.cy/koinonia/exi-syllipseis-kai-soreia-katangelion-apo-tin-astynomia/",
+          "publishedAt": "2026-11-01T05:33:55.000Z"
+        },
+        {
+          "headline": "Ομολόγησε τη δολοφονία της Olga ο 43χρονος",
+          "url": "https://typos.com.cy/koinonia/omologise-ti-dolofonia-tis-olga-o-43chronos/",
+          "publishedAt": "2026-10-31T18:52:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-066442f32228b5b8",
+    "publisherId": "publisher-world-408095081500eb839b33",
+    "name": "24h.com.cy",
+    "url": "https://24h.com.cy/feed/",
+    "website": "https://24h.com.cy",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-066442f32228b5b8",
+      "publisherId": "publisher-world-408095081500eb839b33",
+      "name": "24h.com.cy",
+      "url": "https://24h.com.cy/feed/",
+      "checkedAt": "2026-11-01T05:49:50.125Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T14:36:03.000Z",
+      "samples": [
+        {
+          "headline": "Το Ισραήλ είναι o πιο ισχυρός μας σύμμαχος &#8211; ΑΞΙΖΕΙ ΝΑ ΔΕΙΤΕ",
+          "url": "https://24h.com.cy/to-israil-einai-pio-ischyros-mas-symmachos-axizei-na-deite-avto-to-vinteo/",
+          "publishedAt": "2026-10-31T14:36:03.000Z"
+        },
+        {
+          "headline": "Η Connie Christofi λανσάρει την πρώτη συλλογή ρούχων Heatwave, και πρέπει να",
+          "url": "https://24h.com.cy/i-connie-christofi-lansarei-tin-proti-syllogi-rouchon-heatwave-kai-prepei-na-to-poume-einai-fotia/",
+          "publishedAt": "2026-10-30T08:58:47.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a2790f1a3285704c",
+    "publisherId": "publisher-world-b1dae43c63c573b6b609",
+    "name": "www.abudhabinews.net latest rss headlines",
+    "url": "https://feeds.abudhabinews.net/rss/b9f388ba82df9ba1",
+    "website": "https://www.abudhabinews.net",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-a2790f1a3285704c",
+      "publisherId": "publisher-world-b1dae43c63c573b6b609",
+      "name": "www.abudhabinews.net latest rss headlines",
+      "url": "https://feeds.abudhabinews.net/rss/b9f388ba82df9ba1",
+      "checkedAt": "2026-11-01T05:49:50.158Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T04:31:50.000Z",
+      "samples": [
+        {
+          "headline": "Arab parties make historic gains in Israel vote",
+          "url": "http://www.abudhabinews.net/news/279401988/arab-parties-make-historic-gains-in-israel-vote",
+          "publishedAt": "2026-10-30T00:25:16.000Z"
+        },
+        {
+          "headline": "Commercial LPG cylinder price hiked by Rs 10 to Rs 2,820 from",
+          "url": "http://www.abudhabinews.net/news/279406317/commercial-lpg-cylinder-price-hiked-by-rs-10-to-rs-2820-from-november-1",
+          "publishedAt": "2026-11-01T04:31:50.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-522ea86526381146",
+    "publisherId": "publisher-world-7418803d62152cb4e14c",
+    "name": "Ajans32.com",
+    "url": "https://www.ajans32.com/service/rss.php",
+    "website": "https://www.ajans32.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-522ea86526381146",
+      "publisherId": "publisher-world-7418803d62152cb4e14c",
+      "name": "Ajans32.com",
+      "url": "https://www.ajans32.com/service/rss.php",
+      "checkedAt": "2026-11-01T05:49:50.555Z",
+      "ok": true,
+      "status": 200,
+      "items": 16,
+      "datedItems": 16,
+      "latest": "2026-10-31T13:43:02.000Z",
+      "samples": [
+        {
+          "headline": "Hafta Sonu Havalar Nasıl Olacak?",
+          "url": "https://www.ajans32.com/hafta-sonu-havalar-nasil-olacak-52-65570h.htm",
+          "publishedAt": "2026-10-30T21:58:08.000Z"
+        },
+        {
+          "headline": "13 Yaşındaki Ömer Salih Son Yolculuğuna Uğurlandı",
+          "url": "https://www.ajans32.com/13-yasindaki-omer-salih-son-yolculuguna-ugurlandi-65578h.htm",
+          "publishedAt": "2026-10-31T13:43:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4bd796c4fd4d98a7",
+    "publisherId": "publisher-world-38b43599e0036cd8d51a",
+    "name": "Kahramanmaraş Haber, Son Dakika Maraş Haberleri | Ajans344",
+    "url": "https://www.ajans344.com/rss/news",
+    "website": "https://www.ajans344.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-4bd796c4fd4d98a7",
+      "publisherId": "publisher-world-38b43599e0036cd8d51a",
+      "name": "Kahramanmaraş Haber, Son Dakika Maraş Haberleri | Ajans344",
+      "url": "https://www.ajans344.com/rss/news",
+      "checkedAt": "2026-11-01T05:49:50.670Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Kahramanmaraş’ta Fethi Gemuhluoğlu’nun Mirası Konuşuldu",
+          "url": "https://www.ajans344.com/kahramanmaras-haberleri/kahramanmarasta-fethi-gemuhluoglunun-mirasi-konusuldu/411489",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        },
+        {
+          "headline": "Goalball Kadınlar 1. Ligi’nde Kahramanmaraş Dörtte Dört Yaptı",
+          "url": "https://www.ajans344.com/kahramanmaras-haberleri/goalball-kadinlar-1-liginde-kahramanmaras-dortte-dort-yapti/411492",
+          "publishedAt": "2026-11-01T04:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-bdae5fc83a614c8a",
+    "publisherId": "publisher-world-07b70b0422d4f8d2fbe5",
+    "name": "Ajans Malatya Haber - Son Dakika Malatya Haberleri",
+    "url": "https://www.ajansmalatya.com/rss",
+    "website": "https://www.ajansmalatya.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-bdae5fc83a614c8a",
+      "publisherId": "publisher-world-07b70b0422d4f8d2fbe5",
+      "name": "Ajans Malatya Haber - Son Dakika Malatya Haberleri",
+      "url": "https://www.ajansmalatya.com/rss",
+      "checkedAt": "2026-11-01T05:49:51.022Z",
+      "ok": true,
+      "status": 200,
+      "items": 22,
+      "datedItems": 20,
+      "latest": "2026-10-20T20:48:00.000Z",
+      "samples": [
+        {
+          "headline": "Fenerbahçe evinde Slavia Prag ile 2-2 berabere kaldı",
+          "url": "https://www.ajansmalatya.com/fenerbahce-evinde-slavia-prag-ile-2-2-berabere-kaldi",
+          "publishedAt": "2026-10-20T20:48:00.000Z"
+        },
+        {
+          "headline": "Süper Lig'de 8. hafta bitti: Galatasaray zirvede kaldı",
+          "url": "https://www.ajansmalatya.com/super-ligde-8-hafta-bitti-galatasaray-zirvede-kaldi",
+          "publishedAt": "2026-10-19T19:47:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8b45f821c573032e",
+    "publisherId": "publisher-world-9bfdc67888a2aa493569",
+    "name": "AHA Akbaba Haber Ajansı",
+    "url": "https://www.akbabahaber.com.tr/rss.xml",
+    "website": "https://www.akbabahaber.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-8b45f821c573032e",
+      "publisherId": "publisher-world-9bfdc67888a2aa493569",
+      "name": "AHA Akbaba Haber Ajansı",
+      "url": "https://www.akbabahaber.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:49:51.385Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T15:25:44.000Z",
+      "samples": [
+        {
+          "headline": "Malatya tanıtım günleri İstanbul'da büyük coşkuyla açıldı",
+          "url": "https://www.akbabahaber.com.tr/malatya-tanitim-gunleri-istanbul-da-buyuk-coskuyla-acildi/36726/",
+          "publishedAt": "2026-10-31T15:25:44.000Z"
+        },
+        {
+          "headline": "Güngören'in değerlerinden Serkan Savaş hayatını kaybetti",
+          "url": "https://www.akbabahaber.com.tr/gungoren-in-degerlerinden-serkan-savas-hayatini-kaybetti/36725/",
+          "publishedAt": "2026-10-29T04:39:27.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3a43917df6af23ba",
+    "publisherId": "publisher-world-7749967a4e2305af30ad",
+    "name": "پایگاه خبری اخبار خوب",
+    "url": "https://akhbarekhoob.ir/feed/",
+    "website": "https://akhbarekhoob.ir",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-3a43917df6af23ba",
+      "publisherId": "publisher-world-7749967a4e2305af30ad",
+      "name": "پایگاه خبری اخبار خوب",
+      "url": "https://akhbarekhoob.ir/feed/",
+      "checkedAt": "2026-11-01T05:49:51.401Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T21:06:37.000Z",
+      "samples": [
+        {
+          "headline": "حماسه ۹ آبان در کوی ذوالفقاری؛ روزی که رکاب‌های «دریاقلی» و خروش",
+          "url": "https://akhbarekhoob.ir/282043/%d8%ad%d9%85%d8%a7%d8%b3%d9%87-%db%b9-%d8%a2%d8%a8%d8%a7%d9%86-%d8%af%d8%b1-%da%a9%d9%88%db%8c-%d8%b0%d9%88%d8%a7%d9%84%d9%81%d9%82%d8%a7%d8%b1%db%8c%d8%9b-%d8%b1%d9%88%d8%b2%db%8c-%da%a9%d9%87-%d8%b1/",
+          "publishedAt": "2026-10-31T21:06:37.000Z"
+        },
+        {
+          "headline": "عراقچی: میراث علمی پیروز مجتهدزاده سرمایه‌ای ماندگار برای مطالعات جغرافیای سیاسی ایران",
+          "url": "https://akhbarekhoob.ir/282040/%d8%b9%d8%b1%d8%a7%d9%82%da%86%db%8c-%d9%85%db%8c%d8%b1%d8%a7%d8%ab-%d8%b9%d9%84%d9%85%db%8c-%d9%be%db%8c%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d8%aa%d9%87%d8%af%d8%b2%d8%a7%d8%af%d9%87-%d8%b3%d8%b1%d9%85/",
+          "publishedAt": "2026-10-31T21:05:30.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-598cac12265a4c61",
+    "publisherId": "publisher-world-59905c64a6683f175314",
+    "name": "Akis Haber, gündem haberleri, son dakika haberleri, özel haberler",
+    "url": "https://www.akishaber.com.tr/rss/",
+    "website": "https://www.akishaber.com.tr/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-598cac12265a4c61",
+      "publisherId": "publisher-world-59905c64a6683f175314",
+      "name": "Akis Haber, gündem haberleri, son dakika haberleri, özel haberler",
+      "url": "https://www.akishaber.com.tr/rss/",
+      "checkedAt": "2026-11-01T05:49:51.456Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-10-31T20:53:00.000Z",
+      "samples": [
+        {
+          "headline": "Azerbaycan Neden Bu Kadar Kızgın ?",
+          "url": "https://www.akishaber.com.tr/azerbaycan-neden-bu-kadar-kizgin-129967h.htm",
+          "publishedAt": "2026-10-31T20:53:00.000Z"
+        },
+        {
+          "headline": "ASKİ SPORLU MİLLİ GÜREŞÇİ YÜKSEL SARIÇİÇEK DÜNYA İKİNCİSİ OLDU",
+          "url": "https://www.akishaber.com.tr/aski-sporlu-milli-guresci-yuksel-saricicek-dunya-ikincisi-oldu-129966h.htm",
+          "publishedAt": "2026-10-31T20:43:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0a2730f17565be73",
+    "publisherId": "publisher-world-13ec36649fdf372f8bea",
+    "name": "Aktuel 53",
+    "url": "https://aktuel53.com.tr/feed/",
+    "website": "https://aktuel53.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-0a2730f17565be73",
+      "publisherId": "publisher-world-13ec36649fdf372f8bea",
+      "name": "Aktuel 53",
+      "url": "https://aktuel53.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:49:51.544Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T21:11:08.000Z",
+      "samples": [
+        {
+          "headline": "ASRA YÖN VEREN LİDER NECMETTİN ERBAKAN 100 YAŞINDA PROGRAMI DÜZENLENDİ",
+          "url": "https://aktuel53.com.tr/asra-yon-veren-lider-necmettin-erbakan-100-yasinda-programi-duzenlendi/",
+          "publishedAt": "2026-10-31T21:11:08.000Z"
+        },
+        {
+          "headline": "RİZESPOR KOCAELİ’NDEN 1 PUANLA DÖNÜYOR! ATTIĞINI KAÇIRDI, ZAFER KALESİNİ KAPATTI!",
+          "url": "https://aktuel53.com.tr/rizespor-kocaelinden-1-puanla-donuyor-attigini-kacirdi-zafer-kalesini-kapatti/",
+          "publishedAt": "2026-10-31T14:58:44.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-94823f5c8ac3685c",
+    "publisherId": "publisher-world-0f2a000e1557be14be00",
+    "name": "جريدة الخبر اليوم، جريدة مصرية مستقلة",
+    "url": "https://alkhabaralyoum.com/feed/",
+    "website": "https://alkhabaralyoum.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Egypt",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-94823f5c8ac3685c",
+      "publisherId": "publisher-world-0f2a000e1557be14be00",
+      "name": "جريدة الخبر اليوم، جريدة مصرية مستقلة",
+      "url": "https://alkhabaralyoum.com/feed/",
+      "checkedAt": "2026-11-01T05:49:51.875Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T22:00:35.000Z",
+      "samples": [
+        {
+          "headline": "واشنطن تُخطر موسكو بمعلومات عن هجوم إرهابي قيد التحضير",
+          "url": "https://alkhabaralyoum.com/2026/10/31/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d9%8f%d8%ae%d8%b7%d8%b1-%d9%85%d9%88%d8%b3%d9%83%d9%88-%d8%a8%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa-%d8%b9%d9%86-%d9%87%d8%ac%d9%88%d9%85-%d8%a5%d8%b1/",
+          "publishedAt": "2026-10-31T22:00:35.000Z"
+        },
+        {
+          "headline": "موسكو لمجموعة العشرين: العقوبات تقوض التجارة الدولية",
+          "url": "https://alkhabaralyoum.com/2026/10/31/%d9%85%d9%88%d8%b3%d9%83%d9%88-%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b4%d8%b1%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d9%82%d9%88%d8%a8%d8%a7%d8%aa-%d8%aa%d9%82%d9%88%d8%b6-%d8%a7/",
+          "publishedAt": "2026-10-31T21:58:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8a13a8f61375243f",
+    "publisherId": "publisher-world-1523cda04c660de39ca0",
+    "name": "قناة المنار",
+    "url": "https://almanartv.com.lb/rss",
+    "website": "https://almanartv.com.lb",
+    "topics": [],
+    "middleEast": true,
+    "country": "Lebanon",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-8a13a8f61375243f",
+      "publisherId": "publisher-world-1523cda04c660de39ca0",
+      "name": "قناة المنار",
+      "url": "https://almanartv.com.lb/rss",
+      "checkedAt": "2026-11-01T05:49:51.892Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:37:29.000Z",
+      "samples": [
+        {
+          "headline": "جيش الاحتلال نفذ تفجيرين في بلدة عيناتا في جنوب لبنان",
+          "url": "https://almanartv.com.lb/article/1312787/",
+          "publishedAt": "2026-11-01T05:37:29.000Z"
+        },
+        {
+          "headline": "بيان وزارة الخارجية بشأن الإجراءات الإيرانية المتبادلة إزاء التحركات غير القانونية والعدائية",
+          "url": "https://almanartv.com.lb/article/1312777/",
+          "publishedAt": "2026-11-01T05:36:43.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0d7ade0f245c9548",
+    "publisherId": "publisher-world-b3d05f52f2e129f764f6",
+    "name": "السبلة نيوز",
+    "url": "https://alsablanews.com/feed",
+    "website": "https://alsablanews.com/",
+    "topics": [
+      "gcc-india",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Oman",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-0d7ade0f245c9548",
+      "publisherId": "publisher-world-b3d05f52f2e129f764f6",
+      "name": "السبلة نيوز",
+      "url": "https://alsablanews.com/feed",
+      "checkedAt": "2026-11-01T05:49:51.991Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T08:52:50.000Z",
+      "samples": [
+        {
+          "headline": "الأحد.. سلطان عمان يتوجه إلى الصين في زيارة &#8220;دولة&#8221;",
+          "url": "https://alsablanews.com/1291",
+          "publishedAt": "2026-10-30T08:52:50.000Z"
+        },
+        {
+          "headline": "شقيقة وزير الصحة الأمريكي: أشعر بالخجل من تصريحاته ضد العرب",
+          "url": "https://alsablanews.com/1287",
+          "publishedAt": "2026-10-29T16:08:44.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f03bdcd81af01d61",
+    "publisherId": "publisher-world-13cd0da138ae5209c997",
+    "name": "صحيفة اليوم العمانية",
+    "url": "https://alyooom.om/feed/",
+    "website": "https://alyooom.om/",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Oman",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-f03bdcd81af01d61",
+      "publisherId": "publisher-world-13cd0da138ae5209c997",
+      "name": "صحيفة اليوم العمانية",
+      "url": "https://alyooom.om/feed/",
+      "checkedAt": "2026-11-01T05:49:53.469Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:35:34.000Z",
+      "samples": [
+        {
+          "headline": "نموُّ صادرات كوريا الجنوبيّة في أكتوبر الماضي",
+          "url": "https://alyooom.om/42472/%d9%86%d9%85%d9%88%d9%8f%d9%91-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%ac%d9%86%d9%88%d8%a8%d9%8a%d9%91%d8%a9-%d9%81%d9%8a-%d8%a3%d9%83%d8%aa%d9%88%d8%a8/",
+          "publishedAt": "2026-11-01T05:35:34.000Z"
+        },
+        {
+          "headline": "برشلونة يفوز على ألافيس في الدوري الإسباني",
+          "url": "https://alyooom.om/42471/%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d9%8a%d9%81%d9%88%d8%b2-%d8%b9%d9%84%d9%89-%d8%a3%d9%84%d8%a7%d9%81%d9%8a%d8%b3-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d8%b3/",
+          "publishedAt": "2026-11-01T05:34:55.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1603d01f88030c31",
+    "publisherId": "publisher-world-a6a9cfcc64421749c0c6",
+    "name": "Arena Haber",
+    "url": "https://arenahaber.com.tr/feed/",
+    "website": "https://arenahaber.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-1603d01f88030c31",
+      "publisherId": "publisher-world-a6a9cfcc64421749c0c6",
+      "name": "Arena Haber",
+      "url": "https://arenahaber.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:49:53.476Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T19:42:06.000Z",
+      "samples": [
+        {
+          "headline": "Muğla’da Üç Günlük Şiddetli Yağış Alarmı!",
+          "url": "https://arenahaber.com.tr/muglada-uc-gunluk-siddetli-yagis-alarmi/",
+          "publishedAt": "2026-10-31T19:42:06.000Z"
+        },
+        {
+          "headline": "Bodrum’un İncileri İki Kez Geri Döndü, Karar Setinde Kaybetti",
+          "url": "https://arenahaber.com.tr/bodrumun-incileri-iki-kez-geri-dondu-karar-setinde-kaybetti/",
+          "publishedAt": "2026-10-31T16:51:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2ad8eda1c5212a75",
+    "publisherId": "publisher-world-dfef84fb30d1ed85a312",
+    "name": "عصر آزادی",
+    "url": "https://asrazadionline.ir/feed/",
+    "website": "https://asrazadionline.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-2ad8eda1c5212a75",
+      "publisherId": "publisher-world-dfef84fb30d1ed85a312",
+      "name": "عصر آزادی",
+      "url": "https://asrazadionline.ir/feed/",
+      "checkedAt": "2026-11-01T05:49:53.544Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T17:37:15.000Z",
+      "samples": [
+        {
+          "headline": "از یک مورچه کوچک تا صحنه بین‌المللی تونس",
+          "url": "https://asrazadionline.ir/1405/08/09/%d8%a7%d8%b2-%db%8c%da%a9-%d9%85%d9%88%d8%b1%da%86%d9%87-%da%a9%d9%88%da%86%da%a9-%d8%aa%d8%a7-%d8%b5%d8%ad%d9%86%d9%87-%d8%a8%db%8c%d9%86%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%d8%aa%d9%88/",
+          "publishedAt": "2026-10-31T17:37:15.000Z"
+        },
+        {
+          "headline": "سیدوحید پیمان به ریاست مجمع رسانه‌های آذربایجان شرقی رسید",
+          "url": "https://asrazadionline.ir/1405/08/09/%d8%b3%db%8c%d8%af%d9%88%d8%ad%db%8c%d8%af-%d9%be%db%8c%d9%85%d8%a7%d9%86-%d8%a8%d9%87-%d8%b1%db%8c%d8%a7%d8%b3%d8%aa-%d9%85%d8%ac%d9%85%d8%b9-%d8%b1%d8%b3%d8%a7%d9%86%d9%87%d9%87%d8%a7%db%8c/",
+          "publishedAt": "2026-10-31T15:08:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-eb766c1a1015a3db",
+    "publisherId": "publisher-world-f01ee0368c7a36f4378a",
+    "name": "عصر شنبه",
+    "url": "https://asrshanbe.ir/feed/",
+    "website": "https://asrshanbe.ir/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-eb766c1a1015a3db",
+      "publisherId": "publisher-world-f01ee0368c7a36f4378a",
+      "name": "عصر شنبه",
+      "url": "https://asrshanbe.ir/feed/",
+      "checkedAt": "2026-11-01T05:49:53.675Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 2,
+      "latest": "2026-08-16T06:00:00.000Z",
+      "samples": [
+        {
+          "headline": "شمش طلا؛ انتخاب سرمایه‌گذاران محتاط در روزهای پرنوسان بازار",
+          "url": "https://asrshanbe.ir/%d8%b4%d9%85%d8%b4-%d8%b7%d9%84%d8%a7-%da%af%d8%a7%d9%84%d8%b1%db%8c-%d9%86%d8%a8%db%8c-%d8%b2%d8%a7%d8%af%d9%87/",
+          "publishedAt": "2026-08-16T06:00:00.000Z"
+        },
+        {
+          "headline": "تفاوت سرور HPE Gen10 و Gen11 چیست؟ (تفاوت رم و ظرفیت حافظه",
+          "url": "https://asrshanbe.ir/%d8%aa%d9%81%d8%a7%d9%88%d8%aa-%d8%b3%d8%b1%d9%88%d8%b1-hpe-gen10-%d9%88-gen11/",
+          "publishedAt": "2026-08-02T03:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5d4370f7e3567891",
+    "publisherId": "publisher-world-e3100b8554d713ea61fb",
+    "name": "وكالة اطلس الاخبارية",
+    "url": "https://atlasnews.ps/feed/",
+    "website": "https://atlasnews.ps",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Palestinian Territories",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-5d4370f7e3567891",
+      "publisherId": "publisher-world-e3100b8554d713ea61fb",
+      "name": "وكالة اطلس الاخبارية",
+      "url": "https://atlasnews.ps/feed/",
+      "checkedAt": "2026-11-01T05:49:53.855Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:49:03.000Z",
+      "samples": [
+        {
+          "headline": "اتصال بين ترامب ونتنياهو بشأن إيران.. وطهران ترصد تغيرا في الموقف الأميركي",
+          "url": "https://atlasnews.ps/2026/11/01/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%a8%d9%8a%d9%86-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%88%d9%86%d8%aa%d9%86%d9%8a%d8%a7%d9%87%d9%88-%d8%a8%d8%b4%d8%a3%d9%86-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%88%d8%b7/",
+          "publishedAt": "2026-11-01T05:49:03.000Z"
+        },
+        {
+          "headline": "مسؤول إيراني يتحدث عن &#8220;انتقام&#8221; سيتجاوز أزمة الطاقة وهرمز حال تجددت الحرب",
+          "url": "https://atlasnews.ps/2026/11/01/%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d9%8a%d8%aa%d8%ad%d8%af%d8%ab-%d8%b9%d9%86-%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%85-%d8%b3%d9%8a%d8%aa%d8%ac%d8%a7%d9%88%d8%b2/",
+          "publishedAt": "2026-11-01T05:48:27.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-bec99f52b1335e33",
+    "publisherId": "publisher-world-291cd0fc144b727e283a",
+    "name": "Aydın Yeni Ufuk - Aydın Güncel, Son Dakika ve Yerel Haberler",
+    "url": "https://www.aydinyeniufuk.com.tr/rss.xml",
+    "website": "https://www.aydinyeniufuk.com.tr/rss.xml",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-bec99f52b1335e33",
+      "publisherId": "publisher-world-291cd0fc144b727e283a",
+      "name": "Aydın Yeni Ufuk - Aydın Güncel, Son Dakika ve Yerel Haberler",
+      "url": "https://www.aydinyeniufuk.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:49:53.871Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T18:34:00.000Z",
+      "samples": [
+        {
+          "headline": "Aydın’ın batısına kuvvetli yağış uyarısı",
+          "url": "https://www.aydinyeniufuk.com.tr/haber-aydinin-batisina-kuvvetli-yagis-uyarisi-147301.html",
+          "publishedAt": "2026-10-31T18:34:00.000Z"
+        },
+        {
+          "headline": "Kâğıt Üzerinde Geleneğin İzleri: Katı Sanatı Aydın'da",
+          "url": "https://www.aydinyeniufuk.com.tr/haber-kagit-uzerinde-gelenegin-izleri-kati-sanati-aydinda-147299.html",
+          "publishedAt": "2026-10-31T17:16:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-91e6e415a8c932e2",
+    "publisherId": "publisher-world-1bd65a23d8d4c71ef68b",
+    "name": "Bağımsız Batman Gazetesi",
+    "url": "https://www.bagimsizbatmangazetesi.com/feed/",
+    "website": "https://www.bagimsizbatmangazetesi.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-91e6e415a8c932e2",
+      "publisherId": "publisher-world-1bd65a23d8d4c71ef68b",
+      "name": "Bağımsız Batman Gazetesi",
+      "url": "https://www.bagimsizbatmangazetesi.com/feed/",
+      "checkedAt": "2026-11-01T05:49:54.006Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T12:07:10.000Z",
+      "samples": [
+        {
+          "headline": "SAADET PARTİLİ KAYA: ÇÖZÜM YİNE SİYASET VE MİLLİ İRADEDE!",
+          "url": "https://www.bagimsizbatmangazetesi.com/saadet-partili-kaya-cozum-yine-siyaset-ve-milli-iradede/",
+          "publishedAt": "2026-10-31T12:07:10.000Z"
+        },
+        {
+          "headline": "YANIKKAYA KÖYÜNDE AÇIK BIRAKILAN ÇUKURLAR TEHLİKELİ SAÇIYOR!",
+          "url": "https://www.bagimsizbatmangazetesi.com/yanikkaya-koyunde-acik-birakilan-cukurlar-tehlikeli-saciyor/",
+          "publishedAt": "2026-10-30T15:10:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2b88418db69b7962",
+    "publisherId": "publisher-world-7e9d31345326f76a704d",
+    "name": "روزنامه سراسری بهار",
+    "url": "https://bahardaily.ir/?feed=rss2",
+    "website": "https://bahardaily.ir/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Other",
+    "currentCheck": {
+      "id": "feed-world-2b88418db69b7962",
+      "publisherId": "publisher-world-7e9d31345326f76a704d",
+      "name": "روزنامه سراسری بهار",
+      "url": "https://bahardaily.ir/?feed=rss2",
+      "checkedAt": "2026-11-01T05:49:54.078Z",
+      "ok": true,
+      "status": 200,
+      "items": 8,
+      "datedItems": 8,
+      "latest": "2026-11-01T02:20:25.000Z",
+      "samples": [
+        {
+          "headline": "Casoola Limite Vincite Free Spin",
+          "url": "https://bahardaily.ir/?p=28916",
+          "publishedAt": "2026-11-01T02:20:25.000Z"
+        },
+        {
+          "headline": "روزنامه بهار 2453 &#8211; 9 آبان 1405",
+          "url": "https://bahardaily.ir/?p=28831",
+          "publishedAt": "2026-10-31T06:07:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-665fe39873832fd6",
+    "publisherId": "publisher-world-a6b7df64ece03b1424c6",
+    "name": "Başkent Haber 06",
+    "url": "https://www.baskenthaber06.com/rss.xml",
+    "website": "https://www.baskenthaber06.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-665fe39873832fd6",
+      "publisherId": "publisher-world-a6b7df64ece03b1424c6",
+      "name": "Başkent Haber 06",
+      "url": "https://www.baskenthaber06.com/rss.xml",
+      "checkedAt": "2026-11-01T05:49:54.225Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:37:10.000Z",
+      "samples": [
+        {
+          "headline": "Meteoroloji kuvvetli yağışların birçok bölgede etkili olacağını duyurdu",
+          "url": "https://www.baskenthaber06.com/haber/meteoroloji-kuvvetli-yagislarin-bircok-bolgede-etkili-olacagini-duyurdu-1793511430",
+          "publishedAt": "2026-11-01T05:37:10.000Z"
+        },
+        {
+          "headline": "Muhsin Atcı Sermaye Piyasası Kurulu başkanlığına atandı",
+          "url": "https://www.baskenthaber06.com/haber/muhsin-atci-sermaye-piyasasi-kurulu-baskanligina-atandi-1793483313",
+          "publishedAt": "2026-10-31T21:48:33.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-524ce6a4060b0630",
+    "publisherId": "publisher-world-9181f8892e05f44a9881",
+    "name": "İzmir İlk Haber",
+    "url": "https://bergamailkhaber.com.tr/feed/",
+    "website": "https://bergamailkhaber.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-524ce6a4060b0630",
+      "publisherId": "publisher-world-9181f8892e05f44a9881",
+      "name": "İzmir İlk Haber",
+      "url": "https://bergamailkhaber.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:49:54.227Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T04:05:24.000Z",
+      "samples": [
+        {
+          "headline": "Patriot’lar onaylandı",
+          "url": "https://bergamailkhaber.com.tr/2026/11/01/patriotlar-onaylandi/",
+          "publishedAt": "2026-11-01T04:05:24.000Z"
+        },
+        {
+          "headline": "Hareketli Kasım!",
+          "url": "https://bergamailkhaber.com.tr/2026/11/01/hareketli-kasim/",
+          "publishedAt": "2026-11-01T04:05:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-00a537b37d46a723",
+    "publisherId": "publisher-world-bf6482dcd59a1c9d646f",
+    "name": "Bizimhaber.net",
+    "url": "https://bizimhaber.net/feed/",
+    "website": "https://bizimhaber.net",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-00a537b37d46a723",
+      "publisherId": "publisher-world-bf6482dcd59a1c9d646f",
+      "name": "Bizimhaber.net",
+      "url": "https://bizimhaber.net/feed/",
+      "checkedAt": "2026-11-01T05:49:54.505Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T22:14:04.000Z",
+      "samples": [
+        {
+          "headline": "K&#8217;anser böyle başlar",
+          "url": "https://bizimhaber.net/kanser-boyle-baslar/",
+          "publishedAt": "2026-10-31T22:14:04.000Z"
+        },
+        {
+          "headline": "Peribacası Olayındaki Çift",
+          "url": "https://bizimhaber.net/peribacasi-olayindaki-cift/",
+          "publishedAt": "2026-10-31T22:09:54.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-eafb0a182733e75c",
+    "publisherId": "publisher-world-309cef5f7e306b220bc5",
+    "name": "חדשות באר שבע והנגב - BR7",
+    "url": "https://br7news.co.il/rss.xml",
+    "website": "https://br7news.co.il/he",
+    "topics": [],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-eafb0a182733e75c",
+      "publisherId": "publisher-world-309cef5f7e306b220bc5",
+      "name": "חדשות באר שבע והנגב - BR7",
+      "url": "https://br7news.co.il/rss.xml",
+      "checkedAt": "2026-11-01T05:49:54.532Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-10-31T21:32:23.000Z",
+      "samples": [
+        {
+          "headline": "בעקבות אלימות כלפי גננת בבאר שבע: גן תבור ייפתח היום, ראשון, רק",
+          "url": "https://br7news.co.il/he/news/news-1793482343",
+          "publishedAt": "2026-10-31T21:32:23.000Z"
+        },
+        {
+          "headline": "הקרב ששינה את באר שבע: מחר הטקסים לציון 109 שנים",
+          "url": "https://br7news.co.il/he/news/news-1793477593",
+          "publishedAt": "2026-10-31T20:13:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-87dc607700287eed",
+    "publisherId": "publisher-world-631e30d852f1ea3b3419",
+    "name": "Burdur Gündem",
+    "url": "https://burdurgundem.com.tr/feed/",
+    "website": "https://burdurgundem.com.tr/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-87dc607700287eed",
+      "publisherId": "publisher-world-631e30d852f1ea3b3419",
+      "name": "Burdur Gündem",
+      "url": "https://burdurgundem.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:49:54.582Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T23:13:00.000Z",
+      "samples": [
+        {
+          "headline": "CHP Gençlik Kolları Başkanı Berfin Karan: Gençlerin sorunlarını görüyor ve bunlara çözüm",
+          "url": "https://burdurgundem.com.tr/chp-genclik-kollari-baskani-berfin-karan-genclerin-sorunlarini-goruyor-ve-bunlara-cozum-bulmak-icin-onlarin-yaninda-olmaya-devam-ediyoruz/",
+          "publishedAt": "2026-10-30T23:13:00.000Z"
+        },
+        {
+          "headline": "Türkiye&#8217;den İtalya&#8217;ya taziye mesajı",
+          "url": "https://burdurgundem.com.tr/turkiyeden-italyaya-taziye-mesaji/",
+          "publishedAt": "2026-10-30T23:08:33.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-75d4a16dd7b89770",
+    "publisherId": "publisher-world-ba4cf741dc40dfd136b9",
+    "name": "Bursa Yeni Haber",
+    "url": "https://www.bursayenihaber.com/rss.xml",
+    "website": "https://www.bursayenihaber.com",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-75d4a16dd7b89770",
+      "publisherId": "publisher-world-ba4cf741dc40dfd136b9",
+      "name": "Bursa Yeni Haber",
+      "url": "https://www.bursayenihaber.com/rss.xml",
+      "checkedAt": "2026-11-01T05:49:54.789Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:36:33.000Z",
+      "samples": [
+        {
+          "headline": "Sevgili çift aynı iş yerinde çalıştıkları arkadaşlarının evinin anahtarını kopyalayıp 1 buçuk",
+          "url": "https://www.bursayenihaber.com/sevgili-cift-ayni-is-yerinde-calistiklari-arkadaslarinin-evinin-anahtarini-kopyalayip-1-bucuk-milyon-tl-lik-vurgun-yapti/1195364/",
+          "publishedAt": "2026-11-01T05:36:33.000Z"
+        },
+        {
+          "headline": "Meteoroloji Muğla'nın 5 ilçesi için uyarıda bulundu",
+          "url": "https://www.bursayenihaber.com/meteoroloji-mugla-nin-5-ilcesi-icin-uyarida-bulundu/1195363/",
+          "publishedAt": "2026-11-01T04:58:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-37c8a82309fc3d28",
+    "publisherId": "publisher-world-f87da5604c5bcc5431f0",
+    "name": "Çanakkale Gazetesi",
+    "url": "https://canakkalegazetesi.com.tr/rss.xml",
+    "website": "https://canakkalegazetesi.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-37c8a82309fc3d28",
+      "publisherId": "publisher-world-f87da5604c5bcc5431f0",
+      "name": "Çanakkale Gazetesi",
+      "url": "https://canakkalegazetesi.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:49:55.100Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T21:52:00.000Z",
+      "samples": [
+        {
+          "headline": "Elvan Öztürk: İki Yıllık Teşkilat Birikimi Şimdi Yönetme İddiasıyla Buluşuyor - GÜNDEM",
+          "url": "https://canakkalegazetesi.com.tr/elvan-ozturk-iki-yillik-teskilat-birikimi-simdi-yonetme-iddiasiyla-bulusuyor-gundem-internetin-ajansi/48962/",
+          "publishedAt": "2026-10-31T21:52:00.000Z"
+        },
+        {
+          "headline": "Emircan Ahmet Alsan: İki Yıllık Birikim Anahtar Parti’yi Daha Büyük Hedeflere Taşıyor",
+          "url": "https://canakkalegazetesi.com.tr/emircan-ahmet-alsan-iki-yillik-birikim-anahtar-parti-yi-daha-buyuk-hedeflere-tasiyor-gundem-internetin-ajansi/48961/",
+          "publishedAt": "2026-10-31T21:48:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e3a8673fbfdf4c17",
+    "publisherId": "publisher-world-587ce0e88e68ab6a221c",
+    "name": "Çanakkale Özel Haber – Çanakkale'den Özel Haberler",
+    "url": "https://canakkaleozelhaber.com/feed/",
+    "website": "https://canakkaleozelhaber.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-e3a8673fbfdf4c17",
+      "publisherId": "publisher-world-587ce0e88e68ab6a221c",
+      "name": "Çanakkale Özel Haber – Çanakkale'den Özel Haberler",
+      "url": "https://canakkaleozelhaber.com/feed/",
+      "checkedAt": "2026-11-01T05:49:55.101Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T15:07:19.000Z",
+      "samples": [
+        {
+          "headline": "YARGILANMA KORKUSUYLA İFTİRAYA BAŞLADILAR..!",
+          "url": "https://canakkaleozelhaber.com/yargilanma-korkusuyla-iftiraya-basladilar/49723/",
+          "publishedAt": "2026-10-30T15:07:19.000Z"
+        },
+        {
+          "headline": "CUMHURİYET BAYRAMI&#8217;NI COŞKUYLA KUTLADIK..!",
+          "url": "https://canakkaleozelhaber.com/cumhuriyet-bayramini-coskuyla-kutladik/49720/",
+          "publishedAt": "2026-10-30T11:10:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6c00b7ba3ad69bf4",
+    "publisherId": "publisher-world-e5e474e8b983d7d16af8",
+    "name": "شام تايمز الإخباري",
+    "url": "https://n.chamtimes.com/feed/",
+    "website": "https://n.chamtimes.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Syria",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-6c00b7ba3ad69bf4",
+      "publisherId": "publisher-world-e5e474e8b983d7d16af8",
+      "name": "شام تايمز الإخباري",
+      "url": "https://n.chamtimes.com/feed/",
+      "checkedAt": "2026-11-01T05:49:55.208Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T11:48:31.000Z",
+      "samples": [
+        {
+          "headline": "انطلاق المرحلة الثانية من الدورة الدولية لمدربي ‏ألعاب القوى بدمشق ‏",
+          "url": "https://n.chamtimes.com/706220/",
+          "publishedAt": "2026-10-31T11:48:31.000Z"
+        },
+        {
+          "headline": "انطلاق بطولة الجمهورية للتايكوندو بدمشق",
+          "url": "https://n.chamtimes.com/706210/",
+          "publishedAt": "2026-10-31T11:27:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d786b3c1b1e83a3f",
+    "publisherId": "publisher-world-998d805d9b83f2c774b9",
+    "name": "www.chinanews.net latest rss headlines",
+    "url": "https://feeds.chinanews.net/rss/9366300fc9319e9b",
+    "website": "https://www.chinanews.net",
+    "topics": [],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-d786b3c1b1e83a3f",
+      "publisherId": "publisher-world-998d805d9b83f2c774b9",
+      "name": "www.chinanews.net latest rss headlines",
+      "url": "https://feeds.chinanews.net/rss/9366300fc9319e9b",
+      "checkedAt": "2026-11-01T05:49:55.223Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T03:21:49.000Z",
+      "samples": [
+        {
+          "headline": "China opposes US telecom ban on restricting calls",
+          "url": "http://www.chinanews.net/news/279404896/china-opposes-us-telecom-ban-on-restricting-calls",
+          "publishedAt": "2026-11-01T01:25:36.000Z"
+        },
+        {
+          "headline": "Chinese aircraft carrier group raises regional tensions",
+          "url": "http://www.chinanews.net/news/279403419/chinese-aircraft-carrier-group-raises-regional-tensions",
+          "publishedAt": "2026-10-30T21:51:39.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-af19d7bc0e03b518",
+    "publisherId": "publisher-world-f6e1d8f8c7603c195342",
+    "name": "Mersin Haberleri, Son Dakika Mersin Haber | Çukurova Gazetesi",
+    "url": "https://cukurovagazetesi.com/rss",
+    "website": "https://cukurovagazetesi.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-af19d7bc0e03b518",
+      "publisherId": "publisher-world-f6e1d8f8c7603c195342",
+      "name": "Mersin Haberleri, Son Dakika Mersin Haber | Çukurova Gazetesi",
+      "url": "https://cukurovagazetesi.com/rss",
+      "checkedAt": "2026-11-01T05:49:55.767Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 28,
+      "latest": "2026-11-01T05:38:00.000Z",
+      "samples": [
+        {
+          "headline": "Altın Portakal'a 6 ödülle 'Taş ve Tüy' damga vurdu",
+          "url": "https://cukurovagazetesi.com/altin-portakala-6-odulle-tas-ve-tuy-damga-vurdu",
+          "publishedAt": "2026-11-01T05:38:00.000Z"
+        },
+        {
+          "headline": "Cumhurbaşkanı Erdoğan'ın imzasıyla yeni atamalar yapıldı",
+          "url": "https://cukurovagazetesi.com/cumhurbaskani-erdoganin-imzasiyla-yeni-atamalar-yapildi",
+          "publishedAt": "2026-11-01T05:27:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-27b4260c07825094",
+    "publisherId": "publisher-world-802b0bbd1ad083bd4304",
+    "name": "Dada� Gazetesi",
+    "url": "https://dadasgazetesi.com/sondakika.xml",
+    "website": "https://www.dadasgazetesi.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-27b4260c07825094",
+      "publisherId": "publisher-world-802b0bbd1ad083bd4304",
+      "name": "Dada� Gazetesi",
+      "url": "https://dadasgazetesi.com/sondakika.xml",
+      "checkedAt": "2026-11-01T05:49:56.022Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T08:02:00.000Z",
+      "samples": [
+        {
+          "headline": "Furkan Akar �eyrek finalde",
+          "url": "http://www.dadasgazetesi.com/haber/Furkan-Akar-%EF%BF%BDeyrek-finalde/232447",
+          "publishedAt": "2026-10-31T08:02:00.000Z"
+        },
+        {
+          "headline": "Erzincan - Erzurum yolunda t�rla kamyon �arp��t�: 2 yaral�",
+          "url": "http://www.dadasgazetesi.com/haber/Erzincan-Erzurum-yolunda-t%EF%BF%BDrla-kamyon-%EF%BF%BDarp%EF%BF%BD%EF%BF%BDt%EF%BF%BD-2-yaral%EF%BF%BD/232446",
+          "publishedAt": "2026-10-31T08:01:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fa1f8b4f57379ca7",
+    "publisherId": "publisher-world-bccd4422acf8fc6af20d",
+    "name": "Demokrat Gündem – Haberler – Son Dakika Haberleri",
+    "url": "https://demokratgundem.com/feed/",
+    "website": "https://demokratgundem.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-fa1f8b4f57379ca7",
+      "publisherId": "publisher-world-bccd4422acf8fc6af20d",
+      "name": "Demokrat Gündem – Haberler – Son Dakika Haberleri",
+      "url": "https://demokratgundem.com/feed/",
+      "checkedAt": "2026-11-01T05:49:56.090Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T20:49:45.000Z",
+      "samples": [
+        {
+          "headline": "Kadıköy’de İzmir fırtınası: Göztepe’den 2 dakikada tarihi geri dönüş!",
+          "url": "https://demokratgundem.com/goztepeden-2-dakikada-tarihi-geri-donus/",
+          "publishedAt": "2026-10-31T20:49:45.000Z"
+        },
+        {
+          "headline": "Kültürpark’ta çiçek ve bal şöleni: İzmirlilerden yoğun ilgi",
+          "url": "https://demokratgundem.com/kulturparkta-cicek-ve-bal-soleni/",
+          "publishedAt": "2026-10-31T14:46:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c35eff60d7ca38a0",
+    "publisherId": "publisher-world-4b58ff21676791e6261d",
+    "name": "ذمار نيوز",
+    "url": "https://www.dhamarnews.com/feed",
+    "website": "https://www.dhamarnews.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Yemen",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-c35eff60d7ca38a0",
+      "publisherId": "publisher-world-4b58ff21676791e6261d",
+      "name": "ذمار نيوز",
+      "url": "https://www.dhamarnews.com/feed",
+      "checkedAt": "2026-11-01T05:49:56.173Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T20:52:04.000Z",
+      "samples": [
+        {
+          "headline": "ناشط سعودي: استمرار العدوان رغم كلفته يكشف تخبّط ابن سلمان وعليه التواصل",
+          "url": "https://www.dhamarnews.com/archives/375991",
+          "publishedAt": "2026-10-31T20:52:04.000Z"
+        },
+        {
+          "headline": "قبائل وادعة في دمّاج تعلن النكف لدعم معادلة &#8220;التصعيد بالتصعيد&#8221; وتؤكد أن",
+          "url": "https://www.dhamarnews.com/archives/375955",
+          "publishedAt": "2026-10-31T20:45:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7e0bc13789490c93",
+    "publisherId": "publisher-world-b6cb6f9baf05a88dbad5",
+    "name": "دولت نیوز",
+    "url": "https://dolatnews.com/feed/",
+    "website": "https://dolatnews.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-7e0bc13789490c93",
+      "publisherId": "publisher-world-b6cb6f9baf05a88dbad5",
+      "name": "دولت نیوز",
+      "url": "https://dolatnews.com/feed/",
+      "checkedAt": "2026-11-01T05:49:56.203Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T04:36:00.000Z",
+      "samples": [
+        {
+          "headline": "قیمت طلا امروز ۱۰ آبان ۱۴۰۵ در زمان بازگشایی بازار/ هر گرم",
+          "url": "https://dolatnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%b7%d9%84%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%d8%af%d8%b1-%d8%b2%d9%85%d8%a7%d9%86-%d8%a8%d8%a7%d8%b2%da%af/",
+          "publishedAt": "2026-11-01T04:36:00.000Z"
+        },
+        {
+          "headline": "ورود به مدارس شاهد بر اساس امتیاز و ظرفیت/جزئیات پذیرش این دانش‌آموزان",
+          "url": "https://dolatnews.com/%d9%88%d8%b1%d9%88%d8%af-%d8%a8%d9%87-%d9%85%d8%af%d8%a7%d8%b1%d8%b3-%d8%b4%d8%a7%d9%87%d8%af-%d8%a8%d8%b1-%d8%a7%d8%b3%d8%a7%d8%b3-%d8%a7%d9%85%d8%aa%db%8c%d8%a7%d8%b2-%d9%88-%d8%b8%d8%b1%d9%81%db%8c/",
+          "publishedAt": "2026-11-01T03:59:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-709d4290dc5cb885",
+    "publisherId": "publisher-world-4635e026b448fef97a9a",
+    "name": "Dünya Eksen Gazetesi",
+    "url": "https://www.dunyaeksen.com.tr/rss.xml",
+    "website": "https://www.dunyaeksen.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-709d4290dc5cb885",
+      "publisherId": "publisher-world-4635e026b448fef97a9a",
+      "name": "Dünya Eksen Gazetesi",
+      "url": "https://www.dunyaeksen.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:49:56.655Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T17:40:56.000Z",
+      "samples": [
+        {
+          "headline": "Erzurum-Rize yolu 4,6 kilometre kısaldı",
+          "url": "https://www.dunyaeksen.com.tr/haber/erzurum-rize-yolu-46-kilometre-kisaldi-4582.html",
+          "publishedAt": "2026-10-31T17:40:56.000Z"
+        },
+        {
+          "headline": "Erzurumspor’a Çorum FK Darbesi: İç Sahadaki Yenilmezlik Serisi Sona Erdi!",
+          "url": "https://www.dunyaeksen.com.tr/haber/erzurumspora-corum-fk-darbesi-ic-sahadaki-yenilmezlik-serisi-sona-erdi-4581.html",
+          "publishedAt": "2026-10-31T17:35:52.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ac05a57f9f4382d1",
+    "publisherId": "publisher-world-7d738dd22c1075086888",
+    "name": "Edremit Haber Ajansı",
+    "url": "https://edremithaberajansi.com.tr/feed/",
+    "website": "https://edremithaberajansi.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-ac05a57f9f4382d1",
+      "publisherId": "publisher-world-7d738dd22c1075086888",
+      "name": "Edremit Haber Ajansı",
+      "url": "https://edremithaberajansi.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:49:57.058Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-09-30T20:21:29.000Z",
+      "samples": [
+        {
+          "headline": "Bakırköy’de metruk binanın çökme anı kamerada",
+          "url": "https://edremithaberajansi.com.tr/2026/09/30/bakirkoyde-metruk-binanin-cokme-ani-kamerada/",
+          "publishedAt": "2026-09-30T20:21:29.000Z"
+        },
+        {
+          "headline": "Burhaniye’de Harezmi Eğitim Modeli Öğretmen Eğitimi başladı",
+          "url": "https://edremithaberajansi.com.tr/2026/09/30/burhaniyede-harezmi-egitim-modeli-ogretmen-egitimi-basladi/",
+          "publishedAt": "2026-09-30T19:45:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d41da0fa0ba88462",
+    "publisherId": "publisher-world-63572d8ed14ff6d83671",
+    "name": "Egemenlik",
+    "url": "https://www.egemenlik.com.tr/rss.xml",
+    "website": "https://www.egemenlik.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-d41da0fa0ba88462",
+      "publisherId": "publisher-world-63572d8ed14ff6d83671",
+      "name": "Egemenlik",
+      "url": "https://www.egemenlik.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:49:57.112Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T08:24:31.000Z",
+      "samples": [
+        {
+          "headline": "Cumhuriyet’in 103. yılı Karabağlar’da renkli görüntülere sahne oldu",
+          "url": "https://www.egemenlik.com.tr/cumhuriyet-in-103-yili-karabaglar-da-renkli-goruntulere-sahne-oldu/22500/",
+          "publishedAt": "2026-10-31T08:24:31.000Z"
+        },
+        {
+          "headline": "Urla’da bereketin simgesi zeytin, sanatla yeniden yorumlanıyor",
+          "url": "https://www.egemenlik.com.tr/urla-da-bereketin-simgesi-zeytin-sanatla-yeniden-yorumlaniyor/22499/",
+          "publishedAt": "2026-10-31T08:07:31.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0281970872924d38",
+    "publisherId": "publisher-world-0c1046f55ee900b8bf3f",
+    "name": "ehaber.tv.tr - E Haber Haberleşme ve Yayıncılık Hizmetleri",
+    "url": "https://ehaber.tv.tr/rss.xml",
+    "website": "https://ehaber.tv.tr/rss.xml",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-0281970872924d38",
+      "publisherId": "publisher-world-0c1046f55ee900b8bf3f",
+      "name": "ehaber.tv.tr - E Haber Haberleşme ve Yayıncılık Hizmetleri",
+      "url": "https://ehaber.tv.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:49:57.174Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:00:16.000Z",
+      "samples": [
+        {
+          "headline": "Erzincan’da AK Parti Ekim Ayı Danışma Meclisi Toplantısı gerçekleştirildi",
+          "url": "https://ehaber.tv.tr/haber-erzincanda-ak-parti-ekim-ayi-danisma-meclisi-toplantisi-gerceklestirildi-431381.html",
+          "publishedAt": "2026-11-01T05:00:16.000Z"
+        },
+        {
+          "headline": "Milas Sazalan’a 2 bin metrelik içme suyu şebeke hattı",
+          "url": "https://ehaber.tv.tr/haber-milas-sazalana-2-bin-metrelik-icme-suyu-sebeke-hatti-431380.html",
+          "publishedAt": "2026-11-01T05:00:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6b768631ae66609e",
+    "publisherId": "publisher-world-9f1ee10cdbfe796d0c03",
+    "name": "Ekointernet Haber",
+    "url": "https://www.ekointernethaber.com/feed/",
+    "website": "https://www.ekointernethaber.com",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-6b768631ae66609e",
+      "publisherId": "publisher-world-9f1ee10cdbfe796d0c03",
+      "name": "Ekointernet Haber",
+      "url": "https://www.ekointernethaber.com/feed/",
+      "checkedAt": "2026-11-01T05:49:57.219Z",
+      "ok": true,
+      "status": 200,
+      "items": 35,
+      "datedItems": 35,
+      "latest": "2026-10-31T21:09:54.000Z",
+      "samples": [
+        {
+          "headline": "Küresel Tuzak Karşısında Kardeşlik Sınavı!",
+          "url": "https://www.ekointernethaber.com/kuresel-tuzak-karsisinda-kardeslik-sinavi/",
+          "publishedAt": "2026-10-31T21:09:54.000Z"
+        },
+        {
+          "headline": "120 Tutuklama, 29,3 Milyar Liralık Ödeme! Fon Soruşturmasında Yeni Perde",
+          "url": "https://www.ekointernethaber.com/120-tutuklama-293-milyar-liralik-odeme-fon-sorusturmasinda-yeni-perde/",
+          "publishedAt": "2026-10-31T20:58:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2413cc4f10dc9e56",
+    "publisherId": "publisher-world-ef849a7adf76d7fd0670",
+    "name": "Elit Haber",
+    "url": "https://elit-haber.com/rss.xml",
+    "website": "https://elit-haber.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-2413cc4f10dc9e56",
+      "publisherId": "publisher-world-ef849a7adf76d7fd0670",
+      "name": "Elit Haber",
+      "url": "https://elit-haber.com/rss.xml",
+      "checkedAt": "2026-11-01T05:49:57.291Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T16:04:28.000Z",
+      "samples": [
+        {
+          "headline": "Orhan Gencebay çaldı, Megastar Tarkan söyledi!",
+          "url": "https://elit-haber.com/haber/orhan-gencebay-caldi-megastar-tarkan-soyledi-93030",
+          "publishedAt": "2026-10-31T15:27:37.000Z"
+        },
+        {
+          "headline": "15 yaş altına sosyal medya yasağı yarın başlıyor...",
+          "url": "https://elit-haber.com/haber/15-yas-altina-sosyal-medya-yasagi-yarin-basliyor-93033",
+          "publishedAt": "2026-10-31T16:04:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1eb60c00130343fd",
+    "publisherId": "publisher-world-84da40a0ed258cdd2d29",
+    "name": "الجورنال",
+    "url": "https://eljornal.com/feed/",
+    "website": "https://eljornal.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Egypt",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-1eb60c00130343fd",
+      "publisherId": "publisher-world-84da40a0ed258cdd2d29",
+      "name": "الجورنال",
+      "url": "https://eljornal.com/feed/",
+      "checkedAt": "2026-11-01T05:49:57.987Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T20:34:25.000Z",
+      "samples": [
+        {
+          "headline": "أحمد وجيه يعلن ترشحه لعضوية مجلس إدارة نادي الصيد المصري",
+          "url": "https://eljornal.com/%d8%a3%d8%ad%d9%85%d8%af-%d9%88%d8%ac%d9%8a%d9%87-%d9%8a%d8%b9%d9%84%d9%86-%d8%aa%d8%b1%d8%b4%d8%ad%d9%87-%d9%84%d8%b9%d8%b6%d9%88%d9%8a%d8%a9-%d9%85%d8%ac%d9%84%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9/",
+          "publishedAt": "2026-10-30T20:34:25.000Z"
+        },
+        {
+          "headline": "الدولار يقترب من 65 جنيهًا في العقود الآجلة.. ماذا سيحدث؟",
+          "url": "https://eljornal.com/%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-65-%d8%ac%d9%86%d9%8a%d9%87%d9%8b%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d9%82%d9%88%d8%af-%d8%a7%d9%84%d8%a2/",
+          "publishedAt": "2026-10-28T14:52:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7a18c1552f88fa0b",
+    "publisherId": "publisher-world-e809176291066ad9c8c0",
+    "name": "Espiye Gazetesi",
+    "url": "https://espiyegazetesi.com/feed",
+    "website": "https://espiyegazetesi.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-7a18c1552f88fa0b",
+      "publisherId": "publisher-world-e809176291066ad9c8c0",
+      "name": "Espiye Gazetesi",
+      "url": "https://espiyegazetesi.com/feed",
+      "checkedAt": "2026-11-01T05:49:58.039Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T20:34:45.000Z",
+      "samples": [
+        {
+          "headline": "Presentation of an International Award to Danghara District",
+          "url": "https://espiyegazetesi.com/presentation-of-an-international-award-to-danghara-district-h75667.html",
+          "publishedAt": "2026-10-31T20:34:45.000Z"
+        },
+        {
+          "headline": "Danghara Bölgesine Uluslararası Ödül Takdimi",
+          "url": "https://espiyegazetesi.com/danghara-bolgesine-uluslararasi-odul-takdimi-h75665.html",
+          "publishedAt": "2026-10-31T17:28:43.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fb958dfcaa28b24b",
+    "publisherId": "publisher-world-436dbaf55e8d7921790f",
+    "name": "استناد نیوز | اخبار ایران و جهان",
+    "url": "https://estenadnews.ir/itemlist?format=feed&type=rss",
+    "website": "https://estenadnews.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-fb958dfcaa28b24b",
+      "publisherId": "publisher-world-436dbaf55e8d7921790f",
+      "name": "استناد نیوز | اخبار ایران و جهان",
+      "url": "https://estenadnews.ir/itemlist?format=feed&type=rss",
+      "checkedAt": "2026-11-01T05:49:58.202Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T07:09:00.000Z",
+      "samples": [
+        {
+          "headline": "گام تازه برای توسعه پارک‌موزه دفاع مقدس مازندران در ساری",
+          "url": "https://estenadnews.ir/fa/news/11106359-%DA%AF%D8%A7%D9%85-%D8%AA%D8%A7%D8%B2%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%BE%D8%A7%D8%B1%DA%A9%E2%80%8C%D9%85%D9%88%D8%B2%D9%87-%D8%AF%D9%81%D8%A7%D8%B9-%D9%85%D9%82%D8%AF%D8%B3-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D8%A7%D8%B1%DB%8C",
+          "publishedAt": "2026-10-28T07:09:00.000Z"
+        },
+        {
+          "headline": "مازندران برای روزهای سرد آماده می‌شود؛ هدف‌گذاری تأمین روزانه ۳۵ میلیون مترمکعب",
+          "url": "https://estenadnews.ir/fa/news/11106358-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%D8%AF-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%85%DB%8C%E2%80%8C%D8%B4%D9%88%D8%AF%D8%9B-%D9%87%D8%AF%D9%81%E2%80%8C%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87-%DB%B3%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D9%85%D8%AA%D8%B1%D9%85%DA%A9%D8%B9%D8%A8-%DA%AF%D8%A7%D8%B2",
+          "publishedAt": "2026-10-28T05:53:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7908732901767668",
+    "publisherId": "publisher-world-9a854f00b2494e7396cf",
+    "name": "جريدة اكستيرا الان",
+    "url": "https://exteranews.com/feed/",
+    "website": "https://exteranews.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Egypt",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-7908732901767668",
+      "publisherId": "publisher-world-9a854f00b2494e7396cf",
+      "name": "جريدة اكستيرا الان",
+      "url": "https://exteranews.com/feed/",
+      "checkedAt": "2026-11-01T05:49:58.780Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T20:42:06.000Z",
+      "samples": [
+        {
+          "headline": "دكتورة أمينة البدري: مهارة التجميل الطبيعي وآراء العملاء الواقعية",
+          "url": "https://exteranews.com/%d8%af%d9%83%d8%aa%d9%88%d8%b1%d8%a9-%d8%a3%d9%85%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%a8%d8%af%d8%b1%d9%8a-%d9%85%d9%87%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ac%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d8%b7/",
+          "publishedAt": "2026-10-31T20:42:06.000Z"
+        },
+        {
+          "headline": "من المسرح إلى الشاشة الفضية.. الممثل ايمن الشريف يرسخ حضوره الفني بين",
+          "url": "https://exteranews.com/%d8%a7%d9%84%d9%85%d9%85%d8%ab%d9%84-%d8%a7%d9%8a%d9%85%d9%86-%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-%d8%aa%d9%86%d9%88%d8%b9-%d8%af%d8%b1%d8%a7%d9%85%d9%8a-%d9%85%d8%b3%d8%b1%d8%ad-%d8%b3%d9%8a%d9%86/",
+          "publishedAt": "2026-10-31T19:07:20.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f1704c3d5571a4c4",
+    "publisherId": "publisher-world-52fc87083e5c7c4d1dc5",
+    "name": "شبكة فرح الاعلامية",
+    "url": "https://farah.ps/feed/",
+    "website": "https://farah.ps",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Palestinian Territories",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-f1704c3d5571a4c4",
+      "publisherId": "publisher-world-52fc87083e5c7c4d1dc5",
+      "name": "شبكة فرح الاعلامية",
+      "url": "https://farah.ps/feed/",
+      "checkedAt": "2026-11-01T05:49:58.986Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T08:03:03.000Z",
+      "samples": [
+        {
+          "headline": "كرفان صحي متنقل في طولكرم.. مبادرة تحمل الأمل للنازحين وتفتح نافذة للرعاية",
+          "url": "https://farah.ps/uncategorized/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1/2026-10-29/%d9%83%d8%b1%d9%81%d8%a7%d9%86-%d8%b5%d8%ad%d9%8a-%d9%85%d8%aa%d9%86%d9%82%d9%84-%d9%81%d9%8a-%d8%b7%d9%88%d9%84%d9%83%d8%b1%d9%85-%d9%85%d8%a8%d8%a7%d8%af%d8%b1%d8%a9-%d8%aa%d8%ad%d9%85%d9%84/",
+          "publishedAt": "2026-10-29T08:03:03.000Z"
+        },
+        {
+          "headline": "تحذيرات طبية من تأثير المشروبات الغازية والكافيين على أدمغة الأطفال ونموهم السلوكي",
+          "url": "https://farah.ps/%d8%b5%d8%ad%d8%a9-%d9%88%d8%ac%d9%85%d8%a7%d9%84/2026-10-28/%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%85%d9%86-%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b4%d8%b1%d9%88%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%ba%d8%a7%d8%b2/",
+          "publishedAt": "2026-10-28T10:29:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f36f6c4ee8c9366b",
+    "publisherId": "publisher-world-e1a0092d04f01179d4c3",
+    "name": "FETHİYE GAZETESİ",
+    "url": "https://fethiyegazetesi.com.tr/rss.xml",
+    "website": "https://fethiyegazetesi.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-f36f6c4ee8c9366b",
+      "publisherId": "publisher-world-e1a0092d04f01179d4c3",
+      "name": "FETHİYE GAZETESİ",
+      "url": "https://fethiyegazetesi.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:49:59.265Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T21:50:00.000Z",
+      "samples": [
+        {
+          "headline": "Biçer: Anahtarı Verilen Ev Yaşanabilir Olmalı - GÜNDEM - İnternetin Ajansı",
+          "url": "https://fethiyegazetesi.com.tr/bicer-anahtari-verilen-ev-yasanabilir-olmali-gundem-internetin-ajansi/46212/",
+          "publishedAt": "2026-10-31T21:50:00.000Z"
+        },
+        {
+          "headline": "Yücel Ahmet İşleyen: Anahtar Parti İkinci Yılını Tamamlarken Hedefini Daha da Yükseltti",
+          "url": "https://fethiyegazetesi.com.tr/yucel-ahmet-isleyen-anahtar-parti-ikinci-yilini-tamamlarken-hedefini-daha-da-yukseltti-gundem-internetin-ajansi/46211/",
+          "publishedAt": "2026-10-31T21:50:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0679626df1a22214",
+    "publisherId": "publisher-world-d2032684ff6bc0581a03",
+    "name": "Fethiye Haber",
+    "url": "https://www.fethiyehaber.com/feed/",
+    "website": "https://www.fethiyehaber.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-0679626df1a22214",
+      "publisherId": "publisher-world-d2032684ff6bc0581a03",
+      "name": "Fethiye Haber",
+      "url": "https://www.fethiyehaber.com/feed/",
+      "checkedAt": "2026-11-01T05:49:59.273Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T15:23:55.000Z",
+      "samples": [
+        {
+          "headline": "Özcan, Limon Üreticilerinin Sorunlarını Meclis Gündemine Taşıdı",
+          "url": "https://www.fethiyehaber.com/limon-ureticileri-sorunlari/",
+          "publishedAt": "2026-10-31T15:23:55.000Z"
+        },
+        {
+          "headline": "Meme Kanseri Farkındalığı İçin Hisarönü&#8217;nde Eğitim",
+          "url": "https://www.fethiyehaber.com/meme-kanseri-farkindaligi/",
+          "publishedAt": "2026-10-31T15:11:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-82e8c795106d1799",
+    "publisherId": "publisher-world-133a7e70c1880e2623db",
+    "name": "Fısıltı Haber - Güncel haberler, Son dakika haberleri",
+    "url": "https://fisiltihaber.com.tr/rss.xml",
+    "website": "https://fisiltihaber.com.tr/rss.xml",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-82e8c795106d1799",
+      "publisherId": "publisher-world-133a7e70c1880e2623db",
+      "name": "Fısıltı Haber - Güncel haberler, Son dakika haberleri",
+      "url": "https://fisiltihaber.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:49:59.289Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T12:39:25.000Z",
+      "samples": [
+        {
+          "headline": "Daha Yaşanabilir Onikişubat İçin Yatırımlar Masaya Yatırıldı!",
+          "url": "https://fisiltihaber.com.tr/haber-daha-yasanabilir-onikisubat-icin-yatirimlar-masaya-yatirildi-29323.html",
+          "publishedAt": "2026-10-31T12:39:25.000Z"
+        },
+        {
+          "headline": "Uluslararası Dünya Hikâye Anlatıcıları Şöleni Büyük Bir Coşkuyla Başladı!",
+          "url": "https://fisiltihaber.com.tr/haber-uluslararasi-dunya-hikaye-anlaticilari-soleni-buyuk-bir-coskuyla-basladi-29322.html",
+          "publishedAt": "2026-10-31T12:35:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-054edeb514ae9664",
+    "publisherId": "publisher-world-7ac2b9c45d54274164e3",
+    "name": "فنون نيوز",
+    "url": "https://fnon.com.sa/feed/",
+    "website": "https://fnon.com.sa",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Saudi Arabia",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Other",
+    "currentCheck": {
+      "id": "feed-world-054edeb514ae9664",
+      "publisherId": "publisher-world-7ac2b9c45d54274164e3",
+      "name": "فنون نيوز",
+      "url": "https://fnon.com.sa/feed/",
+      "checkedAt": "2026-11-01T05:49:59.354Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T12:00:04.000Z",
+      "samples": [
+        {
+          "headline": "أجمل رسائل تهنئة رمضان للعائلة والأصدقاء وزملاء العمل",
+          "url": "https://fnon.com.sa/%d8%aa%d9%87%d9%86%d8%a6%d8%a9-%d8%b1%d9%85%d8%b6%d8%a7%d9%86-%d9%84%d9%84%d8%b9%d8%a7%d8%a6%d9%84%d8%a9/",
+          "publishedAt": "2026-10-31T12:00:04.000Z"
+        },
+        {
+          "headline": "عبارات عن التسامح للاطفال وأجمل اقتباسات من القرآن والسنة",
+          "url": "https://fnon.com.sa/%d8%b9%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d8%b9%d9%86-%d8%a7%d9%84%d8%aa%d8%b3%d8%a7%d9%85%d8%ad-%d9%84%d9%84%d8%a7%d8%b7%d9%81%d8%a7%d9%84/",
+          "publishedAt": "2026-10-27T16:38:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3ee439c87b83504a",
+    "publisherId": "publisher-world-d4cd830d5d1fdd1f2d44",
+    "name": "Gazete 32",
+    "url": "https://www.gazete32.com.tr/feed/",
+    "website": "https://www.gazete32.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-3ee439c87b83504a",
+      "publisherId": "publisher-world-d4cd830d5d1fdd1f2d44",
+      "name": "Gazete 32",
+      "url": "https://www.gazete32.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:49:59.570Z",
+      "ok": true,
+      "status": 200,
+      "items": 26,
+      "datedItems": 26,
+      "latest": "2026-10-31T20:50:45.000Z",
+      "samples": [
+        {
+          "headline": "AK Parti Isparta Teşkilatından Vefa Buluşması: &#8220;Dosta Vefası Olmayanın Davaya Vefası Olmaz&#8221;",
+          "url": "https://www.gazete32.com.tr/isparta/ak-parti-isparta-teskilatindan-vefa-bulusmasi-dosta-vefasi-olmayanin-davaya-vefasi-olmaz/",
+          "publishedAt": "2026-10-31T20:50:45.000Z"
+        },
+        {
+          "headline": "Ben Sandığın Matematiğini Yazdım!",
+          "url": "https://www.gazete32.com.tr/yazarlar/ben-sandigin-matematigini-yazdim/",
+          "publishedAt": "2026-10-31T17:34:54.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d68082e599673da4",
+    "publisherId": "publisher-world-db6f95952239c62fe35c",
+    "name": "GAZETE ABC - ÇOK SESLİ GAZETE - TÜRKİYE'NİN EN İYİ İNTERNET GAZETESİ",
+    "url": "https://www.gazeteabc.com/rss.xml",
+    "website": "https://www.gazeteabc.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-d68082e599673da4",
+      "publisherId": "publisher-world-db6f95952239c62fe35c",
+      "name": "GAZETE ABC - ÇOK SESLİ GAZETE - TÜRKİYE'NİN EN İYİ İNTERNET GAZETESİ",
+      "url": "https://www.gazeteabc.com/rss.xml",
+      "checkedAt": "2026-11-01T05:49:59.648Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:15:02.000Z",
+      "samples": [
+        {
+          "headline": "Meteoroloji'den kuvvetli yağış uyarısı! Sağanak birçok bölgede etkili olacak",
+          "url": "https://www.gazeteabc.com/meteorolojiden-kuvvetli-yagis-uyarisi-saganak-bircok-bolgede-etkili-olacak/638842/",
+          "publishedAt": "2026-11-01T05:15:02.000Z"
+        },
+        {
+          "headline": "AK Parti Kayseri İl Kadın Kolları Danışma Meclisi'ne Başkan Büyükkılıç'tan ziyaret",
+          "url": "https://www.gazeteabc.com/ak-parti-kayseri-il-kadin-kollari-danisma-meclisine-baskan-buyukkilictan-ziyaret/638841/",
+          "publishedAt": "2026-11-01T04:24:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-127c4cdea0bfe4a0",
+    "publisherId": "publisher-world-3effb195d247222f24ac",
+    "name": "GazeteKalem",
+    "url": "https://gazetekalem.com.tr/feed/",
+    "website": "https://gazetekalem.com.tr/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-127c4cdea0bfe4a0",
+      "publisherId": "publisher-world-3effb195d247222f24ac",
+      "name": "GazeteKalem",
+      "url": "https://gazetekalem.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:49:59.977Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T23:34:04.000Z",
+      "samples": [
+        {
+          "headline": "Motorine 3 lira 60 kuruşluk zam: Fiyatlar tabelaya sığmadı",
+          "url": "https://gazetekalem.com.tr/motorine-3-lira-60-kurusluk-zam-fiyatlar-tabelaya-sigmadi/",
+          "publishedAt": "2026-10-31T23:34:04.000Z"
+        },
+        {
+          "headline": "Sosyal medyada 15 yaş sınırı yürürlüğe girdi",
+          "url": "https://gazetekalem.com.tr/sosyal-medyada-15-yas-siniri-yururluge-girdi/",
+          "publishedAt": "2026-10-31T23:20:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-456993a00d6dd8c0",
+    "publisherId": "publisher-world-a4e63d284d41b81faa6b",
+    "name": "Gazetekritik.com",
+    "url": "https://www.gazetekritik.com/rss/news",
+    "website": "https://www.gazetekritik.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-456993a00d6dd8c0",
+      "publisherId": "publisher-world-a4e63d284d41b81faa6b",
+      "name": "Gazetekritik.com",
+      "url": "https://www.gazetekritik.com/rss/news",
+      "checkedAt": "2026-11-01T05:50:00.032Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T20:44:00.000Z",
+      "samples": [
+        {
+          "headline": "CHP Elazığ Milletvekili Gürsel Erol’un oğlu Erencan Erol ve Yaren Köseoğlu düğününden",
+          "url": "https://www.gazetekritik.com/foto-galeri/fotograf-galerisi/chp-elazig-milletvekili-gursel-erolun-oglu-erencan-erol-ve-yaren-koseoglu-dugununden-fotograflar/416361",
+          "publishedAt": "2026-10-31T20:44:00.000Z"
+        },
+        {
+          "headline": "Gürsel Erol’un oğlu evlendi: Siyaset dünyası Ankara’daki düğünde buluştu",
+          "url": "https://www.gazetekritik.com/siyaset/gursel-erolun-oglu-evlendi-siyaset-dunyasi-ankaradaki-dugunde-bulustu/416360",
+          "publishedAt": "2026-10-31T20:37:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b2c02a97a3aa6a9a",
+    "publisherId": "publisher-world-a49200886d1ca06fd0d8",
+    "name": "Gazeteses",
+    "url": "https://www.gazeteses.com.tr/feed/",
+    "website": "https://www.gazeteses.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-b2c02a97a3aa6a9a",
+      "publisherId": "publisher-world-a49200886d1ca06fd0d8",
+      "name": "Gazeteses",
+      "url": "https://www.gazeteses.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:00.130Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:30:22.000Z",
+      "samples": [
+        {
+          "headline": "Biricik Suden: Evlilik ve Estetik Üzerine Açıklamalar",
+          "url": "https://www.gazeteses.com.tr/biricik-suden-evlilik-ve-estetik-uzerine-aciklamalar/",
+          "publishedAt": "2026-11-01T05:30:22.000Z"
+        },
+        {
+          "headline": "Akaryakıtta Şok Zam! Benzin 80, Motorin 100 Lira!",
+          "url": "https://www.gazeteses.com.tr/akaryakitta-sok-zam-benzin-80-motorin-100-lira/",
+          "publishedAt": "2026-11-01T05:15:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8d1c5c4b595fd06e",
+    "publisherId": "publisher-world-2e7622117be553187aad",
+    "name": "Gaziantep Haber",
+    "url": "https://gaziantep.gen.tr/feed/",
+    "website": "https://gaziantep.gen.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-8d1c5c4b595fd06e",
+      "publisherId": "publisher-world-2e7622117be553187aad",
+      "name": "Gaziantep Haber",
+      "url": "https://gaziantep.gen.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:00.416Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:01:59.000Z",
+      "samples": [
+        {
+          "headline": "Gaziantep akaryakıt zammı: Pompalar yanacak!",
+          "url": "https://gaziantep.gen.tr/h99093/gaziantep-akaryakit-zammi-3/",
+          "publishedAt": "2026-11-01T05:01:59.000Z"
+        },
+        {
+          "headline": "Gaziantep silah operasyonu: Evden cephanelik çıktı",
+          "url": "https://gaziantep.gen.tr/h99090/gaziantep-silah-operasyonu-5/",
+          "publishedAt": "2026-10-31T22:59:58.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2c9e5986402b9ab6",
+    "publisherId": "publisher-world-5dc4ca23ba34c5498b6f",
+    "name": "Gaziantep Haber - Gaziantep Haberleri - Son Dakika Gaziantep",
+    "url": "https://www.gaziantephaber.com/rss/",
+    "website": "https://www.gaziantephaber.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-2c9e5986402b9ab6",
+      "publisherId": "publisher-world-5dc4ca23ba34c5498b6f",
+      "name": "Gaziantep Haber - Gaziantep Haberleri - Son Dakika Gaziantep",
+      "url": "https://www.gaziantephaber.com/rss/",
+      "checkedAt": "2026-11-01T05:50:00.787Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T18:24:00.000Z",
+      "samples": [
+        {
+          "headline": "Gaziantep'te silah kaçakçılarına yönelik operasyonda 3 silah ele geçirildi",
+          "url": "https://www.gaziantephaber.com/gaziantep-te-silah-kacakcilarina-yonelik-operasyonda-3-silah-ele-gecirildi/28375/",
+          "publishedAt": "2026-10-31T18:24:00.000Z"
+        },
+        {
+          "headline": "Gaziantep'te narkotik operasyonlarında 48 şahıs tutuklandı",
+          "url": "https://www.gaziantephaber.com/gaziantep-te-narkotik-operasyonlarinda-48-sahis-tutuklandi/28374/",
+          "publishedAt": "2026-10-31T12:54:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-059794e4fbcdf360",
+    "publisherId": "publisher-world-daabef2cbcbc25b667e0",
+    "name": "Gaziantep Kurtuluş Gazetesi",
+    "url": "https://gaziantepkurtulusgazetesi.com.tr/feed/",
+    "website": "https://gaziantepkurtulusgazetesi.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-059794e4fbcdf360",
+      "publisherId": "publisher-world-daabef2cbcbc25b667e0",
+      "name": "Gaziantep Kurtuluş Gazetesi",
+      "url": "https://gaziantepkurtulusgazetesi.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:00.932Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T10:19:35.000Z",
+      "samples": [
+        {
+          "headline": "BAŞKAN FEDAİOĞLU’NDAN 29 EKİM CUMHURİYET BAYRAMI MESAJI",
+          "url": "https://gaziantepkurtulusgazetesi.com.tr/2026/10/29/baskan-fedaioglundan-29-ekim-cumhuriyet-bayrami-mesaji/",
+          "publishedAt": "2026-10-29T10:19:35.000Z"
+        },
+        {
+          "headline": "ŞAHİNBEY AMPUTE&#8217;YE MİLLİ TAKVİYE",
+          "url": "https://gaziantepkurtulusgazetesi.com.tr/2026/10/29/sahinbey-amputeye-milli-takviye/",
+          "publishedAt": "2026-10-29T10:10:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-864d0d2d9d3b7ddc",
+    "publisherId": "publisher-world-60b8622ead097b594fec",
+    "name": "Gaziantep Postası",
+    "url": "https://www.gazianteppostasi.com/rss.xml",
+    "website": "https://www.gazianteppostasi.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-864d0d2d9d3b7ddc",
+      "publisherId": "publisher-world-60b8622ead097b594fec",
+      "name": "Gaziantep Postası",
+      "url": "https://www.gazianteppostasi.com/rss.xml",
+      "checkedAt": "2026-11-01T05:50:01.178Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T23:14:00.000Z",
+      "samples": [
+        {
+          "headline": "Gaziantep’te Dönerciye Silahlı Saldırı!",
+          "url": "https://www.gazianteppostasi.com/haber/gaziantep-te-donerciye-silahli-saldiri",
+          "publishedAt": "2026-10-31T23:14:00.000Z"
+        },
+        {
+          "headline": "Volkan Spor Hokey Takımı’ndan Süper Lig’de Gövde Gösterisi",
+          "url": "https://www.gazianteppostasi.com/haber/volkan-spor-hokey-takimi-ndan-super-lig-de-govde-gosterisi",
+          "publishedAt": "2026-10-31T22:41:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-9bf0d20109f94614",
+    "publisherId": "publisher-world-9ecd02286ed3915389e2",
+    "name": "قاب فردا",
+    "url": "https://ghabehfarda.ir/feed/",
+    "website": "https://ghabehfarda.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-9bf0d20109f94614",
+      "publisherId": "publisher-world-9ecd02286ed3915389e2",
+      "name": "قاب فردا",
+      "url": "https://ghabehfarda.ir/feed/",
+      "checkedAt": "2026-11-01T05:50:01.434Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T20:23:36.000Z",
+      "samples": [
+        {
+          "headline": "بدون محدودیت جغرافیایی یعنی چه و چیست و کجاست؟",
+          "url": "https://ghabehfarda.ir/social/%d8%a8%d8%af%d9%88%d9%86-%d9%85%d8%ad%d8%af%d9%88%d8%af%db%8c%d8%aa-%d8%ac%d8%ba%d8%b1%d8%a7%d9%81%db%8c%d8%a7%db%8c%db%8c-%db%8c%d8%b9%d9%86%db%8c-%da%86%d9%87-%d9%88-%da%86%db%8c%d8%b3%d8%aa-%d9%88-%da%a9%d8%ac%d8%a7%d8%b3%d8%aa%d8%9f/",
+          "publishedAt": "2026-10-31T20:23:36.000Z"
+        },
+        {
+          "headline": "ایران ظرفیت نظامی خود را سریع‌تر از آمریکا و اسرائیل بازیافت",
+          "url": "https://ghabehfarda.ir/political/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%d9%86%d8%b8%d8%a7%d9%85%db%8c-%d8%ae%d9%88%d8%af-%d8%b1%d8%a7-%d8%b3%d8%b1%db%8c%d8%b9%d8%aa%d8%b1-%d8%a7%d8%b2-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%88-%d8%a7%d8%b3%d8%b1%d8%a7%d8%a6%db%8c%d9%84-%d8%a8%d8%a7%d8%b2%db%8c%d8%a7%d9%81%d8%aa/",
+          "publishedAt": "2026-10-31T20:18:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-89fe48839e15ecab",
+    "publisherId": "publisher-world-baa94355b30ce7d3294b",
+    "name": "ΕΦΗΜΕΡΙΔΑ ΓΝΩΜΗ",
+    "url": "https://gnomionline.com.cy/feed/",
+    "website": "https://gnomionline.com.cy/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-89fe48839e15ecab",
+      "publisherId": "publisher-world-baa94355b30ce7d3294b",
+      "name": "ΕΦΗΜΕΡΙΔΑ ΓΝΩΜΗ",
+      "url": "https://gnomionline.com.cy/feed/",
+      "checkedAt": "2026-11-01T05:50:01.487Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T14:23:25.000Z",
+      "samples": [
+        {
+          "headline": "Η βαρυσήμαντη Απόφαση της Ολομέλειας της Κ.Ε. του ΑΚΕΛ για τις προεδρικές",
+          "url": "https://gnomionline.com.cy/2026/10/31/%ce%b7-%ce%b2%ce%b1%cf%81%cf%85%cf%83%ce%ae%ce%bc%ce%b1%ce%bd%cf%84%ce%b7-%ce%b1%cf%80%cf%8c%cf%86%ce%b1%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%ce%bf%ce%bb%ce%bf%ce%bc%ce%ad%ce%bb%ce%b5%ce%b9%ce%b1%cf%82/",
+          "publishedAt": "2026-10-31T14:23:25.000Z"
+        },
+        {
+          "headline": "ΣΤΕΦΑΝΟΣ ΣΤΕΦΑΝΟΥ: Ιστορική ευθύνη για το ΑΚΕΛ το στοίχημα για προοδευτική αλλαγή",
+          "url": "https://gnomionline.com.cy/2026/10/31/%cf%83%cf%84%ce%b5%cf%86%ce%b1%ce%bd%ce%bf%cf%82-%cf%83%cf%84%ce%b5%cf%86%ce%b1%ce%bd%ce%bf%cf%85-%ce%b9%cf%83%cf%84%ce%bf%cf%81%ce%b9%ce%ba%ce%ae-%ce%b5%cf%85%ce%b8%cf%8d%ce%bd%ce%b7-%ce%b3%ce%b9/",
+          "publishedAt": "2026-10-31T14:04:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-aba25ea4fbe434a7",
+    "publisherId": "publisher-world-34976c6e68cca19c7901",
+    "name": "Haber 26",
+    "url": "https://www.haber26.com.tr/rss.xml",
+    "website": "https://www.haber26.com.tr",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-aba25ea4fbe434a7",
+      "publisherId": "publisher-world-34976c6e68cca19c7901",
+      "name": "Haber 26",
+      "url": "https://www.haber26.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:50:01.796Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T19:11:42.000Z",
+      "samples": [
+        {
+          "headline": "Afyonkarahisar’da 4 katlı bina tedbir amacıyla boşaltıldı",
+          "url": "https://www.haber26.com.tr/haber/afyonkarahisar-da-4-katli-bina-tedbir-amaciyla-bosaltildi",
+          "publishedAt": "2026-10-31T19:11:42.000Z"
+        },
+        {
+          "headline": "Akaryakıt istasyonu içerisinde otomobilin çarptığı kadın yaralandı",
+          "url": "https://www.haber26.com.tr/haber/akaryakit-istasyonu-icerisinde-otomobilin-carptigi-kadin-yaralandi",
+          "publishedAt": "2026-10-31T14:41:42.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-49f38d5ddcd73d94",
+    "publisherId": "publisher-world-5af9968c118ec171ba83",
+    "name": "HABER90 Haberin Adresi",
+    "url": "https://haber90.com.tr/rss-yazar.xml",
+    "website": "https://haber90.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-49f38d5ddcd73d94",
+      "publisherId": "publisher-world-5af9968c118ec171ba83",
+      "name": "HABER90 Haberin Adresi",
+      "url": "https://haber90.com.tr/rss-yazar.xml",
+      "checkedAt": "2026-11-01T05:50:01.829Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T08:56:00.000Z",
+      "samples": [
+        {
+          "headline": "29 EKİM 2026’DA MAHMUD ABBAS’IN GKRY ZİYARETİ: ZAMANLAMA TESADÜF MÜ, MESAJ MI?",
+          "url": "https://haber90.com.tr/yazarlar//29-ekim-2026-da-mahmud-abbas-in-gkry-ziyareti-zamanlama-tesaduf-mu-mesaj-mi/218/",
+          "publishedAt": "2026-10-30T08:56:00.000Z"
+        },
+        {
+          "headline": "ÜÇÜNCÜ DÜNYA SAVAŞI’NIN OLASI JEOPOLİTİĞİ",
+          "url": "https://haber90.com.tr/yazarlar//ucuncu-dunya-savasi-nin-olasi-jeopolitigi/217/",
+          "publishedAt": "2026-10-28T11:55:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f7198ea03c536248",
+    "publisherId": "publisher-world-881868e2385b599ced54",
+    "name": "Haber Alim",
+    "url": "https://haberalim.com.tr/feed/",
+    "website": "https://haberalim.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-f7198ea03c536248",
+      "publisherId": "publisher-world-881868e2385b599ced54",
+      "name": "Haber Alim",
+      "url": "https://haberalim.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:01.995Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberalim.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Abdullah Wazan, Ajax&#8217;ın galibiyetine asistle katkı verdi",
+          "url": "https://haberalim.com.tr/abdullah-wazan-ajaxin-galibiyetine-asistle-katki-verdi/",
+          "publishedAt": "2026-11-01T05:38:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-87b8101421cf5882",
+    "publisherId": "publisher-world-b99ea50cac7e1d30e31f",
+    "name": "Haber Anadolu - Haberanadolu - Son Dakika - Haberler",
+    "url": "https://www.haberanadolu.net/rss/",
+    "website": "https://www.haberanadolu.net",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-87b8101421cf5882",
+      "publisherId": "publisher-world-b99ea50cac7e1d30e31f",
+      "name": "Haber Anadolu - Haberanadolu - Son Dakika - Haberler",
+      "url": "https://www.haberanadolu.net/rss/",
+      "checkedAt": "2026-11-01T05:50:02.213Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T11:23:23.000Z",
+      "samples": [
+        {
+          "headline": "Türkiye ile Kuzey Makedonya arasında sağlıkta yeni dönem",
+          "url": "https://www.haberanadolu.net/turkiye-ile-kuzey-makedonya-arasinda-saglikta-yeni-donem/39885/",
+          "publishedAt": "2026-10-31T11:23:23.000Z"
+        },
+        {
+          "headline": "TDT üyesi devletler arasındaki anlaşma onaylandı",
+          "url": "https://www.haberanadolu.net/tdt-uyesi-devletler-arasindaki-anlasma-onaylandi/39884/",
+          "publishedAt": "2026-10-31T11:20:49.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0e39005563072bb0",
+    "publisherId": "publisher-world-2630982691ecc8c49cb6",
+    "name": "Haber Azim",
+    "url": "https://haberazim.com.tr/feed/",
+    "website": "https://haberazim.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-0e39005563072bb0",
+      "publisherId": "publisher-world-2630982691ecc8c49cb6",
+      "name": "Haber Azim",
+      "url": "https://haberazim.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:02.423Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberazim.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Abdullah Wazan, Ajax&#8217;ın galibiyetine asistle katkı verdi",
+          "url": "https://haberazim.com.tr/abdullah-wazan-ajaxin-galibiyetine-asistle-katki-verdi/",
+          "publishedAt": "2026-11-01T05:38:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a7f2039204cdfe16",
+    "publisherId": "publisher-world-17065d97296d98ad8a76",
+    "name": "Haber Bugün",
+    "url": "https://haberbugun.com.tr/feed/",
+    "website": "https://haberbugun.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-a7f2039204cdfe16",
+      "publisherId": "publisher-world-17065d97296d98ad8a76",
+      "name": "Haber Bugün",
+      "url": "https://haberbugun.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:02.648Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberbugun.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Akrep Burcu Günlük Yorumu: 1 Kasım 2026 Pazar Günü",
+          "url": "https://haberbugun.com.tr/akrep-burcu-gunluk-yorumu-1-kasim-2026-pazar/",
+          "publishedAt": "2026-11-01T05:26:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-78d0d2a0ab971862",
+    "publisherId": "publisher-world-ad520c441f6f479a99ee",
+    "name": "Haber Ege",
+    "url": "https://www.haberege.com.tr/rss.xml",
+    "website": "https://www.haberege.com.tr/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-78d0d2a0ab971862",
+      "publisherId": "publisher-world-ad520c441f6f479a99ee",
+      "name": "Haber Ege",
+      "url": "https://www.haberege.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:50:02.861Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T15:20:59.000Z",
+      "samples": [
+        {
+          "headline": "Orhan Baba çaldı, Tarkan söyledi",
+          "url": "https://www.haberege.com.tr/orhan-baba-caldi-tarkan-soyledi-4355883",
+          "publishedAt": "2026-10-31T15:20:59.000Z"
+        },
+        {
+          "headline": "İspanya'da hakemler hakkında tarihi karar: Yeni kural bugün ilk kez uygulanacak",
+          "url": "https://www.haberege.com.tr/ispanyada-hakemler-hakkinda-tarihi-karar-yeni-kural-bugun-ilk-kez-uygulanacak-4355882",
+          "publishedAt": "2026-10-31T15:19:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5826b4c924fa9f32",
+    "publisherId": "publisher-world-fdb327b0d6d5a21a835a",
+    "name": "Habere Güven",
+    "url": "https://www.habereguven.com/rss",
+    "website": "https://www.habereguven.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-5826b4c924fa9f32",
+      "publisherId": "publisher-world-fdb327b0d6d5a21a835a",
+      "name": "Habere Güven",
+      "url": "https://www.habereguven.com/rss",
+      "checkedAt": "2026-11-01T05:50:03.067Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 23,
+      "latest": "2026-11-01T05:41:00.000Z",
+      "samples": [
+        {
+          "headline": "IFJ Raporu: 2026'da 8 Gazeteci Öldürüldü, Gazze'de Kayıp 203",
+          "url": "https://www.habereguven.com/ifj-raporu-2026da-8-gazeteci-olduruldu-gazzede-kayip-203",
+          "publishedAt": "2026-11-01T05:41:00.000Z"
+        },
+        {
+          "headline": "Mor Dayanışma Adana’da Enternasyonal Feminist Mücadeleyi Tartıştı: “Başka Bir Yaşam Mümkün”",
+          "url": "https://www.habereguven.com/mor-dayanisma-adanada-enternasyonal-feminist-mucadeleyi-tartisti-baska-bir-yasam-mumkun",
+          "publishedAt": "2026-10-31T20:14:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-64b2aa0ea9bd697d",
+    "publisherId": "publisher-world-3737a85e1b60270b9dd4",
+    "name": "Haber Hakim",
+    "url": "https://haberhakim.com.tr/feed/",
+    "website": "https://haberhakim.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-64b2aa0ea9bd697d",
+      "publisherId": "publisher-world-3737a85e1b60270b9dd4",
+      "name": "Haber Hakim",
+      "url": "https://haberhakim.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:03.069Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberhakim.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Abdullah Wazan, Ajax&#8217;ın galibiyetine asistle katkı verdi",
+          "url": "https://haberhakim.com.tr/abdullah-wazan-ajaxin-galibiyetine-asistle-katki-verdi/",
+          "publishedAt": "2026-11-01T05:38:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-885e575e89910787",
+    "publisherId": "publisher-world-fa3f42b5529f3091b99c",
+    "name": "HABER HAKİMİYET / GLOBAL HABER ORTAĞINIZ!",
+    "url": "https://haberhakimiyet.com/rss.xml",
+    "website": "https://haberhakimiyet.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-885e575e89910787",
+      "publisherId": "publisher-world-fa3f42b5529f3091b99c",
+      "name": "HABER HAKİMİYET / GLOBAL HABER ORTAĞINIZ!",
+      "url": "https://haberhakimiyet.com/rss.xml",
+      "checkedAt": "2026-11-01T05:50:03.142Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:39:48.000Z",
+      "samples": [
+        {
+          "headline": "Meteoroloji'den kuvvetli yağış uyarısı! Sağanak birçok bölgede etkili olacak",
+          "url": "https://haberhakimiyet.com/haber/meteorolojiden-kuvvetli-yagis-uyarisi-saganak-bircok-bolgede-etkili-olacak-149197",
+          "publishedAt": "2026-11-01T05:39:48.000Z"
+        },
+        {
+          "headline": "AK Parti Kayseri İl Kadın Kolları Danışma Meclisi'ne Başkan Büyükkılıç'tan ziyaret",
+          "url": "https://haberhakimiyet.com/haber/ak-parti-kayseri-il-kadin-kollari-danisma-meclisine-baskan-buyukkilictan-ziyaret-149196",
+          "publishedAt": "2026-11-01T04:39:39.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4611e6a15495edce",
+    "publisherId": "publisher-world-b97c33aab8b2a5dd0fe6",
+    "name": "Haber Kaygı",
+    "url": "https://haberkaygi.com.tr/feed/",
+    "website": "https://haberkaygi.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-4611e6a15495edce",
+      "publisherId": "publisher-world-b97c33aab8b2a5dd0fe6",
+      "name": "Haber Kaygı",
+      "url": "https://haberkaygi.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:03.215Z",
+      "ok": true,
+      "status": 200,
+      "items": 9,
+      "datedItems": 9,
+      "latest": "2026-11-01T05:40:11.000Z",
+      "samples": [
+        {
+          "headline": "TEB kartlarda 500 TL akaryakıt nakit iade kampanyası",
+          "url": "https://haberkaygi.com.tr/teb-kartlarda-500-tl-akaryakit-nakit-iade-kampanyasi/",
+          "publishedAt": "2026-11-01T05:40:11.000Z"
+        },
+        {
+          "headline": "1 Kasım 2026&#8217;da Akrep burcu için aşk ve kariyer gündemi",
+          "url": "https://haberkaygi.com.tr/1-kasim-2026da-akrep-burcu-icin-ask-ve-kariyer-gundemi/",
+          "publishedAt": "2026-11-01T05:26:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b8c1f89013eb1f85",
+    "publisherId": "publisher-world-10bc099650456d244568",
+    "name": "Haber Kayyum",
+    "url": "https://haberkayyum.com.tr/feed/",
+    "website": "https://haberkayyum.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-b8c1f89013eb1f85",
+      "publisherId": "publisher-world-10bc099650456d244568",
+      "name": "Haber Kayyum",
+      "url": "https://haberkayyum.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:03.294Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberkayyum.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Abdullah Wazan, Ajax&#8217;ın galibiyetine asistle katkı verdi",
+          "url": "https://haberkayyum.com.tr/abdullah-wazan-ajaxin-galibiyetine-asistle-katki-verdi/",
+          "publishedAt": "2026-11-01T05:38:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0618237ccc7baaf8",
+    "publisherId": "publisher-world-1ed2bfa50858fadce7bd",
+    "name": "Haber KNT",
+    "url": "https://haberknt.com.tr/feed/",
+    "website": "https://haberknt.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Sports",
+    "currentCheck": {
+      "id": "feed-world-0618237ccc7baaf8",
+      "publisherId": "publisher-world-1ed2bfa50858fadce7bd",
+      "name": "Haber KNT",
+      "url": "https://haberknt.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:03.523Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberknt.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Akrep Burcu Günlük Yorumu: 1 Kasım 2026 Pazar Günü",
+          "url": "https://haberknt.com.tr/akrep-burcu-gunluk-yorumu-1-kasim-2026-pazar/",
+          "publishedAt": "2026-11-01T05:26:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-35358309bd30fac1",
+    "publisherId": "publisher-world-22fa10e5793a51ed0bb8",
+    "name": "Haber Latif",
+    "url": "https://haberlatif.com.tr/feed/",
+    "website": "https://haberlatif.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-35358309bd30fac1",
+      "publisherId": "publisher-world-22fa10e5793a51ed0bb8",
+      "name": "Haber Latif",
+      "url": "https://haberlatif.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:03.830Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberlatif.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Abdullah Wazan, Ajax&#8217;ın galibiyetine asistle katkı verdi",
+          "url": "https://haberlatif.com.tr/abdullah-wazan-ajaxin-galibiyetine-asistle-katki-verdi/",
+          "publishedAt": "2026-11-01T05:38:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-668342558b554547",
+    "publisherId": "publisher-world-296df7bbc5fdf43c03c8",
+    "name": "Türkiye Harita Haber",
+    "url": "https://haberlendin.com/feed.xml",
+    "website": "https://haberlendin.com/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-668342558b554547",
+      "publisherId": "publisher-world-296df7bbc5fdf43c03c8",
+      "name": "Türkiye Harita Haber",
+      "url": "https://haberlendin.com/feed.xml",
+      "checkedAt": "2026-11-01T05:50:03.831Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T11:04:30.400Z",
+      "samples": [
+        {
+          "headline": "Ege Denizi 4.7 Büyüklüğünde Deprem | 30 Ekim 2026",
+          "url": "https://haberlendin.com/haber/ege-denizi-4-7-buyuklugunde-deprem-30-ekim-2026",
+          "publishedAt": "2026-10-30T11:04:30.400Z"
+        },
+        {
+          "headline": "Kastamonu Valiliğine Yardımcımız Aydın Ergün Atandı",
+          "url": "https://haberlendin.com/haber/kastamonu-valiligine-yardimcimiz-aydin-ergun-atandi",
+          "publishedAt": "2026-10-29T22:51:41.903Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-02f46461ed2d88d8",
+    "publisherId": "publisher-world-acbb815bcb2b0bcb404a",
+    "name": "Haber Manşet",
+    "url": "https://www.habermanset.com.tr/rss",
+    "website": "https://www.habermanset.com.tr/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-02f46461ed2d88d8",
+      "publisherId": "publisher-world-acbb815bcb2b0bcb404a",
+      "name": "Haber Manşet",
+      "url": "https://www.habermanset.com.tr/rss",
+      "checkedAt": "2026-11-01T05:50:04.028Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-20T05:44:24.000Z",
+      "samples": [
+        {
+          "headline": "Çine Adliyesi’nde incelemelerde bulundular",
+          "url": "https://www.habermanset.com.tr/aydin/cine-adliyesinde-incelemelerde-bulundular-h1329555.html",
+          "publishedAt": "2026-10-20T05:44:24.000Z"
+        },
+        {
+          "headline": "Leylek yuvalarındaki plastik ipler yavruların hayatını tehdit ediyor",
+          "url": "https://www.habermanset.com.tr/aydin/leylek-yuvalarindaki-plastik-ipler-yavrularin-hayatini-tehdit-ediyor-h1329554.html",
+          "publishedAt": "2026-10-20T05:36:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-072e3dc6ddadd788",
+    "publisherId": "publisher-world-c17f86da5f736f829511",
+    "name": "Haber Rahman",
+    "url": "https://haberrahman.com.tr/feed/",
+    "website": "https://haberrahman.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-072e3dc6ddadd788",
+      "publisherId": "publisher-world-c17f86da5f736f829511",
+      "name": "Haber Rahman",
+      "url": "https://haberrahman.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:04.204Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberrahman.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Abdullah Wazan, Ajax&#8217;ın galibiyetine asistle katkı verdi",
+          "url": "https://haberrahman.com.tr/abdullah-wazan-ajaxin-galibiyetine-asistle-katki-verdi/",
+          "publishedAt": "2026-11-01T05:38:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a015daf22ae8375b",
+    "publisherId": "publisher-world-1c629dd8c7182f23dfd8",
+    "name": "Haber Son Havadis",
+    "url": "https://habersonhavadis.com.tr/feed/",
+    "website": "https://habersonhavadis.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-a015daf22ae8375b",
+      "publisherId": "publisher-world-1c629dd8c7182f23dfd8",
+      "name": "Haber Son Havadis",
+      "url": "https://habersonhavadis.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:04.425Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://habersonhavadis.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Akrep Burcu Günlük Yorumu: 1 Kasım 2026 Pazar Günü",
+          "url": "https://habersonhavadis.com.tr/akrep-burcu-gunluk-yorumu-1-kasim-2026-pazar/",
+          "publishedAt": "2026-11-01T05:26:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-32fdad9fb8c6f266",
+    "publisherId": "publisher-world-5daf0d1a2cbc949d5422",
+    "name": "Haber Tiraj",
+    "url": "https://habertiraj.com.tr/feed/",
+    "website": "https://habertiraj.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-32fdad9fb8c6f266",
+      "publisherId": "publisher-world-5daf0d1a2cbc949d5422",
+      "name": "Haber Tiraj",
+      "url": "https://habertiraj.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:04.602Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:40:11.000Z",
+      "samples": [
+        {
+          "headline": "TEB bireysel banka kartı kampanyasında 500 TL iade",
+          "url": "https://habertiraj.com.tr/teb-bireysel-banka-karti-kampanyasinda-500-tl-iade/",
+          "publishedAt": "2026-11-01T05:40:11.000Z"
+        },
+        {
+          "headline": "Akrep burcu günlük yorum: 1 Kasım’da hedefler önde",
+          "url": "https://habertiraj.com.tr/akrep-burcu-gunluk-yorum-1-kasim-2026/",
+          "publishedAt": "2026-11-01T05:26:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0b43a6a7a82f5f35",
+    "publisherId": "publisher-world-6ffddcfc545201fcdba2",
+    "name": "Haber Umut",
+    "url": "https://haberumut.com.tr/feed.xml",
+    "website": "https://haberumut.com.tr",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-0b43a6a7a82f5f35",
+      "publisherId": "publisher-world-6ffddcfc545201fcdba2",
+      "name": "Haber Umut",
+      "url": "https://haberumut.com.tr/feed.xml",
+      "checkedAt": "2026-11-01T05:50:04.921Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T02:49:40.000Z",
+      "samples": [
+        {
+          "headline": "Trump, Cadılar Bayramı'nda Eğlenceli Kostümüyle Göz Doldurdu",
+          "url": "https://haberumut.com.tr/trump-cadilar-bayrami-nda-eglenceli-kostumuyle-goz-doldurdu-haberumut-f3e9ad94",
+          "publishedAt": "2026-11-01T02:49:40.000Z"
+        },
+        {
+          "headline": "İngiltere'nin Kölelik Geçmişi: Başbakan’ın Özür Dileme İhtimali",
+          "url": "https://haberumut.com.tr/ingiltere-nin-kolelik-gecmisi-basbakan-in-ozur-dileme-ihtimali-haberumut-e8f8eaf1",
+          "publishedAt": "2026-11-01T01:35:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ec3b013c992dba7e",
+    "publisherId": "publisher-world-2518bb6d604b750a896b",
+    "name": "Haber Yazıyor",
+    "url": "https://haberyaziyor.com.tr/feed/",
+    "website": "https://haberyaziyor.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-ec3b013c992dba7e",
+      "publisherId": "publisher-world-2518bb6d604b750a896b",
+      "name": "Haber Yazıyor",
+      "url": "https://haberyaziyor.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:05.252Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:40:11.000Z",
+      "samples": [
+        {
+          "headline": "TEB banka kartı akaryakıt kampanyası 500 TL veriyor",
+          "url": "https://haberyaziyor.com.tr/teb-banka-karti-akaryakit-kampanyasi-500-tl-veriyor/",
+          "publishedAt": "2026-11-01T05:40:11.000Z"
+        },
+        {
+          "headline": "Akrep Burcu 1 Kasım 2026 Günlük Yorumunu Aktarıyor",
+          "url": "https://haberyaziyor.com.tr/akrep-burcu-1-kasim-2026-gunluk-yorumunu-aktariyor/",
+          "publishedAt": "2026-11-01T05:26:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-89c24a21458f4af6",
+    "publisherId": "publisher-world-c20b83bbe49eb2221e4a",
+    "name": "Haber Yeniyüzyıl",
+    "url": "https://haberyeniyuzyil.com.tr/feed/",
+    "website": "https://haberyeniyuzyil.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-89c24a21458f4af6",
+      "publisherId": "publisher-world-c20b83bbe49eb2221e4a",
+      "name": "Haber Yeniyüzyıl",
+      "url": "https://haberyeniyuzyil.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:50:05.370Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:42:09.000Z",
+      "samples": [
+        {
+          "headline": "TEB Bireysel Banka Kartları ile 500 TL Nakit İade",
+          "url": "https://haberyeniyuzyil.com.tr/teb-bireysel-banka-kartlari-500-tl-nakit-iade/",
+          "publishedAt": "2026-11-01T05:42:09.000Z"
+        },
+        {
+          "headline": "Akrep Burcu Günlük Yorumu: 1 Kasım 2026 Pazar Günü",
+          "url": "https://haberyeniyuzyil.com.tr/akrep-burcu-gunluk-yorumu-1-kasim-2026-pazar/",
+          "publishedAt": "2026-11-01T05:26:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5ac414265f05e5ea",
+    "publisherId": "publisher-world-559df2994dea9af0cf8d",
+    "name": "Hakikat Haber TV",
+    "url": "https://www.hakikathaber.net/rss.xml",
+    "website": "https://www.hakikathaber.net",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-5ac414265f05e5ea",
+      "publisherId": "publisher-world-559df2994dea9af0cf8d",
+      "name": "Hakikat Haber TV",
+      "url": "https://www.hakikathaber.net/rss.xml",
+      "checkedAt": "2026-11-01T05:50:05.514Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-28T21:20:24.000Z",
+      "samples": [
+        {
+          "headline": "İran ve Belarus, enerji işbirliği için mutabakat zaptı imzaladı",
+          "url": "https://www.hakikathaber.net/iran-ve-belarus-enerji-isbirligi-icin-mutabakat-zapti-imzaladi/21750/",
+          "publishedAt": "2026-10-28T21:20:24.000Z"
+        },
+        {
+          "headline": "Rusya ve ABD'nin, ISS'ye karşılıklı uçuş programı 2030'a uzatıldı",
+          "url": "https://www.hakikathaber.net/rusya-ve-abd-nin-iss-ye-karsilikli-ucus-programi-2030-a-uzatildi/21749/",
+          "publishedAt": "2026-10-28T21:20:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f22a33561c418c59",
+    "publisherId": "publisher-world-efb5c56de9afe58f8277",
+    "name": "KOCAELİ HEDEF GAZETESİ",
+    "url": "https://www.hedefgazetesi.com.tr/rss.xml",
+    "website": "https://www.hedefgazetesi.com.tr/rss.xml",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-f22a33561c418c59",
+      "publisherId": "publisher-world-efb5c56de9afe58f8277",
+      "name": "KOCAELİ HEDEF GAZETESİ",
+      "url": "https://www.hedefgazetesi.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:50:05.574Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 19,
+      "latest": "2026-11-01T08:45:00.000Z",
+      "samples": [
+        {
+          "headline": "Başkan Büyükgöz Pelitli’de Vatandaşlarla Buluştu",
+          "url": "https://www.hedefgazetesi.com.tr/haber-baskan-buyukgoz-pelitlide-vatandaslarla-bulustu-153016.html",
+          "publishedAt": "2026-11-01T08:45:00.000Z"
+        },
+        {
+          "headline": "Kocaeli Yuvacık Kur'an Kursu ve Başiskele Proje Hafızlık İmam Hatip Ortaokulu Hafızlık",
+          "url": "https://www.hedefgazetesi.com.tr/haber-kocaeli-yuvacik-kuran-kursu-ve-basiskele-proje-hafizlik-imam-hatip-ortaokulu-hafizlik-icazet-merasimi-yapildi-153015.html",
+          "publishedAt": "2026-11-01T08:40:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-15d2b974364632c7",
+    "publisherId": "publisher-world-eab94f0a7c7afc31fcfe",
+    "name": "وكالة هنا العراق الاخبارية",
+    "url": "https://honairaqnew.iq/feed/",
+    "website": "https://honairaqnew.iq",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iraq",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-15d2b974364632c7",
+      "publisherId": "publisher-world-eab94f0a7c7afc31fcfe",
+      "name": "وكالة هنا العراق الاخبارية",
+      "url": "https://honairaqnew.iq/feed/",
+      "checkedAt": "2026-11-01T05:50:05.580Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T15:34:36.000Z",
+      "samples": [
+        {
+          "headline": "فرنسا تستنفر 70 ألف عنصر أمني لتأمين التظاهرات السبت المقبل وسط تحذيرات",
+          "url": "https://honairaqnew.iq/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%aa%d8%b3%d8%aa%d9%86%d9%81%d8%b1-70-%d8%a3%d9%84%d9%81-%d8%b9%d9%86%d8%b5%d8%b1-%d8%a3%d9%85%d9%86%d9%8a-%d9%84%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%aa/",
+          "publishedAt": "2026-10-30T15:34:36.000Z"
+        },
+        {
+          "headline": "وزير التعليم يرعى توقيع مذكرات تعاون أكاديمي مع جامعات ومؤسسات ساينت ليو",
+          "url": "https://honairaqnew.iq/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d9%8a%d8%b1%d8%b9%d9%89-%d8%aa%d9%88%d9%82%d9%8a%d8%b9-%d9%85%d8%b0%d9%83%d8%b1%d8%a7%d8%aa-%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d8%a3/",
+          "publishedAt": "2026-10-30T15:34:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a1b2b74d32898955",
+    "publisherId": "publisher-world-9dbdf4d8adca13f51ea5",
+    "name": "İNTERNET HABER AJANSI",
+    "url": "https://internethaberajansi.com.tr/rss.xml",
+    "website": "https://internethaberajansi.com.tr",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-a1b2b74d32898955",
+      "publisherId": "publisher-world-9dbdf4d8adca13f51ea5",
+      "name": "İNTERNET HABER AJANSI",
+      "url": "https://internethaberajansi.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:50:05.581Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T21:47:39.000Z",
+      "samples": [
+        {
+          "headline": "Elvan Öztürk: İki Yıllık Teşkilat Birikimi Şimdi Yönetme İddiasıyla Buluşuyor",
+          "url": "https://internethaberajansi.com.tr/elvan-ozturk-iki-yillik-teskilat-birikimi-simdi-yonetme-iddiasiyla-bulusuyor/41203/",
+          "publishedAt": "2026-10-31T21:47:39.000Z"
+        },
+        {
+          "headline": "Ahmet Korkmaz: Şehit Yusuf Sait Ünlü’nün Acısı Milletimizin Ortak Hüznüdür",
+          "url": "https://internethaberajansi.com.tr/ahmet-korkmaz-sehit-yusuf-sait-unlu-nun-acisi-milletimizin-ortak-huznudur/41202/",
+          "publishedAt": "2026-10-31T21:46:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-99d47fd58fba828e",
+    "publisherId": "publisher-world-c777ec19239f75656b74",
+    "name": "www.iraqnews.net latest rss headlines",
+    "url": "https://feeds.iraqnews.net/rss/c31d0aaa23b24a75",
+    "website": "https://www.iraqnews.net",
+    "topics": [],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-99d47fd58fba828e",
+      "publisherId": "publisher-world-c777ec19239f75656b74",
+      "name": "www.iraqnews.net latest rss headlines",
+      "url": "https://feeds.iraqnews.net/rss/c31d0aaa23b24a75",
+      "checkedAt": "2026-11-01T05:50:05.679Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T01:30:36.000Z",
+      "samples": [
+        {
+          "headline": "Arab parties make historic gains in Israel vote",
+          "url": "http://www.iraqnews.net/news/279401988/arab-parties-make-historic-gains-in-israel-vote",
+          "publishedAt": "2026-10-30T00:25:16.000Z"
+        },
+        {
+          "headline": "Trump, Netanyahu speak as US weighs renewed Iran strikes: Report",
+          "url": "http://www.iraqnews.net/news/279406195/trump-netanyahu-speak-as-us-weighs-renewed-iran-strikes-report",
+          "publishedAt": "2026-11-01T01:30:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5bb531753702e599",
+    "publisherId": "publisher-world-12da650d2276d1c0e351",
+    "name": "İskenderun Haber",
+    "url": "https://www.iskenderunhaber.com/feed/",
+    "website": "https://www.iskenderunhaber.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-5bb531753702e599",
+      "publisherId": "publisher-world-12da650d2276d1c0e351",
+      "name": "İskenderun Haber",
+      "url": "https://www.iskenderunhaber.com/feed/",
+      "checkedAt": "2026-11-01T05:50:05.786Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-09-07T09:21:37.000Z",
+      "samples": [
+        {
+          "headline": "Milletvekili Necmettin Çalışkan, İskenderun’da Sorunları Yarinde Dinledi",
+          "url": "https://www.iskenderunhaber.com/2026/09/07/milletvekili-necmettin-caliskan-iskenderunda-sorunlari-yarinde-dinledi/",
+          "publishedAt": "2026-09-07T09:21:37.000Z"
+        },
+        {
+          "headline": "HATAY’IN EVLİYA ÇELEBİSİ HÜSEYİN KILINÇ HOCA’NIN HIZINA YETİŞİLMİYOR",
+          "url": "https://www.iskenderunhaber.com/2026/09/07/hatayin-evliya-celebisi-huseyin-kilinc-hocanin-hizina-yetisilmiyor/",
+          "publishedAt": "2026-09-07T09:19:32.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0b62934854e795e9",
+    "publisherId": "publisher-world-e74fab6d839ebc502cab",
+    "name": "İttifak Gazetesi",
+    "url": "https://ittifakgazetesi.com/feed/",
+    "website": "https://ittifakgazetesi.com",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-0b62934854e795e9",
+      "publisherId": "publisher-world-e74fab6d839ebc502cab",
+      "name": "İttifak Gazetesi",
+      "url": "https://ittifakgazetesi.com/feed/",
+      "checkedAt": "2026-11-01T05:50:05.797Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T17:13:06.000Z",
+      "samples": [
+        {
+          "headline": "Ses Uçar, Yazı Kalır: Bir Garip Yolcuyum!",
+          "url": "https://ittifakgazetesi.com/ses-ucar-yazi-kalir-bir-garip-yolcuyum/",
+          "publishedAt": "2026-10-30T17:13:06.000Z"
+        },
+        {
+          "headline": "ÜÇ GÜNLÜK ÖMRÜMÜZE NE KAVGALAR SIĞDIRDIK?",
+          "url": "https://ittifakgazetesi.com/uc-gunluk-omrumuze-ne-kavgalar-sigdirdik/",
+          "publishedAt": "2026-10-30T09:27:32.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1e08b056f64252bc",
+    "publisherId": "publisher-world-991d2cac25e7bd3fbc37",
+    "name": "kackarhaber.com.tr",
+    "url": "https://kackarhaber.com.tr/rss.xml",
+    "website": "https://kackarhaber.com.tr",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-1e08b056f64252bc",
+      "publisherId": "publisher-world-991d2cac25e7bd3fbc37",
+      "name": "kackarhaber.com.tr",
+      "url": "https://kackarhaber.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:50:05.855Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T19:30:03.000Z",
+      "samples": [
+        {
+          "headline": "7 KASIM CUMARTESİ ATATÜRK MEYDANI’NDA",
+          "url": "https://kackarhaber.com.tr/7-kasim-cumartesi-ataturk-meydani-nda/2576/",
+          "publishedAt": "2026-10-31T19:30:03.000Z"
+        },
+        {
+          "headline": "FABİNHO, TRABZON AKVARYUM’DA",
+          "url": "https://kackarhaber.com.tr/fabinho-trabzon-akvaryum-da/2575/",
+          "publishedAt": "2026-10-31T19:28:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-9b826a5b0a6a5e18",
+    "publisherId": "publisher-world-98c4b66f4bbebb190892",
+    "name": "KAMUAJANS",
+    "url": "https://www.kamuajans.com/service/rss.php",
+    "website": "https://www.kamuajans.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-9b826a5b0a6a5e18",
+      "publisherId": "publisher-world-98c4b66f4bbebb190892",
+      "name": "KAMUAJANS",
+      "url": "https://www.kamuajans.com/service/rss.php",
+      "checkedAt": "2026-11-01T05:50:05.901Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Kamu Personelini İlgilendiren Ücret Düzenlemesinin Detayları",
+          "url": "https://www.kamuajans.com/kamudan-haber/kamu-personelini-ilgilendiren-ucret-duzenlemesinin-detaylari-612023",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        },
+        {
+          "headline": "Gökçen Öğretmen, 48 yaşında hayatını kaybetti",
+          "url": "https://www.kamuajans.com/meb-personel/gokcen-ogretmen-48-yasinda-hayatini-kaybetti-612030",
+          "publishedAt": "2026-10-31T22:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-bec240b179f1ee1e",
+    "publisherId": "publisher-world-07bd721c2081714f3149",
+    "name": "Karabük Haber Gazetesi",
+    "url": "https://karabukhaber.com.tr/feed",
+    "website": "https://karabukhaber.com.tr",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-bec240b179f1ee1e",
+      "publisherId": "publisher-world-07bd721c2081714f3149",
+      "name": "Karabük Haber Gazetesi",
+      "url": "https://karabukhaber.com.tr/feed",
+      "checkedAt": "2026-11-01T05:50:06.007Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T14:05:55.000Z",
+      "samples": [
+        {
+          "headline": "Komandolar mest etti",
+          "url": "https://karabukhaber.com.tr/komandolar-mest-etti-2.html",
+          "publishedAt": "2026-10-30T14:05:55.000Z"
+        },
+        {
+          "headline": "Otomobil kavşakta takla attı",
+          "url": "https://karabukhaber.com.tr/otomobil-kavsakta-takla-atti.html",
+          "publishedAt": "2026-10-29T10:05:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3625688db0832592",
+    "publisherId": "publisher-world-4a31bec9c9764177d84a",
+    "name": "TÜRKİYE'NİN OBJEKTİF HABER SİTESİ",
+    "url": "https://kentvizyonhaber.com.tr/rss.xml",
+    "website": "https://kentvizyonhaber.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-3625688db0832592",
+      "publisherId": "publisher-world-4a31bec9c9764177d84a",
+      "name": "TÜRKİYE'NİN OBJEKTİF HABER SİTESİ",
+      "url": "https://kentvizyonhaber.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:50:06.078Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T12:19:29.000Z",
+      "samples": [
+        {
+          "headline": "Balıkesir'de 6. Bitki Doku Kültürü Kursu'na yoğun katılım",
+          "url": "https://kentvizyonhaber.com.tr/haber/balikesirde-6-bitki-doku-kulturu-kursuna-yogun-katilim-105430",
+          "publishedAt": "2026-10-31T12:19:29.000Z"
+        },
+        {
+          "headline": "Atatürk Çocukları Doğal Yaşam Parkı’nda oyun festivali",
+          "url": "https://kentvizyonhaber.com.tr/haber/ataturk-cocuklari-dogal-yasam-parkinda-oyun-festivali-105429",
+          "publishedAt": "2026-10-31T10:18:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fefefccfbc013881",
+    "publisherId": "publisher-world-43d37572bbb7f1233541",
+    "name": "خبر چینش khabarchinesh",
+    "url": "https://khabarchinesh.ir/feed/",
+    "website": "https://khabarchinesh.ir/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-fefefccfbc013881",
+      "publisherId": "publisher-world-43d37572bbb7f1233541",
+      "name": "خبر چینش khabarchinesh",
+      "url": "https://khabarchinesh.ir/feed/",
+      "checkedAt": "2026-11-01T05:50:06.182Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T04:36:00.000Z",
+      "samples": [
+        {
+          "headline": "قیمت طلا امروز ۱۰ آبان ۱۴۰۵ در زمان بازگشایی بازار/ هر گرم",
+          "url": "https://khabarchinesh.ir/%d8%aa%db%8c%d8%aa%d8%b1-1/%d9%82%db%8c%d9%85%d8%aa-%d8%b7%d9%84%d8%a7-%d8%a7%d9%85%d8%b1%d9%88%d8%b2-%db%b1%db%b0-%d8%a2%d8%a8%d8%a7%d9%86-%db%b1%db%b4%db%b0%db%b5-%d8%af%d8%b1-%d8%b2%d9%85%d8%a7%d9%86-%d8%a8%d8%a7%d8%b2%da%af/",
+          "publishedAt": "2026-11-01T04:36:00.000Z"
+        },
+        {
+          "headline": "روز ۲۴۶ جنگ &#124; آماده‌سازی‌ آمریکا برای از سرگیری جنگ علیه ایران",
+          "url": "https://khabarchinesh.ir/political/%d8%b1%d9%88%d8%b2-%db%b2%db%b4%db%b6-%d8%ac%d9%86%da%af-%d8%a2%d9%85%d8%a7%d8%af%d9%87%d8%b3%d8%a7%d8%b2%db%8c-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%a8%d8%b1%d8%a7%db%8c-%d8%a7/",
+          "publishedAt": "2026-10-31T23:14:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f089ac96e5d36b0c",
+    "publisherId": "publisher-world-e94c95147bd90fd4b435",
+    "name": "khouznews.ir",
+    "url": "https://khouznews.ir/fa/rss/1",
+    "website": "https://khouznews.ir",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-f089ac96e5d36b0c",
+      "publisherId": "publisher-world-e94c95147bd90fd4b435",
+      "name": "khouznews.ir",
+      "url": "https://khouznews.ir/fa/rss/1",
+      "checkedAt": "2026-11-01T05:50:06.265Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:46:18.000Z",
+      "samples": [
+        {
+          "headline": "مستند \"کارون- اهواز\" در تونس",
+          "url": "https://khouznews.ir/fa/news/339561/%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%DA%A9%D8%A7%D8%B1%D9%88%D9%86-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%AF%D8%B1-%D8%AA%D9%88%D9%86%D8%B3",
+          "publishedAt": "2026-11-01T05:46:18.000Z"
+        },
+        {
+          "headline": "افزایش مراجعه بیماران مبتلا به عفونت‌های تنفسی به بیمارستان‌های خوزستان",
+          "url": "https://khouznews.ir/fa/news/339559/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D9%87-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%AA%D9%84%D8%A7-%D8%A8%D9%87-%D8%B9%D9%81%D9%88%D9%86%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AA%D9%86%D9%81%D8%B3%DB%8C-%D8%A8%D9%87-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86",
+          "publishedAt": "2026-11-01T05:30:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-17b877c2602058c0",
+    "publisherId": "publisher-world-298517521779c9282a46",
+    "name": "Kibris Haber Ajans",
+    "url": "https://kibrishaberajans.com/feed/",
+    "website": "https://kibrishaberajans.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-17b877c2602058c0",
+      "publisherId": "publisher-world-298517521779c9282a46",
+      "name": "Kibris Haber Ajans",
+      "url": "https://kibrishaberajans.com/feed/",
+      "checkedAt": "2026-11-01T05:50:06.392Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:22:02.000Z",
+      "samples": [
+        {
+          "headline": "Sahra Çölü&#8217;nde bulunan gül rengi gök taşı 4,1 milyar yıllık Mars parçası",
+          "url": "https://kibrishaberajans.com/sahra-colunde-bulunan-gul-rengi-gok-tasi-41-milyar-yillik-mars-parcasi-cikti/",
+          "publishedAt": "2026-11-01T05:22:02.000Z"
+        },
+        {
+          "headline": "Soykırımcı İsrail&#8217;in saldırıları altındaki Gazze&#8217;de can kaybı 74 bin 594&#8217;e yükseldi",
+          "url": "https://kibrishaberajans.com/soykirimci-israilin-saldirilari-altindaki-gazzede-can-kaybi-74-bin-594e-yukseldi/",
+          "publishedAt": "2026-11-01T03:37:01.000Z"
+        }
+      ]
+    }
+  }
+]

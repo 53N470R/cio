@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import evidence from '../docs/source-evidence/2026-10-26-five-thousand.json';
-import { SOURCES } from '../worker/providers';
+import { ARCHIVE_SOURCES as SOURCES } from './helpers/archive-catalogue';
 import { queryClient } from '../src/api';
 
 test('the original 5000 publishers retain distinct identities and dated feed proofs', () => {

@@ -5,30 +5,27 @@ import { Store } from '../worker/store';
 import { marketSeries } from '../worker/market';
 import { MeteredDatabase } from './ingestion-budget';
 import { SOURCES, SOURCE_BY_ID } from '../worker/providers';
-import requestedIds from '../shared/requested-source-ids.json';
+import activeSelection from '../worker/active-sources.json';
 import type { Env } from '../shared/types';
 
 // Core verified investment feeds and explicitly requested outlets get the first
 // turn each day; the global directory still advances through its due queue.
 export function dailyPrioritySources(): string[] {
-  return [...new Set([
-    ...SOURCES.slice(0,116).map(s=>s.id),
-    ...SOURCES.filter(s=>s.id.startsWith('availability-')).map(s=>s.id),
-    ...requestedIds,
-  ])].filter(id=>SOURCE_BY_ID.has(id));
+  const priority=new Set(activeSelection.prioritySourceIds);
+  return SOURCES.filter(source=>priority.has(source.id)).map(source=>source.id);
 }
 
 // Node performs feed XML parsing/classification; Cloudflare serves stored data.
 // Bound work, leave unfinished sources due, and never clear last good data.
-export async function refreshWithinBudget(env: Env, maxMs = 9 * 60_000, sourceIds?: string[]) {
-  const end = Date.now() + Math.min(Math.max(0, maxMs), 9 * 60_000);
+export async function refreshWithinBudget(env: Env, maxMs = 40 * 60_000, sourceIds?: string[]) {
+  const end = Date.now() + Math.min(Math.max(0, maxMs), 40 * 60_000);
   let stopped = false;
   const stop = () => { stopped = true; };
   process.once('SIGTERM', stop); process.once('SIGINT', stop);
   const total = { checked: 0, articles: 0, events: 0, failures: 0, batches: 0, budgetReached: false };
   const db = new MeteredDatabase(databaseFor(env));
   const store = new Store(db, true);
-  const budgetReached = () => stopped || Date.now() >= end || db.changes >= 30000 || db.calls >= 3000;
+  const budgetReached = () => stopped || Date.now() >= end || db.changes >= 60000 || db.calls >= 4000;
   try {
     // Idempotent additive performance migration before scheduled cleanup work.
     await db.batch([

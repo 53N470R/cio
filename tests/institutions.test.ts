@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import directory from '../shared/institution-publishers.json';
-import { SOURCES } from '../worker/providers';
+import { ARCHIVE_SOURCES as SOURCES } from './helpers/archive-catalogue';
 import { parseFeed, extractEvent } from '../worker/intelligence';
 
 test('all seventeen institutions have distinct references and only verified official feeds count', () => {

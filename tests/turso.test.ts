@@ -119,3 +119,10 @@ test("fresh Turso initialization is idempotent and preserves existing rows", asy
     1,
   );
 });
+
+test("schema initialization permits only the reviewed obsolete-index replacement",async(t)=>{
+ const {initializeTursoSchema}=await import('../scripts/turso-schema');
+ const client=createClient({url:':memory:'});t.after(()=>client.close());
+ await assert.rejects(initializeTursoSchema(client,['DROP TABLE users;']),/Unsupported schema migration/);
+ await assert.rejects(initializeTursoSchema(client,['DROP INDEX unrelated_index;']),/Unsupported schema migration/);
+});

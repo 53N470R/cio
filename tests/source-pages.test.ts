@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import worker from '../worker/index';
 import {Store} from '../worker/store';
 import {SOURCES} from '../worker/providers';
+import manifest from '../worker/catalogue-manifest.json';
 import {testDatabase} from './helpers/sqlite';
 const request=(url:string,env:any)=>worker.fetch(new Request('https://cio.example/api/sources'+url),env,{} as ExecutionContext);
 test('source pages enforce bounds, retain global status filtering and do not expose retired rows',async()=>{
@@ -17,11 +18,11 @@ test('source pages enforce bounds, retain global status filtering and do not exp
  assert.equal((await request('?ids='+Array.from({length:101},()=>SOURCES[0].id).join(','),env)).status,400);
  const lookup=await request('?ids='+SOURCES[0].id,env);assert.equal((await lookup.json() as any[])[0].id,SOURCES[0].id);
 });
-test('a cold production catalogue reports genuine pending counts while registration advances in bounded calls',async()=>{
+test('a cold topic catalogue reports bounded staging progress without inventing availability',async()=>{
  const db=testDatabase(),env={DB:db,AUTH_MODE:'public',ENVIRONMENT:'production'};
  const summary=await worker.fetch(new Request('https://cio.example/api/source-summary'),env as any,{} as ExecutionContext);const s=await summary.json() as any;
  assert.equal(s.totalFeeds,SOURCES.length);assert.equal(s.availablePublishers,0);assert.equal(s.pendingPublishers,new Set(SOURCES.map(s=>s.publisherId)).size);
- const page=await request('?limit=60&status=pending',env);const data=await page.json() as any;assert.equal(page.status,200);assert.equal(data.initializing,true);assert.equal(data.items.length,0);
+ const page=await request('?limit=60&status=pending',env);const data=await page.json() as any;assert.equal(page.status,200);const stillPreparing=manifest.chunks.length>8;assert.equal(data.initializing,stillPreparing);assert.equal(data.items.length,stillPreparing?0:60);
  await new Store(db).initializeSources();
  const ready=await request('?limit=60&status=pending',env);const r=await ready.json() as any;assert.equal(r.initializing,false);assert.equal(r.items.length,60);
 });

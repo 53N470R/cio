@@ -1,0 +1,3808 @@
+[
+  {
+    "id": "reserve-bank-of-india-738b09bdedfc",
+    "publisherId": "reserve-bank-of-india",
+    "name": "Reserve Bank of India · Press Releases — Notifications",
+    "url": "https://rbi.org.in/notifications_rss.xml",
+    "website": "https://www.rbi.org.in/Scripts/rss.aspx",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 4159,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "reserve-bank-of-india-738b09bdedfc",
+      "publisherId": "reserve-bank-of-india",
+      "name": "Reserve Bank of India · Press Releases — Notifications",
+      "url": "https://rbi.org.in/notifications_rss.xml",
+      "checkedAt": "2026-11-01T05:34:59.886Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T09:45:00.000Z",
+      "samples": [
+        {
+          "headline": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
+          "publishedAt": "2026-10-30T09:45:00.000Z"
+        },
+        {
+          "headline": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
+          "publishedAt": "2026-10-27T12:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "european-investment-bank",
+    "publisherId": "european-investment-bank",
+    "name": "European Investment Bank",
+    "url": "https://www.eib.org/en/press/all/index.rss",
+    "website": "https://www.eib.org/en/infocentre/rss/index.htm",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 3517,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "european-investment-bank",
+      "publisherId": "european-investment-bank",
+      "name": "European Investment Bank",
+      "url": "https://www.eib.org/en/press/all/index.rss",
+      "checkedAt": "2026-11-01T05:34:59.909Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T16:15:00.000Z",
+      "samples": [
+        {
+          "headline": "EIB and Canada open new chapter for investment at EU-Canada Summit",
+          "url": "https://www.eib.org/en/press/all/2026-398-eib-and-canada-open-new-chapter-for-investment-at-eu-canada-summit",
+          "publishedAt": "2026-10-30T16:15:00.000Z"
+        },
+        {
+          "headline": "EIB and Deutsche Bank launch €560 million partnership to power Europe’s space",
+          "url": "https://www.eib.org/en/press/all/2026-369-eib-and-deutsche-bank-launch-eur560-million-partnership-to-power-europes-space-businesses",
+          "publishedAt": "2026-10-29T16:15:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "us-energy-information-administration",
+    "publisherId": "us-energy-information-administration",
+    "name": "US Energy Information Administration",
+    "url": "https://www.eia.gov/rss/todayinenergy.xml",
+    "website": "https://www.eia.gov/tools/rssfeeds/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 1088,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "us-energy-information-administration",
+      "publisherId": "us-energy-information-administration",
+      "name": "US Energy Information Administration",
+      "url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "checkedAt": "2026-11-01T05:34:59.910Z",
+      "ok": true,
+      "status": 200,
+      "items": 22,
+      "datedItems": 21,
+      "latest": "2026-10-30T14:00:00.000Z",
+      "samples": [
+        {
+          "headline": "The share of solar generation with co-located battery storage is increasing",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
+          "publishedAt": "2026-10-30T14:00:00.000Z"
+        },
+        {
+          "headline": "LNG imports make up increasing share of Colombia's natural gas supply",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68364",
+          "publishedAt": "2026-10-29T14:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bank-of-england",
+    "publisherId": "bank-of-england",
+    "name": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/rss/news",
+    "website": "https://www.bankofengland.co.uk/rss",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 2451,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "bank-of-england",
+      "publisherId": "bank-of-england",
+      "name": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/rss/news",
+      "checkedAt": "2026-11-01T05:34:59.911Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-29T14:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Minutes of the Meeting of the Court of Directors held on 17",
+          "url": "https://www.bankofengland.co.uk/minutes/2026/september/court-minutes-17-september-2026",
+          "publishedAt": "2026-10-29T14:00:00.000Z"
+        },
+        {
+          "headline": "Bank of England sets out approach to tokenised collateral in central clearing",
+          "url": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
+          "publishedAt": "2026-10-29T10:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "asian-development-bank",
+    "publisherId": "asian-development-bank",
+    "name": "Asian Development Bank",
+    "url": "https://feeds.feedburner.com/adb_news",
+    "website": "https://www.adb.org/rss",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 3076,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "asian-development-bank",
+      "publisherId": "asian-development-bank",
+      "name": "Asian Development Bank",
+      "url": "https://feeds.feedburner.com/adb_news",
+      "checkedAt": "2026-11-01T05:34:59.911Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "ADB Approves $139.55 Million Loan to Enhance Urban Services in Puducherry, India",
+          "url": "https://www.adb.org/news/adb-approves-139-55-million-loan-enhance-urban-services-puducherry-india",
+          "publishedAt": "2026-10-30T00:00:00.000Z"
+        },
+        {
+          "headline": "ADB Approves its First Strategic Business Outlook",
+          "url": "https://www.adb.org/news/adb-approves-its-first-strategic-business-outlook",
+          "publishedAt": "2026-10-30T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "federal-reserve",
+    "publisherId": "federal-reserve-board",
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "website": "https://www.federalreserve.gov/feeds/feeds.htm",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 977,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "federal-reserve",
+      "publisherId": "federal-reserve-board",
+      "name": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "checkedAt": "2026-11-01T05:34:59.912Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T20:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Federal Reserve Board announces approval of application by The Bank of Nova",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+          "publishedAt": "2026-10-29T20:30:00.000Z"
+        },
+        {
+          "headline": "Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "publishedAt": "2026-10-28T18:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wto",
+    "publisherId": "wto",
+    "name": "WTO",
+    "url": "https://www.wto.org/library/rss/latest_news_e.xml",
+    "website": "https://www.wto.org/english/res_e/webcas_e/rss_e.htm",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 1416,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "wto",
+      "publisherId": "wto",
+      "name": "WTO",
+      "url": "https://www.wto.org/library/rss/latest_news_e.xml",
+      "checkedAt": "2026-11-01T05:34:59.912Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Global Review concludes with a declaration on partnerships for trade and development",
+          "url": "https://www.wto.org/english/news_e/news26_e/gr26_30oct26_534_e.htm",
+          "publishedAt": "2026-10-30T00:00:00.000Z"
+        },
+        {
+          "headline": "New report looks at role of South-South and triangular cooperation for trade",
+          "url": "https://www.wto.org/english/news_e/news26_e/devel_29oct26_535_e.htm",
+          "publishedAt": "2026-10-29T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ecb",
+    "publisherId": "european-central-bank",
+    "name": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/rss/press.html",
+    "website": "https://www.ecb.europa.eu/home/html/rss.en.html",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": null,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "ecb",
+      "publisherId": "european-central-bank",
+      "name": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "checkedAt": "2026-11-01T05:34:59.912Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-30T16:10:00.000Z",
+      "samples": [
+        {
+          "headline": "Philip R. Lane: AI adoption in Europe",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
+          "publishedAt": "2026-10-30T16:10:00.000Z"
+        },
+        {
+          "headline": "Decisions taken by the Governing Council of the ECB (in addition to",
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261030~e40f864093.en.html",
+          "publishedAt": "2026-10-30T14:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "techcrunch",
+    "publisherId": "techcrunch",
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "website": "https://techcrunch.com/",
+    "topics": [
+      "venture-capital",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 192,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "techcrunch",
+      "publisherId": "techcrunch",
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/",
+      "checkedAt": "2026-11-01T05:34:59.913Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T02:22:10.000Z",
+      "samples": [
+        {
+          "headline": "Data centers are now a midterm issue, even in Brooklyn",
+          "url": "https://techcrunch.com/2026/10/31/data-centers-are-now-a-midterm-issue-even-in-brooklyn/",
+          "publishedAt": "2026-11-01T02:22:10.000Z"
+        },
+        {
+          "headline": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s",
+          "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
+          "publishedAt": "2026-10-31T21:41:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-hm-treasury",
+    "publisherId": "uk-hm-treasury",
+    "name": "UK HM Treasury",
+    "url": "https://www.gov.uk/government/organisations/hm-treasury.atom",
+    "website": "https://www.gov.uk/government/organisations/hm-treasury",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "uk-hm-treasury",
+      "publisherId": "uk-hm-treasury",
+      "name": "UK HM Treasury",
+      "url": "https://www.gov.uk/government/organisations/hm-treasury.atom",
+      "checkedAt": "2026-11-01T05:34:59.914Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T00:01:00.000Z",
+      "samples": [
+        {
+          "headline": "Defence contracts to prioritise British jobs and skills",
+          "url": "https://www.gov.uk/government/news/defence-contracts-to-prioritise-british-jobs-and-skills",
+          "publishedAt": "2026-10-30T00:01:00.000Z"
+        },
+        {
+          "headline": "Correspondence: Regulators Council: letter on regulator effectiveness and reform",
+          "url": "https://www.gov.uk/government/publications/regulators-council-letter-on-regulator-effectiveness-and-reform",
+          "publishedAt": "2026-10-29T13:35:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "us-bureau-of-economic-analysis",
+    "publisherId": "us-bureau-of-economic-analysis",
+    "name": "US Bureau of Economic Analysis",
+    "url": "https://apps.bea.gov/rss/rss.xml",
+    "website": "https://www.bea.gov/rss",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 3346,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "us-bureau-of-economic-analysis",
+      "publisherId": "us-bureau-of-economic-analysis",
+      "name": "US Bureau of Economic Analysis",
+      "url": "https://apps.bea.gov/rss/rss.xml",
+      "checkedAt": "2026-11-01T05:34:59.915Z",
+      "ok": true,
+      "status": 200,
+      "items": 39,
+      "datedItems": 8,
+      "latest": "2026-10-29T12:30:00.000Z",
+      "samples": [
+        {
+          "headline": "GDP (Advance Estimate), 3rd Quarter 2026",
+          "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026",
+          "publishedAt": "2026-10-29T12:30:00.000Z"
+        },
+        {
+          "headline": "Personal Income and Outlays, September 2026",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+          "publishedAt": "2026-10-29T12:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "raffles-family-office",
+    "publisherId": "raffles-family-office",
+    "name": "Raffles Family Office",
+    "url": "https://www.rafflesgroup.co/feed/",
+    "website": "https://www.rafflesgroup.co/",
+    "topics": [
+      "family-offices"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": null,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "raffles-family-office",
+      "publisherId": "raffles-family-office",
+      "name": "Raffles Family Office",
+      "url": "https://www.rafflesgroup.co/feed/",
+      "checkedAt": "2026-11-01T05:34:59.914Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-26T06:49:26.000Z",
+      "samples": [
+        {
+          "headline": "Market Roundup – Oct-16",
+          "url": "https://www.rafflesgroup.co/market-roundup-2026-oct-16/",
+          "publishedAt": "2026-10-26T06:49:26.000Z"
+        },
+        {
+          "headline": "Raffles Family Office and Rwanda Development Board Partner to Mobilise Private Investment",
+          "url": "https://www.rafflesgroup.co/raffles-family-office-press-release-2026-10-26/",
+          "publishedAt": "2026-10-26T04:59:16.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tolleson-wealth",
+    "publisherId": "tolleson-wealth",
+    "name": "Tolleson Wealth Management",
+    "url": "https://www.tollesonwealth.com/feed/",
+    "website": "https://www.tollesonwealth.com/",
+    "topics": [
+      "family-offices"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": null,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "tolleson-wealth",
+      "publisherId": "tolleson-wealth",
+      "name": "Tolleson Wealth Management",
+      "url": "https://www.tollesonwealth.com/feed/",
+      "checkedAt": "2026-11-01T05:34:59.914Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-10-21T13:21:55.000Z",
+      "samples": [
+        {
+          "headline": "When Health Decisions Affect the Whole Family",
+          "url": "https://www.tollesonwealth.com/insights-and-news/when-health-decisions-affect-the-whole-family/",
+          "publishedAt": "2026-10-21T13:21:55.000Z"
+        },
+        {
+          "headline": "Tolleson Recognized as a D Magazine Top Wealth Manager for 12 Consecutive",
+          "url": "https://www.tollesonwealth.com/insights-and-news/tolleson-recognized-as-a-d-magazine-top-wealth-manager-for-12-consecutive-years/",
+          "publishedAt": "2026-10-08T15:32:54.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "deutsche-bundesbank",
+    "publisherId": "deutsche-bundesbank",
+    "name": "Deutsche Bundesbank",
+    "url": "https://www.bundesbank.de/service/rss/en/633306/feed.rss",
+    "website": "https://www.bundesbank.de/en/homepage/rss",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 5071,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "deutsche-bundesbank",
+      "publisherId": "deutsche-bundesbank",
+      "name": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/service/rss/en/633306/feed.rss",
+      "checkedAt": "2026-11-01T05:34:59.914Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T09:15:00.000Z",
+      "samples": [
+        {
+          "headline": "Announcement of auction – 3-months Bills of the European Stability Mechanism (ESM)",
+          "url": "https://www.bundesbank.de/en/press/press-releases/esm/announcement-of-auction-3-months-bills-of-the-european-stability-mechanism-esm--1013602",
+          "publishedAt": "2026-10-30T09:15:00.000Z"
+        },
+        {
+          "headline": "Invitation to bid – Federal Treasury discount paper (Bubills)",
+          "url": "https://www.bundesbank.de/en/press/press-releases/federal-securities/invitation-to-bid-federal-treasury-discount-paper-bubills--1013596",
+          "publishedAt": "2026-10-30T08:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bank-of-canada",
+    "publisherId": "bank-of-canada",
+    "name": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+    "website": "https://www.bankofcanada.ca/rss-feeds/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 6352,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "bank-of-canada",
+      "publisherId": "bank-of-canada",
+      "name": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+      "checkedAt": "2026-11-01T05:34:59.915Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 7,
+      "latest": "2026-10-28T09:47:20.000Z",
+      "samples": [
+        {
+          "headline": "Bank of Canada raises the policy rate by 25 basis points to",
+          "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+          "publishedAt": "2026-10-28T09:47:20.000Z"
+        },
+        {
+          "headline": "Bank of Canada Board launches process to fill external Deputy Governor position",
+          "url": "https://www.bankofcanada.ca/2026/09/bank-canada-board-launches-process-fill-external-deputy-governor-position/",
+          "publishedAt": "2026-09-10T11:00:09.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "swiss-national-bank",
+    "publisherId": "swiss-national-bank",
+    "name": "Swiss National Bank",
+    "url": "https://www.snb.ch/public/rss/en/news",
+    "website": "https://www.snb.ch/en/services-events/digital-services/rss-calendar-feeds",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Switzerland",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 16553,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "swiss-national-bank",
+      "publisherId": "swiss-national-bank",
+      "name": "Swiss National Bank",
+      "url": "https://www.snb.ch/public/rss/en/news",
+      "checkedAt": "2026-11-01T05:34:59.915Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T08:00:00.000Z",
+      "samples": [
+        {
+          "headline": "2026-10-30 - Data portal - SNB balance sheet items end of September",
+          "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/10/statpub_news_20261030_c",
+          "publishedAt": "2026-10-30T08:00:00.000Z"
+        },
+        {
+          "headline": "2026-10-30 - Data portal - IMF SDDS Plus, 30 October 2026",
+          "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/10/statpub_news_20261030_sddsplus",
+          "publishedAt": "2026-10-30T08:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-hm-revenue-and-customs",
+    "publisherId": "uk-hm-revenue-and-customs",
+    "name": "UK HM Revenue and Customs",
+    "url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+    "website": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "uk-hm-revenue-and-customs",
+      "publisherId": "uk-hm-revenue-and-customs",
+      "name": "UK HM Revenue and Customs",
+      "url": "https://www.gov.uk/government/organisations/hm-revenue-customs.atom",
+      "checkedAt": "2026-11-01T05:34:59.915Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T16:04:07.000Z",
+      "samples": [
+        {
+          "headline": "Accredited official statistics: UK overseas trade in goods statistics: September 2026",
+          "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-september-2026",
+          "publishedAt": "2026-10-30T16:04:07.000Z"
+        },
+        {
+          "headline": "Corporate report: Enterprise Customer Relationship Management Programme Summary Business Case",
+          "url": "https://www.gov.uk/government/publications/enterprise-customer-relationship-management-programme-summary-business-case",
+          "publishedAt": "2026-10-30T15:45:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "destatis",
+    "publisherId": "destatis",
+    "name": "Destatis",
+    "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
+    "website": "https://www.destatis.de/DE/Service/RSS/RSS_Einfuehrung/_inhalt.html",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 1838,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "destatis",
+      "publisherId": "destatis",
+      "name": "Destatis",
+      "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
+      "checkedAt": "2026-11-01T05:34:59.915Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T13:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Inflationsrate im Oktober 2026 voraussichtlich +2,8 %",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html",
+          "publishedAt": "2026-10-30T13:00:00.000Z"
+        },
+        {
+          "headline": "Bruttoinlandsprodukt im 3. Quartal 2026 um 0,2 % höher als im Vorquartal",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_381_811.html",
+          "publishedAt": "2026-10-30T09:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "statistics-netherlands",
+    "publisherId": "statistics-netherlands",
+    "name": "Statistics Netherlands",
+    "url": "https://www.cbs.nl/nl-nl/rss-feeds/macro-economie",
+    "website": "https://www.cbs.nl/nl-nl/rss-feeds",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Netherlands",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 4103,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "statistics-netherlands",
+      "publisherId": "statistics-netherlands",
+      "name": "Statistics Netherlands",
+      "url": "https://www.cbs.nl/nl-nl/rss-feeds/macro-economie",
+      "checkedAt": "2026-11-01T05:34:59.916Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T11:33:00.000Z",
+      "samples": [
+        {
+          "headline": "Monitor Warmtepompen en Prijsontwikkeling, 2025",
+          "url": "https://www.cbs.nl/nl-nl/maatwerk/2026/44/monitor-warmtepompen-en-prijsontwikkeling-2025",
+          "publishedAt": "2026-10-30T11:33:00.000Z"
+        },
+        {
+          "headline": "Prijsontwikkeling van warmtepompen, 2023-2025",
+          "url": "https://www.cbs.nl/nl-nl/maatwerk/2026/44/prijsontwikkeling-van-warmtepompen-2023-2025",
+          "publishedAt": "2026-10-30T11:25:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-companies-house",
+    "publisherId": "uk-companies-house",
+    "name": "UK Companies House",
+    "url": "https://www.gov.uk/government/organisations/companies-house.atom",
+    "website": "https://www.gov.uk/government/organisations/companies-house",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "uk-companies-house",
+      "publisherId": "uk-companies-house",
+      "name": "UK Companies House",
+      "url": "https://www.gov.uk/government/organisations/companies-house.atom",
+      "checkedAt": "2026-11-01T05:34:59.916Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T13:53:03.000Z",
+      "samples": [
+        {
+          "headline": "Form: Confirmation statement (CS01)",
+          "url": "https://www.gov.uk/government/publications/confirmation-statement-form-cs01-new-version",
+          "publishedAt": "2026-10-29T13:53:03.000Z"
+        },
+        {
+          "headline": "Companies House management information: identity verification July to September 2026",
+          "url": "https://www.gov.uk/government/statistical-data-sets/companies-house-management-information-identity-verification-july-to-september-2026",
+          "publishedAt": "2026-10-29T09:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-environment-food-and-rural-affairs",
+    "publisherId": "uk-department-for-environment-food-and-rural-affairs",
+    "name": "UK Department for Environment Food and Rural Affairs",
+    "url": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "uk-department-for-environment-food-and-rural-affairs",
+      "publisherId": "uk-department-for-environment-food-and-rural-affairs",
+      "name": "UK Department for Environment Food and Rural Affairs",
+      "url": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs.atom",
+      "checkedAt": "2026-11-01T05:34:59.916Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T00:01:00.000Z",
+      "samples": [
+        {
+          "headline": "Intensive farming risk assessment for your environmental permit",
+          "url": "https://www.gov.uk/guidance/intensive-farming-risk-assessment-for-your-environmental-permit",
+          "publishedAt": "2026-11-01T00:01:00.000Z"
+        },
+        {
+          "headline": "Imports, exports and EU trade of animals and animal products: topical issues",
+          "url": "https://www.gov.uk/guidance/imports-exports-and-eu-trade-of-animals-and-animal-products-topical-issues",
+          "publishedAt": "2026-10-30T15:56:26.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "norges-bank",
+    "publisherId": "norges-bank",
+    "name": "Norges Bank",
+    "url": "https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/",
+    "website": "https://www.norges-bank.no/en/rss-feeds/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 30233,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "norges-bank",
+      "publisherId": "norges-bank",
+      "name": "Norges Bank",
+      "url": "https://www.norges-bank.no/en/rss-feeds/Press-releases---Norges-Bank/",
+      "checkedAt": "2026-11-01T05:34:59.916Z",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "datedItems": 5,
+      "latest": "2026-10-30T09:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Foreign exchange transactions in November 2026",
+          "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-10-30-fx/",
+          "publishedAt": "2026-10-30T09:00:00.000Z"
+        },
+        {
+          "headline": "Foreign exchange transactions in October 2026",
+          "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-09-30-fx/",
+          "publishedAt": "2026-09-30T08:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-financial-consumer-agency-of-canada",
+    "publisherId": "canada-financial-consumer-agency-of-canada",
+    "name": "Financial Consumer Agency of Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=financialconsumeragency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Financial%20Consumer%20Agency%20of%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-financial-consumer-agency-of-canada",
+      "publisherId": "canada-financial-consumer-agency-of-canada",
+      "name": "Financial Consumer Agency of Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=financialconsumeragency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Financial%20Consumer%20Agency%20of%20Canada",
+      "checkedAt": "2026-11-01T05:35:00.180Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 4,
+      "latest": "2026-10-30T11:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Financial Literacy Month 2026 encourages Canadians to talk money and build financial",
+          "url": "https://www.canada.ca/en/financial-consumer-agency/news/2026/10/financial-literacy-month-2026-encourages-canadians-to-talk-money-and-build-financial-confidence.html",
+          "publishedAt": "2026-10-30T11:00:00.000Z"
+        },
+        {
+          "headline": "Banking fees can be hard to see and compare, FCAC review finds",
+          "url": "https://www.canada.ca/en/financial-consumer-agency/news/2026/10/banking-fees-can-be-hard-to-see-and-compare-fcac-review-finds.html",
+          "publishedAt": "2026-10-23T10:25:30.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-treasury-board-of-canada-secretariat",
+    "publisherId": "canada-treasury-board-of-canada-secretariat",
+    "name": "Treasury Board of Canada Secretariat",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=treasuryboardsecretariat&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Treasury%20Board%20of%20Canada%20Secretariat",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-treasury-board-of-canada-secretariat",
+      "publisherId": "canada-treasury-board-of-canada-secretariat",
+      "name": "Treasury Board of Canada Secretariat",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=treasuryboardsecretariat&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Treasury%20Board%20of%20Canada%20Secretariat",
+      "checkedAt": "2026-11-01T05:35:00.260Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 16,
+      "latest": "2026-10-30T11:22:39.000Z",
+      "samples": [
+        {
+          "headline": "Ministers respond to performance audit reports of the Auditor General of Canada",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/10/ministers-respond-to-performance-audit-reports-of-the-auditor-general-of-canada0.html",
+          "publishedAt": "2026-10-30T11:22:39.000Z"
+        },
+        {
+          "headline": "Ministers respond to performance audit reports of the Auditor General of Canada",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/10/ministers-respond-to-performance-audit-reports-of-the-auditor-general-of-canada.html",
+          "publishedAt": "2026-10-28T20:52:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-canada-economic-development-for-quebec-regions",
+    "publisherId": "canada-canada-economic-development-for-quebec-regions",
+    "name": "Canada Economic Development for Quebec Regions",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=economicdevelopmentquebecregions&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canada%20Economic%20Development%20for%20Quebec%20Regions",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-canada-economic-development-for-quebec-regions",
+      "publisherId": "canada-canada-economic-development-for-quebec-regions",
+      "name": "Canada Economic Development for Quebec Regions",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=economicdevelopmentquebecregions&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canada%20Economic%20Development%20for%20Quebec%20Regions",
+      "checkedAt": "2026-11-01T05:35:01.825Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 33,
+      "latest": "2026-10-30T12:58:00.000Z",
+      "samples": [
+        {
+          "headline": "Government of Canada invests in food security project led by Northern Village",
+          "url": "https://www.canada.ca/en/economic-development-quebec-regions/news/2026/10/government-of-canada-invests-in-food-security-project-led-by-northern-village-of-kuujjuaq.html",
+          "publishedAt": "2026-10-30T12:58:00.000Z"
+        },
+        {
+          "headline": "Invitation to media – The Honourable Mandy Gull-Masty to announce Government of",
+          "url": "https://www.canada.ca/en/economic-development-quebec-regions/news/2026/10/invitation-to-media--the-honourable-mandy-gull-masty-to-announce-government-of-canada-funding-for-northern-village-of-kuujjuaq.html",
+          "publishedAt": "2026-10-29T12:58:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-canadian-northern-economic-development-agency",
+    "publisherId": "canada-canadian-northern-economic-development-agency",
+    "name": "Canadian Northern Economic Development Agency",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadiannortherneconomicdevelopmentagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Northern%20Economic%20Development%20Agency",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-canadian-northern-economic-development-agency",
+      "publisherId": "canada-canadian-northern-economic-development-agency",
+      "name": "Canadian Northern Economic Development Agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadiannortherneconomicdevelopmentagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Northern%20Economic%20Development%20Agency",
+      "checkedAt": "2026-11-01T05:35:01.977Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 8,
+      "latest": "2026-10-21T16:05:49.000Z",
+      "samples": [
+        {
+          "headline": "New program to grow the Yukon’s forestry and bioenergy sector",
+          "url": "https://www.canada.ca/en/northern-economic-development/news/2026/10/new-program-to-grow-the-yukons-forestry-and-bioenergy-sector.html",
+          "publishedAt": "2026-10-21T16:05:49.000Z"
+        },
+        {
+          "headline": "The Government of Canada invests over $1.9 million to support workers and",
+          "url": "https://www.canada.ca/en/northern-economic-development/news/2026/09/the-government-of-canada-invests-over-19-million-to-support-workers-and-strengthen-businesses-in-the-yukon.html",
+          "publishedAt": "2026-09-15T16:36:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-department-of-finance-canada",
+    "publisherId": "canada-department-of-finance-canada",
+    "name": "Department of Finance Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentfinance&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Department%20of%20Finance%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-department-of-finance-canada",
+      "publisherId": "canada-department-of-finance-canada",
+      "name": "Department of Finance Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentfinance&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Department%20of%20Finance%20Canada",
+      "checkedAt": "2026-11-01T05:35:00.398Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T19:21:29.000Z",
+      "samples": [
+        {
+          "headline": "Minister Champagne to deliver economic addresses and participate in armchair discussions ahead",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/10/minister-champagne-to-deliver-economic-addresses-and-participate-in-armchair-discussions-ahead-of-budget-2026.html",
+          "publishedAt": "2026-10-30T19:21:29.000Z"
+        },
+        {
+          "headline": "Legislation passes to extend the federal fuel excise tax relief for Canadians",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/10/legislation-passes-to-extend-the-federal-fuel-excise-tax-relief-for-canadians.html",
+          "publishedAt": "2026-10-29T21:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-federal-economic-development-agency-for-southern-ontario",
+    "publisherId": "canada-federal-economic-development-agency-for-southern-ontario",
+    "name": "Federal Economic Development Agency for Southern Ontario",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=economicdevelopmentsouthernontario&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Federal%20Economic%20Development%20Agency%20for%20Southern%20Ontario",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-federal-economic-development-agency-for-southern-ontario",
+      "publisherId": "canada-federal-economic-development-agency-for-southern-ontario",
+      "name": "Federal Economic Development Agency for Southern Ontario",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=economicdevelopmentsouthernontario&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Federal%20Economic%20Development%20Agency%20for%20Southern%20Ontario",
+      "checkedAt": "2026-11-01T05:35:02.203Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-15T14:42:35.000Z",
+      "samples": [
+        {
+          "headline": "Government of Canada to support business growth, innovation and competitiveness in Eastern",
+          "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-to-support-business-growth-innovation-and-competitiveness-in-eastern-ontario.html",
+          "publishedAt": "2026-10-15T14:42:35.000Z"
+        },
+        {
+          "headline": "Ten organizations in Eastern Ontario receive support to grow, boost competitiveness, and",
+          "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+          "publishedAt": "2026-10-15T14:42:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-innovation-science-and-economic-development-canada",
+    "publisherId": "canada-innovation-science-and-economic-development-canada",
+    "name": "Innovation, Science and Economic Development Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofindustry&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Innovation,%20Science%20and%20Economic%20Development%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-innovation-science-and-economic-development-canada",
+      "publisherId": "canada-innovation-science-and-economic-development-canada",
+      "name": "Innovation, Science and Economic Development Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofindustry&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Innovation,%20Science%20and%20Economic%20Development%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.349Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T15:00:02.000Z",
+      "samples": [
+        {
+          "headline": "Canada and the European Union intensify cooperation in the area of medical",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/10/canada-and-the-european-union-intensify-cooperation-in-the-area-of-medical-countermeasures-for-preparedness-and-response-to-combat-health-emergencies.html",
+          "publishedAt": "2026-10-30T15:00:02.000Z"
+        },
+        {
+          "headline": "Minister Solomon and Executive Vice-President Virkkunen to announce new partnership at Canada–European",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/10/minister-solomon-and-executive-vice-president-virkkunen-to-announce-new-partnership-at-canadaeuropean-union-summit.html",
+          "publishedAt": "2026-10-29T14:53:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-housing-infrastructure-and-communities-canada",
+    "publisherId": "canada-housing-infrastructure-and-communities-canada",
+    "name": "Housing, Infrastructure and Communities Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=officeinfrastructure&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Housing%20Infrastructure%2c%20and%20Communities%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-housing-infrastructure-and-communities-canada",
+      "publisherId": "canada-housing-infrastructure-and-communities-canada",
+      "name": "Housing, Infrastructure and Communities Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=officeinfrastructure&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Housing%20Infrastructure%2c%20and%20Communities%20Canada",
+      "checkedAt": "2026-11-01T05:35:00.517Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T18:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Canada invests in one of the nation’s largest community and recreation centres",
+          "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/10/canada-invests-in-one-of-the-nations-largest-community-and-recreation-centres.html",
+          "publishedAt": "2026-10-30T18:30:00.000Z"
+        },
+        {
+          "headline": "Canada and Manitoba partner to build communities strong",
+          "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/10/canada-and-manitoba-partner-to-build-communities-strong.html",
+          "publishedAt": "2026-10-30T18:14:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-pacific-economic-development-canada",
+    "publisherId": "canada-pacific-economic-development-canada",
+    "name": "Pacific Economic Development Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=pacificeconomicdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Pacific%20Economic%20Development%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-pacific-economic-development-canada",
+      "publisherId": "canada-pacific-economic-development-canada",
+      "name": "Pacific Economic Development Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=pacificeconomicdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Pacific%20Economic%20Development%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.430Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 17,
+      "latest": "2026-10-28T20:00:11.000Z",
+      "samples": [
+        {
+          "headline": "Government of Canada strengthens forest sector and protects jobs in northern British",
+          "url": "https://www.canada.ca/en/pacific-economic-development/news/2026/10/government-of-canada-strengthens-forest-sector-and-protects-jobs-in-northern-british-columbia.html",
+          "publishedAt": "2026-10-28T20:00:11.000Z"
+        },
+        {
+          "headline": "PacifiCan invests in passenger rail opportunities connecting Victoria West and Langford",
+          "url": "https://www.canada.ca/en/pacific-economic-development/news/2026/09/pacifican-invests-in-passenger-rail-opportunities-connecting-victoria-west-and-langford.html",
+          "publishedAt": "2026-09-16T16:05:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-prairies-economic-development-canada",
+    "publisherId": "canada-prairies-economic-development-canada",
+    "name": "Prairies Economic Development Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=prairieseconomicdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Prairies%20Economic%20Development%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-prairies-economic-development-canada",
+      "publisherId": "canada-prairies-economic-development-canada",
+      "name": "Prairies Economic Development Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=prairieseconomicdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Prairies%20Economic%20Development%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.593Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 34,
+      "latest": "2026-10-29T13:36:29.000Z",
+      "samples": [
+        {
+          "headline": "New Training Program opens pathways to mining careers in northern Manitoba",
+          "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/10/new-training-program-opens-pathways-to-mining-careers-in-northern-manitoba.html",
+          "publishedAt": "2026-10-29T13:36:29.000Z"
+        },
+        {
+          "headline": "Government of Canada expands support for artificial intelligence adoption and commercialization in",
+          "url": "https://www.canada.ca/en/prairies-economic-development/news/2026/10/government-of-canada-expands-support-for-artificial-intelligence-adoption-and-commercialization-in-the-prairie-provinces.html",
+          "publishedAt": "2026-10-26T21:10:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "federal-reserve-bank-of-san-francisco",
+    "publisherId": "federal-reserve-bank-of-san-francisco",
+    "name": "Federal Reserve Bank of San Francisco",
+    "url": "https://www.frbsf.org/subscriptions/economic-letter-rss-feed/",
+    "website": "https://www.frbsf.org/subscriptions/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 8885,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "federal-reserve-bank-of-san-francisco",
+      "publisherId": "federal-reserve-bank-of-san-francisco",
+      "name": "Federal Reserve Bank of San Francisco",
+      "url": "https://www.frbsf.org/subscriptions/economic-letter-rss-feed/",
+      "checkedAt": "2026-11-01T05:35:02.705Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-14T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Bank Regulation Affects Monetary Policy Transmission",
+          "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/10/bank-regulation-affects-monetary-policy-transmission/",
+          "publishedAt": "2026-10-14T00:00:00.000Z"
+        },
+        {
+          "headline": "Pricing Inflation Swaps in the Japanese Bond Market",
+          "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/10/pricing-inflation-swaps-in-japanese-bond-market/",
+          "publishedAt": "2026-10-08T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-business-and-trade",
+    "publisherId": "uk-department-for-business-and-trade",
+    "name": "UK Department for Business and Trade",
+    "url": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-business-and-trade",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-business-and-trade",
+      "publisherId": "uk-department-for-business-and-trade",
+      "name": "UK Department for Business and Trade",
+      "url": "https://www.gov.uk/government/organisations/department-for-business-and-trade.atom",
+      "checkedAt": "2026-11-01T05:35:03.048Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T15:32:00.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: Military goods, software and technology undertaking template",
+          "url": "https://www.gov.uk/government/publications/military-goods-ogel-undertaking-template",
+          "publishedAt": "2026-10-30T15:32:00.000Z"
+        },
+        {
+          "headline": "Make Work Pay: draft code of practice on trade union right of",
+          "url": "https://www.gov.uk/government/consultations/make-work-pay-draft-code-of-practice-on-trade-union-right-of-access",
+          "publishedAt": "2026-10-30T09:30:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-export-finance",
+    "publisherId": "uk-export-finance",
+    "name": "UK Export Finance",
+    "url": "https://www.gov.uk/government/organisations/uk-export-finance.atom",
+    "website": "https://www.gov.uk/government/organisations/uk-export-finance",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-export-finance",
+      "publisherId": "uk-export-finance",
+      "name": "UK Export Finance",
+      "url": "https://www.gov.uk/government/organisations/uk-export-finance.atom",
+      "checkedAt": "2026-11-01T05:35:00.531Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-28T14:30:05.000Z",
+      "samples": [
+        {
+          "headline": "Correspondence: Increase of UK Export Finance cover limit for Ukraine",
+          "url": "https://www.gov.uk/government/publications/increase-of-uk-export-finance-cover-limit-for-ukraine",
+          "publishedAt": "2026-10-28T14:30:05.000Z"
+        },
+        {
+          "headline": "British exporters to be given greater access to finance as UKEF strengthens",
+          "url": "https://www.gov.uk/government/news/british-exporters-to-be-given-greater-access-to-finance-as-ukef-strengthens-support-for-ukraine",
+          "publishedAt": "2026-10-28T14:07:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-energy-security-and-net-zero",
+    "publisherId": "uk-department-for-energy-security-and-net-zero",
+    "name": "UK Department for Energy Security and Net Zero",
+    "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-energy-security-and-net-zero",
+      "publisherId": "uk-department-for-energy-security-and-net-zero",
+      "name": "UK Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "checkedAt": "2026-11-01T05:35:00.697Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T17:05:01.000Z",
+      "samples": [
+        {
+          "headline": "Notice: UK ETS Allocation Table for operators of installations",
+          "url": "https://www.gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
+          "publishedAt": "2026-10-30T17:05:01.000Z"
+        },
+        {
+          "headline": "Major undersea power cable given green light",
+          "url": "https://www.gov.uk/government/news/major-undersea-power-cable-given-green-light",
+          "publishedAt": "2026-10-30T16:32:23.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-atomic-energy-authority",
+    "publisherId": "uk-atomic-energy-authority",
+    "name": "UK Atomic Energy Authority",
+    "url": "https://www.gov.uk/government/organisations/uk-atomic-energy-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/uk-atomic-energy-authority",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-atomic-energy-authority",
+      "publisherId": "uk-atomic-energy-authority",
+      "name": "UK Atomic Energy Authority",
+      "url": "https://www.gov.uk/government/organisations/uk-atomic-energy-authority.atom",
+      "checkedAt": "2026-11-01T05:35:00.832Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 16,
+      "latest": "2026-10-26T14:36:03.000Z",
+      "samples": [
+        {
+          "headline": "Transparency data: UKAEA financial transactions statistical data from 2026 to 2027",
+          "url": "https://www.gov.uk/government/publications/ukaea-financial-transactions-statistical-data-from-2026-to-2027",
+          "publishedAt": "2026-10-26T14:36:03.000Z"
+        },
+        {
+          "headline": "Transparency data: UKAEA financial transactions statistical data from 2025 to 2026",
+          "url": "https://www.gov.uk/government/publications/ukaea-financial-transactions-statistical-data-from-2025-to-2026",
+          "publishedAt": "2026-10-26T14:33:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-national-infrastructure-and-service-transformation-authority",
+    "publisherId": "uk-national-infrastructure-and-service-transformation-authority",
+    "name": "UK National Infrastructure and Service Transformation Authority",
+    "url": "https://www.gov.uk/government/organisations/national-infrastructure-and-service-transformation-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/national-infrastructure-and-service-transformation-authority",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-national-infrastructure-and-service-transformation-authority",
+      "publisherId": "uk-national-infrastructure-and-service-transformation-authority",
+      "name": "UK National Infrastructure and Service Transformation Authority",
+      "url": "https://www.gov.uk/government/organisations/national-infrastructure-and-service-transformation-authority.atom",
+      "checkedAt": "2026-11-01T05:35:00.894Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-09-10T09:00:05.000Z",
+      "samples": [
+        {
+          "headline": "New members appointed to NISTA Expert Advisory Council",
+          "url": "https://www.gov.uk/government/news/new-members-appointed-to-nista-expert-advisory-council",
+          "publishedAt": "2026-09-10T09:00:05.000Z"
+        },
+        {
+          "headline": "Guidance: Guidelines for becoming a NISTA assurance reviewer",
+          "url": "https://www.gov.uk/government/publications/how-to-become-an-independent-assurance-reviewer",
+          "publishedAt": "2026-08-20T10:56:47.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "intellectual-property-office",
+    "publisherId": "intellectual-property-office",
+    "name": "Intellectual Property Office",
+    "url": "https://www.gov.uk/government/organisations/intellectual-property-office.atom",
+    "website": "https://www.gov.uk/government/organisations/intellectual-property-office",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "intellectual-property-office",
+      "publisherId": "intellectual-property-office",
+      "name": "Intellectual Property Office",
+      "url": "https://www.gov.uk/government/organisations/intellectual-property-office.atom",
+      "checkedAt": "2026-11-01T05:35:00.923Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T09:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Avoiding fake beauty products for businesses",
+          "url": "https://www.gov.uk/guidance/avoiding-fake-beauty-products-for-businesses",
+          "publishedAt": "2026-10-30T09:00:00.000Z"
+        },
+        {
+          "headline": "Guidance: UK-China Intellectual Property newsletter",
+          "url": "https://www.gov.uk/government/publications/china-ip-newsletter",
+          "publishedAt": "2026-10-30T03:39:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "government-property-agency",
+    "publisherId": "government-property-agency",
+    "name": "Government Property Agency",
+    "url": "https://www.gov.uk/government/organisations/government-property-agency.atom",
+    "website": "https://www.gov.uk/government/organisations/government-property-agency",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "government-property-agency",
+      "publisherId": "government-property-agency",
+      "name": "Government Property Agency",
+      "url": "https://www.gov.uk/government/organisations/government-property-agency.atom",
+      "checkedAt": "2026-11-01T05:35:01.198Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 6,
+      "latest": "2026-10-13T13:33:13.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: GPA Data Privacy Notice and Wifi Connection Privacy Notice",
+          "url": "https://www.gov.uk/government/publications/gpa-data-privacy-notice-and-wifi-connection-privacy-notice",
+          "publishedAt": "2026-10-13T13:33:13.000Z"
+        },
+        {
+          "headline": "New Director joins government department",
+          "url": "https://www.gov.uk/government/news/new-director-joins-government-department",
+          "publishedAt": "2026-10-08T08:03:32.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-debt-management-office",
+    "publisherId": "uk-debt-management-office",
+    "name": "UK Debt Management Office",
+    "url": "https://www.gov.uk/government/organisations/uk-debt-management-office.atom",
+    "website": "https://www.gov.uk/government/organisations/uk-debt-management-office",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-debt-management-office",
+      "publisherId": "uk-debt-management-office",
+      "name": "UK Debt Management Office",
+      "url": "https://www.gov.uk/government/organisations/uk-debt-management-office.atom",
+      "checkedAt": "2026-11-01T05:35:01.384Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 3,
+      "latest": "2026-09-24T14:06:47.000Z",
+      "samples": [
+        {
+          "headline": "Corporate report: National Lottery Distribution Fund Investment Account Report & Accounts 2025",
+          "url": "https://www.gov.uk/government/publications/national-lottery-distribution-fund-investment-account-report-accounts-2025-to-2026",
+          "publishedAt": "2026-09-24T14:06:47.000Z"
+        },
+        {
+          "headline": "Corporate report: National Insurance Fund Investment Account Report & Accounts 2025 to",
+          "url": "https://www.gov.uk/government/publications/national-insurance-fund-investment-account-report-accounts-2025-to-2026",
+          "publishedAt": "2026-07-15T16:30:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "department-for-the-economy-northern-ireland",
+    "publisherId": "department-for-the-economy-northern-ireland",
+    "name": "Department for the Economy (Northern Ireland)",
+    "url": "https://www.gov.uk/government/organisations/department-for-the-economy-northern-ireland.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-the-economy-northern-ireland",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "department-for-the-economy-northern-ireland",
+      "publisherId": "department-for-the-economy-northern-ireland",
+      "name": "Department for the Economy (Northern Ireland)",
+      "url": "https://www.gov.uk/government/organisations/department-for-the-economy-northern-ireland.atom",
+      "checkedAt": "2026-11-01T05:35:03.695Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 16,
+      "latest": "2026-10-28T14:51:39.000Z",
+      "samples": [
+        {
+          "headline": "Official Statistics: Further Education Sector Activity in Northern Ireland: 2021/22 to 2025/26",
+          "url": "https://www.gov.uk/government/statistics/announcements/further-education-sector-activity-in-northern-ireland-202122-to-202526",
+          "publishedAt": "2026-10-28T14:51:39.000Z"
+        },
+        {
+          "headline": "Official Statistics: Electricity Consumption and Renewable Generation in Northern Ireland: Year Ending",
+          "url": "https://www.gov.uk/government/statistics/announcements/electricity-consumption-and-renewable-generation-in-northern-ireland-year-ending-september-2026",
+          "publishedAt": "2026-10-21T13:19:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "admo-economy",
+    "publisherId": "abu-dhabi-media-office",
+    "name": "Abu Dhabi Media Office · Economy",
+    "url": "https://www.mediaoffice.abudhabi/en/economy/rss/",
+    "website": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 55195,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "admo-economy",
+      "publisherId": "abu-dhabi-media-office",
+      "name": "Abu Dhabi Media Office · Economy",
+      "url": "https://www.mediaoffice.abudhabi/en/economy/rss/",
+      "checkedAt": "2026-11-01T05:45:38.607Z",
+      "ok": true,
+      "status": 200,
+      "items": 24,
+      "datedItems": 24,
+      "latest": "2026-10-24T20:00:00.000Z",
+      "samples": [
+        {
+          "headline": "ADNOC holds 2nd Make it with ADNOC Forum to support local manufacturing",
+          "url": "https://www.mediaoffice.abudhabi/en/energy/adnoc-holds-2nd-make-it-with-adnoc-forum-to-support-local-manufacturing-and-advance-uaes-industrial-growth/",
+          "publishedAt": "2026-10-24T20:00:00.000Z"
+        },
+        {
+          "headline": "Crown Prince of Abu Dhabi reviews strategic UAE projects and investments in",
+          "url": "https://www.mediaoffice.abudhabi/en/crown-prince-news/crown-prince-of-abu-dhabi-reviews-strategic-uae-projects-and-investments-in-greece/",
+          "publishedAt": "2026-10-22T20:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bank-of-russia",
+    "publisherId": "bank-of-russia",
+    "name": "Bank of Russia",
+    "url": "https://www.cbr.ru/rss/EngRssPress",
+    "website": "https://www.cbr.ru/development/RSS/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 2566,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "bank-of-russia",
+      "publisherId": "bank-of-russia",
+      "name": "Bank of Russia",
+      "url": "https://www.cbr.ru/rss/EngRssPress",
+      "checkedAt": "2026-11-01T05:35:01.629Z",
+      "ok": true,
+      "status": 200,
+      "items": 14,
+      "datedItems": 14,
+      "latest": "2026-10-30T15:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Maintenance on Bank of Russia website (30.10.2026)",
+          "url": "https://www.cbr.ru/eng/press/PR/?file=639289695782700730SITE_ENG.htm",
+          "publishedAt": "2026-10-30T15:00:00.000Z"
+        },
+        {
+          "headline": "Bank of Russia’s decisions on macroprudential policy (28.10.2026)",
+          "url": "https://www.cbr.ru/eng/press/PR/?file=639289715406511863FINSTAB_E.htm",
+          "publishedAt": "2026-10-28T15:15:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bank-of-japan",
+    "publisherId": "bank-of-japan",
+    "name": "Bank of Japan",
+    "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+    "website": "https://www.boj.or.jp/en/tips.htm",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 5917,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "bank-of-japan",
+      "publisherId": "bank-of-japan",
+      "name": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+      "checkedAt": "2026-11-01T05:35:01.702Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T08:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method)",
+          "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261030c.pdf",
+          "publishedAt": "2026-10-30T08:00:00.000Z"
+        },
+        {
+          "headline": "Timetable and Schedule of U.S. Dollar Funds-Supplying Operations (November 2026-March 2027)",
+          "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261030b.pdf",
+          "publishedAt": "2026-10-30T08:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-atlantic-canada-opportunities-agency",
+    "publisherId": "canada-atlantic-canada-opportunities-agency",
+    "name": "Atlantic Canada Opportunities Agency",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=atlanticcanadaopportunities&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-0-23&pick=50&format=atom&atomtitle=Atlantic%20Canada%20Opportunities%20Agency",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-atlantic-canada-opportunities-agency",
+      "publisherId": "canada-atlantic-canada-opportunities-agency",
+      "name": "Atlantic Canada Opportunities Agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=atlanticcanadaopportunities&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-0-23&pick=50&format=atom&atomtitle=Atlantic%20Canada%20Opportunities%20Agency",
+      "checkedAt": "2026-11-01T05:35:01.833Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-29T13:44:58.000Z",
+      "samples": [
+        {
+          "headline": "Federal investment of $3 million strengthens businesses in northern New Brunswick",
+          "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/10/federal-investment-of-3-million-strengthens-businesses-in-northern-new-brunswick0.html",
+          "publishedAt": "2026-10-29T13:44:58.000Z"
+        },
+        {
+          "headline": "Federal investment of $3 million strengthens businesses in northern New Brunswick",
+          "url": "https://www.canada.ca/en/atlantic-canada-opportunities/news/2026/10/federal-investment-of-3-million-strengthens-businesses-in-northern-new-brunswick.html",
+          "publishedAt": "2026-10-27T17:58:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-canada-revenue-agency",
+    "publisherId": "canada-canada-revenue-agency",
+    "name": "Canada Revenue Agency",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=revenueagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canada%20Revenue%20Agency",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-canada-revenue-agency",
+      "publisherId": "canada-canada-revenue-agency",
+      "name": "Canada Revenue Agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=revenueagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canada%20Revenue%20Agency",
+      "checkedAt": "2026-11-01T05:35:01.844Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 2,
+      "latest": "2026-09-14T13:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Greater tax certainty for major investments in Canada",
+          "url": "https://www.canada.ca/en/revenue-agency/news/2026/09/greater-tax-certainty-for-major-investments-in-canada.html",
+          "publishedAt": "2026-09-14T13:00:00.000Z"
+        },
+        {
+          "headline": "The Canada Child Benefit payments increasing in 2026-2027: Nearly 81,000 families in",
+          "url": "https://www.canada.ca/en/revenue-agency/news/2026/07/the-canada-child-benefit-payments-increasing-in-2026-2027-nearly-81000-families-in-new-brunswick-benefiting-from-more-generous-payments-starting-th.html",
+          "publishedAt": "2026-07-16T21:21:09.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-canadian-international-trade-tribunal",
+    "publisherId": "canada-canadian-international-trade-tribunal",
+    "name": "Canadian International Trade Tribunal",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadianinternationaltradetribunal&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20International%20Trade%20Tribunal",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-canadian-international-trade-tribunal",
+      "publisherId": "canada-canadian-international-trade-tribunal",
+      "name": "Canadian International Trade Tribunal",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadianinternationaltradetribunal&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20International%20Trade%20Tribunal",
+      "checkedAt": "2026-11-01T05:35:01.870Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 19,
+      "latest": "2026-10-30T20:10:15.000Z",
+      "samples": [
+        {
+          "headline": "Tribunal Issues Determination of Reasonable Indication of Injury—Truck and Bus Tires from",
+          "url": "https://www.canada.ca/en/international-trade-tribunal/news/2026/10/tribunal-issues-determination-of-reasonable-indication-of-injurytruck-and-bus-tires-from-china.html",
+          "publishedAt": "2026-10-30T20:10:15.000Z"
+        },
+        {
+          "headline": "Tribunal Issues Determination of Reasonable Indication of Injury—Paperboard Cups and Containers from",
+          "url": "https://www.canada.ca/en/international-trade-tribunal/news/2026/10/tribunal-issues-determination-of-reasonable-indication-of-injurypaperboard-cups-and-containers-from-china.html",
+          "publishedAt": "2026-10-16T20:10:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-agriculture-and-agri-food-canada",
+    "publisherId": "canada-agriculture-and-agri-food-canada",
+    "name": "Agriculture and Agri-Food Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=agricultureagrifood&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Agriculture%20and%20Agri-Food%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-agriculture-and-agri-food-canada",
+      "publisherId": "canada-agriculture-and-agri-food-canada",
+      "name": "Agriculture and Agri-Food Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=agricultureagrifood&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Agriculture%20and%20Agri-Food%20Canada",
+      "checkedAt": "2026-11-01T05:35:01.908Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T16:05:30.000Z",
+      "samples": [
+        {
+          "headline": "Government of Canada invests $750 million in domestic year-round food production to",
+          "url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/10/government-of-canada-invests-750-million-in-domestic-year-round-food-production-to-improve-access-to-fruits-and-vegetables.html",
+          "publishedAt": "2026-10-30T16:05:30.000Z"
+        },
+        {
+          "headline": "New resources available for farm succession planning on Prince Edward Island",
+          "url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/10/new-resources-available-for-farm-succession-planning-on-prince-edward-island.html",
+          "publishedAt": "2026-10-30T14:34:33.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-canadian-nuclear-safety-commission",
+    "publisherId": "canada-canadian-nuclear-safety-commission",
+    "name": "Canadian Nuclear Safety Commission",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadiannuclearsafetycommission&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Nuclear%20Safety%20Commission",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-canadian-nuclear-safety-commission",
+      "publisherId": "canada-canadian-nuclear-safety-commission",
+      "name": "Canadian Nuclear Safety Commission",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=canadiannuclearsafetycommission&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Nuclear%20Safety%20Commission",
+      "checkedAt": "2026-11-01T05:35:01.970Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 4,
+      "latest": "2026-10-28T13:17:00.000Z",
+      "samples": [
+        {
+          "headline": "Public hearing: Licence renewal application for Cameco Port Hope Conversion Facility",
+          "url": "https://www.canada.ca/en/nuclear-safety-commission/news/2026/10/public-hearing-licence-renewal-application-for-cameco-port-hope-conversion-facility.html",
+          "publishedAt": "2026-10-28T13:17:00.000Z"
+        },
+        {
+          "headline": "Public hearing on Pickering Nuclear Generating Station and Waste Management Facility",
+          "url": "https://www.canada.ca/en/nuclear-safety-commission/news/2026/10/public-hearing-on-pickering-nuclear-generating-station-and-waste-management-facility.html",
+          "publishedAt": "2026-10-01T18:27:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-competition-bureau-canada",
+    "publisherId": "canada-competition-bureau-canada",
+    "name": "Competition Bureau Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=competitionbureau&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Competition%20Bureau%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-competition-bureau-canada",
+      "publisherId": "canada-competition-bureau-canada",
+      "name": "Competition Bureau Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=competitionbureau&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Competition%20Bureau%20Canada",
+      "checkedAt": "2026-11-01T05:35:01.985Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 19,
+      "latest": "2026-10-29T13:56:58.000Z",
+      "samples": [
+        {
+          "headline": "Competition Bureau calls on provinces and territories to limit the widespread use",
+          "url": "https://www.canada.ca/en/competition-bureau/news/2026/10/competition-bureau-calls-on-provinces-and-territories-to-limit-the-widespread-use-of-non-competes.html",
+          "publishedAt": "2026-10-29T13:56:58.000Z"
+        },
+        {
+          "headline": "Statement from the Interim Commissioner of Competition following the Competition Tribunal’s ruling",
+          "url": "https://www.canada.ca/en/competition-bureau/news/2026/10/statement-from-the-interim-commissioner-of-competition-following-the-competition-tribunals-ruling-in-the-rogers-deceptive-marketing-case.html",
+          "publishedAt": "2026-10-29T00:21:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-canadian-space-agency",
+    "publisherId": "canada-canadian-space-agency",
+    "name": "Canadian Space Agency",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=spaceagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Space%20Agency",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-canadian-space-agency",
+      "publisherId": "canada-canadian-space-agency",
+      "name": "Canadian Space Agency",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=spaceagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canadian%20Space%20Agency",
+      "checkedAt": "2026-11-01T05:35:01.992Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 17,
+      "latest": "2026-10-30T13:51:59.000Z",
+      "samples": [
+        {
+          "headline": "A first spacewalk in the books for Canadian Space Agency astronaut Joshua",
+          "url": "https://www.canada.ca/en/space-agency/news/2026/10/a-first-spacewalk-in-the-books-for-canadian-space-agency-astronaut-joshua-kutryk.html",
+          "publishedAt": "2026-10-30T13:51:59.000Z"
+        },
+        {
+          "headline": "Space-to-Earth connection: Minister Olszewski joins CSA astronauts to discuss Kutryk’s first spacewalk",
+          "url": "https://www.canada.ca/en/space-agency/news/2026/10/space-to-earth-connection-minister-olszewski-joins-csa-astronauts-to-discuss-kutryks-first-spacewalk.html",
+          "publishedAt": "2026-10-28T13:15:34.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-employment-and-social-development-canada",
+    "publisherId": "canada-employment-and-social-development-canada",
+    "name": "Employment and Social Development Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofemploymentandsocialdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Employment%20and%20Social%20Development%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-employment-and-social-development-canada",
+      "publisherId": "canada-employment-and-social-development-canada",
+      "name": "Employment and Social Development Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofemploymentandsocialdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Employment%20and%20Social%20Development%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.014Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T14:29:48.000Z",
+      "samples": [
+        {
+          "headline": "Government of Canada tables the 2026 Report of the National Advisory Council",
+          "url": "https://www.canada.ca/en/employment-social-development/news/2026/10/government-of-canada-tables-the-2026-report-of-the-national-advisory-council-on-poverty-and-announces-council-appointments-and-reappointments.html",
+          "publishedAt": "2026-10-30T14:29:48.000Z"
+        },
+        {
+          "headline": "National Advisory Council on Poverty – Membership Updates",
+          "url": "https://www.canada.ca/en/employment-social-development/news/2026/10/national-advisory-council-on-poverty--membership-updates.html",
+          "publishedAt": "2026-10-30T14:04:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-environment-and-climate-change-canada",
+    "publisherId": "canada-environment-and-climate-change-canada",
+    "name": "Environment and Climate Change Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftheenvironment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Environment%20and%20Climate%20Change%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-environment-and-climate-change-canada",
+      "publisherId": "canada-environment-and-climate-change-canada",
+      "name": "Environment and Climate Change Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftheenvironment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Environment%20and%20Climate%20Change%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.086Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T19:02:33.000Z",
+      "samples": [
+        {
+          "headline": "Government of Canada to hold a technical briefing on Canada’s priorities, objectives,",
+          "url": "https://www.canada.ca/en/environment-climate-change/news/2026/10/government-of-canada-to-hold-a-technical-briefing-on-canadas-priorities-objectives-and-planned-activities-for-cop31.html",
+          "publishedAt": "2026-10-30T19:02:33.000Z"
+        },
+        {
+          "headline": "Mark’s Auto Air Conditioning & Car Accessories Ltd. fined $25,000 for violating",
+          "url": "https://www.canada.ca/en/environment-climate-change/news/2026/10/marks-auto-air-conditioning--car-accessories-ltd-fined-25000-for-violating-the-canadian-environmental-protection-act-1999.html",
+          "publishedAt": "2026-10-28T10:57:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-fednor",
+    "publisherId": "canada-fednor",
+    "name": "FedNor",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=fednor&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=FedNor",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-fednor",
+      "publisherId": "canada-fednor",
+      "name": "FedNor",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=fednor&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=FedNor",
+      "checkedAt": "2026-11-01T05:35:02.114Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 25,
+      "latest": "2026-10-30T16:18:23.000Z",
+      "samples": [
+        {
+          "headline": "Government of Canada invests $4.5 million to support the growth and evolution",
+          "url": "https://www.canada.ca/en/fednor/news/2026/10/government-of-canada-invests-45-million-to-support-the-growth-and-evolution-of-norcats-underground-innovation-centre.html",
+          "publishedAt": "2026-10-30T16:18:23.000Z"
+        },
+        {
+          "headline": "MP Lapointe to make a significant FedNor announcement to enhance Greater Sudbury’s",
+          "url": "https://www.canada.ca/en/fednor/news/2026/10/mp-lapointe-to-make-a-significant-fednor-announcement-to-enhance-greater-sudburys-participation-in-canadas-defence-sector.html",
+          "publishedAt": "2026-10-29T13:54:30.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-global-affairs-canada",
+    "publisherId": "canada-global-affairs-canada",
+    "name": "Global Affairs Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofforeignaffairstradeanddevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Global%20Affairs%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-global-affairs-canada",
+      "publisherId": "canada-global-affairs-canada",
+      "name": "Global Affairs Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofforeignaffairstradeanddevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Global%20Affairs%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.137Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T22:49:22.000Z",
+      "samples": [
+        {
+          "headline": "Minister Anand meets with Mexico’s Secretary of Foreign Affairs",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/10/minister-anand-meets-with-mexicos-secretary-of-foreign-affairs.html",
+          "publishedAt": "2026-10-31T22:49:22.000Z"
+        },
+        {
+          "headline": "Minister Sidhu and EU Commissioner for Trade and Economic Security welcome conclusion",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/10/minister-sidhu-and-eu-commissioner-for-trade-and-economic-security-welcome-conclusion-of-canada-eu-digital-trade-agreement-negotiations.html",
+          "publishedAt": "2026-10-31T20:46:49.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-impact-assessment-agency-of-canada",
+    "publisherId": "canada-impact-assessment-agency-of-canada",
+    "name": "Impact Assessment Agency of Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=impactassessmentagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Impact%20Assessment%20Agency%20of%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-impact-assessment-agency-of-canada",
+      "publisherId": "canada-impact-assessment-agency-of-canada",
+      "name": "Impact Assessment Agency of Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=impactassessmentagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Impact%20Assessment%20Agency%20of%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.367Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 7,
+      "latest": "2026-10-09T18:45:55.000Z",
+      "samples": [
+        {
+          "headline": "Newfoundland and Labrador and Canada sign co-operation agreement to accelerate project assessments",
+          "url": "https://www.canada.ca/en/impact-assessment-agency/news/2026/09/newfoundland-and-labrador-and-canada-sign-co-operation-agreement-to-accelerate-project-assessments.html",
+          "publishedAt": "2026-10-09T18:45:55.000Z"
+        },
+        {
+          "headline": "Major Milestone Completed",
+          "url": "https://www.canada.ca/en/impact-assessment-agency/news/2026/09/major-milestone-completed.html",
+          "publishedAt": "2026-09-21T15:36:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-public-services-and-procurement-canada",
+    "publisherId": "canada-public-services-and-procurement-canada",
+    "name": "Public Services and Procurement Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofpublicworksandgovernmentservices&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Public%20Services%20and%20Procurement%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-public-services-and-procurement-canada",
+      "publisherId": "canada-public-services-and-procurement-canada",
+      "name": "Public Services and Procurement Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofpublicworksandgovernmentservices&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Public%20Services%20and%20Procurement%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.687Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T13:06:29.000Z",
+      "samples": [
+        {
+          "headline": "Government of Canada advances major infrastructure project to strengthen transportation safety, science",
+          "url": "https://www.canada.ca/en/public-services-procurement/news/2026/10/government-of-canada-advances-major-infrastructure-project-to-strengthen-transportation-safety-science-and-security.html",
+          "publishedAt": "2026-10-30T13:06:29.000Z"
+        },
+        {
+          "headline": "Government of Canada to mark major milestone for Laboratories Canada facility in",
+          "url": "https://www.canada.ca/en/public-services-procurement/news/2026/10/government-of-canada-to-mark-major-milestone-for-laboratories-canada-facility-in-ottawa.html",
+          "publishedAt": "2026-10-28T15:00:55.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-natural-resources-canada",
+    "publisherId": "canada-natural-resources-canada",
+    "name": "Natural Resources Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=naturalresourcescanada&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Natural%20Resources%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-natural-resources-canada",
+      "publisherId": "canada-natural-resources-canada",
+      "name": "Natural Resources Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=naturalresourcescanada&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Natural%20Resources%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.702Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-28T17:00:32.000Z",
+      "samples": [
+        {
+          "headline": "Canada invests to unlock lithium potential and improve connectivity and industry in",
+          "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/10/canada-invests-to-unlock-lithium-potential-and-improve-connectivity-and-industry-in-northern-quebec.html",
+          "publishedAt": "2026-10-28T17:00:32.000Z"
+        },
+        {
+          "headline": "Minister Hodgson Meets with Türkiye's Minister of Energy and Natural Resources, Alparslan",
+          "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/10/minister-hodgson-meets-with-turkiyes-minister-of-energy-and-natural-resources-alparslan-bayraktar.html",
+          "publishedAt": "2026-10-23T18:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "canada-transport-canada",
+    "publisherId": "canada-transport-canada",
+    "name": "Transport Canada",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftransport&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Transport%20Canada",
+    "website": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 351,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "canada-transport-canada",
+      "publisherId": "canada-transport-canada",
+      "name": "Transport Canada",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftransport&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Transport%20Canada",
+      "checkedAt": "2026-11-01T05:35:02.705Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T19:49:47.000Z",
+      "samples": [
+        {
+          "headline": "Roberts Bank Terminal 2 listed as a project of national interest to",
+          "url": "https://www.canada.ca/en/transport-canada/news/2026/10/roberts-bank-terminal-2-listed-as-a-project-of-national-interest-to-strengthen-canadas-trade-sovereignty.html",
+          "publishedAt": "2026-10-30T19:49:47.000Z"
+        },
+        {
+          "headline": "Canada launches new task force to make trade faster, simpler and more",
+          "url": "https://www.canada.ca/en/transport-canada/news/2026/10/canada-launches-new-task-force-to-make-trade-faster-simpler-and-more-efficient.html",
+          "publishedAt": "2026-10-30T18:30:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "planning-inspectorate",
+    "publisherId": "planning-inspectorate",
+    "name": "Planning Inspectorate",
+    "url": "https://www.gov.uk/government/organisations/planning-inspectorate.atom",
+    "website": "https://www.gov.uk/government/organisations/planning-inspectorate",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "planning-inspectorate",
+      "publisherId": "planning-inspectorate",
+      "name": "Planning Inspectorate",
+      "url": "https://www.gov.uk/government/organisations/planning-inspectorate.atom",
+      "checkedAt": "2026-11-01T05:35:02.754Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T16:02:39.000Z",
+      "samples": [
+        {
+          "headline": "Sea Link development consent decision announced",
+          "url": "https://www.gov.uk/government/news/sea-link-development-consent-decision-announced",
+          "publishedAt": "2026-10-30T16:02:39.000Z"
+        },
+        {
+          "headline": "Common land notices and decisions published in 2023, 2024, 2025 and 2026",
+          "url": "https://www.gov.uk/guidance/common-land-notices-and-decisions-published-in-2023-2024-and-2025",
+          "publishedAt": "2026-10-30T11:36:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "federal-reserve-bank-of-dallas",
+    "publisherId": "federal-reserve-bank-of-dallas",
+    "name": "Federal Reserve Bank of Dallas",
+    "url": "https://www.dallasfed.org/rss/dallasfed.xml",
+    "website": "https://www.dallasfed.org/rss.htm",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 10772,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "federal-reserve-bank-of-dallas",
+      "publisherId": "federal-reserve-bank-of-dallas",
+      "name": "Federal Reserve Bank of Dallas",
+      "url": "https://www.dallasfed.org/rss/dallasfed.xml",
+      "checkedAt": "2026-11-01T05:35:02.755Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T22:48:00.000Z",
+      "samples": [
+        {
+          "headline": "Shortages of Critical Goods in a Global Economy",
+          "url": "https://www.dallasfed.org/research/papers/2026/wp2637",
+          "publishedAt": "2026-10-30T22:48:00.000Z"
+        },
+        {
+          "headline": "Endogenous Rigidities and Capital Misallocation: Evidence from Containerships",
+          "url": "https://www.dallasfed.org/research/papers/2026/wp2636",
+          "publishedAt": "2026-10-30T22:20:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "financial-stability-board",
+    "publisherId": "financial-stability-board",
+    "name": "Financial Stability Board",
+    "url": "https://www.fsb.org/feed/",
+    "website": "https://www.fsb.org/feed/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 10952,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "financial-stability-board",
+      "publisherId": "financial-stability-board",
+      "name": "Financial Stability Board",
+      "url": "https://www.fsb.org/feed/",
+      "checkedAt": "2026-11-01T05:35:02.843Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T15:08:42.000Z",
+      "samples": [
+        {
+          "headline": "Strengthening the crisis-preparedness community in an interconnected world",
+          "url": "https://www.fsb.org/2026/10/strengthening-the-crisis-preparedness-community-in-an-interconnected-world/",
+          "publishedAt": "2026-10-29T15:08:42.000Z"
+        },
+        {
+          "headline": "FSB Regional Consultative Group for Sub-Saharan Africa meets in Maseru",
+          "url": "https://www.fsb.org/2026/10/fsb-regional-consultative-group-for-sub-saharan-africa-meets-in-maseru/",
+          "publishedAt": "2026-10-24T11:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "federal-reserve-bank-of-atlanta",
+    "publisherId": "federal-reserve-bank-of-atlanta",
+    "name": "Federal Reserve Bank of Atlanta",
+    "url": "https://www.atlantafed.org/rss/Headlines",
+    "website": "https://www.atlantafed.org/RSS",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 13119,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "federal-reserve-bank-of-atlanta",
+      "publisherId": "federal-reserve-bank-of-atlanta",
+      "name": "Federal Reserve Bank of Atlanta",
+      "url": "https://www.atlantafed.org/rss/Headlines",
+      "checkedAt": "2026-11-01T05:35:03.006Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-09-30T16:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Declining Birth Rates in the US: It's Not Only about Preferences",
+          "url": "https://www.atlantafed.org/research-and-data/publications/policy-hub-papers/2026/09/30/08-declining-birth-rates-in-us-its-not-only-about-preferences",
+          "publishedAt": "2026-09-30T16:00:00.000Z"
+        },
+        {
+          "headline": "What Happened to Workers Who Joined the Last Tech Boom?",
+          "url": "https://www.atlantafed.org/research-and-data/publications/policy-hub-macroblog/2026/09/29/what-happened-to-workers-who-joined-last-tech-boom",
+          "publishedAt": "2026-09-29T15:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "czech-national-bank",
+    "publisherId": "czech-national-bank",
+    "name": "Czech National Bank",
+    "url": "https://www.cnb.cz/en/.content/rss-feed/rss-feed_tz.xml",
+    "website": "https://www.cnb.cz/en/general/rss/index.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 15490,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "czech-national-bank",
+      "publisherId": "czech-national-bank",
+      "name": "Czech National Bank",
+      "url": "https://www.cnb.cz/en/.content/rss-feed/rss-feed_tz.xml",
+      "checkedAt": "2026-11-01T05:35:03.008Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-26T07:35:00.000Z",
+      "samples": [
+        {
+          "headline": "Two CNB experts take up IMF posts",
+          "url": "http://www.cnb.cz/en/cnb-news/press-releases/Two-CNB-experts-take-up-IMF-posts/",
+          "publishedAt": "2026-10-26T07:35:00.000Z"
+        },
+        {
+          "headline": "MiCA: Three months after the transitional period for crypto-asset service providers ends,",
+          "url": "http://www.cnb.cz/en/cnb-news/press-releases/MiCA-Three-months-after-the-transitional-period-for-crypto-asset-service-providers-ends-new-applications-are-up-but-the-risks-of-investing-in-crypto-assets-remain/",
+          "publishedAt": "2026-10-19T08:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "central-bank-of-ireland",
+    "publisherId": "central-bank-of-ireland",
+    "name": "Central Bank of Ireland",
+    "url": "https://www.centralbank.ie/feeds/news-media-feed",
+    "website": "https://www.centralbank.ie/fns/rss-feeds",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 20747,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "central-bank-of-ireland",
+      "publisherId": "central-bank-of-ireland",
+      "name": "Central Bank of Ireland",
+      "url": "https://www.centralbank.ie/feeds/news-media-feed",
+      "checkedAt": "2026-11-01T05:35:03.008Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 23,
+      "latest": "2026-10-30T10:44:39.000Z",
+      "samples": [
+        {
+          "headline": "No change to the policy rate and reflections on the IMF Global",
+          "url": "https://www.centralbank.ie/news/article/blog-no-change-to-the-policy-rate-and-reflections-on-the-imf-global-meetings-30-october-2026",
+          "publishedAt": "2026-10-30T10:44:39.000Z"
+        },
+        {
+          "headline": "Moving the Dial on Customer Experience — Opening Remarks by Director of",
+          "url": "https://www.centralbank.ie/news/article/speech-remarks-by-patricia-dunne-at-central-bank-seminar-23-october-2026",
+          "publishedAt": "2026-10-23T12:00:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "german-bmz",
+    "publisherId": "german-bmz",
+    "name": "German BMZ",
+    "url": "https://www.bmz.de/en/feed.rss",
+    "website": "https://www.bmz.de/en/services/rss-feeds",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9356,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "german-bmz",
+      "publisherId": "german-bmz",
+      "name": "German BMZ",
+      "url": "https://www.bmz.de/en/feed.rss",
+      "checkedAt": "2026-11-01T05:35:03.020Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 5,
+      "latest": "2026-10-26T13:00:00.000Z",
+      "samples": [
+        {
+          "headline": "UN Biodiversity Conference: Germany mobilises private funding for global protection of our",
+          "url": "https://www.bmz.de/en/news/press-releases/un-biodiversity-conference-330324",
+          "publishedAt": "2026-10-26T13:00:00.000Z"
+        },
+        {
+          "headline": "Center for International Forestry Research Opens European Office in Bonn – Strengthening",
+          "url": "https://www.bmz.de/en/news/press-releases/cifor-opens-european-office-bonn-329540",
+          "publishedAt": "2026-10-15T15:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-competition-and-markets-authority",
+    "publisherId": "uk-competition-and-markets-authority",
+    "name": "UK Competition and Markets Authority",
+    "url": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-competition-and-markets-authority",
+      "publisherId": "uk-competition-and-markets-authority",
+      "name": "UK Competition and Markets Authority",
+      "url": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
+      "checkedAt": "2026-11-01T05:35:03.021Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T12:06:12.000Z",
+      "samples": [
+        {
+          "headline": "Suspected abuse of a dominant position in relation to Meta’s commercial terms",
+          "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-in-relation-to-metas-commercial-terms",
+          "publishedAt": "2026-10-30T12:06:12.000Z"
+        },
+        {
+          "headline": "CMA opens investigation into Meta’s commercial terms",
+          "url": "https://www.gov.uk/government/news/cma-opens-investigation-into-metas-commercial-terms--2",
+          "publishedAt": "2026-10-30T12:05:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-science-innovation-and-technology",
+    "publisherId": "uk-department-for-science-innovation-and-technology",
+    "name": "UK Department for Science Innovation and Technology",
+    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-science-innovation-and-technology",
+      "publisherId": "uk-department-for-science-innovation-and-technology",
+      "name": "UK Department for Science Innovation and Technology",
+      "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
+      "checkedAt": "2026-11-01T05:35:03.048Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T16:41:56.000Z",
+      "samples": [
+        {
+          "headline": "Research: Artificial Intelligence sector study 2025",
+          "url": "https://www.gov.uk/government/publications/artificial-intelligence-sector-study-2025",
+          "publishedAt": "2026-10-29T16:41:56.000Z"
+        },
+        {
+          "headline": "Transparency data: DSIT: spending over £500, June 2026",
+          "url": "https://www.gov.uk/government/publications/dsit-spending-over-500-june-2026",
+          "publishedAt": "2026-10-29T16:00:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-insolvency-service",
+    "publisherId": "uk-insolvency-service",
+    "name": "UK Insolvency Service",
+    "url": "https://www.gov.uk/government/organisations/insolvency-service.atom",
+    "website": "https://www.gov.uk/government/organisations/insolvency-service",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-insolvency-service",
+      "publisherId": "uk-insolvency-service",
+      "name": "UK Insolvency Service",
+      "url": "https://www.gov.uk/government/organisations/insolvency-service.atom",
+      "checkedAt": "2026-11-01T05:35:03.068Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-28T18:06:31.000Z",
+      "samples": [
+        {
+          "headline": "Accredited official statistics: Individual insolvencies, May 2027",
+          "url": "https://www.gov.uk/government/statistics/announcements/individual-insolvencies-may-2027",
+          "publishedAt": "2026-10-28T18:06:31.000Z"
+        },
+        {
+          "headline": "Accredited official statistics: Company insolvencies, May 2027",
+          "url": "https://www.gov.uk/government/statistics/announcements/company-insolvencies-may-2027",
+          "publishedAt": "2026-10-28T18:05:18.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-transport",
+    "publisherId": "uk-department-for-transport",
+    "name": "UK Department for Transport",
+    "url": "https://www.gov.uk/government/organisations/department-for-transport.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-transport",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-transport",
+      "publisherId": "uk-department-for-transport",
+      "name": "UK Department for Transport",
+      "url": "https://www.gov.uk/government/organisations/department-for-transport.atom",
+      "checkedAt": "2026-11-01T05:35:03.069Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T22:30:00.000Z",
+      "samples": [
+        {
+          "headline": "'See it. Say it. Sorted.' marks a decade of keeping Britain's railways",
+          "url": "https://www.gov.uk/government/news/see-it-say-it-sorted-marks-a-decade-of-keeping-britains-railways-safe",
+          "publishedAt": "2026-10-31T22:30:00.000Z"
+        },
+        {
+          "headline": "Corporate report: Rail Vehicle Accessibility Regulations exemption orders: annual report 2021",
+          "url": "https://www.gov.uk/government/publications/rail-vehicle-accessibility-regulations-exemption-orders-annual-report-2021",
+          "publishedAt": "2026-10-30T09:41:18.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-ministry-of-housing-communities-and-local-government",
+    "publisherId": "uk-ministry-of-housing-communities-and-local-government",
+    "name": "UK Ministry of Housing Communities and Local Government",
+    "url": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government.atom",
+    "website": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-and-local-government",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "uk-ministry-of-housing-communities-and-local-government",
+      "publisherId": "uk-ministry-of-housing-communities-and-local-government",
+      "name": "UK Ministry of Housing Communities and Local Government",
+      "url": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government.atom",
+      "checkedAt": "2026-11-01T05:35:03.094Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T22:30:01.000Z",
+      "samples": [
+        {
+          "headline": "Faster planning decisions as new rules and AI tackle delays",
+          "url": "https://www.gov.uk/government/news/faster-planning-decisions-as-new-rules-and-ai-tackle-delays",
+          "publishedAt": "2026-10-30T22:30:01.000Z"
+        },
+        {
+          "headline": "Official Statistics: Local Council Tax support claimants as at 30 September 2026:",
+          "url": "https://www.gov.uk/government/statistics/announcements/local-council-tax-support-claimants-as-at-30-september-2026-live-table",
+          "publishedAt": "2026-10-30T17:23:20.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-department-for-work-and-pensions",
+    "publisherId": "uk-department-for-work-and-pensions",
+    "name": "UK Department for Work and Pensions",
+    "url": "https://www.gov.uk/government/organisations/department-for-work-pensions.atom",
+    "website": "https://www.gov.uk/government/organisations/department-for-work-pensions",
+    "topics": [
+      "sovereign-wealth"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-department-for-work-and-pensions",
+      "publisherId": "uk-department-for-work-and-pensions",
+      "name": "UK Department for Work and Pensions",
+      "url": "https://www.gov.uk/government/organisations/department-for-work-pensions.atom",
+      "checkedAt": "2026-11-01T05:35:03.095Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T00:01:00.000Z",
+      "samples": [
+        {
+          "headline": "Asbestos compensation injustice ended for bereaved families",
+          "url": "https://www.gov.uk/government/news/asbestos-compensation-injustice-ended-for-bereaved-families",
+          "publishedAt": "2026-10-31T00:01:00.000Z"
+        },
+        {
+          "headline": "Transparency data: DWP spending over £25,000, September 2026",
+          "url": "https://www.gov.uk/government/publications/dwp-spending-over-25000-september-2026",
+          "publishedAt": "2026-10-30T17:00:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-space-agency",
+    "publisherId": "uk-space-agency",
+    "name": "UK Space Agency",
+    "url": "https://www.gov.uk/government/organisations/uk-space-agency.atom",
+    "website": "https://www.gov.uk/government/organisations/uk-space-agency",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-space-agency",
+      "publisherId": "uk-space-agency",
+      "name": "UK Space Agency",
+      "url": "https://www.gov.uk/government/organisations/uk-space-agency.atom",
+      "checkedAt": "2026-11-01T05:35:03.133Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-28T14:12:49.000Z",
+      "samples": [
+        {
+          "headline": "How we protected the UK and space in September 2026",
+          "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-september-2026",
+          "publishedAt": "2026-10-28T14:12:49.000Z"
+        },
+        {
+          "headline": "Notice: Apply for funding: NavISP - Navigation Innovation Support Programme",
+          "url": "https://www.gov.uk/government/publications/apply-for-funding-navisp-navigation-innovation-support-programme",
+          "publishedAt": "2026-10-27T16:02:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-of-rail-and-road",
+    "publisherId": "office-of-rail-and-road",
+    "name": "Office of Rail and Road",
+    "url": "https://www.gov.uk/government/organisations/office-of-rail-and-road.atom",
+    "website": "https://www.gov.uk/government/organisations/office-of-rail-and-road",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "office-of-rail-and-road",
+      "publisherId": "office-of-rail-and-road",
+      "name": "Office of Rail and Road",
+      "url": "https://www.gov.uk/government/organisations/office-of-rail-and-road.atom",
+      "checkedAt": "2026-11-01T05:35:03.145Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T09:30:03.000Z",
+      "samples": [
+        {
+          "headline": "Accredited official statistics: Rail environment: April 2025 to March 2026",
+          "url": "https://www.gov.uk/government/statistics/rail-environment-april-2025-to-march-2026",
+          "publishedAt": "2026-10-29T09:30:03.000Z"
+        },
+        {
+          "headline": "Transparency data: ORR: workforce management information, September 2026",
+          "url": "https://www.gov.uk/government/publications/orr-workforce-management-information-september-2026",
+          "publishedAt": "2026-10-29T08:35:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "uk-research-and-innovation",
+    "publisherId": "uk-research-and-innovation",
+    "name": "UK Research and Innovation",
+    "url": "https://www.gov.uk/government/organisations/uk-research-and-innovation.atom",
+    "website": "https://www.gov.uk/government/organisations/uk-research-and-innovation",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "uk-research-and-innovation",
+      "publisherId": "uk-research-and-innovation",
+      "name": "UK Research and Innovation",
+      "url": "https://www.gov.uk/government/organisations/uk-research-and-innovation.atom",
+      "checkedAt": "2026-11-01T05:35:03.148Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 8,
+      "latest": "2026-10-13T09:32:00.000Z",
+      "samples": [
+        {
+          "headline": "Quantum firms backed to keep railways running and cut waiting lists as",
+          "url": "https://www.gov.uk/government/news/quantum-firms-backed-to-keep-railways-running-and-cut-waiting-lists-as-uk-harnesses-potential-of-future-tech",
+          "publishedAt": "2026-10-13T09:32:00.000Z"
+        },
+        {
+          "headline": "Guidance: AI Research Resource",
+          "url": "https://www.gov.uk/government/publications/ai-research-resource",
+          "publishedAt": "2026-09-28T15:02:55.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ofwat",
+    "publisherId": "ofwat",
+    "name": "Ofwat",
+    "url": "https://www.gov.uk/government/organisations/the-water-services-regulation-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/the-water-services-regulation-authority",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "ofwat",
+      "publisherId": "ofwat",
+      "name": "Ofwat",
+      "url": "https://www.gov.uk/government/organisations/the-water-services-regulation-authority.atom",
+      "checkedAt": "2026-11-01T05:35:03.214Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T12:00:52.000Z",
+      "samples": [
+        {
+          "headline": "Transparency data: Ofwat: spending over £500 Q2 August 2026",
+          "url": "https://www.gov.uk/government/publications/ofwat-spending-over-500-q2-august-2026",
+          "publishedAt": "2026-10-30T12:00:52.000Z"
+        },
+        {
+          "headline": "Transparency data: Ofwat: spending over £500 Q2 September 2026",
+          "url": "https://www.gov.uk/government/publications/ofwat-spending-over-500-q2-september-2026",
+          "publishedAt": "2026-10-30T12:00:27.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-for-national-statistics",
+    "publisherId": "office-for-national-statistics",
+    "name": "Office for National Statistics",
+    "url": "https://www.gov.uk/government/organisations/office-for-national-statistics.atom",
+    "website": "https://www.gov.uk/government/organisations/office-for-national-statistics",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "office-for-national-statistics",
+      "publisherId": "office-for-national-statistics",
+      "name": "Office for National Statistics",
+      "url": "https://www.gov.uk/government/organisations/office-for-national-statistics.atom",
+      "checkedAt": "2026-11-01T05:35:03.215Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T16:13:18.000Z",
+      "samples": [
+        {
+          "headline": "Official Statistics: Experiences of NHS healthcare services in England: 03 December 2026",
+          "url": "https://www.gov.uk/government/statistics/announcements/experiences-of-nhs-healthcare-services-in-england-03-december-2026",
+          "publishedAt": "2026-10-30T16:13:18.000Z"
+        },
+        {
+          "headline": "Official Statistics: Producer price inflation, UK: August 2027 time series",
+          "url": "https://www.gov.uk/government/statistics/announcements/producer-price-inflation-uk-august-2027-time-series",
+          "publishedAt": "2026-10-30T15:43:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nuclear-decommissioning-authority",
+    "publisherId": "nuclear-decommissioning-authority",
+    "name": "Nuclear Decommissioning Authority",
+    "url": "https://www.gov.uk/government/organisations/nuclear-decommissioning-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/nuclear-decommissioning-authority",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "nuclear-decommissioning-authority",
+      "publisherId": "nuclear-decommissioning-authority",
+      "name": "Nuclear Decommissioning Authority",
+      "url": "https://www.gov.uk/government/organisations/nuclear-decommissioning-authority.atom",
+      "checkedAt": "2026-11-01T05:35:03.216Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T09:13:55.000Z",
+      "samples": [
+        {
+          "headline": "Corporate report: NDA socio-economic report 2025 to 2026",
+          "url": "https://www.gov.uk/government/publications/nda-socio-economic-report-2025-to-2026",
+          "publishedAt": "2026-10-29T09:13:55.000Z"
+        },
+        {
+          "headline": "UK engineering firm appointed to deliver major decommissioning project at Dungeness A",
+          "url": "https://www.gov.uk/government/news/uk-engineering-firm-appointed-to-deliver-major-decommissioning-project-at-dungeness-a",
+          "publishedAt": "2026-10-28T08:15:55.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "environment-agency",
+    "publisherId": "environment-agency",
+    "name": "Environment Agency",
+    "url": "https://www.gov.uk/government/organisations/environment-agency.atom",
+    "website": "https://www.gov.uk/government/organisations/environment-agency",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "environment-agency",
+      "publisherId": "environment-agency",
+      "name": "Environment Agency",
+      "url": "https://www.gov.uk/government/organisations/environment-agency.atom",
+      "checkedAt": "2026-11-01T05:35:03.221Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T00:01:00.000Z",
+      "samples": [
+        {
+          "headline": "Request an ammonia screening assessment",
+          "url": "https://www.gov.uk/guidance/request-an-ammonia-screening-assessment",
+          "publishedAt": "2026-11-01T00:01:00.000Z"
+        },
+        {
+          "headline": "Intensive farming risk assessment for your environmental permit",
+          "url": "https://www.gov.uk/guidance/intensive-farming-risk-assessment-for-your-environmental-permit",
+          "publishedAt": "2026-11-01T00:01:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "government-actuary-s-department",
+    "publisherId": "government-actuary-s-department",
+    "name": "Government Actuary's Department",
+    "url": "https://www.gov.uk/government/organisations/government-actuarys-department.atom",
+    "website": "https://www.gov.uk/government/organisations/government-actuarys-department",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "government-actuary-s-department",
+      "publisherId": "government-actuary-s-department",
+      "name": "Government Actuary's Department",
+      "url": "https://www.gov.uk/government/organisations/government-actuarys-department.atom",
+      "checkedAt": "2026-11-01T05:35:03.235Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T16:36:57.000Z",
+      "samples": [
+        {
+          "headline": "Guidance: Budget 2026: A GAD technical bulletin",
+          "url": "https://www.gov.uk/government/publications/budget-2026-a-gad-technical-bulletin",
+          "publishedAt": "2026-10-30T16:36:57.000Z"
+        },
+        {
+          "headline": "Students tackle public policy challenges with support from GAD",
+          "url": "https://www.gov.uk/government/news/students-tackle-public-policy-challenges-with-support-from-gad",
+          "publishedAt": "2026-10-29T15:20:50.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "homes-england",
+    "publisherId": "homes-england",
+    "name": "Homes England",
+    "url": "https://www.gov.uk/government/organisations/homes-england.atom",
+    "website": "https://www.gov.uk/government/organisations/homes-england",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "homes-england",
+      "publisherId": "homes-england",
+      "name": "Homes England",
+      "url": "https://www.gov.uk/government/organisations/homes-england.atom",
+      "checkedAt": "2026-11-01T05:35:03.333Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-26T15:33:30.000Z",
+      "samples": [
+        {
+          "headline": "Transparency data: Homes England gifts and hospitality register",
+          "url": "https://www.gov.uk/government/publications/homes-england-gifts-and-hospitality-register",
+          "publishedAt": "2026-10-26T15:33:30.000Z"
+        },
+        {
+          "headline": "Guidance: How to access the Investment Management System",
+          "url": "https://www.gov.uk/government/publications/how-to-access-the-investment-management-system",
+          "publishedAt": "2026-10-23T13:34:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "national-highways",
+    "publisherId": "national-highways",
+    "name": "National Highways",
+    "url": "https://www.gov.uk/government/organisations/national-highways.atom",
+    "website": "https://www.gov.uk/government/organisations/national-highways",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "national-highways",
+      "publisherId": "national-highways",
+      "name": "National Highways",
+      "url": "https://www.gov.uk/government/organisations/national-highways.atom",
+      "checkedAt": "2026-11-01T05:35:03.467Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 3,
+      "latest": "2026-10-15T13:39:55.000Z",
+      "samples": [
+        {
+          "headline": "Corporate report: Strategic highways company framework agreement",
+          "url": "https://www.gov.uk/government/publications/strategic-highways-company-framework-agreement",
+          "publishedAt": "2026-10-15T13:39:55.000Z"
+        },
+        {
+          "headline": "Corporate report: National Highways performance report 2025 to 2026",
+          "url": "https://www.gov.uk/government/publications/national-highways-performance-report-2025-to-2026",
+          "publishedAt": "2026-07-16T15:56:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "building-digital-uk",
+    "publisherId": "building-digital-uk",
+    "name": "Building Digital UK",
+    "url": "https://www.gov.uk/government/organisations/building-digital-uk.atom",
+    "website": "https://www.gov.uk/government/organisations/building-digital-uk",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "building-digital-uk",
+      "publisherId": "building-digital-uk",
+      "name": "Building Digital UK",
+      "url": "https://www.gov.uk/government/organisations/building-digital-uk.atom",
+      "checkedAt": "2026-11-01T05:35:03.637Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-26T16:57:05.000Z",
+      "samples": [
+        {
+          "headline": "Project Gigabit framework agreement – Openreach",
+          "url": "https://www.gov.uk/guidance/project-gigabit-framework-agreement-openreach",
+          "publishedAt": "2026-10-26T16:57:05.000Z"
+        },
+        {
+          "headline": "Project Gigabit network build contract - North Dorset",
+          "url": "https://www.gov.uk/guidance/project-gigabit-network-build-contract-north-dorset",
+          "publishedAt": "2026-10-23T14:56:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "north-sea-transition-authority",
+    "publisherId": "north-sea-transition-authority",
+    "name": "North Sea Transition Authority",
+    "url": "https://www.gov.uk/government/organisations/north-sea-transition-authority.atom",
+    "website": "https://www.gov.uk/government/organisations/north-sea-transition-authority",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "north-sea-transition-authority",
+      "publisherId": "north-sea-transition-authority",
+      "name": "North Sea Transition Authority",
+      "url": "https://www.gov.uk/government/organisations/north-sea-transition-authority.atom",
+      "checkedAt": "2026-11-01T05:35:03.639Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 2,
+      "latest": "2026-10-23T16:30:25.000Z",
+      "samples": [
+        {
+          "headline": "Jackdaw gas field gets green light",
+          "url": "https://www.gov.uk/government/news/jackdaw-gas-field-gets-green-light",
+          "publishedAt": "2026-10-23T16:30:25.000Z"
+        },
+        {
+          "headline": "Corporate report: OGA/NSTA annual report and accounts, 2025 to 2026",
+          "url": "https://www.gov.uk/government/publications/ogansta-annual-report-and-accounts-2025-to-2026",
+          "publishedAt": "2026-07-24T12:58:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-for-budget-responsibility",
+    "publisherId": "office-for-budget-responsibility",
+    "name": "Office for Budget Responsibility",
+    "url": "https://www.gov.uk/government/organisations/office-for-budget-responsibility.atom",
+    "website": "https://www.gov.uk/government/organisations/office-for-budget-responsibility",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 9558,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "office-for-budget-responsibility",
+      "publisherId": "office-for-budget-responsibility",
+      "name": "Office for Budget Responsibility",
+      "url": "https://www.gov.uk/government/organisations/office-for-budget-responsibility.atom",
+      "checkedAt": "2026-11-01T05:35:03.695Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 2,
+      "latest": "2026-10-30T14:21:10.000Z",
+      "samples": [
+        {
+          "headline": "Independent report: Economic and fiscal outlook - October 2026",
+          "url": "https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook",
+          "publishedAt": "2026-10-30T14:21:10.000Z"
+        },
+        {
+          "headline": "Independent report: Fiscal risks and sustainability – July 2026",
+          "url": "https://www.gov.uk/government/publications/fiscal-risks-and-sustainability-july-2026",
+          "publishedAt": "2026-07-07T08:31:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "us-occ",
+    "publisherId": "us-occ",
+    "name": "US OCC",
+    "url": "https://www.occ.gov/rss/occ_news.xml",
+    "website": "https://www.occ.gov/rss/index-rss.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 11434,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "us-occ",
+      "publisherId": "us-occ",
+      "name": "US OCC",
+      "url": "https://www.occ.gov/rss/occ_news.xml",
+      "checkedAt": "2026-11-01T05:35:03.719Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T20:00:00.000Z",
+      "samples": [
+        {
+          "headline": "OCC Raises Concerns with California's Climate Disclosure Laws",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-95.html",
+          "publishedAt": "2026-10-29T20:00:00.000Z"
+        },
+        {
+          "headline": "Comptroller Gould Discusses Efforts to Support Community Banks",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-94.html",
+          "publishedAt": "2026-10-27T18:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "statistics-norway",
+    "publisherId": "statistics-norway",
+    "name": "Statistics Norway",
+    "url": "https://www.ssb.no/rss/?lang=en",
+    "website": "https://www.ssb.no/diverse/rss",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 11762,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "statistics-norway",
+      "publisherId": "statistics-norway",
+      "name": "Statistics Norway",
+      "url": "https://www.ssb.no/rss/?lang=en",
+      "checkedAt": "2026-11-01T05:35:03.720Z",
+      "ok": true,
+      "status": 200,
+      "items": 13,
+      "datedItems": 13,
+      "latest": "2026-10-30T07:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Means-testing of student grants against students’ income and assets",
+          "url": "https://www.ssb.no/en/utdanning/hoyere-utdanning/artikler/means-testing-of-student-grants-against-students-income-and-assets",
+          "publishedAt": "2026-10-30T07:00:00.000Z"
+        },
+        {
+          "headline": "Entrepreneurs in business enterprise sector",
+          "url": "https://www.ssb.no/en/virksomheter-foretak-og-regnskap/eierskap-og-roller/statistikk/etablerere-i-naeringslivet",
+          "publishedAt": "2026-10-30T07:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "swedish-riksbank",
+    "publisherId": "swedish-riksbank",
+    "name": "Swedish Riksbank",
+    "url": "https://www.riksbank.se/en-gb/rss/press-releases/",
+    "website": "https://www.riksbank.se/en-gb/press-and-published/subscribe-via-rss/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 16970,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "swedish-riksbank",
+      "publisherId": "swedish-riksbank",
+      "name": "Swedish Riksbank",
+      "url": "https://www.riksbank.se/en-gb/rss/press-releases/",
+      "checkedAt": "2026-11-01T05:35:03.722Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 7,
+      "latest": "2026-10-08T06:00:44.000Z",
+      "samples": [
+        {
+          "headline": "The option to redeem invalid banknotes will end on 1 July 2027",
+          "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/the-option-to-redeem-invalid-banknotes-will-end-on-1-july-2027/",
+          "publishedAt": "2026-10-08T06:00:44.000Z"
+        },
+        {
+          "headline": "Minutes of the monetary policy meeting on 23 September 2026",
+          "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/minutes-of-the-monetary-policy-meeting-on-23-september-2026/",
+          "publishedAt": "2026-09-30T07:30:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "south-african-revenue-service",
+    "publisherId": "south-african-revenue-service",
+    "name": "South African Revenue Service",
+    "url": "https://www.sars.gov.za/feed/?post_type=latest_news",
+    "website": "https://www.sars.gov.za/about/rss-feeds/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 20129,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "south-african-revenue-service",
+      "publisherId": "south-african-revenue-service",
+      "name": "South African Revenue Service",
+      "url": "https://www.sars.gov.za/feed/?post_type=latest_news",
+      "checkedAt": "2026-11-01T05:35:03.729Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T12:38:47.000Z",
+      "samples": [
+        {
+          "headline": "Legal Counsel – Interpretation and Rulings – Binding Private Rulings 421-440",
+          "url": "https://www.sars.gov.za/latest-news/legal-counsel-interpretation-and-rulings-binding-private-rulings-421-440-6/",
+          "publishedAt": "2026-10-30T12:38:47.000Z"
+        },
+        {
+          "headline": "Media release: Trade Statistics for September 2026",
+          "url": "https://www.sars.gov.za/latest-news/media-release-trade-statistics-for-september-2026/",
+          "publishedAt": "2026-10-30T12:00:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "keensight-capital",
+    "publisherId": "keensight-capital",
+    "name": "Keensight Capital",
+    "url": "https://keensight.com/feed/",
+    "website": "https://keensight.com/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 791375,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "keensight-capital",
+      "publisherId": "keensight-capital",
+      "name": "Keensight Capital",
+      "url": "https://keensight.com/feed/",
+      "checkedAt": "2026-11-01T05:37:08.159Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 9,
+      "latest": "2026-10-13T08:00:55.000Z",
+      "samples": [
+        {
+          "headline": "Bedfont Scientific strengthens its presence in the United States with the acquisition",
+          "url": "https://keensight.com/bedfont-scientific-strengthens-its-presence-in-the-united-states-with-the-acquisition-of-its-exclusive-distributor-covita/",
+          "publishedAt": "2026-10-13T08:00:55.000Z"
+        },
+        {
+          "headline": "Nomios expands into Iberia with the acquisition of Portuguese cybersecurity specialist Orbcom",
+          "url": "https://keensight.com/nomios-expands-into-iberia-with-the-acquisition-of-portuguese-cybersecurity-specialist-orbcom/",
+          "publishedAt": "2026-09-24T07:30:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bank-of-korea",
+    "publisherId": "bank-of-korea",
+    "name": "Bank of Korea",
+    "url": "https://www.bok.or.kr/eng/bbs/E0000634/news.rss?menuNo=400069",
+    "website": "https://www.bok.or.kr/static/view/eng/popup/rss_popup.html",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": null,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "bank-of-korea",
+      "publisherId": "bank-of-korea",
+      "name": "Bank of Korea",
+      "url": "https://www.bok.or.kr/eng/bbs/E0000634/news.rss?menuNo=400069",
+      "checkedAt": "2026-11-01T05:35:03.767Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-29T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Monetary Policy Board's policy-setting meeting dates for 2027",
+          "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400069&nttId=11066076",
+          "publishedAt": "2026-10-29T05:00:00.000Z"
+        },
+        {
+          "headline": "Interest Rates (Sep 2026)",
+          "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400069&nttId=11066055",
+          "publishedAt": "2026-10-29T03:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "european-banking-authority",
+    "publisherId": "european-banking-authority",
+    "name": "European Banking Authority",
+    "url": "https://www.eba.europa.eu/news-press/news/rss.xml",
+    "website": "https://www.eba.europa.eu/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": null,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "european-banking-authority",
+      "publisherId": "european-banking-authority",
+      "name": "European Banking Authority",
+      "url": "https://www.eba.europa.eu/news-press/news/rss.xml",
+      "checkedAt": "2026-11-01T05:35:03.786Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T09:46:40.000Z",
+      "samples": [
+        {
+          "headline": "The EBA advises on targeted simplifications to Taxonomy disclosures",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-advises-targeted-simplifications-taxonomy-disclosures",
+          "publishedAt": "2026-10-29T09:46:40.000Z"
+        },
+        {
+          "headline": "​The EBA appoints Kristīne Černaja-Mežmale as its new Vice-Chair",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-appoints-kristine-cernaja-mezmale-its-new-vice-chair",
+          "publishedAt": "2026-10-23T13:19:12.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "htgf",
+    "publisherId": "htgf",
+    "name": "High-Tech Gründerfonds",
+    "url": "https://www.htgf.de/en/feed/",
+    "website": "https://www.htgf.de/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 98992,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "htgf",
+      "publisherId": "htgf",
+      "name": "High-Tech Gründerfonds",
+      "url": "https://www.htgf.de/en/feed/",
+      "checkedAt": "2026-11-01T05:37:07.276Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-28T14:00:00.000Z",
+      "samples": [
+        {
+          "headline": "HTGF Robotics Day: From research to real-world applications",
+          "url": "https://www.htgf.de/en/htgf-robotics-day-2026/",
+          "publishedAt": "2026-10-28T14:00:00.000Z"
+        },
+        {
+          "headline": "Between Lab and Factory Floor: Where Are the Opportunities in Robotics?",
+          "url": "https://www.htgf.de/en/where-are-the-opportunities-in-robotics/",
+          "publishedAt": "2026-10-28T14:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "version-one",
+    "publisherId": "version-one",
+    "name": "Version One Ventures",
+    "url": "https://versionone.vc/feed/",
+    "website": "https://versionone.vc/",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 382546,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "version-one",
+      "publisherId": "version-one",
+      "name": "Version One Ventures",
+      "url": "https://versionone.vc/feed/",
+      "checkedAt": "2026-11-01T05:37:05.949Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 4,
+      "latest": "2026-10-01T13:00:41.000Z",
+      "samples": [
+        {
+          "headline": "Q3 2026 Portfolio in Review",
+          "url": "https://versionone.vc/q3-2026/",
+          "publishedAt": "2026-10-01T13:00:41.000Z"
+        },
+        {
+          "headline": "Our Investment in Rio Health",
+          "url": "https://versionone.vc/our-investment-in-rio-health/",
+          "publishedAt": "2026-09-25T13:31:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "panache-ventures",
+    "publisherId": "panache-ventures",
+    "name": "Panache Ventures",
+    "url": "https://www.panache.vc/blog-feed.xml",
+    "website": "https://www.panache.vc/",
+    "topics": [
+      "venture-capital"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 957046,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "panache-ventures",
+      "publisherId": "panache-ventures",
+      "name": "Panache Ventures",
+      "url": "https://www.panache.vc/blog-feed.xml",
+      "checkedAt": "2026-11-01T05:35:03.842Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 4,
+      "latest": "2026-10-22T04:00:00.000Z",
+      "samples": [
+        {
+          "headline": "We backed open-weight AI before consensus",
+          "url": "https://www.panache.vc/post/we-backed-open-weight-ai-before-consensus",
+          "publishedAt": "2026-10-22T04:00:00.000Z"
+        },
+        {
+          "headline": "Backing Canada's pre-seed founders and building the next decacorns",
+          "url": "https://www.panache.vc/post/backing-canada-s-pre-seed-founders-and-building-the-next-decacorns",
+          "publishedAt": "2026-10-14T04:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crestbridge-fiduciary",
+    "publisherId": "crestbridge-fiduciary",
+    "name": "Crestbridge Fiduciary Limited",
+    "url": "https://www.crestfos.com/feed/",
+    "website": "https://www.crestfos.com/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": null,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "crestbridge-fiduciary",
+      "publisherId": "crestbridge-fiduciary",
+      "name": "Crestbridge Fiduciary Limited",
+      "url": "https://www.crestfos.com/feed/",
+      "checkedAt": "2026-11-01T05:37:09.558Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 7,
+      "latest": "2026-10-08T08:36:05.000Z",
+      "samples": [
+        {
+          "headline": "Complexity of family office landscape in the spotlight at Jersey Finance Conference",
+          "url": "https://www.crestfos.com/complexity-of-family-office-landscape-in-the-spotlight-at-jersey-finance-conference/",
+          "publishedAt": "2026-10-08T08:36:05.000Z"
+        },
+        {
+          "headline": "Crestbridge Fiduciary appoints Mike Eden as Client Director, USA",
+          "url": "https://www.crestfos.com/crestbridge-fiduciary-appoints-mike-eden-as-client-director-usa/",
+          "publishedAt": "2026-10-05T09:36:12.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pittco-management",
+    "publisherId": "pittco-management",
+    "name": "Pittco Management",
+    "url": "https://pittcomanagement.com/feed/",
+    "website": "https://pittcomanagement.com/",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": null,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "pittco-management",
+      "publisherId": "pittco-management",
+      "name": "Pittco Management",
+      "url": "https://pittcomanagement.com/feed/",
+      "checkedAt": "2026-11-01T05:37:11.360Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 2,
+      "latest": "2026-08-05T15:12:23.000Z",
+      "samples": [
+        {
+          "headline": "PITTCO PROMOTES KATHERINE HARDING TO ASSOCIATE, INVESTMENTS",
+          "url": "https://www.prnewswire.com/news-releases/pittco-promotes-katherine-harding-to-associate-investments-302843039.html?tc=eml_cleartime",
+          "publishedAt": "2026-08-05T15:12:23.000Z"
+        },
+        {
+          "headline": "PITTCO ADDS GRANT SELF AS ANALYST, INVESTMENTS",
+          "url": "https://www.prnewswire.com/news-releases/pittco-adds-grant-self-as-analyst-investments-302824403.html",
+          "publishedAt": "2026-07-14T15:51:40.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "businesscloud",
+    "publisherId": "businesscloud",
+    "name": "BusinessCloud",
+    "url": "https://businesscloud.co.uk/feed/",
+    "website": "https://businesscloud.co.uk/",
+    "topics": [
+      "venture-capital",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 49231,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "businesscloud",
+      "publisherId": "businesscloud",
+      "name": "BusinessCloud",
+      "url": "https://businesscloud.co.uk/feed/",
+      "checkedAt": "2026-11-01T05:35:04.118Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T17:43:50.000Z",
+      "samples": [
+        {
+          "headline": "Man Utd chief to chair new Greater Manchester business group",
+          "url": "https://businesscloud.co.uk/news/man-utd-chief-to-chair-new-greater-manchester-business-group/",
+          "publishedAt": "2026-10-31T17:43:50.000Z"
+        },
+        {
+          "headline": "Applied Nutrition celebrates hat-trick of awards in a week",
+          "url": "https://businesscloud.co.uk/news/applied-nutrition-celebrates-hat-trick-of-awards-in-a-week/",
+          "publishedAt": "2026-10-31T16:53:18.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "solar-power-world",
+    "publisherId": "solar-power-world",
+    "name": "Solar Power World",
+    "url": "https://www.solarpowerworldonline.com/feed/",
+    "website": "https://www.solarpowerworldonline.com/",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "recognized priority publisher/institution",
+    "majesticRank": 24563,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "solar-power-world",
+      "publisherId": "solar-power-world",
+      "name": "Solar Power World",
+      "url": "https://www.solarpowerworldonline.com/feed/",
+      "checkedAt": "2026-11-01T05:35:03.946Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-30T13:54:50.000Z",
+      "samples": [
+        {
+          "headline": "SEG Solar plans HJT cell plant next to existing Texas facilities",
+          "url": "https://www.solarpowerworldonline.com/2026/10/seg-solar-plans-hjt-cell-plant-next-to-existing-texas-facilities/",
+          "publishedAt": "2026-10-30T13:54:50.000Z"
+        },
+        {
+          "headline": "SnapNrack increases domestic manufacturing with new Texas factory",
+          "url": "https://www.solarpowerworldonline.com/2026/10/snapnrack-increases-domestic-manufacturing-with-new-texas-factory/",
+          "publishedAt": "2026-10-29T17:05:34.000Z"
+        }
+      ]
+    }
+  }
+]

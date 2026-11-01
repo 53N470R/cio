@@ -3,7 +3,7 @@ export async function initializeTursoSchema(
   client: Client,
   migrations: string[],
 ) {
-  // These versioned CIO migrations contain standalone CREATE statements only.
+  // These versioned CIO migrations create schema and replace one obsolete index.
   // Validate that assumption instead of accepting arbitrary setup SQL.
   const statements = migrations
     .flatMap((sql) =>
@@ -14,7 +14,7 @@ export async function initializeTursoSchema(
         .filter(Boolean),
     )
     .filter((s) => !/^PRAGMA foreign_keys\s*=\s*ON$/i.test(s));
-  if (statements.some((s) => !/^CREATE (?:TABLE|INDEX)\b/i.test(s)))
+  if (statements.some((s) => !/^CREATE (?:TABLE|INDEX)\b/i.test(s) && !/^DROP INDEX IF EXISTS sources_probe_due$/i.test(s)))
     throw Error("Unsupported schema migration; manual review required");
   await client.batch(
     statements.map((sql) => ({

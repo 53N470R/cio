@@ -1,0 +1,3776 @@
+[
+  {
+    "id": "feed-theijf-org-3a7316431c",
+    "publisherId": "publisher-theijf-org-506e8e9674",
+    "name": "Investigative Journalism Foundation",
+    "url": "https://theijf.org/rss.xml",
+    "website": "https://theijf.org/",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 291901,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-theijf-org-3a7316431c",
+      "publisherId": "publisher-theijf-org-506e8e9674",
+      "name": "Investigative Journalism Foundation",
+      "url": "https://theijf.org/rss.xml",
+      "checkedAt": "2026-11-01T05:50:25.469Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T12:50:00.000Z",
+      "samples": [
+        {
+          "headline": "Top secret briefing note shows CSIS examining Tether cryptocurrency over China ties",
+          "url": "https://theijf.org/article/csis-tether-prc-connections",
+          "publishedAt": "2026-10-30T12:50:00.000Z"
+        },
+        {
+          "headline": "Two Saskatchewan food banks lose charity status",
+          "url": "https://theijf.org/brief/two-saskatchewan-food-banks-lose-charity-status",
+          "publishedAt": "2026-10-30T12:10:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fda6be9fb77f293d",
+    "publisherId": "publisher-world-ba0812824c9bbe482248",
+    "name": "جهان نيوز - آخرين عناوين",
+    "url": "https://cdn.jahannews.com/feeds/rssb5.-er48r6--4qhfle2m.puirug.r.xml",
+    "website": "https://www.jahannews.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 118104,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-fda6be9fb77f293d",
+      "publisherId": "publisher-world-ba0812824c9bbe482248",
+      "name": "جهان نيوز - آخرين عناوين",
+      "url": "https://cdn.jahannews.com/feeds/rssb5.-er48r6--4qhfle2m.puirug.r.xml",
+      "checkedAt": "2026-11-01T05:50:25.626Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:41:06.000Z",
+      "samples": [
+        {
+          "headline": "نظر اف‌بی‌آی درباره هک بایننس اعلام شد",
+          "url": "https://www.jahannews.com/news/1005922/%D9%86%D8%B8%D8%B1-%D8%A7%D9%81-%D8%A8%DB%8C-%D8%A2%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%87%DA%A9-%D8%A8%D8%A7%DB%8C%D9%86%D9%86%D8%B3-%D8%A7%D8%B9%D9%84%D8%A7%D9%85",
+          "publishedAt": "2026-11-01T05:41:06.000Z"
+        },
+        {
+          "headline": "اظهارات مضحک ترامپ: ایرانی‌ها قابل اعتماد نیستند",
+          "url": "https://www.jahannews.com/video/1005920/%D8%A7%D8%B8%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B6%D8%AD%DA%A9-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D9%87%D8%A7-%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%86%DB%8C%D8%B3%D8%AA%D9%86%D8%AF",
+          "publishedAt": "2026-11-01T05:38:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-8c5aa7d8fc94",
+    "publisherId": "middle-east-al-madina-com",
+    "name": "Al Madina",
+    "url": "https://www.al-madina.com/rss/feed",
+    "website": "https://al-madina.com",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Saudi Arabia",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 123408,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "middle-east-8c5aa7d8fc94",
+      "publisherId": "middle-east-al-madina-com",
+      "name": "Al Madina",
+      "url": "https://www.al-madina.com/rss/feed",
+      "checkedAt": "2026-11-01T05:50:25.780Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T00:06:00.000Z",
+      "samples": [
+        {
+          "headline": "تحذير أممي من استمرار مخاطر التطهير العرقي والنزوح المتكرر في غزة",
+          "url": "https://www.al-madina.com/article/1011327/%D8%AF%D9%88%D9%84%D9%8A%D8%A9/%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%A3%D9%85%D9%85%D9%8A-%D9%85%D9%86-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D9%82%D9%8A-%D9%88%D8%A7%D9%84%D9%86%D8%B2%D9%88%D8%AD-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%B1%D8%B1-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+          "publishedAt": "2026-10-31T00:06:00.000Z"
+        },
+        {
+          "headline": "ممتاز اليد: مضر ينفرد بالصدارة والخليج يتخطى القادسية",
+          "url": "https://www.al-madina.com/article/1011326/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%85%D9%85%D8%AA%D8%A7%D8%B2-%D8%A7%D9%84%D9%8A%D8%AF-%D9%85%D8%B6%D8%B1-%D9%8A%D9%86%D9%81%D8%B1%D8%AF-%D8%A8%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D9%8A%D8%AA%D8%AE%D8%B7%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9",
+          "publishedAt": "2026-10-31T00:02:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ef8cb87e1e0bdb7f",
+    "publisherId": "publisher-world-f5c4bd5d56a81b2e3a56",
+    "name": "כיפה",
+    "url": "https://www.kipa.co.il/rss.xml",
+    "website": "https://www.kipa.co.il",
+    "topics": [],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 123383,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-ef8cb87e1e0bdb7f",
+      "publisherId": "publisher-world-f5c4bd5d56a81b2e3a56",
+      "name": "כיפה",
+      "url": "https://www.kipa.co.il/rss.xml",
+      "checkedAt": "2026-11-01T05:50:25.928Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:49:10.000Z",
+      "samples": [
+        {
+          "headline": "שלוש שנים אחרי: אורי מגידיש חושפת פרטים חדשים מרגעי החילוץ הדרמטיים",
+          "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1235179-0/",
+          "publishedAt": "2026-11-01T05:49:10.000Z"
+        },
+        {
+          "headline": "טראמפ שוחח עם נתניהו בנושא איראן: \"יכולים לעשות את זה בעשר דקות\"",
+          "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1235178-0/",
+          "publishedAt": "2026-11-01T05:37:19.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-14185e977876",
+    "publisherId": "publisher-franceguyane-fr",
+    "name": "France-Guyane - Économie",
+    "url": "https://www.franceguyane.fr/actualite/economie-consommation/rss.xml",
+    "website": "https://www.franceguyane.fr",
+    "topics": [],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 128014,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-expand-14185e977876",
+      "publisherId": "publisher-franceguyane-fr",
+      "name": "France-Guyane - Économie",
+      "url": "https://www.franceguyane.fr/actualite/economie-consommation/rss.xml",
+      "checkedAt": "2026-11-01T05:50:25.956Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T10:39:36.000Z",
+      "samples": [
+        {
+          "headline": "La France aide le Suriname à sortir de la liste noire aérienne",
+          "url": "https://www.franceguyane.fr/regions/amazonie-caraibes/la-france-aide-le-suriname-a-sortir-de-la-liste-noire-aerienne-1098146.php",
+          "publishedAt": "2026-10-31T10:39:36.000Z"
+        },
+        {
+          "headline": "Carburants : l’essence augmente de 5 centimes, le gazole recule de 4",
+          "url": "https://www.franceguyane.fr/actualite/economie-consommation/carburants-lessence-augmente-de-5-centimes-le-gazole-recule-de-4-centimes-en-novembre-1098132.php",
+          "publishedAt": "2026-10-30T20:23:55.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4a46d2428533608c",
+    "publisherId": "publisher-world-87433051979a83132553",
+    "name": "Новости Алтайского края и Республики Алтай, Барнаула. Информационный сайт Банкфакс",
+    "url": "https://www.bankfax.ru/rss.xml",
+    "website": "https://www.bankfax.ru/",
+    "topics": [],
+    "middleEast": false,
+    "country": "Russia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 139598,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-4a46d2428533608c",
+      "publisherId": "publisher-world-87433051979a83132553",
+      "name": "Новости Алтайского края и Республики Алтай, Барнаула. Информационный сайт Банкфакс",
+      "url": "https://www.bankfax.ru/rss.xml",
+      "checkedAt": "2026-11-01T05:50:25.983Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T10:56:00.000Z",
+      "samples": [
+        {
+          "headline": "В СМИ обсуждают охоту сына президента США Дональда Трампа на исчезающего алтайского",
+          "url": "https://www.bankfax.ru/news/168234/",
+          "publishedAt": "2026-10-30T10:56:00.000Z"
+        },
+        {
+          "headline": "В Алтайском крае суд лишил права на выплаты жену участника СВО",
+          "url": "https://www.bankfax.ru/news/168233/",
+          "publishedAt": "2026-10-30T10:23:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-bbc042749cb5",
+    "publisherId": "publisher-bauc14-edu-iq",
+    "name": "Bilad Alrafidain Journal of Humanities and Social Science",
+    "url": "https://bajhss.bauc14.edu.iq/index.php/bajhss/gateway/plugin/WebFeedGatewayPlugin/atom",
+    "website": "https://bajhss.bauc14.edu.iq/index.php/bajhss",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iraq",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 139828,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-expand-bbc042749cb5",
+      "publisherId": "publisher-bauc14-edu-iq",
+      "name": "Bilad Alrafidain Journal of Humanities and Social Science",
+      "url": "https://bajhss.bauc14.edu.iq/index.php/bajhss/gateway/plugin/WebFeedGatewayPlugin/atom",
+      "checkedAt": "2026-11-01T05:50:25.984Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-09-15T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "النظام القانوني للوفاء بالمقابل المالي في العقود الادارية \"قراءة في ضوء تعليمات",
+          "url": "https://bajhss.bauc14.edu.iq/index.php/bajhss/article/view/376",
+          "publishedAt": "2026-09-15T05:00:00.000Z"
+        },
+        {
+          "headline": "إثر استراتيجية التعلم السريع في تنمية الثقافة التاريخية لدى طالبات الصف الرابع",
+          "url": "https://bajhss.bauc14.edu.iq/index.php/bajhss/article/view/377",
+          "publishedAt": "2026-09-15T05:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-c099c71f9840",
+    "publisherId": "publisher-esut-de",
+    "name": "ESUT – Europäische Sicherheit & Technik",
+    "url": "https://esut.de/feed/",
+    "website": "https://esut.de",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 141314,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-expand-c099c71f9840",
+      "publisherId": "publisher-esut-de",
+      "name": "ESUT – Europäische Sicherheit & Technik",
+      "url": "https://esut.de/feed/",
+      "checkedAt": "2026-11-01T05:50:26.260Z",
+      "ok": true,
+      "status": 200,
+      "items": 6,
+      "datedItems": 6,
+      "latest": "2026-10-31T09:24:49.000Z",
+      "samples": [
+        {
+          "headline": "Ukrainekrieg: Landroboter im modernen Gefecht",
+          "url": "https://esut.de/2026/10/fachbeitraege/76263/ukrainekrieg-landroboter/",
+          "publishedAt": "2026-10-31T09:24:49.000Z"
+        },
+        {
+          "headline": "Frankreichs Zeitenwende unter Haushaltsdruck",
+          "url": "https://esut.de/2026/10/fachbeitraege/76270/frankreichs-zeitenwende/",
+          "publishedAt": "2026-10-31T08:18:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-a3310590b7df",
+    "publisherId": "middle-east-ajel-sa",
+    "name": "Ajel",
+    "url": "https://ajel.sa/rss.xml",
+    "website": "https://ajel.sa",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Saudi Arabia",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 149101,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "middle-east-a3310590b7df",
+      "publisherId": "middle-east-ajel-sa",
+      "name": "Ajel",
+      "url": "https://ajel.sa/rss.xml",
+      "checkedAt": "2026-11-01T05:50:26.680Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:27:44.000Z",
+      "samples": [
+        {
+          "headline": "باحث يمني: ميليشيا الحوثي تستهدف تعز منذ سنوات وتحاول تشديد الحصار عليها",
+          "url": "https://ajel.sa/international/rua1lkg7v",
+          "publishedAt": "2026-11-01T05:27:44.000Z"
+        },
+        {
+          "headline": "توقعات بهطول أمطار رعدية ورياح مثيرة للأتربة على عدة مناطق في المملكة",
+          "url": "https://ajel.sa/local/62wmdtkmf",
+          "publishedAt": "2026-11-01T05:12:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-258265f77fd5",
+    "publisherId": "publisher-aurora-israel-co-il",
+    "name": "Aurora Israel Noticias en Español",
+    "url": "https://www.aurora-israel.co.il/feed/",
+    "website": "https://www.aurora-israel.co.il",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 151835,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-expand-258265f77fd5",
+      "publisherId": "publisher-aurora-israel-co-il",
+      "name": "Aurora Israel Noticias en Español",
+      "url": "https://www.aurora-israel.co.il/feed/",
+      "checkedAt": "2026-11-01T05:50:26.970Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-10-31T19:25:08.000Z",
+      "samples": [
+        {
+          "headline": "Brasil enfrenta un escenario de incertidumbre después de la reelección de Lula",
+          "url": "https://www.aurora-israel.co.il/brasil-tensiones-reeleccion-lula-2026/",
+          "publishedAt": "2026-10-31T19:25:08.000Z"
+        },
+        {
+          "headline": "Estados Unidos se aproxima a elecciones decisivas para el futuro político de",
+          "url": "https://www.aurora-israel.co.il/elecciones-legislativas-estados-unidos-trump-2026/",
+          "publishedAt": "2026-10-31T19:16:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8b7533ca992dee61",
+    "publisherId": "publisher-world-69350cc9dc029819393c",
+    "name": "Cyprus Times",
+    "url": "https://cyprustimes.com/feed/",
+    "website": "https://cyprustimes.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 153555,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-8b7533ca992dee61",
+      "publisherId": "publisher-world-69350cc9dc029819393c",
+      "name": "Cyprus Times",
+      "url": "https://cyprustimes.com/feed/",
+      "checkedAt": "2026-11-01T05:50:27.092Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:43:09.000Z",
+      "samples": [
+        {
+          "headline": "«Δε θέλω να φυτοζωώ, θέλω να ζω κανονικά»: 60 χρόνια θαλασσαιμικός και",
+          "url": "https://cyprustimes.com/koinonia/de-thelo-na-fytozoo-thelo-na-zo-kanonika-60-chronia-thalassaimikos-kai-tora-xana-stin-anamoni-gia-aima/",
+          "publishedAt": "2026-11-01T05:43:09.000Z"
+        },
+        {
+          "headline": "Συννεφιασμένη Κυριακή με λίγες βροχές, ίσως και καταιγίδα",
+          "url": "https://cyprustimes.com/koinonia/synnefiasmeni-kyriaki-me-liges-vroches-isos-kai-kataigida/",
+          "publishedAt": "2026-11-01T05:31:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-c0b0ded14ad5",
+    "publisherId": "publisher-israelinfo-co-il",
+    "name": "News.Israelinfo.co.il - Новости Израиля",
+    "url": "https://news.israelinfo.co.il/rss/news_health.xml",
+    "website": "https://news.israelinfo.co.il",
+    "topics": [],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 155041,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-expand-c0b0ded14ad5",
+      "publisherId": "publisher-israelinfo-co-il",
+      "name": "News.Israelinfo.co.il - Новости Израиля",
+      "url": "https://news.israelinfo.co.il/rss/news_health.xml",
+      "checkedAt": "2026-11-01T05:50:27.144Z",
+      "ok": true,
+      "status": 200,
+      "items": 21,
+      "datedItems": 21,
+      "latest": "2026-10-27T10:47:55.000Z",
+      "samples": [
+        {
+          "headline": "Число заразившихся вирусом эбола в ДР Конго превысило 10 тысяч человек",
+          "url": "https://news.israelinfo.co.il/149226",
+          "publishedAt": "2026-10-27T10:47:55.000Z"
+        },
+        {
+          "headline": "Вирус Шамонда впервые поразил человека: во Франции зафиксирован смертельный случай заражения",
+          "url": "https://news.israelinfo.co.il/149086",
+          "publishedAt": "2026-10-22T13:11:34.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-9d040b9d08",
+    "publisherId": "publisher-thearabianstories-com-9d040b9d08",
+    "name": "The Arabian Stories",
+    "url": "https://www.thearabianstories.com/feed/",
+    "website": "https://www.thearabianstories.com",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 406316,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-9d040b9d08",
+      "publisherId": "publisher-thearabianstories-com-9d040b9d08",
+      "name": "The Arabian Stories",
+      "url": "https://www.thearabianstories.com/feed/",
+      "checkedAt": "2026-11-01T05:50:27.145Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:48:04.000Z",
+      "samples": [
+        {
+          "headline": "His Majesty Sultan Haitham leaves for state visits to China and Brunei",
+          "url": "https://www.thearabianstories.com/2026/11/01/his-majesty-sultan-haitham-leaves-for-state-visits-to-china-and-brunei/",
+          "publishedAt": "2026-11-01T05:48:04.000Z"
+        },
+        {
+          "headline": "The man who never said ‘daughter’",
+          "url": "https://www.thearabianstories.com/2026/11/01/the-man-who-never-said-daughter/",
+          "publishedAt": "2026-11-01T04:57:32.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-096d5677e1b4251c",
+    "publisherId": "publisher-world-c737fb029a3675ad7fc7",
+    "name": "Midi Madagasikara",
+    "url": "https://midi-madagasikara.mg/feed/",
+    "website": "https://midi-madagasikara.mg/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": "Madagascar",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 163335,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-096d5677e1b4251c",
+      "publisherId": "publisher-world-c737fb029a3675ad7fc7",
+      "name": "Midi Madagasikara",
+      "url": "https://midi-madagasikara.mg/feed/",
+      "checkedAt": "2026-11-01T05:50:27.381Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T12:00:42.000Z",
+      "samples": [
+        {
+          "headline": "Éducation et santé : des actions solidaires au bénéfice des communautés",
+          "url": "https://midi-madagasikara.mg/education-et-sante-des-actions-solidaires-au-benefice-des-communautes/",
+          "publishedAt": "2026-10-31T12:00:42.000Z"
+        },
+        {
+          "headline": "Comment la mine de QMM fait grandir l’écosystème économique de la région",
+          "url": "https://midi-madagasikara.mg/comment-la-mine-de-qmm-fait-grandir-lecosysteme-economique-de-la-region-anosy-et-de-madagascar/",
+          "publishedAt": "2026-10-31T11:41:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4bb89103e93d6f16",
+    "publisherId": "publisher-world-614ded8cb2fbcdfb1036",
+    "name": "RVBusiness – Breaking RV Industry News",
+    "url": "https://rvbusiness.com/feed/",
+    "website": "https://rvbusiness.com",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 170275,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-4bb89103e93d6f16",
+      "publisherId": "publisher-world-614ded8cb2fbcdfb1036",
+      "name": "RVBusiness – Breaking RV Industry News",
+      "url": "https://rvbusiness.com/feed/",
+      "checkedAt": "2026-11-01T05:50:27.410Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-10-30T15:18:02.000Z",
+      "samples": [
+        {
+          "headline": "LCI Board Reiterates Support for Merger with Patrick",
+          "url": "https://rvbusiness.com/lci-board-reiterates-support-for-merger-with-patrick/",
+          "publishedAt": "2026-10-30T15:18:00.000Z"
+        },
+        {
+          "headline": "Capitol Talk: Eleonore Hamm Reflects on 31-Year Career",
+          "url": "https://rvbusiness.com/capitol-talk-eleonore-hamm-reflects-on-31-year-career/",
+          "publishedAt": "2026-10-30T15:18:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-de220dce2d10",
+    "publisherId": "middle-east-aljadeed-tv",
+    "name": "Al Jadeed TV",
+    "url": "https://www.aljadeed.tv/Rss/latest-news/ar",
+    "website": "https://aljadeed.tv",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Lebanon",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 173734,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "middle-east-de220dce2d10",
+      "publisherId": "middle-east-aljadeed-tv",
+      "name": "Al Jadeed TV",
+      "url": "https://www.aljadeed.tv/Rss/latest-news/ar",
+      "checkedAt": "2026-11-01T05:50:27.579Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:39:37.000Z",
+      "samples": [
+        {
+          "headline": "\"10 دقائق وخطة جاهزة\".. ترامب يتوعّد إيران!",
+          "url": "https://www.aljadeed.tv/news/%d8%a7%d9%84%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%a3%d9%88%d8%b3%d8%b7-%d9%88-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/594015/quot10-%d8%af%d9%82%d8%a7%d8%a6%d9%82-%d9%88%d8%ae%d8%b7%d8%a9-%d8%ac%d8%a7%d9%87%d8%b2%d8%a9quot-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%8a%d8%aa%d9%88%d8%b9%d9%91%d8%af-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86/ar?src=rss",
+          "publishedAt": "2026-11-01T05:39:37.000Z"
+        },
+        {
+          "headline": "الجنوب أمام سيناريو أخطر من التهجير؟ (المدن)",
+          "url": "https://www.aljadeed.tv/news/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d9%84%d8%a8%d9%86%d8%a7%d9%86/594014/%d8%a7%d9%84%d8%ac%d9%86%d9%88%d8%a8-%d8%a3%d9%85%d8%a7%d9%85-%d8%b3%d9%8a%d9%86%d8%a7%d8%b1%d9%8a%d9%88-%d8%a3%d8%ae%d8%b7%d8%b1-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d9%87%d8%ac%d9%8a%d8%b1%d8%9f-%d8%a7%d9%84%d9%85%d8%af%d9%86/ar?src=rss",
+          "publishedAt": "2026-11-01T05:29:32.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-955b3ad77d5d62c4",
+    "publisherId": "publisher-world-b37dc381affae19a56d7",
+    "name": "Biura - biurowce, powierzchnie biurowe, najemcy - propertynews.pl",
+    "url": "https://www.propertynews.pl/rss/biura.xml",
+    "website": "https://www.propertynews.pl/biura/",
+    "topics": [
+      "real-estate-infrastructure"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 174232,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-955b3ad77d5d62c4",
+      "publisherId": "publisher-world-b37dc381affae19a56d7",
+      "name": "Biura - biurowce, powierzchnie biurowe, najemcy - propertynews.pl",
+      "url": "https://www.propertynews.pl/rss/biura.xml",
+      "checkedAt": "2026-11-01T05:50:27.610Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T08:40:00.000Z",
+      "samples": [
+        {
+          "headline": "Biura w centrum warszawy coraz droższe. Poza nim nawet najlepsze adresy kosztują",
+          "url": "https://www.propertynews.pl/biura/biura-w-centrum-warszawy-coraz-drozsze-poza-nim-nawet-najlepsze-adresy-kosztuja-mniej,202855.html",
+          "publishedAt": "2026-10-31T08:40:00.000Z"
+        },
+        {
+          "headline": "Setki grobów pod biurowcem. Właściciel dostanie od miasta miliony rekompensaty",
+          "url": "https://www.propertynews.pl/biura/setki-grobow-pod-biurowcem-wlasciciel-dostanie-od-miasta-miliony-rekompensaty,202835.html",
+          "publishedAt": "2026-10-30T17:06:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d161c656e3401dcc",
+    "publisherId": "publisher-world-b9233e8b64ea6bbc5f59",
+    "name": "Industry.co.id - Industry News - Berita Industri",
+    "url": "https://www.industry.co.id/rss",
+    "website": "https://www.industry.co.id/",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 282575,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-d161c656e3401dcc",
+      "publisherId": "publisher-world-b9233e8b64ea6bbc5f59",
+      "name": "Industry.co.id - Industry News - Berita Industri",
+      "url": "https://www.industry.co.id/rss",
+      "checkedAt": "2026-11-01T05:50:27.633Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T04:49:00.000Z",
+      "samples": [
+        {
+          "headline": "PT Munja Utama Indonesia Raih Penghargaan \"The Advanced Innovation Technology & Global",
+          "url": "https://www.industry.co.id/read/158325/pt-munja-utama-indonesia-raih-penghargaan-the-advanced-innovation-technology-global-manufacturing-excellence-di-industry-award-2026",
+          "publishedAt": "2026-11-01T04:49:00.000Z"
+        },
+        {
+          "headline": "YDKI dan Primaya Hospital Bekasi Aktifkan Klub Stroke ke&#45;44, Perkuat Pendampingan Pasien",
+          "url": "https://www.industry.co.id/read/158324/ydki-dan-primaya-hospital-bekasi-aktifkan-klub-stroke-ke-44-perkuat-pendampingan-pasien",
+          "publishedAt": "2026-11-01T04:42:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-46fc22e85a3d",
+    "publisherId": "middle-east-filipinotimes-net",
+    "name": "The Filipino Times",
+    "url": "https://filipinotimes.net/feed/",
+    "website": "https://filipinotimes.net",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 178842,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "middle-east-46fc22e85a3d",
+      "publisherId": "middle-east-filipinotimes-net",
+      "name": "The Filipino Times",
+      "url": "https://filipinotimes.net/feed/",
+      "checkedAt": "2026-11-01T05:50:27.856Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T09:27:20.000Z",
+      "samples": [
+        {
+          "headline": "Unattended bags trigger security checks at NAIA Terminal 1 ahead of Undas",
+          "url": "https://filipinotimes.net/latest-news/2026/10/31/unattended-bags-trigger-security-checks-at-naia-terminal-1-ahead-of-undas-rush/",
+          "publishedAt": "2026-10-31T09:27:20.000Z"
+        },
+        {
+          "headline": "Duterte waives appearance at Nov. 2 ICC status conference ahead of trial",
+          "url": "https://filipinotimes.net/latest-news/2026/10/31/duterte-waives-appearance-at-nov-2-icc-status-conference-ahead-of-trial/",
+          "publishedAt": "2026-10-31T09:24:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-ff16cb45f25d",
+    "publisherId": "middle-east-yeniasya-com-tr",
+    "name": "Yeni Asya",
+    "url": "https://www.yeniasya.com.tr/rss/son-dakika",
+    "website": "https://yeniasya.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 189887,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "middle-east-ff16cb45f25d",
+      "publisherId": "middle-east-yeniasya-com-tr",
+      "name": "Yeni Asya",
+      "url": "https://www.yeniasya.com.tr/rss/son-dakika",
+      "checkedAt": "2026-11-01T05:50:28.120Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T00:58:00.000Z",
+      "samples": [
+        {
+          "headline": "'Ani ve coğrafi sınırı olmayan cevap verilsin'",
+          "url": "https://www.yeniasya.com.tr/dunya/ani-ve-cografi-siniri-olmayan-cevap-verilsin_627945",
+          "publishedAt": "2026-11-01T00:58:00.000Z"
+        },
+        {
+          "headline": "Muhsin Atcı, Sermaye Piyasası Kurulu Başkanlığına atandı",
+          "url": "https://www.yeniasya.com.tr/gundem/muhsin-atci-sermaye-piyasasi-kurulu-baskanligina-atandi_627944",
+          "publishedAt": "2026-11-01T00:47:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-888e5cc17f508747",
+    "publisherId": "publisher-world-a0abb0aec52728a3bdaf",
+    "name": "lasvegasmagazine.com",
+    "url": "https://lasvegasmagazine.com/sitemap_news.xml",
+    "website": "https://lasvegasmagazine.com",
+    "topics": [
+      "energy-commodities"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 197124,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-888e5cc17f508747",
+      "publisherId": "publisher-world-a0abb0aec52728a3bdaf",
+      "name": "lasvegasmagazine.com",
+      "url": "https://lasvegasmagazine.com/sitemap_news.xml",
+      "checkedAt": "2026-11-01T05:50:28.351Z",
+      "ok": true,
+      "status": 200,
+      "items": 23,
+      "datedItems": 23,
+      "latest": "2026-10-30T13:00:00.000Z",
+      "samples": [
+        {
+          "headline": "At SEMA in Las Vegas, check out personalities, the latest products and",
+          "url": "https://lasvegasmagazine.com/entertainment/2026/oct/30/sema-vegas-cars-rawlings-gas-monkey/",
+          "publishedAt": "2026-10-30T13:00:00.000Z"
+        },
+        {
+          "headline": "Andrew Dice Clay returns to bring the funny to Las Vegas",
+          "url": "https://lasvegasmagazine.com/entertainment/2026/oct/30/andrew-dice-clay-venetian-resort-las-vegas/",
+          "publishedAt": "2026-10-30T13:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-0bff7a59170d",
+    "publisherId": "middle-east-yeniduzen-com",
+    "name": "Yenidüzen",
+    "url": "https://www.yeniduzen.com/rss/",
+    "website": "https://yeniduzen.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 201385,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "middle-east-0bff7a59170d",
+      "publisherId": "middle-east-yeniduzen-com",
+      "name": "Yenidüzen",
+      "url": "https://www.yeniduzen.com/rss/",
+      "checkedAt": "2026-11-01T05:50:28.398Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T14:43:00.000Z",
+      "samples": [
+        {
+          "headline": "Cumhuriyet ruhu!",
+          "url": "https://www.yeniduzen.com/cumhuriyet-ruhu-26185yy.htm",
+          "publishedAt": "2026-10-31T14:43:00.000Z"
+        },
+        {
+          "headline": "Mağusa 3. Kitap ve Üretim Festivali açıldı",
+          "url": "https://www.yeniduzen.com/magusa-3-kitap-ve-uretim-festivali-acildi-201169h.htm",
+          "publishedAt": "2026-10-31T13:39:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-f65c9a8861ac",
+    "publisherId": "publisher-traveldailynews-asia",
+    "name": "TravelDailyNews Asia & Pacific",
+    "url": "https://www.traveldailynews.asia/feed/",
+    "website": "https://www.traveldailynews.asia/",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 201495,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-expand-f65c9a8861ac",
+      "publisherId": "publisher-traveldailynews-asia",
+      "name": "TravelDailyNews Asia & Pacific",
+      "url": "https://www.traveldailynews.asia/feed/",
+      "checkedAt": "2026-11-01T05:50:28.566Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T17:13:23.000Z",
+      "samples": [
+        {
+          "headline": "The Man Who Ran Out of Earth: Jaime Alemán’s Extraordinary Journey from",
+          "url": "https://www.traveldailynews.asia/column/interviews/jaime-aleman-travel-grand-slam/",
+          "publishedAt": "2026-10-29T17:13:23.000Z"
+        },
+        {
+          "headline": "India prepares for winter tourism with sustainable travel, tighter regulations and cultural",
+          "url": "https://www.traveldailynews.asia/destinations/india-winter-tourism-2026-kerala-goa-uttar-pradesh/",
+          "publishedAt": "2026-10-29T17:12:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-32dd80e4e54b5201",
+    "publisherId": "publisher-world-dddb6f8f1a4f9b0ad16e",
+    "name": "الجزيرة نت",
+    "url": "https://www.ajnet.me/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+    "website": "https://www.ajnet.me",
+    "topics": [],
+    "middleEast": true,
+    "country": "Egypt",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 201963,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-32dd80e4e54b5201",
+      "publisherId": "publisher-world-dddb6f8f1a4f9b0ad16e",
+      "name": "الجزيرة نت",
+      "url": "https://www.ajnet.me/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+      "checkedAt": "2026-11-01T05:50:28.619Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-11-01T01:00:00.000Z",
+      "samples": [
+        {
+          "headline": "صداقة دمرتها 4 مقالات.. صاحب ووترغيت يروي خطر الاقتراب الزائد من المصادر",
+          "url": "https://www.ajnet.me/media/2026/11/1/%d8%b5%d8%af%d8%a7%d9%82%d8%a9-%d8%af%d9%85%d8%b1%d8%aa%d9%87%d8%a7-4-%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%b5%d8%a7%d8%ad%d8%a8-%d9%88%d9%88%d8%aa%d8%b1%d8%ba%d9%8a%d8%aa?traffic_source=rss",
+          "publishedAt": "2026-11-01T01:00:00.000Z"
+        },
+        {
+          "headline": "الأمم المتحدة تدين وفاة موظف لها في سجون الحوثيين",
+          "url": "https://www.ajnet.me/news/2026/11/1/%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%aa%d8%af%d9%8a%d9%86-%d9%88%d9%81%d8%a7%d8%a9-%d9%85%d9%88%d8%b8%d9%81-%d9%84%d9%87%d8%a7-%d9%81%d9%8a?traffic_source=rss",
+          "publishedAt": "2026-11-01T00:41:55.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-boatingindustry-com-aab7c1e2b9",
+    "publisherId": "publisher-boatingindustry-com-0b9a373690",
+    "name": "Boating Industry",
+    "url": "https://boatingindustry.com/feed/",
+    "website": "https://boatingindustry.com/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 202056,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-boatingindustry-com-aab7c1e2b9",
+      "publisherId": "publisher-boatingindustry-com-0b9a373690",
+      "name": "Boating Industry",
+      "url": "https://boatingindustry.com/feed/",
+      "checkedAt": "2026-11-01T05:50:28.717Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T20:10:19.000Z",
+      "samples": [
+        {
+          "headline": "NMMA to Host American Boating Leadership Summit in Fall 2027",
+          "url": "https://boatingindustry.com/news/2026/10/30/nmma-to-host-american-boating-leadership-summit-in-fall-2027/",
+          "publishedAt": "2026-10-30T20:10:19.000Z"
+        },
+        {
+          "headline": "NTSB Calls for Stronger Safety Standards for Uncrewed Surface Vessels",
+          "url": "https://boatingindustry.com/boating-safety/2026/10/30/ntsb-calls-for-stronger-safety-standards-for-uncrewed-surface-vessels/",
+          "publishedAt": "2026-10-30T18:40:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c6c7ae76ba6bee7b",
+    "publisherId": "publisher-world-8e141ea4e69ef3acef10",
+    "name": "AZoSensors.com - Sensors and Sensing Technology News Feed",
+    "url": "https://www.azosensors.com/syndication.axd?format=rss",
+    "website": "https://www.azosensors.com/news-index.aspx",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 213413,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-c6c7ae76ba6bee7b",
+      "publisherId": "publisher-world-8e141ea4e69ef3acef10",
+      "name": "AZoSensors.com - Sensors and Sensing Technology News Feed",
+      "url": "https://www.azosensors.com/syndication.axd?format=rss",
+      "checkedAt": "2026-11-01T05:50:28.721Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T13:17:00.000Z",
+      "samples": [
+        {
+          "headline": "Kuva Space Pilot Shows Hyperspectral Data Can Sharpen Europe’s Land-Cover Maps",
+          "url": "https://www.azosensors.com/news.aspx?newsID=16996",
+          "publishedAt": "2026-10-28T12:50:00.000Z"
+        },
+        {
+          "headline": "New Confocal-Chromatic Line Sensor Combines Confocal Measurement Performance with Laser Line Profile",
+          "url": "https://www.azosensors.com/news.aspx?newsID=16995",
+          "publishedAt": "2026-10-28T13:17:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-894745187f5c3368",
+    "publisherId": "publisher-world-99812ed2d0a82ec984ac",
+    "name": "Watch the latest ICOMIA podcasts on Marine Industry News",
+    "url": "https://marineindustrynews.co.uk/tag/icomia-podcasts/feed/",
+    "website": "https://marineindustrynews.co.uk/tag/icomia-podcasts/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 223815,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-894745187f5c3368",
+      "publisherId": "publisher-world-99812ed2d0a82ec984ac",
+      "name": "Watch the latest ICOMIA podcasts on Marine Industry News",
+      "url": "https://marineindustrynews.co.uk/tag/icomia-podcasts/feed/",
+      "checkedAt": "2026-11-01T05:50:28.920Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 3,
+      "latest": "2026-10-28T09:00:13.000Z",
+      "samples": [
+        {
+          "headline": "Collaboration between boat shows matters, says Metstrade show director",
+          "url": "https://marineindustrynews.co.uk/collaboration-between-boat-shows-matters-says-metstrade-show-director/",
+          "publishedAt": "2026-10-28T09:00:13.000Z"
+        },
+        {
+          "headline": "Cannes Yachting Festival to prioritise quality, diversity and exhibitor ROI over boat",
+          "url": "https://marineindustrynews.co.uk/cannes-yachting-festival-puts-exhibitor-roi-under-the-spotlight/",
+          "publishedAt": "2026-09-29T08:45:43.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-264b4e31964913a3",
+    "publisherId": "publisher-world-345abd950d90fd1aeee8",
+    "name": "Egyptian Gazette",
+    "url": "https://egyptian-gazette.com/feed/",
+    "website": "https://egyptian-gazette.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Egypt",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 232559,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-264b4e31964913a3",
+      "publisherId": "publisher-world-345abd950d90fd1aeee8",
+      "name": "Egyptian Gazette",
+      "url": "https://egyptian-gazette.com/feed/",
+      "checkedAt": "2026-11-01T05:50:28.921Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Gov&#8217;t teams up with developers for 20,000 new flats",
+          "url": "https://egyptian-gazette.com/egypt/govt-teams-up-with-developers-for-20000-new-flats/",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        },
+        {
+          "headline": "5.0-magnitude quake shakes Iran",
+          "url": "https://egyptian-gazette.com/world/5-0-magnitude-quake-shakes-iran/",
+          "publishedAt": "2026-11-01T01:07:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-795ac25e28e4fd1b",
+    "publisherId": "publisher-world-9079df7ceb1e705c1ee2",
+    "name": "خبرگزاری حوزه",
+    "url": "https://www.hawzahnews.com/rss",
+    "website": "https://www.hawzahnews.com/rss",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 243671,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-795ac25e28e4fd1b",
+      "publisherId": "publisher-world-9079df7ceb1e705c1ee2",
+      "name": "خبرگزاری حوزه",
+      "url": "https://www.hawzahnews.com/rss",
+      "checkedAt": "2026-11-01T05:50:29.041Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:47:58.000Z",
+      "samples": [
+        {
+          "headline": "پایگاه مطالعات راهبردی فرهنگی‌ـ‌تبلیغی «بصائر» رونمایی شد",
+          "url": "https://www.hawzahnews.com/news/1440467/%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D8%A7%D8%AA-%D8%B1%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%DB%8C-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%DB%8C-%D8%A8%D8%B5%D8%A7%D8%A6%D8%B1-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%B4%D8%AF",
+          "publishedAt": "2026-11-01T05:47:58.000Z"
+        },
+        {
+          "headline": "هم‌افزایی دستگاه قضایی و حوزه علمیه زمینه‌ساز تحقق عدالت و قانون‌مداری است",
+          "url": "https://www.hawzahnews.com/news/1440474/%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D9%88-%D8%AD%D9%88%D8%B2%D9%87-%D8%B9%D9%84%D9%85%DB%8C%D9%87-%D8%B2%D9%85%DB%8C%D9%86%D9%87-%D8%B3%D8%A7%D8%B2-%D8%AA%D8%AD%D9%82%D9%82-%D8%B9%D8%AF%D8%A7%D9%84%D8%AA-%D9%88-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%AF%D8%A7%D8%B1%DB%8C",
+          "publishedAt": "2026-11-01T05:47:19.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-626e38aceac2",
+    "publisherId": "middle-east-syria-report-com",
+    "name": "The Syria Report",
+    "url": "https://syria-report.com/feed/",
+    "website": "https://syria-report.com",
+    "topics": [],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 387970,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "middle-east-626e38aceac2",
+      "publisherId": "middle-east-syria-report-com",
+      "name": "The Syria Report",
+      "url": "https://syria-report.com/feed/",
+      "checkedAt": "2026-11-01T05:50:29.256Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T09:13:21.000Z",
+      "samples": [
+        {
+          "headline": "Statement by the Central Bank of Syria on Inspection Campaigns on Unlicensed",
+          "url": "https://syria-report.com/statement-by-the-central-bank-of-syria-on-inspection-campaigns-on-unlicensed-money-exchange-and-remittance-companies/",
+          "publishedAt": "2026-10-29T09:13:21.000Z"
+        },
+        {
+          "headline": "New Company Registrations in Syria (January 2025-June 2026)",
+          "url": "https://syria-report.com/new-company-registrations-in-syria-january-2025-june-2026/",
+          "publishedAt": "2026-10-28T18:34:12.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-bc2d827269ce6e36",
+    "publisherId": "publisher-world-16cf7939c4fdeb9b8d06",
+    "name": "Investico Onderzoeksjournalisten: nieuwste onderzoeken",
+    "url": "https://www.platform-investico.nl/feed",
+    "website": "https://www.platform-investico.nl",
+    "topics": [],
+    "middleEast": false,
+    "country": "Netherlands",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 246767,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-bc2d827269ce6e36",
+      "publisherId": "publisher-world-16cf7939c4fdeb9b8d06",
+      "name": "Investico Onderzoeksjournalisten: nieuwste onderzoeken",
+      "url": "https://www.platform-investico.nl/feed",
+      "checkedAt": "2026-11-01T05:50:29.294Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-20T22:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Bijna de helft van alle Kamerleden sprak dit jaar door AI gemaakte",
+          "url": "https://www.platform-investico.nl/onderzoeken/bijna-de-helft-van-alle-kamerleden-sprak-dit-jaar-door-ai-gemaakte-teksten-uit-in-debat",
+          "publishedAt": "2026-10-20T22:00:00.000Z"
+        },
+        {
+          "headline": "Oproep: Investico wil uitzoeken wat een Artikel 12-procedure oplevert. Wat is uw",
+          "url": "https://www.platform-investico.nl/onderzoeken/oproep-investico-wil-uitzoeken-wat-een-artikel-12-procedure-oplevert-wat-is-uw-ervaring",
+          "publishedAt": "2026-10-12T22:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4281a00e9f3af6c3",
+    "publisherId": "publisher-world-3c4f32c7c9aeb32adf39",
+    "name": "Meetings Today - Meetings, Convention & Conference Industry News and Destination Planning Information",
+    "url": "https://www.meetingstoday.com/rss.xml",
+    "website": "https://www.meetingstoday.com/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 250523,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-4281a00e9f3af6c3",
+      "publisherId": "publisher-world-3c4f32c7c9aeb32adf39",
+      "name": "Meetings Today - Meetings, Convention & Conference Industry News and Destination Planning Information",
+      "url": "https://www.meetingstoday.com/rss.xml",
+      "checkedAt": "2026-11-01T05:50:29.494Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T20:07:33.000Z",
+      "samples": [
+        {
+          "headline": "The 5-Minute Meetup: A DMC CEO Talks Event Design, Attendee Security and",
+          "url": "https://www.meetingstoday.com/articles/146248/5-minute-meetup-dmc-ceo-talks-event-design-attendee-security-and-more",
+          "publishedAt": "2026-10-30T20:07:33.000Z"
+        },
+        {
+          "headline": "For Events, Each Social Channel Should Have a Job",
+          "url": "https://www.meetingstoday.com/articles/146242/events-each-social-channel-should-have-job",
+          "publishedAt": "2026-10-27T23:09:43.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-cecbaea1a8513d99",
+    "publisherId": "publisher-world-0bca949d8b57653ad571",
+    "name": "دار جامعة نايف للنشر",
+    "url": "https://nup.nauss.edu.sa/index.php/sr/gateway/plugin/WebFeedGatewayPlugin/atom",
+    "website": "https://nup.nauss.edu.sa/index.php/sr",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Saudi Arabia",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 267009,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-cecbaea1a8513d99",
+      "publisherId": "publisher-world-0bca949d8b57653ad571",
+      "name": "دار جامعة نايف للنشر",
+      "url": "https://nup.nauss.edu.sa/index.php/sr/gateway/plugin/WebFeedGatewayPlugin/atom",
+      "checkedAt": "2026-11-01T05:50:29.637Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 3,
+      "latest": "2026-10-24T21:00:00.000Z",
+      "samples": [
+        {
+          "headline": "السياسة الجنائيَّة لمكافحة الفساد بين الالتزامات الدوليَّة والمقتضيات الوطنيَّة",
+          "url": "https://nup.nauss.edu.sa/index.php/sr/catalog/book/331",
+          "publishedAt": "2026-10-24T21:00:00.000Z"
+        },
+        {
+          "headline": "علم الضحية",
+          "url": "https://nup.nauss.edu.sa/index.php/sr/catalog/book/292",
+          "publishedAt": "2026-10-12T21:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e1095f2e56d20830",
+    "publisherId": "publisher-world-d8f79e96b3a75fc36068",
+    "name": "investigace.cz",
+    "url": "https://www.investigace.cz/feed/",
+    "website": "https://www.investigace.cz/",
+    "topics": [],
+    "middleEast": false,
+    "country": "Czechia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 267705,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-e1095f2e56d20830",
+      "publisherId": "publisher-world-d8f79e96b3a75fc36068",
+      "name": "investigace.cz",
+      "url": "https://www.investigace.cz/feed/",
+      "checkedAt": "2026-11-01T05:50:29.657Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T05:56:40.000Z",
+      "samples": [
+        {
+          "headline": "Podcast Odposlech: I naše samotná existence může být pro Čínu hrozbou, říká",
+          "url": "https://www.investigace.cz/odposlech-tibetska-princezna/",
+          "publishedAt": "2026-10-29T05:56:40.000Z"
+        },
+        {
+          "headline": "Špehování a zastrašování. Pod dohledem Číny jsou i Tibeťané v exilu, říká",
+          "url": "https://www.investigace.cz/spehovani-a-zastrasovani-pod-dohledem-ciny-jsou-i-tibetane-v-exilu-rika-tibetska-princezna/",
+          "publishedAt": "2026-10-27T05:00:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8599b4c6295a05e6",
+    "publisherId": "publisher-world-9df8c0dc259c92c225f1",
+    "name": "Cannabis Industry Journal",
+    "url": "https://cannabisindustryjournal.com/feed/",
+    "website": "https://cannabisindustryjournal.com/",
+    "topics": [],
+    "middleEast": false,
+    "country": null,
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 283665,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-8599b4c6295a05e6",
+      "publisherId": "publisher-world-9df8c0dc259c92c225f1",
+      "name": "Cannabis Industry Journal",
+      "url": "https://cannabisindustryjournal.com/feed/",
+      "checkedAt": "2026-11-01T05:50:29.703Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-27T12:00:02.000Z",
+      "samples": [
+        {
+          "headline": "What Wine and Tobacco Know About Their Consumers That Cannabis Does Not",
+          "url": "https://cannabisindustryjournal.com/feature_article/what-wine-and-tobacco-know-about-their-consumers-that-cannabis-does-not/",
+          "publishedAt": "2026-10-27T12:00:02.000Z"
+        },
+        {
+          "headline": "Closing the Gaps in Cannabis Dry-Room Handoffs",
+          "url": "https://cannabisindustryjournal.com/column/closing-the-gaps-in-cannabis-dry-room-handoffs/",
+          "publishedAt": "2026-10-25T20:18:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-517d28abcfd6b261",
+    "publisherId": "publisher-world-ecee8b5e2db5eefcb2b0",
+    "name": "Bursa Hakimiyet",
+    "url": "https://www.bursahakimiyet.com.tr/rss",
+    "website": "https://www.bursahakimiyet.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 308618,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-517d28abcfd6b261",
+      "publisherId": "publisher-world-ecee8b5e2db5eefcb2b0",
+      "name": "Bursa Hakimiyet",
+      "url": "https://www.bursahakimiyet.com.tr/rss",
+      "checkedAt": "2026-11-01T05:50:29.906Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:15:00.000Z",
+      "samples": [
+        {
+          "headline": "Bursa'da faciadan dönüldü! Freni boşalan minibüs ortalığı birbirine kattı",
+          "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-faciadan-donuldu-freni-bosalan-minibus-ortaligi-birbirine-katti-1742027",
+          "publishedAt": "2026-11-01T05:05:00.000Z"
+        },
+        {
+          "headline": "Bursa'da 8 ilçede elektrik kesintisi! UEDAŞ 1 Kasım listesini açıkladı: Elektrikler ne",
+          "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-8-ilcede-elektrik-kesintisi-uedas-1-kasim-listesini-acikladi-elektrikler-ne-zaman-gelecek-1742024",
+          "publishedAt": "2026-11-01T05:15:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-db2b0b1c87f1ed2c",
+    "publisherId": "publisher-world-7e74ba01e9ad8a3a9767",
+    "name": "חרדים10",
+    "url": "https://ch10.co.il/feed/",
+    "website": "https://ch10.co.il/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 311902,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-db2b0b1c87f1ed2c",
+      "publisherId": "publisher-world-7e74ba01e9ad8a3a9767",
+      "name": "חרדים10",
+      "url": "https://ch10.co.il/feed/",
+      "checkedAt": "2026-11-01T05:50:30.126Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T23:57:02.000Z",
+      "samples": [
+        {
+          "headline": "גורמים בש\"ס נגד אריה דרעי: \"שיפסיק לאיים בפרישה - ויתפטר\"",
+          "url": "https://ch10.co.il/news/1111188/",
+          "publishedAt": "2026-10-31T23:57:02.000Z"
+        },
+        {
+          "headline": "לקראת מלחמה? &#039;הוול סטריט ג&#039;ורנל&#039;: טראמפ ונתניהו שוחחו בצל המתיחות עם איראן",
+          "url": "https://ch10.co.il/news/1111186/",
+          "publishedAt": "2026-10-31T23:41:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3d3401da20d87a85",
+    "publisherId": "publisher-world-69a6c86b1e768f59f0ba",
+    "name": "JDN",
+    "url": "https://www.jdn.co.il/feed/",
+    "website": "https://www.jdn.co.il/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 312631,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-3d3401da20d87a85",
+      "publisherId": "publisher-world-69a6c86b1e768f59f0ba",
+      "name": "JDN",
+      "url": "https://www.jdn.co.il/feed/",
+      "checkedAt": "2026-11-01T05:50:30.211Z",
+      "ok": true,
+      "status": 200,
+      "items": 8,
+      "datedItems": 8,
+      "latest": "2026-11-01T05:47:58.000Z",
+      "samples": [
+        {
+          "headline": "כשהלב מושך ימינה, אבל השכל מצביע על כיוון אחר / דעה",
+          "url": "https://www.jdn.co.il/articles-and-opinions/2757753/",
+          "publishedAt": "2026-11-01T05:47:58.000Z"
+        },
+        {
+          "headline": "הרחקה מישראל: 14 אזרחים זרים נעצרו ונחקרו בעקבות הפרת סדר בשומרון",
+          "url": "https://www.jdn.co.il/news/2757744/",
+          "publishedAt": "2026-11-01T05:32:52.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-5ac60ae4ea32",
+    "publisherId": "middle-east-safa-ps",
+    "name": "Safa News Agency",
+    "url": "https://safa.ps/rss/category/all",
+    "website": "https://safa.ps",
+    "topics": [],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 312888,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "middle-east-5ac60ae4ea32",
+      "publisherId": "middle-east-safa-ps",
+      "name": "Safa News Agency",
+      "url": "https://safa.ps/rss/category/all",
+      "checkedAt": "2026-11-01T05:50:30.353Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:41:00.000Z",
+      "samples": [
+        {
+          "headline": "اقتحامات تطال بلدات ومخيمات بالضفة والقدس واعتقال مواطنين",
+          "url": "https://safa.ps/post/422396/%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A7%D9%84-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D9%88%D9%85%D8%AE%D9%8A%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B6%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D8%AF%D8%B3-%D9%88%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86",
+          "publishedAt": "2026-11-01T05:41:00.000Z"
+        },
+        {
+          "headline": "مصادر: أوبك+ يتفق على إبقاء أهداف إنتاج النفط دون تغيير بديسمبر",
+          "url": "https://safa.ps/post/422395/%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%A3%D9%88%D8%A8%D9%83-%D9%8A%D8%AA%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A5%D8%A8%D9%82%D8%A7%D8%A1-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AF%D9%88%D9%86-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A8%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1",
+          "publishedAt": "2026-11-01T05:38:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-35bf37b0a809ee32",
+    "publisherId": "publisher-world-6afbe6653a40a463f827",
+    "name": "Yeni Mesaj Gazetesi",
+    "url": "https://www.yenimesaj.com.tr/rss.xml",
+    "website": "https://www.yenimesaj.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 328505,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-35bf37b0a809ee32",
+      "publisherId": "publisher-world-6afbe6653a40a463f827",
+      "name": "Yeni Mesaj Gazetesi",
+      "url": "https://www.yenimesaj.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:50:30.552Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "ABD'nin Londra B�y�kel�ili�i �n�ndeki Filistin'e destek protestosunda 139 ki�i g�zalt�na al�nd�",
+          "url": "https://www.yenimesaj.com.tr/abdnin-londra-buyukelciligi-onundeki-filistine-destek-protestosunda-139-kisi-gozaltina-alindi-H1620557.htm",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        },
+        {
+          "headline": "SPK Ba�kanl���na Muhsin Atc� atand�",
+          "url": "https://www.yenimesaj.com.tr/spk-baskanligina-muhsin-atci-atandi-H1620556.htm",
+          "publishedAt": "2026-11-01T04:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e63dc705ce1fc766",
+    "publisherId": "publisher-world-b8b3e28d45330faa80f9",
+    "name": "البث العام",
+    "url": "https://sabanew.net/rss.php?lang=ar",
+    "website": "https://www.sabanew.net",
+    "topics": [],
+    "middleEast": true,
+    "country": "Yemen",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 331656,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-e63dc705ce1fc766",
+      "publisherId": "publisher-world-b8b3e28d45330faa80f9",
+      "name": "البث العام",
+      "url": "https://sabanew.net/rss.php?lang=ar",
+      "checkedAt": "2026-11-01T05:50:30.557Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T04:08:08.000Z",
+      "samples": [
+        {
+          "headline": "الأرصاد تتوقّع طقساً معتدلاً في السواحل والصحاري وبارداً في المرتفعات الجبلية",
+          "url": "http://www.sabanew.net/viewstory/154946",
+          "publishedAt": "2026-11-01T04:08:08.000Z"
+        },
+        {
+          "headline": "لجنة الطوارئ بتعز تؤكد استمرار تعليق الدراسة في مديريات سيطرة المليشيات وتحذر",
+          "url": "http://www.sabanew.net/viewstory/154945",
+          "publishedAt": "2026-10-31T23:12:16.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ca433f6e2daa32d8",
+    "publisherId": "publisher-world-56ac8286fd68a797f8ac",
+    "name": "Al Ain University News Feed",
+    "url": "https://aau.ac.ae/en/news/rss.xml",
+    "website": "https://aau.ac.ae",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 338389,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-ca433f6e2daa32d8",
+      "publisherId": "publisher-world-56ac8286fd68a797f8ac",
+      "name": "Al Ain University News Feed",
+      "url": "https://aau.ac.ae/en/news/rss.xml",
+      "checkedAt": "2026-11-01T05:50:30.630Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-28T20:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Al Ain University’s English Language Center Achieves Platinum Membership for 2026",
+          "url": "https://aau.ac.ae/en/news/2026/al-ain-university%e2%80%99s-english-language-center-achieves-platinum-membership-for-2026",
+          "publishedAt": "2026-10-28T20:00:00.000Z"
+        },
+        {
+          "headline": "Al Ain University Secures Research Grant for AI-Powered “Listening to Abu Dhabi”",
+          "url": "https://aau.ac.ae/en/news/2026/al-ain-university-secures-research-grant-for-ai-powered-%e2%80%9clistening-to-abu-dhabi%e2%80%9d-project",
+          "publishedAt": "2026-10-25T20:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ba0078a8fed76432",
+    "publisherId": "publisher-world-9bd45da59342b7fee0f5",
+    "name": "خبرگزاری رسا | تازه ترین اخبار حوزه های علمیه",
+    "url": "https://rasanews.ir/fa/rss/2",
+    "website": "https://rasanews.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 342488,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-ba0078a8fed76432",
+      "publisherId": "publisher-world-9bd45da59342b7fee0f5",
+      "name": "خبرگزاری رسا | تازه ترین اخبار حوزه های علمیه",
+      "url": "https://rasanews.ir/fa/rss/2",
+      "checkedAt": "2026-11-01T05:50:30.632Z",
+      "ok": true,
+      "status": 200,
+      "items": 4,
+      "datedItems": 4,
+      "latest": "2026-10-29T17:41:18.000Z",
+      "samples": [
+        {
+          "headline": "چهارمین روز از دوره تربیت خبرنگار تخصصی بهائیت‌شناسی",
+          "url": "https://rasanews.ir/fa/news/831053/%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%A7%D8%B2-%D8%AF%D9%88%D8%B1%D9%87-%D8%AA%D8%B1%D8%A8%DB%8C%D8%AA-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D8%A8%D9%87%D8%A7%D8%A6%DB%8C%D8%AA-%D8%B4%D9%86%D8%A7%D8%B3%DB%8C",
+          "publishedAt": "2026-10-29T17:41:18.000Z"
+        },
+        {
+          "headline": "نشست علمی «فقیه ژرف‌نگر»",
+          "url": "https://rasanews.ir/fa/news/831051/%D9%86%D8%B4%D8%B3%D8%AA-%D8%B9%D9%84%D9%85%DB%8C-%D9%81%D9%82%DB%8C%D9%87-%DA%98%D8%B1%D9%81-%D9%86%DA%AF%D8%B1",
+          "publishedAt": "2026-10-29T17:07:08.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-csv-efc6a34277f0",
+    "publisherId": "publisher-shahraranews-ir",
+    "name": "Shahrara News",
+    "url": "https://shahraranews.ir/fa/rss/allnews",
+    "website": "https://shahraranews.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 349733,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-csv-efc6a34277f0",
+      "publisherId": "publisher-shahraranews-ir",
+      "name": "Shahrara News",
+      "url": "https://shahraranews.ir/fa/rss/allnews",
+      "checkedAt": "2026-11-01T05:50:30.704Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:45:11.000Z",
+      "samples": [
+        {
+          "headline": "ریزش سنگین بورس در آغاز معاملات امروز یکشنبه (۱۰ آبان ۱۴۰۵)",
+          "url": "https://shahraranews.ir/fa/news/456421/%D8%B1%DB%8C%D8%B2%D8%B4-%D8%B3%D9%86%DA%AF%DB%8C%D9%86-%D8%A8%D9%88%D8%B1%D8%B3-%D8%AF%D8%B1-%D8%A2%D8%BA%D8%A7%D8%B2-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%8C%DA%A9%D8%B4%D9%86%D8%A8%D9%87-10-%D8%A2%D8%A8%D8%A7%D9%86-1405",
+          "publishedAt": "2026-11-01T05:45:11.000Z"
+        },
+        {
+          "headline": "صدور دستورالعمل متناسب‌سازی حقوق بازنشستگان کشوری",
+          "url": "https://shahraranews.ir/fa/news/456420/%D8%B5%D8%AF%D9%88%D8%B1-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%85%D8%AA%D9%86%D8%A7%D8%B3%D8%A8-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AD%D9%82%D9%88%D9%82-%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1%DB%8C",
+          "publishedAt": "2026-11-01T05:45:08.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6223ba73e285eb40",
+    "publisherId": "publisher-world-57895dd32b7e2e26add2",
+    "name": "صحيفة الفرات",
+    "url": "https://furat.alwehda.gov.sy/?feed=rss2",
+    "website": "https://furat.alwehda.gov.sy",
+    "topics": [],
+    "middleEast": true,
+    "country": "Syria",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 358941,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-6223ba73e285eb40",
+      "publisherId": "publisher-world-57895dd32b7e2e26add2",
+      "name": "صحيفة الفرات",
+      "url": "https://furat.alwehda.gov.sy/?feed=rss2",
+      "checkedAt": "2026-11-01T05:50:30.925Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T23:09:51.000Z",
+      "samples": [
+        {
+          "headline": "تفقد حقول الذرة الصفراء ( ملك السكر ) في مدينة هجين",
+          "url": "https://furat.alwehda.gov.sy/?p=205222",
+          "publishedAt": "2026-10-31T23:09:51.000Z"
+        },
+        {
+          "headline": "جولة تفقدية في منطقتي الكبر وزغير بمنطقة الجزيرة للاطلاع على الأضرار",
+          "url": "https://furat.alwehda.gov.sy/?p=205211",
+          "publishedAt": "2026-10-31T18:02:23.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c0349819aa5d4ef6",
+    "publisherId": "publisher-world-7af2e6e1c23cf5a6e455",
+    "name": "كلية الآداب جامعة سوهاج",
+    "url": "https://art.sohag-univ.edu.eg/main/feed/",
+    "website": "https://art.sohag-univ.edu.eg/main/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Egypt",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 360089,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-c0349819aa5d4ef6",
+      "publisherId": "publisher-world-7af2e6e1c23cf5a6e455",
+      "name": "كلية الآداب جامعة سوهاج",
+      "url": "https://art.sohag-univ.edu.eg/main/feed/",
+      "checkedAt": "2026-11-01T05:50:31.012Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T16:18:17.000Z",
+      "samples": [
+        {
+          "headline": "آداب سوهاج تستقبل فوجًا دامجًا من مدرسة &#8220;جيمس الأمريكية&#8221; بمعامل قسم علم",
+          "url": "https://art.sohag-univ.edu.eg/main/%d8%a2%d8%af%d8%a7%d8%a8-%d8%b3%d9%88%d9%87%d8%a7%d8%ac-%d8%aa%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%81%d9%88%d8%ac%d9%8b%d8%a7-%d8%af%d8%a7%d9%85%d8%ac%d9%8b%d8%a7-%d9%85%d9%86-%d9%85%d8%af%d8%b1%d8%b3/",
+          "publishedAt": "2026-10-28T16:18:17.000Z"
+        },
+        {
+          "headline": "كلية الآداب بجامعة سوهاج تنظم حفل الاستقبال السنوي لتعريف الطلاب باللوائح والأنشطة",
+          "url": "https://art.sohag-univ.edu.eg/main/%d9%83%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%a2%d8%af%d8%a7%d8%a8-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%b3%d9%88%d9%87%d8%a7%d8%ac-%d8%aa%d9%86%d8%b8%d9%85-%d8%ad%d9%81%d9%84-%d8%a7%d9%84%d8%a7%d8%b3/",
+          "publishedAt": "2026-10-26T19:08:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0a8ea39642fb972a",
+    "publisherId": "publisher-world-d4c3236563b32c1ee1b8",
+    "name": "המקום הכי חם בגיהנום",
+    "url": "https://www.ha-makom.co.il/feed/",
+    "website": "https://www.ha-makom.co.il/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 363591,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-0a8ea39642fb972a",
+      "publisherId": "publisher-world-d4c3236563b32c1ee1b8",
+      "name": "המקום הכי חם בגיהנום",
+      "url": "https://www.ha-makom.co.il/feed/",
+      "checkedAt": "2026-11-01T05:50:31.095Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T10:00:00.000Z",
+      "samples": [
+        {
+          "headline": "״אנחנו הריבון, גם בהר הבית״: נתניהו מרגיע שאין שינוי בסטטוס-קוו, אך המשטרה",
+          "url": "https://www.ha-makom.co.il/temple-mount-status-quo/",
+          "publishedAt": "2026-10-31T10:00:00.000Z"
+        },
+        {
+          "headline": "ביום הבחירות הציבור הערבי נתן לי תקווה, ״גוש השינוי״ לקח אותה למחרת",
+          "url": "https://www.ha-makom.co.il/arab-bloc/",
+          "publishedAt": "2026-10-31T08:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b0b7ad44fc952cd5",
+    "publisherId": "publisher-world-4b8543410b249defdfcf",
+    "name": "سپاه نیوز | SEPAHNEWS.IR",
+    "url": "https://sepahnews.ir/fa/rss/17",
+    "website": "https://sepahnews.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 411434,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-b0b7ad44fc952cd5",
+      "publisherId": "publisher-world-4b8543410b249defdfcf",
+      "name": "سپاه نیوز | SEPAHNEWS.IR",
+      "url": "https://sepahnews.ir/fa/rss/17",
+      "checkedAt": "2026-11-01T05:50:31.428Z",
+      "ok": true,
+      "status": 200,
+      "items": 19,
+      "datedItems": 19,
+      "latest": "2026-10-30T21:46:26.000Z",
+      "samples": [
+        {
+          "headline": "اعزام نخستین کاروان مردمی «راهیان نور جنگ رمضان» به استان مرکزی",
+          "url": "https://sepahnews.ir/fa/news/40651/%D8%A7%D8%B9%D8%B2%D8%A7%D9%85-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D9%86-%D9%85%D8%B1%D8%AF%D9%85%DB%8C-%D8%B1%D8%A7%D9%87%DB%8C%D8%A7%D9%86-%D9%86%D9%88%D8%B1-%D8%AC%D9%86%DA%AF-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C",
+          "publishedAt": "2026-10-30T21:46:26.000Z"
+        },
+        {
+          "headline": "چهارمین نفتکش متخلف در مسیر غیر مجاز تنگه هرمز منفجر شد",
+          "url": "https://sepahnews.ir/fa/news/40648/%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%BA%DB%8C%D8%B1-%D9%85%D8%AC%D8%A7%D8%B2-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D9%85%D9%86%D9%81%D8%AC%D8%B1-%D8%B4%D8%AF",
+          "publishedAt": "2026-10-30T20:06:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b624811dca3dd7e0",
+    "publisherId": "publisher-world-a5bccfa80e8dcb0671cc",
+    "name": "Ağrı Haber, Ağrı Son Dakika Haberleri | Diyadinnet",
+    "url": "https://www.diyadinnet.com/rss/rss.php",
+    "website": "https://www.diyadinnet.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 428705,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-b624811dca3dd7e0",
+      "publisherId": "publisher-world-a5bccfa80e8dcb0671cc",
+      "name": "Ağrı Haber, Ağrı Son Dakika Haberleri | Diyadinnet",
+      "url": "https://www.diyadinnet.com/rss/rss.php",
+      "checkedAt": "2026-11-01T05:50:31.508Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T09:48:00.000Z",
+      "samples": [
+        {
+          "headline": "Ağrı'da 30 Ekim'de Saat 20.00'de Kitap Okuma Etkinliği Düzenlenecek",
+          "url": "https://www.diyadinnet.com/agri-da-30-ekim-de-saat-2000-de-kitap-okuma-etkinligi-duzenlenecek-h399583/",
+          "publishedAt": "2026-10-30T09:48:00.000Z"
+        },
+        {
+          "headline": "Bozoğlak Çavuşlu Köyü İlkokulu'nda 29 Ekim Coşkusu",
+          "url": "https://www.diyadinnet.com/bozoglak-cavuslu-koyu-ilkokulu-nda-29-ekim-coskusu-h399582/",
+          "publishedAt": "2026-10-29T13:43:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-dcba359b33cf6f84",
+    "publisherId": "publisher-world-b1449874fd3656ec3aa8",
+    "name": "Jordan Journal of Islamic Studies",
+    "url": "https://jjis.aabu.edu.jo/index.php/jjis/gateway/plugin/WebFeedGatewayPlugin/rss2",
+    "website": "https://jjis.aabu.edu.jo/index.php/jjis",
+    "topics": [],
+    "middleEast": true,
+    "country": "Jordan",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 432153,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-dcba359b33cf6f84",
+      "publisherId": "publisher-world-b1449874fd3656ec3aa8",
+      "name": "Jordan Journal of Islamic Studies",
+      "url": "https://jjis.aabu.edu.jo/index.php/jjis/gateway/plugin/WebFeedGatewayPlugin/rss2",
+      "checkedAt": "2026-11-01T05:50:31.559Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-08-31T22:00:00.000Z",
+      "samples": [
+        {
+          "headline": "The Vision of Islamic Educational Thought and its Role in Shaping the",
+          "url": "https://jjis.aabu.edu.jo/index.php/jjis/article/view/790",
+          "publishedAt": "2026-08-31T22:00:00.000Z"
+        },
+        {
+          "headline": "Doctrinal Foundations in the Article ‘Ethics and the Qur’ān in the Encyclopedia",
+          "url": "https://jjis.aabu.edu.jo/index.php/jjis/article/view/784",
+          "publishedAt": "2026-08-31T22:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-f11eb8d9a795",
+    "publisherId": "publisher-sahebkhabar-ir",
+    "name": "صاحب‌خبران - جدیدترین و آخرین اخبار ایران و جهان - عکس",
+    "url": "https://sahebkhabar.ir/rss/tp/12",
+    "website": "https://sahebkhabar.ir/rss?tp=12",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 473799,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-expand-f11eb8d9a795",
+      "publisherId": "publisher-sahebkhabar-ir",
+      "name": "صاحب‌خبران - جدیدترین و آخرین اخبار ایران و جهان - عکس",
+      "url": "https://sahebkhabar.ir/rss/tp/12",
+      "checkedAt": "2026-11-01T05:50:32.169Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:38:54.000Z",
+      "samples": [
+        {
+          "headline": "از مدیریت آب تا تأمین خوراک دام؛ روایت تولید در اقلیم گرم",
+          "url": "https://sahebkhabar.ir/news/80326257/%D8%A7%D8%B2-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A2%D8%A8-%D8%AA%D8%A7-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%AE%D9%88%D8%B1%D8%A7%DA%A9-%D8%AF%D8%A7%D9%85-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%A7%D9%82%D9%84%DB%8C%D9%85-%DA%AF%D8%B1%D9%85-%D9%82%D8%B5%D8%B1%D8%B4%DB%8C%D8%B1%DB%8C%D9%86",
+          "publishedAt": "2026-11-01T05:38:54.000Z"
+        },
+        {
+          "headline": "اینفوگرافیک/ پیام رهبر انقلاب به مناسبت سالروز عملیات ذوالفقاری",
+          "url": "https://sahebkhabar.ir/news/80326081/%D8%A7%DB%8C%D9%86%D9%81%D9%88%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9-%D9%BE%DB%8C%D8%A7%D9%85-%D8%B1%D9%87%D8%A8%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D8%B3%D8%A7%D9%84%D8%B1%D9%88%D8%B2-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D8%B0%D9%88%D8%A7%D9%84%D9%81%D9%82%D8%A7%D8%B1%DB%8C",
+          "publishedAt": "2026-11-01T05:28:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-45c2015cdc30541d",
+    "publisherId": "publisher-world-0593fb1bf7474b3cbda9",
+    "name": "تروجيمنج - أخبار و مراجعات ألعاب الفيديو",
+    "url": "https://www.true-gaming.net/home/feed/",
+    "website": "https://www.true-gaming.net/home",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Saudi Arabia",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 484995,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-45c2015cdc30541d",
+      "publisherId": "publisher-world-0593fb1bf7474b3cbda9",
+      "name": "تروجيمنج - أخبار و مراجعات ألعاب الفيديو",
+      "url": "https://www.true-gaming.net/home/feed/",
+      "checkedAt": "2026-11-01T05:50:32.189Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T16:45:36.000Z",
+      "samples": [
+        {
+          "headline": "id Software تعزز تعاونها مع MachineGames بعد تسريحات Xbox التي طالت نصف",
+          "url": "https://www.true-gaming.net/home/642885/id-software-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%aa%d8%b9%d8%a7%d9%88%d9%86%d9%87%d8%a7-%d9%85%d8%b9-machinegames-%d8%a8%d8%b9%d8%af-%d8%aa%d8%b3%d8%b1%d9%8a%d8%ad%d8%a7%d8%aa-xbox-%d8%a7%d9%84%d8%aa%d9%8a/",
+          "publishedAt": "2026-10-31T16:45:36.000Z"
+        },
+        {
+          "headline": "طور Possession في Modern Warfare 4 يأتي بتحذير غير معتاد للاعبين",
+          "url": "https://www.true-gaming.net/home/642883/%d8%b7%d9%88%d8%b1-possession-%d9%81%d9%8a-modern-warfare-4-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b9%d8%aa%d8%a7%d8%af-%d9%84%d9%84%d8%a7%d8%b9/",
+          "publishedAt": "2026-10-31T16:29:54.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-755a74ef9d6a0341",
+    "publisherId": "publisher-world-ba572410519e7d213e26",
+    "name": "כוכב החדשות",
+    "url": "https://www.planetnana.co.il/feed/",
+    "website": "https://www.planetnana.co.il/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 487364,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-755a74ef9d6a0341",
+      "publisherId": "publisher-world-ba572410519e7d213e26",
+      "name": "כוכב החדשות",
+      "url": "https://www.planetnana.co.il/feed/",
+      "checkedAt": "2026-11-01T05:50:32.190Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T10:09:59.000Z",
+      "samples": [
+        {
+          "headline": "טרקים מומלצים: איך בוחרים את המסלול שמתאים לכם?",
+          "url": "https://www.planetnana.co.il/recommended-treks/",
+          "publishedAt": "2026-10-29T10:09:59.000Z"
+        },
+        {
+          "headline": "לאן לטוס בחורף? יעדים לחופשת שמש, עיר או שלג",
+          "url": "https://www.planetnana.co.il/where-to-travel-in-winter/",
+          "publishedAt": "2026-10-16T14:47:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-132093da719fcaf2",
+    "publisherId": "publisher-world-7e6a2316a39d5599a648",
+    "name": "Pusula Haber",
+    "url": "https://www.pusulahaber.com.tr/service/rss.php",
+    "website": "https://www.pusulahaber.com.tr/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 491233,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-132093da719fcaf2",
+      "publisherId": "publisher-world-7e6a2316a39d5599a648",
+      "name": "Pusula Haber",
+      "url": "https://www.pusulahaber.com.tr/service/rss.php",
+      "checkedAt": "2026-11-01T05:50:32.196Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T00:20:02.000Z",
+      "samples": [
+        {
+          "headline": "Konyaspor'da Ömer Atiker'den 'ilk 6' açıklaması",
+          "url": "https://www.pusulahaber.com.tr/konyasporda-omer-atikerden-ilk-6-aciklamasi-1839721h.htm",
+          "publishedAt": "2026-10-31T22:04:00.000Z"
+        },
+        {
+          "headline": "Konyaspor'da Bahadır Han Güngördü tedirgin etti...",
+          "url": "https://www.pusulahaber.com.tr/konyasporda-bahadir-han-gungordu-tedirgin-etti-1839724h.htm",
+          "publishedAt": "2026-10-31T23:10:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-db0a77b9a1175b61",
+    "publisherId": "publisher-world-66f1e2c6f798f6342de5",
+    "name": "חדשות מבזק לייב",
+    "url": "https://www.mivzaklive.co.il/feed",
+    "website": "https://www.mivzaklive.co.il",
+    "topics": [],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 521853,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-db0a77b9a1175b61",
+      "publisherId": "publisher-world-66f1e2c6f798f6342de5",
+      "name": "חדשות מבזק לייב",
+      "url": "https://www.mivzaklive.co.il/feed",
+      "checkedAt": "2026-11-01T05:50:32.207Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T14:49:19.000Z",
+      "samples": [
+        {
+          "headline": "שגראוי ליבוביץ והמגמה שמרחיבה את גבולות אזורי הביקוש בישראל",
+          "url": "https://www.mivzaklive.co.il/archives/1009678",
+          "publishedAt": "2026-10-29T14:49:19.000Z"
+        },
+        {
+          "headline": "איך משיגים הלוואה שלא תכביד עליכם לאורך שנים?",
+          "url": "https://www.mivzaklive.co.il/archives/1009654",
+          "publishedAt": "2026-10-28T09:05:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-35ce297cfa3ddf01",
+    "publisherId": "publisher-world-a9300fdf503347c7867e",
+    "name": "الوكيل الإخباري (Alwakeel News)",
+    "url": "https://www.alwakeelnews.com/rss",
+    "website": "https://www.alwakeelnews.com",
+    "topics": [],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 532825,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-35ce297cfa3ddf01",
+      "publisherId": "publisher-world-a9300fdf503347c7867e",
+      "name": "الوكيل الإخباري (Alwakeel News)",
+      "url": "https://www.alwakeelnews.com/rss",
+      "checkedAt": "2026-11-01T05:50:32.323Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-11-01T08:48:13.000Z",
+      "samples": [
+        {
+          "headline": "كثافة مرورية على مداخل عمّان ومحاورها الرئيسية صباح الأحد",
+          "url": "https://s.alwakeelnews.com/796842",
+          "publishedAt": "2026-11-01T08:48:13.000Z"
+        },
+        {
+          "headline": "صدمة لنجم ريال مدريد بعد الكلاسيكو .. سرقة ضخمة تطال منزله",
+          "url": "https://s.alwakeelnews.com/796841",
+          "publishedAt": "2026-11-01T08:45:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-8f88b634f0",
+    "publisherId": "publisher-bizbahrain-com-8f88b634f0",
+    "name": "Biz Bahrain",
+    "url": "https://www.bizbahrain.com/feed/",
+    "website": "https://www.bizbahrain.com",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 854251,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-8f88b634f0",
+      "publisherId": "publisher-bizbahrain-com-8f88b634f0",
+      "name": "Biz Bahrain",
+      "url": "https://www.bizbahrain.com/feed/",
+      "checkedAt": "2026-11-01T05:50:32.344Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T01:39:56.000Z",
+      "samples": [
+        {
+          "headline": "Arabian Gulf University Discusses Sludge Treatment and Its Conversion into Suitable Soil",
+          "url": "https://www.bizbahrain.com/arabian-gulf-university-discusses-sludge-treatment-and-its-conversion-into-suitable-soil-as-part-of-activities-of-the-sultan-qaboos-chair-in-desert-agriculture-and-the-shaikh-zayed-bin-sultan-chair-in/",
+          "publishedAt": "2026-11-01T01:39:56.000Z"
+        },
+        {
+          "headline": "Arabian Gulf University Participates in the 4th International Conference on Environmental Microbiology",
+          "url": "https://www.bizbahrain.com/arabian-gulf-university-participates-in-the-4th-international-conference-on-environmental-microbiology-and-biotechnology-in-the-sultanate-of-oman/",
+          "publishedAt": "2026-11-01T01:37:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-cfee0a67751aa06a",
+    "publisherId": "publisher-world-1e9d228a5e478c698526",
+    "name": "Siirt Haberleri ve Son Dakika Gelişmeler | Artı Siirt Haber Ajansı",
+    "url": "https://www.artisiirt.com/rss/haberler/spor/",
+    "website": "https://www.artisiirt.com/haberler/spor/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 540124,
+    "discoveryCategory": "Sports",
+    "currentCheck": {
+      "id": "feed-world-cfee0a67751aa06a",
+      "publisherId": "publisher-world-1e9d228a5e478c698526",
+      "name": "Siirt Haberleri ve Son Dakika Gelişmeler | Artı Siirt Haber Ajansı",
+      "url": "https://www.artisiirt.com/rss/haberler/spor/",
+      "checkedAt": "2026-11-01T05:50:32.452Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T14:15:28.000Z",
+      "samples": [
+        {
+          "headline": "Siirtli Boksörlerden İl Müdürü İsmail Çalgan’a Ziyaret",
+          "url": "https://www.artisiirt.com/siirtli-boksorlerden-il-muduru-ismail-calgan-a-ziyaret/53226/",
+          "publishedAt": "2026-10-30T14:15:28.000Z"
+        },
+        {
+          "headline": "Fenerbahçe’de Abdullah Avcı İddiası: Seçim Sonrası İçin Sözleşme Formülü",
+          "url": "https://www.artisiirt.com/fenerbahce-de-abdullah-avci-iddiasi-secim-sonrasi-icin-sozlesme-formulu/53211/",
+          "publishedAt": "2026-10-29T18:33:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-ad13e1f8bb4b",
+    "publisherId": "publisher-spnfa-ir",
+    "name": "خبرگزاری اسپوتنیک ایران - آخرین اخبار جهان و ایران",
+    "url": "https://spnfa.ir/export/rss2/archive/index.xml",
+    "website": "https://spnfa.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 545053,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-expand-ad13e1f8bb4b",
+      "publisherId": "publisher-spnfa-ir",
+      "name": "خبرگزاری اسپوتنیک ایران - آخرین اخبار جهان و ایران",
+      "url": "https://spnfa.ir/export/rss2/archive/index.xml",
+      "checkedAt": "2026-11-01T05:50:32.635Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T13:40:41.000Z",
+      "samples": [
+        {
+          "headline": "افزایش یا کاهش احتمال توافق میان ایران و آمریکا",
+          "url": "https://spnfa.ir/20261031/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%8C%D8%A7-%DA%A9%D8%A7%D9%87%D8%B4-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%85%DB%8C%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-32018548.html",
+          "publishedAt": "2026-10-31T13:40:41.000Z"
+        },
+        {
+          "headline": "تغییر بازی توسط ایران",
+          "url": "https://spnfa.ir/20261030/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-32001579.html",
+          "publishedAt": "2026-10-30T12:00:41.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1d4cef2c48b819f6",
+    "publisherId": "publisher-world-a2495698fb9fda7e924e",
+    "name": "ahlmasrnews.com",
+    "url": "https://ahlmasrnews.com/sitemap/sitemaps.xml",
+    "website": "https://ahlmasrnews.com",
+    "topics": [],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 549659,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-world-1d4cef2c48b819f6",
+      "publisherId": "publisher-world-a2495698fb9fda7e924e",
+      "name": "ahlmasrnews.com",
+      "url": "https://ahlmasrnews.com/sitemap/sitemaps.xml",
+      "checkedAt": "2026-11-01T05:50:32.733Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T22:54:35.000Z",
+      "samples": [
+        {
+          "headline": "درة زروق تتوج بجائزة أفضل ممثلة باختيار الجمهور في حفل &laquo;الأفضل عربيًا&raquo;",
+          "url": "https://ahlmasrnews.com/news/art/13501376/%D8%AF%D8%B1%D8%A9-%D8%B2%D8%B1%D9%88%D9%82-%D8%AA%D8%AA%D9%88%D8%AC-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A3%D9%81%D8%B6%D9%84-%D9%85%D9%85%D8%AB%D9%84%D8%A9-%D8%A8%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D9%81%D9%8A-%D8%AD%D9%81%D9%84-%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A7",
+          "publishedAt": "2026-10-31T22:54:35.000Z"
+        },
+        {
+          "headline": "ملتقى التميز والإبداع العربي يعلن موعد دورته الخامسة برئاسة داليا المتبولي",
+          "url": "https://ahlmasrnews.com/news/art/13501374/%D9%85%D9%84%D8%AA%D9%82-%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D8%B2-%D9%88%D8%A7%D9%84%D8%A5%D8%A8%D8%AF%D8%A7%D8%B9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%AF%D9%88%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9-%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%AF%D8%A7%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%AA%D8%A8%D9%88%D9%84%D9%8A",
+          "publishedAt": "2026-10-31T22:51:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-6ca2b8a9b512",
+    "publisherId": "publisher-hadfnews-ps",
+    "name": "بوابة الهدف الإخبارية - آراء وتحليلات",
+    "url": "https://hadfnews.ps/rss/category/15",
+    "website": "https://hadfnews.ps",
+    "topics": [],
+    "middleEast": true,
+    "country": "Palestinian Territories",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 581018,
+    "discoveryCategory": "Opinion",
+    "currentCheck": {
+      "id": "feed-expand-6ca2b8a9b512",
+      "publisherId": "publisher-hadfnews-ps",
+      "name": "بوابة الهدف الإخبارية - آراء وتحليلات",
+      "url": "https://hadfnews.ps/rss/category/15",
+      "checkedAt": "2026-11-01T05:50:32.736Z",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "datedItems": 5,
+      "latest": "2026-10-31T11:15:00.000Z",
+      "samples": [
+        {
+          "headline": "حكايات عن السجن والحرب \"الحلقة 20\": جاء البغل",
+          "url": "https://hadfnews.ps/post/141412",
+          "publishedAt": "2026-10-31T11:15:00.000Z"
+        },
+        {
+          "headline": "حتى لا تتقدّم السيادة وتتراجع العدالة",
+          "url": "https://hadfnews.ps/post/141398",
+          "publishedAt": "2026-10-31T08:11:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7957dab83beddf09",
+    "publisherId": "publisher-world-0fa4f72cddbbff097743",
+    "name": "Noticias de Dubai, Abu Dhabi, Emiratos Arabes. Información EL CORREO DEL GOLFO :: Últimas noticias",
+    "url": "https://www.elcorreo.ae/rss/",
+    "website": "https://www.elcorreo.ae/",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 590027,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-7957dab83beddf09",
+      "publisherId": "publisher-world-0fa4f72cddbbff097743",
+      "name": "Noticias de Dubai, Abu Dhabi, Emiratos Arabes. Información EL CORREO DEL GOLFO :: Últimas noticias",
+      "url": "https://www.elcorreo.ae/rss/",
+      "checkedAt": "2026-11-01T05:50:32.880Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T07:00:55.000Z",
+      "samples": [
+        {
+          "headline": "Emiratos Árabes Unidos baja los precios de la gasolina y el diésel",
+          "url": "https://www.elcorreo.ae/economia/emiratos-arabes-unidos-baja-precios-gasolina-diesel-noviembre/20261031110055177904.html",
+          "publishedAt": "2026-10-31T07:00:55.000Z"
+        },
+        {
+          "headline": "Emiratos Árabes monitorea el robo de 6.300 millones de dólares sufrido por",
+          "url": "https://www.elcorreo.ae/sociedad/emiratos-arabes-monitorea-robo-6300-millones-dolares-sufrido-binance/20261031104521177903.html",
+          "publishedAt": "2026-10-31T06:45:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d9ec44ea9ea08876",
+    "publisherId": "publisher-world-6c6f7b2370cc32f27b0c",
+    "name": "Haber 1",
+    "url": "https://www.haber1.com/feed/",
+    "website": "https://www.haber1.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 602915,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-d9ec44ea9ea08876",
+      "publisherId": "publisher-world-6c6f7b2370cc32f27b0c",
+      "name": "Haber 1",
+      "url": "https://www.haber1.com/feed/",
+      "checkedAt": "2026-11-01T05:50:32.954Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T04:30:23.000Z",
+      "samples": [
+        {
+          "headline": "Bağcılar&#8217;da inşaat alanının çevresindeki 4 bina tahliye edildi",
+          "url": "https://www.haber1.com/guncel/bagcilarda-insaat-alaninin-cevresindeki-4-bina-tahliye-edildi/",
+          "publishedAt": "2026-11-01T04:30:23.000Z"
+        },
+        {
+          "headline": "Hatay&#8217;da ciple çarpışan motosikletli yaralandı",
+          "url": "https://www.haber1.com/guncel/hatayda-ciple-carpisan-motosikletli-yaralandi/",
+          "publishedAt": "2026-11-01T01:00:32.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-73c17a8619f2b223",
+    "publisherId": "publisher-world-b8189f06d2714b999c28",
+    "name": "Havadis Gazetesi | Kıbrıs Haber",
+    "url": "https://www.havadiskibris.com/feed/",
+    "website": "https://www.havadiskibris.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 616488,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-73c17a8619f2b223",
+      "publisherId": "publisher-world-b8189f06d2714b999c28",
+      "name": "Havadis Gazetesi | Kıbrıs Haber",
+      "url": "https://www.havadiskibris.com/feed/",
+      "checkedAt": "2026-11-01T05:50:33.143Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T19:58:09.000Z",
+      "samples": [
+        {
+          "headline": "KKTC MOK ile TMOK arasında sporda iş birliği için önemli adımlar atıldı",
+          "url": "https://www.havadiskibris.com/kktc-mok-ile-tmok-arasinda-sporda-is-birligi-icin-onemli-adimlar-atildi/",
+          "publishedAt": "2026-10-31T19:58:09.000Z"
+        },
+        {
+          "headline": "YSK TAM Parti Lapta-Alsancak-Çamlıbel Belediye Meclis Üyesi aday listelerinin iptaline karar verdi",
+          "url": "https://www.havadiskibris.com/ysk-tam-parti-lapta-alsancak-camlibel-belediye-meclis-uyesi-aday-listelerinin-iptaline-karar-verdi/",
+          "publishedAt": "2026-10-31T17:44:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7b938e54bc6d21d7",
+    "publisherId": "publisher-world-84b5c622010053e6a40b",
+    "name": "میراث آریا",
+    "url": "https://www.chtn.ir/rss",
+    "website": "https://www.chtn.ir/rss",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 618695,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-7b938e54bc6d21d7",
+      "publisherId": "publisher-world-84b5c622010053e6a40b",
+      "name": "میراث آریا",
+      "url": "https://www.chtn.ir/rss",
+      "checkedAt": "2026-11-01T05:50:33.176Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:46:47.000Z",
+      "samples": [
+        {
+          "headline": "ابن‌حسام خوسفی ظرفیت ارزشمندی برای توسعه گردشگری ادبی خراسان جنوبی است",
+          "url": "https://www.chtn.ir/news/1405081000655/%D8%A7%D8%A8%D9%86-%D8%AD%D8%B3%D8%A7%D9%85-%D8%AE%D9%88%D8%B3%D9%81%DB%8C-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%A7%D8%B1%D8%B2%D8%B4%D9%85%D9%86%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C-%D8%A7%D8%AF%D8%A8%DB%8C-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86",
+          "publishedAt": "2026-11-01T05:46:47.000Z"
+        },
+        {
+          "headline": "اجرای مسیر اختصاصی موتورسیکلت در حاشیه بزرگراه آیت‌الله هاشمی‌رفسنجانی",
+          "url": "https://www.chtn.ir/news/1405081000654/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%85%D8%B3%DB%8C%D8%B1-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D9%85%D9%88%D8%AA%D9%88%D8%B1%D8%B3%DB%8C%DA%A9%D9%84%D8%AA-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%A8%D8%B2%D8%B1%DA%AF%D8%B1%D8%A7%D9%87-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D8%B1%D9%81%D8%B3%D9%86%D8%AC%D8%A7%D9%86%DB%8C",
+          "publishedAt": "2026-11-01T05:45:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-33efbfc44db4",
+    "publisherId": "middle-east-bahrainthisweek-com",
+    "name": "Bahrain This Week",
+    "url": "https://www.bahrainthisweek.com/feed/",
+    "website": "https://bahrainthisweek.com",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Bahrain",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 991060,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "middle-east-33efbfc44db4",
+      "publisherId": "middle-east-bahrainthisweek-com",
+      "name": "Bahrain This Week",
+      "url": "https://www.bahrainthisweek.com/feed/",
+      "checkedAt": "2026-11-01T05:50:33.701Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T07:22:05.000Z",
+      "samples": [
+        {
+          "headline": "Global Industry Leaders to Take Centre Stage at Gateway Gulf 2026 in",
+          "url": "https://www.bahrainthisweek.com/global-industry-leaders-to-take-centre-stage-at-gateway-gulf-2026-in-bahrain/",
+          "publishedAt": "2026-10-30T07:22:05.000Z"
+        },
+        {
+          "headline": "Al Hilal and Fujifilm Launch Bahrain&#8217;s First AI-Powered MRI and CT Technology",
+          "url": "https://www.bahrainthisweek.com/al-hilal-and-fujifilm-launch-bahrains-first-ai-powered-mri-and-ct-technology/",
+          "publishedAt": "2026-10-29T19:02:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-csv-47338bb73f95",
+    "publisherId": "publisher-journo-com-tr",
+    "name": "Journo",
+    "url": "https://journo.com.tr/feed",
+    "website": "https://journo.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 630790,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-csv-47338bb73f95",
+      "publisherId": "publisher-journo-com-tr",
+      "name": "Journo",
+      "url": "https://journo.com.tr/feed",
+      "checkedAt": "2026-11-01T05:50:34.085Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T01:23:55.000Z",
+      "samples": [
+        {
+          "headline": "Yerel basında muhabir azalıyor, gazetecilik masabaşına sıkışıyor",
+          "url": "https://journo.com.tr/yerel-basinda-muhabir-azaliyor-gazetecilik-masabasina-sikisiyor",
+          "publishedAt": "2026-11-01T01:23:55.000Z"
+        },
+        {
+          "headline": "Basında Cumhuriyet’in ilanı: İlk İstiklal Mahkemesi gazetecileri beraat ettirmişti",
+          "url": "https://journo.com.tr/cumhuriyet-bayrami-gazeteler-29-ekim",
+          "publishedAt": "2026-10-28T07:47:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-csv-5cd28350b2e3",
+    "publisherId": "publisher-frpnet-net",
+    "name": "FRPNET",
+    "url": "https://frpnet.net/feed",
+    "website": "https://frpnet.net/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-csv-5cd28350b2e3",
+      "publisherId": "publisher-frpnet-net",
+      "name": "FRPNET",
+      "url": "https://frpnet.net/feed",
+      "checkedAt": "2026-11-01T05:50:34.569Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-10-31T23:10:05.000Z",
+      "samples": [
+        {
+          "headline": "Ivan&#8217;s Childhood (Ivanovo detstvo) İncelemesi",
+          "url": "https://frpnet.net/incelemeler/ivans-childhood-ivanovo-detstvo-incelemesi",
+          "publishedAt": "2026-10-31T23:10:05.000Z"
+        },
+        {
+          "headline": "Warhammer: The Old World RPG Başlangıç Setinin Çıkış Tarihi Açıklandı",
+          "url": "https://frpnet.net/haberler/oyun-haberleri/warhammer-the-old-world-rpg-baslangic-setinin-cikis-tarihi-aciklandi",
+          "publishedAt": "2026-10-31T17:37:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a0871fdef836694b",
+    "publisherId": "publisher-world-96db4eedb6961f3afef0",
+    "name": "Amazing Qatar",
+    "url": "https://www.amazingqatar.qa/blog-feed.xml",
+    "website": "https://www.amazingqatar.qa/news",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Qatar",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-a0871fdef836694b",
+      "publisherId": "publisher-world-96db4eedb6961f3afef0",
+      "name": "Amazing Qatar",
+      "url": "https://www.amazingqatar.qa/blog-feed.xml",
+      "checkedAt": "2026-11-01T05:50:34.819Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T05:35:41.000Z",
+      "samples": [
+        {
+          "headline": "UDC Unveils Perlita Gardens at The Pearl Island with 150 Luxury Villas",
+          "url": "https://www.amazingqatar.qa/post/udc-unveils-perlita-gardens-at-the-pearl-island-with-150-luxury-villas",
+          "publishedAt": "2026-10-29T05:35:41.000Z"
+        },
+        {
+          "headline": "4th Qatar Real Estate Forum 2026 Opens at DECC with Over 70",
+          "url": "https://www.amazingqatar.qa/post/4th-qatar-real-estate-forum-2026-opens-at-decc-with-over-70-speakers-and-60-exhibitors",
+          "publishedAt": "2026-10-27T12:35:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d141313c9eb374a3",
+    "publisherId": "publisher-world-2ef65c807888b6e7bdb6",
+    "name": "The American University of Iraq – Baghdad (AUIB)",
+    "url": "https://auib.edu.iq/feed/",
+    "website": "https://auib.edu.iq/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Iraq",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-d141313c9eb374a3",
+      "publisherId": "publisher-world-2ef65c807888b6e7bdb6",
+      "name": "The American University of Iraq – Baghdad (AUIB)",
+      "url": "https://auib.edu.iq/feed/",
+      "checkedAt": "2026-11-01T05:50:34.909Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-27T13:00:08.000Z",
+      "samples": [
+        {
+          "headline": "AUIB Convenes Second Annual Iraq Political Science Day",
+          "url": "https://auib.edu.iq/auib-convenes-second-annual-iraq-political-science-day/",
+          "publishedAt": "2026-10-27T13:00:08.000Z"
+        },
+        {
+          "headline": "AUIB’s College of Dentistry Organizes Annual White Coat Ceremony",
+          "url": "https://auib.edu.iq/auibs-college-of-dentistry-organizes-annual-white-coat-ceremony/",
+          "publishedAt": "2026-10-27T12:35:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f1e1e0c5a85f6f96",
+    "publisherId": "publisher-world-f6cc2aad68e835b9c251",
+    "name": "Secret Abu Dhabi",
+    "url": "https://secretabudhabi.ae/feed/",
+    "website": "https://secretabudhabi.ae",
+    "topics": [
+      "gcc-india",
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-f1e1e0c5a85f6f96",
+      "publisherId": "publisher-world-f6cc2aad68e835b9c251",
+      "name": "Secret Abu Dhabi",
+      "url": "https://secretabudhabi.ae/feed/",
+      "checkedAt": "2026-11-01T05:50:35.023Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T04:49:57.000Z",
+      "samples": [
+        {
+          "headline": "New Places to Try and Experiences to Enjoy in Abu Dhabi This",
+          "url": "https://secretabudhabi.ae/new-places-to-try-and-experiences-to-enjoy-in-abu-dhabi-this-week/",
+          "publishedAt": "2026-11-01T04:49:57.000Z"
+        },
+        {
+          "headline": "Meet the Reem Island Run Club Making Fitness More Social",
+          "url": "https://secretabudhabi.ae/meet-the-reem-island-run-club-making-fitness-more-social/",
+          "publishedAt": "2026-10-31T08:03:16.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2d4d7e954e88abfc",
+    "publisherId": "publisher-world-2a68e7cb7f32bdfdf29f",
+    "name": "Türkiye New Updates",
+    "url": "https://turkiyenewupdates.com/feed/",
+    "website": "https://turkiyenewupdates.com/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-2d4d7e954e88abfc",
+      "publisherId": "publisher-world-2a68e7cb7f32bdfdf29f",
+      "name": "Türkiye New Updates",
+      "url": "https://turkiyenewupdates.com/feed/",
+      "checkedAt": "2026-11-01T05:50:35.045Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Pentagon Chief Proposes Ambitious Defense Cooperation Framework with ASEAN",
+          "url": "https://turkiyenewupdates.com/pentagon-chief-proposes-ambitious-defense-cooperation-framework-with-asean/",
+          "publishedAt": "2026-10-28T00:00:00.000Z"
+        },
+        {
+          "headline": "Israeli Attacks in Gaza Result in Multiple Casualties Amid Ongoing Conflict",
+          "url": "https://turkiyenewupdates.com/israeli-attacks-in-gaza-result-in-multiple-casualties-amid-ongoing-conflict/",
+          "publishedAt": "2026-10-28T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-065f808dd7103dbb",
+    "publisherId": "publisher-world-64e74d4791bd360df056",
+    "name": "Universal College",
+    "url": "https://universalcollege.edu.lb/feed/",
+    "website": "https://universalcollege.edu.lb",
+    "topics": [],
+    "middleEast": true,
+    "country": "Lebanon",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Lifestyle & Culture",
+    "currentCheck": {
+      "id": "feed-world-065f808dd7103dbb",
+      "publisherId": "publisher-world-64e74d4791bd360df056",
+      "name": "Universal College",
+      "url": "https://universalcollege.edu.lb/feed/",
+      "checkedAt": "2026-11-01T05:50:35.256Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T06:00:50.000Z",
+      "samples": [
+        {
+          "headline": "KG1 Halloween Celebration – October 30",
+          "url": "https://universalcollege.edu.lb/kg1-halloween-celebration-october-30/",
+          "publishedAt": "2026-10-30T06:00:50.000Z"
+        },
+        {
+          "headline": "KG2 Halloween Celebration – October 30",
+          "url": "https://universalcollege.edu.lb/kg2-halloween-celebration-october-30/",
+          "publishedAt": "2026-10-30T06:00:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-84aafef942ee141d",
+    "publisherId": "publisher-world-f863365b72c424faed22",
+    "name": "[object Object]",
+    "url": "https://www.yerepouni-news.com/feed/",
+    "website": "https://www.yerepouni-news.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Kuwait",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-84aafef942ee141d",
+      "publisherId": "publisher-world-f863365b72c424faed22",
+      "name": "[object Object]",
+      "url": "https://www.yerepouni-news.com/feed/",
+      "checkedAt": "2026-11-01T05:50:35.506Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:34:33.000Z",
+      "samples": [
+        {
+          "headline": "ՊԱՏՄՈՒԹԵԱՆ ՄԷՋ ԱՅՍՕՐ՝ 1 ՆՈՅԵՄԲԵՐ",
+          "url": "https://www.yerepouni-news.com/%d5%ba%d5%a1%d5%bf%d5%b4%d5%b8%d6%82%d5%a9%d5%a5%d5%a1%d5%b6-%d5%b4%d5%a7%d5%bb-%d5%a1%d5%b5%d5%bd%d6%85%d6%80%d5%9d-1-%d5%b6%d5%b8%d5%b5%d5%a5%d5%b4%d5%a2%d5%a5%d6%80/",
+          "publishedAt": "2026-11-01T05:34:33.000Z"
+        },
+        {
+          "headline": "Նախապայմաններ եւ բախումներ",
+          "url": "https://www.yerepouni-news.com/%d5%b6%d5%a1%d5%ad%d5%a1%d5%ba%d5%a1%d5%b5%d5%b4%d5%a1%d5%b6%d5%b6%d5%a5%d6%80-%d5%a5%d6%82-%d5%a2%d5%a1%d5%ad%d5%b8%d6%82%d5%b4%d5%b6%d5%a5%d6%80/",
+          "publishedAt": "2026-10-31T06:32:39.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f8de192993820db2",
+    "publisherId": "publisher-world-089f2d8c44c88bdf7108",
+    "name": "DENGE GAZETESİ",
+    "url": "https://www.dengegazetesi.com.tr/service/rss.php",
+    "website": "https://www.dengegazetesi.com.tr/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-f8de192993820db2",
+      "publisherId": "publisher-world-089f2d8c44c88bdf7108",
+      "name": "DENGE GAZETESİ",
+      "url": "https://www.dengegazetesi.com.tr/service/rss.php",
+      "checkedAt": "2026-11-01T05:50:35.544Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T17:21:00.000Z",
+      "samples": [
+        {
+          "headline": "Türkiye ve Kazakistan savunmadaki işbirliğini ortaklıklarla perçinliyor",
+          "url": "https://www.dengegazetesi.com.tr/turkiye-ve-kazakistan-savunmadaki-isbirligini-ortakliklarla-percinliyor-209416h.htm",
+          "publishedAt": "2026-10-31T17:21:00.000Z"
+        },
+        {
+          "headline": "Doğal gaz toptan satış piyasasında teknik ve idari esaslarda değişiklik yapıldı",
+          "url": "https://www.dengegazetesi.com.tr/dogal-gaz-toptan-satis-piyasasinda-teknik-ve-idari-esaslarda-degisiklik-yapildi-209414h.htm",
+          "publishedAt": "2026-10-31T16:17:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fab951db1a7d8c5c",
+    "publisherId": "publisher-world-3ddd8a92d3e16db4640e",
+    "name": "ديوان محافظة ديالى",
+    "url": "https://diyala.gov.iq/feed/",
+    "website": "https://diyala.gov.iq/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iraq",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-fab951db1a7d8c5c",
+      "publisherId": "publisher-world-3ddd8a92d3e16db4640e",
+      "name": "ديوان محافظة ديالى",
+      "url": "https://diyala.gov.iq/feed/",
+      "checkedAt": "2026-11-01T05:50:35.545Z",
+      "ok": true,
+      "status": 200,
+      "items": 19,
+      "datedItems": 19,
+      "latest": "2026-10-30T08:25:07.000Z",
+      "samples": [
+        {
+          "headline": "محافظ ديالى الأستاذ عدنان محمد عباس الشمري يؤدي القسم لنوابه ومعاونيه و",
+          "url": "https://diyala.gov.iq/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%af%d9%8a%d8%a7%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d8%b3%d8%aa%d8%a7%d8%b0-%d8%b9%d8%af%d9%86%d8%a7%d9%86-%d9%85%d8%ad%d9%85%d8%af-%d8%b9%d8%a8%d8%a7%d8%b3-%d8%a7-16/",
+          "publishedAt": "2026-10-30T08:25:07.000Z"
+        },
+        {
+          "headline": "محافظ ديالى يزور وزارة الكهرباء لبحث زيادة حصة المحافظة من الطاقة الكهربائية",
+          "url": "https://diyala.gov.iq/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%af%d9%8a%d8%a7%d9%84%d9%89-%d9%8a%d8%b2%d9%88%d8%b1-%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%84%d8%a8%d8%ad%d8%ab-%d8%b2/",
+          "publishedAt": "2026-10-27T14:35:39.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d48389978114b2ae",
+    "publisherId": "publisher-world-671eecc7ab4b2bd0fd72",
+    "name": "fujairahtoday.ae",
+    "url": "https://fujairahtoday.ae/feed/",
+    "website": "https://fujairahtoday.ae",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-d48389978114b2ae",
+      "publisherId": "publisher-world-671eecc7ab4b2bd0fd72",
+      "name": "fujairahtoday.ae",
+      "url": "https://fujairahtoday.ae/feed/",
+      "checkedAt": "2026-11-01T05:50:35.775Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T19:28:37.000Z",
+      "samples": [
+        {
+          "headline": "رئيس &#8220;غرفة الفجيرة&#8221; يفتتح خريف إكسبو بمشاركة أكثر من 70 عارضاً",
+          "url": "https://fujairahtoday.ae/2026/10/31/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%ba%d8%b1%d9%81%d8%a9-%d8%a7%d9%84%d9%81%d8%ac%d9%8a%d8%b1%d8%a9-%d9%8a%d9%81%d8%aa%d8%aa%d8%ad-%d8%ae%d8%b1%d9%8a%d9%81-%d8%a5%d9%83%d8%b3%d8%a8%d9%88-%d8%a8%d9%85/",
+          "publishedAt": "2026-10-31T19:28:37.000Z"
+        },
+        {
+          "headline": "محمد الشرقي يشهد حفل أوركسترا الفجيرة الفلهارمونية",
+          "url": "https://fujairahtoday.ae/2026/10/31/%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b4%d8%b1%d9%82%d9%8a-%d9%8a%d8%b4%d9%87%d8%af-%d8%ad%d9%81%d9%84-%d8%a3%d9%88%d8%b1%d9%83%d8%b3%d8%aa%d8%b1%d8%a7-%d8%a7%d9%84%d9%81%d8%ac%d9%8a%d8%b1%d8%a9/",
+          "publishedAt": "2026-10-31T19:24:23.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-beacaab3c7e117aa",
+    "publisherId": "publisher-world-b64cc8712eb24b644aa7",
+    "name": "Gündem Hollanda",
+    "url": "https://gundemhollanda.com/feed/",
+    "website": "https://gundemhollanda.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-beacaab3c7e117aa",
+      "publisherId": "publisher-world-b64cc8712eb24b644aa7",
+      "name": "Gündem Hollanda",
+      "url": "https://gundemhollanda.com/feed/",
+      "checkedAt": "2026-11-01T05:50:35.928Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T03:36:03.000Z",
+      "samples": [
+        {
+          "headline": "SPK başkanlığına Muhsin Atcı atandı",
+          "url": "https://gundemhollanda.com/2026/11/01/spk-baskanligina-muhsin-atci-atandi/",
+          "publishedAt": "2026-11-01T03:36:03.000Z"
+        },
+        {
+          "headline": "Hollanda’da 60 bin adrese kaplan sivrisineği uyarısı: Bahçesi olanlar dikkat",
+          "url": "https://gundemhollanda.com/2026/10/31/hollandada-60-bin-adrese-kaplan-sivrisinegi-uyarisi-bahcesi-olanlar-dikkat/",
+          "publishedAt": "2026-10-31T22:36:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b66459b8aae0cd14",
+    "publisherId": "publisher-world-273a5cb024e962656e1e",
+    "name": "Redaktör Medya",
+    "url": "https://redaktor.com.tr/feed",
+    "website": "https://redaktor.com.tr/",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-b66459b8aae0cd14",
+      "publisherId": "publisher-world-273a5cb024e962656e1e",
+      "name": "Redaktör Medya",
+      "url": "https://redaktor.com.tr/feed",
+      "checkedAt": "2026-11-01T05:50:36.214Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 2,
+      "latest": "2026-08-24T13:14:21.000Z",
+      "samples": [
+        {
+          "headline": "Çubuk Turşusu lezzeti dünyayı saracak",
+          "url": "https://redaktor.com.tr/cubuk-tursusu-lezzeti-dunyayi-saracak.html",
+          "publishedAt": "2026-08-24T13:14:21.000Z"
+        },
+        {
+          "headline": "Azerbaijan Mining Expo 2027 ye hazırlanıyor",
+          "url": "https://redaktor.com.tr/azerbaijan-mining-expo-2027-de-yapilacak.html",
+          "publishedAt": "2026-07-22T14:06:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-601a3f85863a3304",
+    "publisherId": "publisher-world-5c3bb64a2d9af9005963",
+    "name": "Son Dakika Haberleri - Türkiye ve Dünya Gündemi | Ankara Masası",
+    "url": "https://www.ankaramasasi.com.tr/rss.xml",
+    "website": "https://www.ankaramasasi.com.tr/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 633148,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-601a3f85863a3304",
+      "publisherId": "publisher-world-5c3bb64a2d9af9005963",
+      "name": "Son Dakika Haberleri - Türkiye ve Dünya Gündemi | Ankara Masası",
+      "url": "https://www.ankaramasasi.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:50:36.289Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T23:17:02.000Z",
+      "samples": [
+        {
+          "headline": "Aliyev Gemileri Yaktı mı?",
+          "url": "https://www.ankaramasasi.com.tr/haber/2226782/aliyev-gemileri-yakti-mi",
+          "publishedAt": "2026-10-31T23:17:02.000Z"
+        },
+        {
+          "headline": "Fenerbahçe Kadıköy'de Göztepe'ye boyun eğdi: Öne geçtiği maçı kaybetti",
+          "url": "https://www.ankaramasasi.com.tr/haber/2226778/fenerbahce-kadikoy-de-goztepe-ye-boyun-egdi-one-gectigi-maci-kaybetti",
+          "publishedAt": "2026-10-31T22:48:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2e75f61470d90f88",
+    "publisherId": "publisher-world-43f82ce55b8fbb4034d2",
+    "name": "navideshahed.com",
+    "url": "https://navideshahed.com/fa/rss/7",
+    "website": "https://navideshahed.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 653480,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-2e75f61470d90f88",
+      "publisherId": "publisher-world-43f82ce55b8fbb4034d2",
+      "name": "navideshahed.com",
+      "url": "https://navideshahed.com/fa/rss/7",
+      "checkedAt": "2026-11-01T05:50:36.385Z",
+      "ok": true,
+      "status": 200,
+      "items": 28,
+      "datedItems": 28,
+      "latest": "2026-10-31T20:28:13.000Z",
+      "samples": [
+        {
+          "headline": "آرزوی شهادت پدر نصیب پسر شد/ ابوالفضل، رفیق روز‌های سخت زندگی‌ام بود",
+          "url": "https://navideshahed.com/fa/news/634434/%D8%A2%D8%B1%D8%B2%D9%88%DB%8C-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D9%BE%D8%AF%D8%B1-%D9%86%D8%B5%DB%8C%D8%A8-%D9%BE%D8%B3%D8%B1-%D8%B4%D8%AF-%D8%A7%D8%A8%D9%88%D8%A7%D9%84%D9%81%D8%B6%D9%84-%D8%B1%D9%81%DB%8C%D9%82-%D8%B1%D9%88%D8%B2-%D9%87%D8%A7%DB%8C-%D8%B3%D8%AE%D8%AA-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%A7%D9%85-%D8%A8%D9%88%D8%AF",
+          "publishedAt": "2026-10-31T20:28:13.000Z"
+        },
+        {
+          "headline": "رهبر انقلاب: هوشیاری و ایستادگی ملت، رمز غلبه بر دشمن متجاوز است",
+          "url": "https://navideshahed.com/fa/news/634468/%D8%B1%D9%87%D8%A8%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D9%87%D9%88%D8%B4%DB%8C%D8%A7%D8%B1%DB%8C-%D9%88-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%DA%AF%DB%8C-%D9%85%D9%84%D8%AA-%D8%B1%D9%85%D8%B2-%D8%BA%D9%84%D8%A8%D9%87-%D8%A8%D8%B1-%D8%AF%D8%B4%D9%85%D9%86-%D9%85%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D8%B3%D8%AA",
+          "publishedAt": "2026-10-31T19:53:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-21953bdd3dbf3d66",
+    "publisherId": "publisher-world-1a699ded266e156230b5",
+    "name": "Turizm Ajansı",
+    "url": "https://www.turizmajansi.com/rss",
+    "website": "https://www.turizmajansi.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 672234,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-21953bdd3dbf3d66",
+      "publisherId": "publisher-world-1a699ded266e156230b5",
+      "name": "Turizm Ajansı",
+      "url": "https://www.turizmajansi.com/rss",
+      "checkedAt": "2026-11-01T05:50:36.463Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T20:02:52.000Z",
+      "samples": [
+        {
+          "headline": "'Hadi Turizm Konuşalım' yeni sezonun perdesini Antalya ATF26'da açtı",
+          "url": "http://www.turizmajansi.com/haber/hadi-turizm-konusalim-yeni-sezonun-perdesini-antalya-atf26-da-acti-h74560",
+          "publishedAt": "2026-10-31T20:02:52.000Z"
+        },
+        {
+          "headline": "Alman kadın Frankfurt'tan İstanbul'a geldi, havalimanında sırra kadem bastı",
+          "url": "http://www.turizmajansi.com/haber/alman-kadin-frankfurt-tan-istanbul-a-geldi-havalimaninda-sirra-kadem-basti-h74558",
+          "publishedAt": "2026-10-31T18:36:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-812f544e25282074",
+    "publisherId": "publisher-world-42d564fd891d9df8fd8f",
+    "name": "وزارة الإعلام اللبنانية",
+    "url": "https://mail.ministryinfo.gov.lb/rss",
+    "website": "https://mail.ministryinfo.gov.lb",
+    "topics": [],
+    "middleEast": true,
+    "country": "Lebanon",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 672247,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-812f544e25282074",
+      "publisherId": "publisher-world-42d564fd891d9df8fd8f",
+      "name": "وزارة الإعلام اللبنانية",
+      "url": "https://mail.ministryinfo.gov.lb/rss",
+      "checkedAt": "2026-11-01T05:50:36.523Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T06:16:42.000Z",
+      "samples": [
+        {
+          "headline": "عناوين الصحف الصادرة في بيروت يوم الجمعة 30 تشرين الأول 2026",
+          "url": "https://mail.ministryinfo.gov.lb/114015",
+          "publishedAt": "2026-10-30T06:16:42.000Z"
+        },
+        {
+          "headline": "أسرار الصحف الصادرة في بيروت يوم الجمعة 30 تشرين الأول 2026",
+          "url": "https://mail.ministryinfo.gov.lb/114014",
+          "publishedAt": "2026-10-30T06:13:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-88a79404547d92a5",
+    "publisherId": "publisher-world-862defb67fb5af8c72ce",
+    "name": "Orhangazi TV",
+    "url": "https://orhangazitv.com/feed",
+    "website": "https://orhangazitv.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 690208,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-88a79404547d92a5",
+      "publisherId": "publisher-world-862defb67fb5af8c72ce",
+      "name": "Orhangazi TV",
+      "url": "https://orhangazitv.com/feed",
+      "checkedAt": "2026-11-01T05:50:36.640Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T15:59:07.000Z",
+      "samples": [
+        {
+          "headline": "Orhangazi’de Pazar Günü 8 Saatlik Elektrik Kesintisi",
+          "url": "https://orhangazitv.com/orhangazide-pazar-gunu-8-saatlik-elektrik-kesintisi-162206h.html",
+          "publishedAt": "2026-10-31T15:59:07.000Z"
+        },
+        {
+          "headline": "SUDER’den “Sağlıklı Hidrasyon” Vurgusu! “Sağlıklı Yaşamın Merkezinde Kaliteli Ve Güvenli Su Olmalı”",
+          "url": "https://orhangazitv.com/suderden-saglikli-hidrasyon-vurgusu-saglikli-yasamin-merkezinde-kaliteli-ve-guvenli-su-olmali-162201h.html",
+          "publishedAt": "2026-10-31T10:35:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-298308367cd1549c",
+    "publisherId": "publisher-world-a24ade79108ca4424ad7",
+    "name": "Aztag Daily – Ազդակ Օրաթերթ (Armenian Daily Newspaper based in Lebanon)",
+    "url": "https://www.aztagdaily.com/feed",
+    "website": "https://www.aztagdaily.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Lebanon",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 716426,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-298308367cd1549c",
+      "publisherId": "publisher-world-a24ade79108ca4424ad7",
+      "name": "Aztag Daily – Ազդակ Օրաթերթ (Armenian Daily Newspaper based in Lebanon)",
+      "url": "https://www.aztagdaily.com/feed",
+      "checkedAt": "2026-11-01T05:50:36.743Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T16:35:28.000Z",
+      "samples": [
+        {
+          "headline": "Հալէպի Մէջ «Ներսէս Շնորհալի» Ուսումնական Մրցանակին Բաշխումը Կատարուեցաւ",
+          "url": "https://www.aztagdaily.com/archives/709775",
+          "publishedAt": "2026-10-31T16:35:28.000Z"
+        },
+        {
+          "headline": "Յայտարարութիւններ ( 31 Հոկտեմբեր 2026)",
+          "url": "https://www.aztagdaily.com/archives/709756",
+          "publishedAt": "2026-10-31T13:37:34.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1ba6042689b56459",
+    "publisherId": "publisher-world-48df0b126ce4462d7933",
+    "name": "24FM",
+    "url": "https://24fm.ps/feed",
+    "website": "https://24fm.ps",
+    "topics": [],
+    "middleEast": true,
+    "country": "Palestinian Territories",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 721519,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-1ba6042689b56459",
+      "publisherId": "publisher-world-48df0b126ce4462d7933",
+      "name": "24FM",
+      "url": "https://24fm.ps/feed",
+      "checkedAt": "2026-11-01T05:50:36.828Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T09:56:19.000Z",
+      "samples": [
+        {
+          "headline": "شهيدان ومصابون بقصف مركبة",
+          "url": "https://24fm.ps/18657.html",
+          "publishedAt": "2026-10-29T09:56:19.000Z"
+        },
+        {
+          "headline": "معسكر نتنياهو في الصدارة",
+          "url": "https://24fm.ps/18655.html",
+          "publishedAt": "2026-10-29T07:34:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ee6b88d4e4e73fb5",
+    "publisherId": "publisher-world-6211febcbce2c41357b6",
+    "name": "وزارة التخطيط",
+    "url": "https://mop.gov.iq/feed",
+    "website": "https://mop.gov.iq",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iraq",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 728467,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-ee6b88d4e4e73fb5",
+      "publisherId": "publisher-world-6211febcbce2c41357b6",
+      "name": "وزارة التخطيط",
+      "url": "https://mop.gov.iq/feed",
+      "checkedAt": "2026-11-01T05:50:37.024Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T13:08:10.000Z",
+      "samples": [
+        {
+          "headline": "اللجنة التحضيرية تناقش الاستعدادات النهائية للقمة العربية الرابعة للمشروعات الصغيرة والمتوسطة",
+          "url": "https://mop.gov.iq/archives/40121",
+          "publishedAt": "2026-10-29T13:08:10.000Z"
+        },
+        {
+          "headline": "الهيأة العراقية للاعتماد تشارك في المؤتمر الطبي الدولي السنوي السادس في العراق",
+          "url": "https://mop.gov.iq/archives/40119",
+          "publishedAt": "2026-10-29T13:06:30.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c47e36f45056ef5d",
+    "publisherId": "publisher-world-15fbf49a34a49a1587f3",
+    "name": "Kırşehir Haber Vakti",
+    "url": "https://kirsehirhabervakti.com/feed",
+    "website": "https://kirsehirhabervakti.com/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 736300,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-c47e36f45056ef5d",
+      "publisherId": "publisher-world-15fbf49a34a49a1587f3",
+      "name": "Kırşehir Haber Vakti",
+      "url": "https://kirsehirhabervakti.com/feed",
+      "checkedAt": "2026-11-01T05:50:37.107Z",
+      "ok": true,
+      "status": 200,
+      "items": 11,
+      "datedItems": 11,
+      "latest": "2026-10-30T18:58:07.000Z",
+      "samples": [
+        {
+          "headline": "YENİ PARTİ’DE BARAN GENÇ MAZBATASINI ALDI",
+          "url": "https://kirsehirhabervakti.com/yeni-partide-baran-genc-mazbatasini-aldi/52015",
+          "publishedAt": "2026-10-30T18:58:07.000Z"
+        },
+        {
+          "headline": "KIRŞEHİR’DE EĞİTİME BİLİM DOKUNUŞU! ÖĞRENCİLER İÇİN YENİ BİYOLOJİ ATÖLYESİ AÇILDI",
+          "url": "https://kirsehirhabervakti.com/kirsehirde-egitime-bilim-dokunusu-ogrenciler-icin-yeni-biyoloji-atolyesi-acildi/52012",
+          "publishedAt": "2026-10-30T18:51:40.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6674e1be9b6812c4",
+    "publisherId": "publisher-world-ad42b3226eb8e0862403",
+    "name": "Aydın Ses Gazetesi | Aydın Son Dakika Haberleri | Efeler, Nazilli, Kuşadası, Söke, Didim, Karacasu, Koçarlı, Germencik, Çine Güncel Haber",
+    "url": "https://sesgazetesi.com.tr/rss",
+    "website": "https://www.sesgazetesi.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 746271,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-6674e1be9b6812c4",
+      "publisherId": "publisher-world-ad42b3226eb8e0862403",
+      "name": "Aydın Ses Gazetesi | Aydın Son Dakika Haberleri | Efeler, Nazilli, Kuşadası, Söke, Didim, Karacasu, Koçarlı, Germencik, Çine Güncel Haber",
+      "url": "https://sesgazetesi.com.tr/rss",
+      "checkedAt": "2026-11-01T05:50:37.202Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 30,
+      "latest": "2026-10-31T21:34:00.000Z",
+      "samples": [
+        {
+          "headline": "Aydın’da fırtına dehşeti: Uçan cam, salon kapısını paramparça etti",
+          "url": "https://www.sesgazetesi.com.tr/aydinda-firtina-dehseti-ucan-cam-salon-kapisini-paramparca-etti",
+          "publishedAt": "2026-10-31T21:34:00.000Z"
+        },
+        {
+          "headline": "Aydın'ın Sultanları'ndan ilk mağlubiyet",
+          "url": "https://www.sesgazetesi.com.tr/aydinin-sultanlarindan-ilk-maglubiyet",
+          "publishedAt": "2026-10-31T20:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-475dd16d55383897",
+    "publisherId": "publisher-world-a215f66b306b81bb08c9",
+    "name": "המבזקים של מבזקים.נט",
+    "url": "https://rss.mivzakim.net/rss/feed/61",
+    "website": "https://mivzakim.net/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 747867,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-475dd16d55383897",
+      "publisherId": "publisher-world-a215f66b306b81bb08c9",
+      "name": "המבזקים של מבזקים.נט",
+      "url": "https://rss.mivzakim.net/rss/feed/61",
+      "checkedAt": "2026-11-01T05:50:37.334Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:48:31.000Z",
+      "samples": [
+        {
+          "headline": "קיש על הטענות לפניות לחברי מפלגת ישר: לא מתכוון לתת דין וחשבון",
+          "url": "https://mivzakim.net/r/14595536/rss",
+          "publishedAt": "2026-11-01T05:48:31.000Z"
+        },
+        {
+          "headline": "הפרדוקס הישראלי | האנטישמיות בשיא - אבל גם הייצוא הביטחוני",
+          "url": "https://mivzakim.net/r/14595527/rss",
+          "publishedAt": "2026-11-01T05:41:20.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ccaf5fba0ca6de3a",
+    "publisherId": "publisher-world-b6c0c34597dc01b862ce",
+    "name": "İlkses Gazetesi İzmir'in Doğru Habercisi",
+    "url": "https://ilkses.com.tr/rss/",
+    "website": "https://ilkses.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 783901,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-ccaf5fba0ca6de3a",
+      "publisherId": "publisher-world-b6c0c34597dc01b862ce",
+      "name": "İlkses Gazetesi İzmir'in Doğru Habercisi",
+      "url": "https://ilkses.com.tr/rss/",
+      "checkedAt": "2026-11-01T05:50:37.621Z",
+      "ok": true,
+      "status": 200,
+      "items": 23,
+      "datedItems": 22,
+      "latest": "2026-10-31T21:33:55.000Z",
+      "samples": [
+        {
+          "headline": "Haber Arşivi",
+          "url": "https://ilkses.com.tr/rss/haber-arsivi/",
+          "publishedAt": "2026-08-04T21:12:37.000Z"
+        },
+        {
+          "headline": "Nereye Gitsek?",
+          "url": "https://ilkses.com.tr/rss/nereye-gitsek/",
+          "publishedAt": "2026-10-01T12:38:26.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6f7b9b4531069c5b",
+    "publisherId": "publisher-world-93a044589c96327bf1fb",
+    "name": "| Güneydoğu Ekspres – Diyarbakır Haber",
+    "url": "https://www.guneydoguekspres.com/rss",
+    "website": "https://www.guneydoguekspres.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 792688,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-6f7b9b4531069c5b",
+      "publisherId": "publisher-world-93a044589c96327bf1fb",
+      "name": "| Güneydoğu Ekspres – Diyarbakır Haber",
+      "url": "https://www.guneydoguekspres.com/rss",
+      "checkedAt": "2026-11-01T05:50:37.985Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:39:00.000Z",
+      "samples": [
+        {
+          "headline": "Bugün Resmî Gazete atama kararları neler? 1 Kasım’da kimler görevden alındı? Hangi",
+          "url": "https://www.guneydoguekspres.com/bugun-resmi-gazete-atama-kararlari-neler-1-kasimda-kimler-gorevden-alindi-hangi-kurumlara-yeni-isimler-atandi",
+          "publishedAt": "2026-11-01T05:39:00.000Z"
+        },
+        {
+          "headline": "İstanbul Maratonu ne zaman, saat kaçta? Halk Koşusu 12.14’te mi başlayacak? Katılımcılar",
+          "url": "https://www.guneydoguekspres.com/istanbul-maratonu-ne-zaman-saat-kacta-halk-kosusu-1214te-mi-baslayacak-katilimcilar-nereden-giris-yapacak",
+          "publishedAt": "2026-11-01T05:35:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d43169d5b588e247",
+    "publisherId": "publisher-world-671172d7487667738968",
+    "name": "Ajyal Radio Network",
+    "url": "https://arn.ps/rss",
+    "website": "https://arn.ps/",
+    "topics": [],
+    "middleEast": true,
+    "country": "Palestinian Territories",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 819105,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-d43169d5b588e247",
+      "publisherId": "publisher-world-671172d7487667738968",
+      "name": "Ajyal Radio Network",
+      "url": "https://arn.ps/rss",
+      "checkedAt": "2026-11-01T05:50:38.113Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T19:17:29.000Z",
+      "samples": [
+        {
+          "headline": "أسعار المحروقات: ارتفاع بسعر الغاز وانخفاض البنزين",
+          "url": "https://arn.ps/post/306958.html",
+          "publishedAt": "2026-10-31T19:17:29.000Z"
+        },
+        {
+          "headline": "موجز أخبار الساعة 7 م 31\\10\\2026",
+          "url": "https://arn.ps/podcasts/306957.html",
+          "publishedAt": "2026-10-31T17:07:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-csv-8089eb081e93",
+    "publisherId": "publisher-boursenews-ir",
+    "name": "Bourse News",
+    "url": "https://www.boursenews.ir/fa/rss/allnews",
+    "website": "https://www.boursenews.ir",
+    "topics": [],
+    "middleEast": true,
+    "country": null,
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 823587,
+    "discoveryCategory": null,
+    "currentCheck": {
+      "id": "feed-csv-8089eb081e93",
+      "publisherId": "publisher-boursenews-ir",
+      "name": "Bourse News",
+      "url": "https://www.boursenews.ir/fa/rss/allnews",
+      "checkedAt": "2026-11-01T05:50:38.261Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T11:23:57.000Z",
+      "samples": [
+        {
+          "headline": "ارزش معاملات خرد از مرز ۳۵۰۰ همت گذشت",
+          "url": "https://www.boursenews.ir/fa/news/308860/%D8%A7%D8%B1%D8%B2%D8%B4-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%AE%D8%B1%D8%AF-%D8%A7%D8%B2-%D9%85%D8%B1%D8%B2-3500-%D9%87%D9%85%D8%AA-%DA%AF%D8%B0%D8%B4%D8%AA",
+          "publishedAt": "2026-11-01T11:23:57.000Z"
+        },
+        {
+          "headline": "ارزش معاملات خرد از ۴۷ همت عبور کرد",
+          "url": "https://www.boursenews.ir/fa/news/308858/%D8%A7%D8%B1%D8%B2%D8%B4-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%AE%D8%B1%D8%AF-%D8%A7%D8%B2-47-%D9%87%D9%85%D8%AA-%D8%B9%D8%A8%D9%88%D8%B1-%DA%A9%D8%B1%D8%AF",
+          "publishedAt": "2026-11-01T11:20:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3795b6e184c7cdec",
+    "publisherId": "publisher-world-36c8bb7cf2ae545aa6a4",
+    "name": "جريدة الوطن",
+    "url": "https://alwatan.ae/feed",
+    "website": "https://alwatan.ae",
+    "topics": [],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 857869,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-3795b6e184c7cdec",
+      "publisherId": "publisher-world-36c8bb7cf2ae545aa6a4",
+      "name": "جريدة الوطن",
+      "url": "https://alwatan.ae/feed",
+      "checkedAt": "2026-11-01T05:50:38.503Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T10:53:01.000Z",
+      "samples": [
+        {
+          "headline": "فلوتفيغ الألمانية تستعرض تقنيات متطورة لتعزيز كفاءة واستدامة الصناعات الغذائية خلال مشاركتها",
+          "url": "https://alwatan.ae/posts/1646086",
+          "publishedAt": "2026-10-31T10:53:01.000Z"
+        },
+        {
+          "headline": "فيجن للتطوير العقاري تحتفل بوضع حجر الأساس لمشروع SERA GARDENS",
+          "url": "https://alwatan.ae/posts/1646083",
+          "publishedAt": "2026-10-31T10:47:48.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-9557ab4d106b4db2",
+    "publisherId": "publisher-world-81690a84c5a82d5cbabf",
+    "name": "Denizli Haber",
+    "url": "https://www.denizlihaber.com/feed/",
+    "website": "https://www.denizlihaber.com",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 869619,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-world-9557ab4d106b4db2",
+      "publisherId": "publisher-world-81690a84c5a82d5cbabf",
+      "name": "Denizli Haber",
+      "url": "https://www.denizlihaber.com/feed/",
+      "checkedAt": "2026-11-01T05:50:38.586Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T13:13:53.000Z",
+      "samples": [
+        {
+          "headline": "Aydınlı asker Hakkari&#8217;de şehit oldu",
+          "url": "https://www.denizlihaber.com/egeden/aydinli-asker-hakkaride-sehit-oldu/",
+          "publishedAt": "2026-10-31T13:13:53.000Z"
+        },
+        {
+          "headline": "Acıpayam’da çıkan ev yangınında büyük hasar oluştu",
+          "url": "https://www.denizlihaber.com/asayis/acipayamda-cikan-ev-yangininda-buyuk-hasar-olustu/",
+          "publishedAt": "2026-10-31T13:11:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-68878f33b184f55b",
+    "publisherId": "publisher-world-9e2374438ad978fdc17d",
+    "name": "DEFENCE ReDEFiNED",
+    "url": "https://defenceredefined.com.cy/feed/",
+    "website": "https://defenceredefined.com.cy",
+    "topics": [],
+    "middleEast": true,
+    "country": "Cyprus",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 900080,
+    "discoveryCategory": "World / International",
+    "currentCheck": {
+      "id": "feed-world-68878f33b184f55b",
+      "publisherId": "publisher-world-9e2374438ad978fdc17d",
+      "name": "DEFENCE ReDEFiNED",
+      "url": "https://defenceredefined.com.cy/feed/",
+      "checkedAt": "2026-11-01T05:50:39.007Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T17:30:49.000Z",
+      "samples": [
+        {
+          "headline": "SAFE &#124; Δεύτερος κύκλος χρηματοδότησης 21,3 δισ. ευρώ για την ευρωπαϊκή άμυνα",
+          "url": "https://defenceredefined.com.cy/safe-deyteros-kyklos-chrimatodotisis-213-dis-eyro-gia-tin-eyropaiki-amyna/",
+          "publishedAt": "2026-10-31T17:30:49.000Z"
+        },
+        {
+          "headline": "ΚΣΕΔ &#124; Βυθίστηκε εμπορικό πλοίο δυτικά της Πάφου",
+          "url": "https://defenceredefined.com.cy/ksed-vythistike-emporiko-ploio-dytika-tis-pafoy/",
+          "publishedAt": "2026-10-31T15:01:18.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-csv-1aed3961cf3f",
+    "publisherId": "publisher-muhalif-com-tr",
+    "name": "Muhalif",
+    "url": "https://www.muhalif.com.tr/rss/news",
+    "website": "https://www.muhalif.com.tr",
+    "topics": [],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 912757,
+    "discoveryCategory": "Local News",
+    "currentCheck": {
+      "id": "feed-csv-1aed3961cf3f",
+      "publisherId": "publisher-muhalif-com-tr",
+      "name": "Muhalif",
+      "url": "https://www.muhalif.com.tr/rss/news",
+      "checkedAt": "2026-11-01T05:50:39.009Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:09:38.000Z",
+      "samples": [
+        {
+          "headline": "Seren Serengil&#039;in zayıflama tutkusu kabusa dönüştü: Organlarım birbirine yapıştı",
+          "url": "https://www.muhalif.com.tr/magazin/seren-serengilin-zayiflama-tutkusu-kabusa-donustu-organlarim-birbirine-yapisti/747261",
+          "publishedAt": "2026-11-01T05:09:38.000Z"
+        },
+        {
+          "headline": "Bağcılar&#039;da gece yarısı korkutan tahliye: İnşaat çalışması binaları çatlattı",
+          "url": "https://www.muhalif.com.tr/gundem/bagcilarda-gece-yarisi-korkutan-tahliye-insaat-calismasi-binalari-catlatti/747260",
+          "publishedAt": "2026-11-01T03:09:54.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a92977aed98900d0",
+    "publisherId": "publisher-world-0f80bed603fb835d7883",
+    "name": "al-jazirahonline.com",
+    "url": "https://www.al-jazirahonline.com/feed/",
+    "website": "https://www.al-jazirahonline.com",
+    "topics": [
+      "gcc-india"
+    ],
+    "middleEast": true,
+    "country": "Saudi Arabia",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 913492,
+    "discoveryCategory": "Politics & Society",
+    "currentCheck": {
+      "id": "feed-world-a92977aed98900d0",
+      "publisherId": "publisher-world-0f80bed603fb835d7883",
+      "name": "al-jazirahonline.com",
+      "url": "https://www.al-jazirahonline.com/feed/",
+      "checkedAt": "2026-11-01T05:50:39.103Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T07:23:57.000Z",
+      "samples": [
+        {
+          "headline": "ندوة حوارية تبحث تقاطعات المطبخين السعودي والجزائري في معرض الجزائر الدولي للكتاب",
+          "url": "https://www.al-jazirahonline.com/2026/11/01/547478/",
+          "publishedAt": "2026-11-01T07:23:57.000Z"
+        },
+        {
+          "headline": "سمرة أدبي الباحة تعود في ليلة استثنائية.. شعر وفكر ووفاء للماء والأم",
+          "url": "https://www.al-jazirahonline.com/2026/11/01/547451/",
+          "publishedAt": "2026-11-01T07:17:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-25cc5c90117181d4",
+    "publisherId": "publisher-world-9089c4fce1ce1bb6524a",
+    "name": "فدراسیون پزشکی ورزشی",
+    "url": "https://www.ifsm.ir/rss",
+    "website": "https://www.ifsm.ir/rss",
+    "topics": [],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 917833,
+    "discoveryCategory": "Sports",
+    "currentCheck": {
+      "id": "feed-world-25cc5c90117181d4",
+      "publisherId": "publisher-world-9089c4fce1ce1bb6524a",
+      "name": "فدراسیون پزشکی ورزشی",
+      "url": "https://www.ifsm.ir/rss",
+      "checkedAt": "2026-11-01T05:50:39.269Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:43:38.000Z",
+      "samples": [
+        {
+          "headline": "نشست همکاری هیات پزشکی ورزشی خوزرستان با دانشکده علوم ورزشی دانشگاه شهید",
+          "url": "https://www.ifsm.ir/news/69868/%D9%86%D8%B4%D8%B3%D8%AA-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%87%DB%8C%D8%A7%D8%AA-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%AE%D9%88%D8%B2%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AF%D8%A7%D9%86%D8%B4%DA%A9%D8%AF%D9%87-%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C",
+          "publishedAt": "2026-11-01T05:43:38.000Z"
+        },
+        {
+          "headline": "کارگاه آموزش رایگان روان‌شناسی ورزشی، ویژه ورزشکاران، مربیان",
+          "url": "https://www.ifsm.ir/news/69866/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86-%D8%B1%D9%88%D8%A7%D9%86-%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D9%88%DB%8C%DA%98%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D8%B1%D8%A8%DB%8C%D8%A7%D9%86",
+          "publishedAt": "2026-11-01T05:31:07.000Z"
+        }
+      ]
+    }
+  }
+]

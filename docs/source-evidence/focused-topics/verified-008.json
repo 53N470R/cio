@@ -1,0 +1,3943 @@
+[
+  {
+    "id": "feed-world-1dec2254b666cbfb",
+    "publisherId": "publisher-world-b563a38778368270d3e9",
+    "name": "TrainingZone",
+    "url": "https://trainingzone.co.uk/feed/",
+    "website": "https://trainingzone.co.uk/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 15852,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-1dec2254b666cbfb",
+      "publisherId": "publisher-world-b563a38778368270d3e9",
+      "name": "TrainingZone",
+      "url": "https://trainingzone.co.uk/feed/",
+      "checkedAt": "2026-11-01T05:46:24.872Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-29T08:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Sustaining high performance at work is simple but not easy",
+          "url": "https://trainingzone.co.uk/sustaining-high-performance-at-work-is-simple-but-not-easy/",
+          "publishedAt": "2026-10-29T08:00:00.000Z"
+        },
+        {
+          "headline": "Why leadership starts with learning",
+          "url": "https://trainingzone.co.uk/why-leadership-starts-with-learning/",
+          "publishedAt": "2026-10-27T08:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-paultan-org-087b28a3ec",
+    "publisherId": "publisher-paultan-org-c7d7dd94c9",
+    "name": "Paul Tan's Automotive News",
+    "url": "https://paultan.org/feed/",
+    "website": "https://paultan.org",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Malaysia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 25543,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-paultan-org-087b28a3ec",
+      "publisherId": "publisher-paultan-org-c7d7dd94c9",
+      "name": "Paul Tan's Automotive News",
+      "url": "https://paultan.org/feed/",
+      "checkedAt": "2026-11-01T05:36:26.825Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T10:35:33.000Z",
+      "samples": [
+        {
+          "headline": "ACE 2026: See all the brands, promos and test drives available at",
+          "url": "https://paultan.org/2026/10/31/ace-2026-see-all-the-brands-promos-and-test-drives-available-here-at-sccc-this-weekend/",
+          "publishedAt": "2026-10-31T10:35:33.000Z"
+        },
+        {
+          "headline": "Pedro Acosta wins 2026 Malaysian MotoGP Sprint, Marc Marquez extends title lead",
+          "url": "https://paultan.org/2026/10/31/pedro-acosta-wins-2026-malaysian-motogp-sprint-marc-marquez-extends-title-lead/",
+          "publishedAt": "2026-10-31T10:22:44.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-215da41fcc66",
+    "publisherId": "publisher-felesteen-news",
+    "name": "فلسطين أون لاين - اقتصاد",
+    "url": "https://felesteen.news/rss/category/5",
+    "website": "https://felesteen.news",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Palestinian Territories",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 386505,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-215da41fcc66",
+      "publisherId": "publisher-felesteen-news",
+      "name": "فلسطين أون لاين - اقتصاد",
+      "url": "https://felesteen.news/rss/category/5",
+      "checkedAt": "2026-11-01T05:46:26.122Z",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "datedItems": 5,
+      "latest": "2026-10-31T20:00:00.000Z",
+      "samples": [
+        {
+          "headline": "انخفاض أسعار البنزين وارتفاع الغاز في الضفة",
+          "url": "https://felesteen.news/post/189250/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%B2%D9%8A%D9%86-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D9%81%D9%8A-%D8%A7%D9%84%D8%B6%D9%81%D8%A9",
+          "publishedAt": "2026-10-31T20:00:00.000Z"
+        },
+        {
+          "headline": "اختراقات بمليارات الدولارات.. كم تنفق منصات العملات المشفرة لحماية أموال عملائها؟",
+          "url": "https://felesteen.news/post/189207/%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82%D8%A7%D8%AA-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D9%85-%D8%AA%D9%86%D9%81%D9%82-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B4%D9%81%D8%B1%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-",
+          "publishedAt": "2026-10-31T10:13:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-28b2f3d033",
+    "publisherId": "publisher-abc17news-com-28b2f3d033",
+    "name": "ABC 17 News",
+    "url": "https://abc17news.com/feed/",
+    "website": "https://abc17news.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 26356,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-28b2f3d033",
+      "publisherId": "publisher-abc17news-com-28b2f3d033",
+      "name": "ABC 17 News",
+      "url": "https://abc17news.com/feed/",
+      "checkedAt": "2026-11-01T05:36:27.519Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T04:30:15.000Z",
+      "samples": [
+        {
+          "headline": "Dragons, waterfalls and white sand beaches: Travel insiders share their favorite Indonesia",
+          "url": "https://abc17news.com/entertainment/cnn-style/2026/10/31/dragons-waterfalls-and-white-sand-beaches-travel-insiders-share-their-favorite-indonesia-vacation-spots/",
+          "publishedAt": "2026-11-01T04:30:15.000Z"
+        },
+        {
+          "headline": "Postgame news conference after Mizzou football win over Arkansas",
+          "url": "https://abc17news.com/video/2026/10/31/postgame-news-conference-after-mizzou-football-win-over-arkansas/",
+          "publishedAt": "2026-11-01T03:55:49.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-7e1c58ca22fc",
+    "publisherId": "publisher-infranken-de",
+    "name": "infrankende WIRTSCHAFT",
+    "url": "https://www.infranken.de/storage/rss/rss/2.0/wirtschaft.xml",
+    "website": "https://www.infranken.de/storage/rss/rss/2.0/wirtschaft.xml",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 16715,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-7e1c58ca22fc",
+      "publisherId": "publisher-infranken-de",
+      "name": "infrankende WIRTSCHAFT",
+      "url": "https://www.infranken.de/storage/rss/rss/2.0/wirtschaft.xml",
+      "checkedAt": "2026-11-01T05:46:26.123Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T03:02:30.000Z",
+      "samples": [
+        {
+          "headline": "Bahn verl�ngert Last-Minute-Tickets und Jugend-Bahncard",
+          "url": "https://www.infranken.de/deutschland/bahn-verlaengert-last-minute-tickets-und-jugend-bahncard-art-6407786",
+          "publishedAt": "2026-11-01T03:02:30.000Z"
+        },
+        {
+          "headline": "Vorgaben bei Gasspeichern verfehlt - was bedeutet das?",
+          "url": "https://www.infranken.de/deutschland/vorgaben-bei-gasspeichern-verfehlt-was-bedeutet-das-art-6407783",
+          "publishedAt": "2026-11-01T02:32:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-69b115da676bea3d",
+    "publisherId": "publisher-world-c6e589871fa767728afc",
+    "name": "ایسکانیوز",
+    "url": "https://www.iscanews.ir/rss",
+    "website": "https://www.iscanews.ir/rss",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 399119,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-69b115da676bea3d",
+      "publisherId": "publisher-world-c6e589871fa767728afc",
+      "name": "ایسکانیوز",
+      "url": "https://www.iscanews.ir/rss",
+      "checkedAt": "2026-11-01T05:46:26.991Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T05:40:00.000Z",
+      "samples": [
+        {
+          "headline": "وضعیت جاده‌ها / آخرین وضعیت ترافیکی محورهای مواصلاتی کشور",
+          "url": "https://www.iscanews.ir/news/1323379/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AC%D8%A7%D8%AF%D9%87-%D9%87%D8%A7-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AA%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A7%D8%AA%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
+          "publishedAt": "2026-11-01T05:40:00.000Z"
+        },
+        {
+          "headline": "وزارت خارجه ایران ۳ نهاد انگلیسی را در فهرست اقدامات متقابل قرار",
+          "url": "https://www.iscanews.ir/news/1323383/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%DB%B3-%D9%86%D9%87%D8%A7%D8%AF-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D8%A7%D9%82%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D9%85%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%82%D8%B1%D8%A7%D8%B1",
+          "publishedAt": "2026-11-01T05:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-bollywoodhungama-com-96d441893e",
+    "publisherId": "publisher-bollywoodhungama-com-23f31ca1f8",
+    "name": "Featured Movie News | Featured Bollywood News - Bollywood Hungama",
+    "url": "https://www.bollywoodhungama.com/rss/features.xml",
+    "website": "https://www.bollywoodhungama.com/rss/features.xml",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 27423,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-bollywoodhungama-com-96d441893e",
+      "publisherId": "publisher-bollywoodhungama-com-23f31ca1f8",
+      "name": "Featured Movie News | Featured Bollywood News - Bollywood Hungama",
+      "url": "https://www.bollywoodhungama.com/rss/features.xml",
+      "checkedAt": "2026-11-01T05:46:27.417Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T08:42:55.000Z",
+      "samples": [
+        {
+          "headline": "Janhvi Kapoor recreates Sridevi’s iconic Nagina look for Halloween; Khushi Kapoor, Kareena",
+          "url": "https://www.bollywoodhungama.com/news/features/janhvi-kapoor-recreates-sridevis-iconic-nagina-look-for-halloween-khushi-kapoor-kareena-kapoor-khan-and-others-react/",
+          "publishedAt": "2026-11-01T08:42:55.000Z"
+        },
+        {
+          "headline": "Bollywood celebs mourn the demise of crime saga filmmaker Sanjay Gupta",
+          "url": "https://www.bollywoodhungama.com/news/features/bollywood-celebs-mourn-the-demise-of-crime-saga-filmmaker-sanjay-gupta/",
+          "publishedAt": "2026-10-31T18:14:43.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2dda7a9d35610b77",
+    "publisherId": "publisher-world-bbee99cefca41a2e134d",
+    "name": "The Playlist",
+    "url": "https://theplaylist.net/feed/",
+    "website": "https://theplaylist.net/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 17488,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-2dda7a9d35610b77",
+      "publisherId": "publisher-world-bbee99cefca41a2e134d",
+      "name": "The Playlist",
+      "url": "https://theplaylist.net/feed/",
+      "checkedAt": "2026-11-01T05:46:28.000Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-10-31T16:29:19.000Z",
+      "samples": [
+        {
+          "headline": "‘Obsession’ Director Curry Barker Has Already Approached Nathan Fielder About Collaborating: “I",
+          "url": "https://theplaylist.net/curry-barker-nathan-fielder-collaboration-20261031/",
+          "publishedAt": "2026-10-31T16:29:19.000Z"
+        },
+        {
+          "headline": "Chase Sui Wonders Circling A24’s Raunchy ‘Goblin’ Comedy With Kenneth Branagh, Skyler",
+          "url": "https://theplaylist.net/chase-sui-wonders-goblin-a24-kenneth-branagh-skyler-gisondo-will-forte-20261031/",
+          "publishedAt": "2026-10-31T15:15:09.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4928d58d3ad22e97",
+    "publisherId": "publisher-world-dc71984a6163e78860c9",
+    "name": "Canadian Mortgage Professional",
+    "url": "https://www.mpamag.com/ca/rss",
+    "website": "https://www.mpamag.com/ca",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 28342,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-4928d58d3ad22e97",
+      "publisherId": "publisher-world-dc71984a6163e78860c9",
+      "name": "Canadian Mortgage Professional",
+      "url": "https://www.mpamag.com/ca/rss",
+      "checkedAt": "2026-11-01T05:36:28.689Z",
+      "ok": true,
+      "status": 200,
+      "items": 34,
+      "datedItems": 34,
+      "latest": "2026-10-30T19:14:36.000Z",
+      "samples": [
+        {
+          "headline": "Why mortgage brokerages should attend the CMAs as a team",
+          "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/why-mortgage-brokerages-should-attend-the-cmas-as-a-team/595699",
+          "publishedAt": "2026-10-30T19:14:36.000Z"
+        },
+        {
+          "headline": "MCAN mortgage assets surge on strong broker originations",
+          "url": "https://www.mpamag.com/ca/specialty/alternative-lending/mcan-mortgage-assets-surge-on-strong-broker-originations/595698",
+          "publishedAt": "2026-10-30T19:02:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-083ad18d2dc1",
+    "publisherId": "publisher-pulse-ng",
+    "name": "Pulse Nigeria news",
+    "url": "https://www.pulse.ng/rss-articles.xml",
+    "website": "https://www.pulse.ng",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Nigeria",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 17956,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-083ad18d2dc1",
+      "publisherId": "publisher-pulse-ng",
+      "name": "Pulse Nigeria news",
+      "url": "https://www.pulse.ng/rss-articles.xml",
+      "checkedAt": "2026-11-01T05:46:28.239Z",
+      "ok": true,
+      "status": 200,
+      "items": 29,
+      "datedItems": 29,
+      "latest": "2026-10-31T18:32:13.000Z",
+      "samples": [
+        {
+          "headline": "Beatrice Eneh urges beauty brands to lead Africa's $100bn industry ambition at",
+          "url": "https://www.pulse.ng/story/beatrice-eneh-urges-beauty-brands-to-lead-africas-dollar100bn-industry-ambition-at-canex-2026103118321360311",
+          "publishedAt": "2026-10-31T18:32:13.000Z"
+        },
+        {
+          "headline": "Daily Times unveils 11 distinguished Nigerians for DTN@100 Times Heroes Awards in",
+          "url": "https://www.pulse.ng/story/daily-times-unveils-11-distinguished-nigerians-for-dtn100-times-heroes-awards-in-lagos-2026103110523662248",
+          "publishedAt": "2026-10-31T10:52:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c37482b9f33481f5",
+    "publisherId": "publisher-world-344ed4fb9034dae624bc",
+    "name": "iThome",
+    "url": "https://www.ithome.com.tw/rss.xml",
+    "website": "https://www.ithome.com.tw",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Taiwan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 17988,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-c37482b9f33481f5",
+      "publisherId": "publisher-world-344ed4fb9034dae624bc",
+      "name": "iThome",
+      "url": "https://www.ithome.com.tw/rss.xml",
+      "checkedAt": "2026-11-01T05:46:28.606Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T07:42:36.000Z",
+      "samples": [
+        {
+          "headline": "Qt推出Clate嵌入式介面設計工具，支援AI生成與QML匯出",
+          "url": "https://www.ithome.com.tw/news/180114",
+          "publishedAt": "2026-10-31T07:42:36.000Z"
+        },
+        {
+          "headline": "GMI Cloud展示在臺AI Factory設計，AI資料中心的新瓶頸不是機櫃，而是電力",
+          "url": "https://www.ithome.com.tw/news/180116",
+          "publishedAt": "2026-10-30T11:45:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-6c60f30468cc",
+    "publisherId": "publisher-personneltoday-com",
+    "name": "Personnel Today",
+    "url": "https://www.personneltoday.com/feed/",
+    "website": "https://www.personneltoday.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 18090,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-6c60f30468cc",
+      "publisherId": "publisher-personneltoday-com",
+      "name": "Personnel Today",
+      "url": "https://www.personneltoday.com/feed/",
+      "checkedAt": "2026-11-01T05:46:28.665Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-30T14:35:45.000Z",
+      "samples": [
+        {
+          "headline": "Video: What to do when a trade union access request arrives",
+          "url": "https://www.personneltoday.com/hr/video-what-to-do-when-a-trade-union-access-request-arrives/",
+          "publishedAt": "2026-10-30T14:35:45.000Z"
+        },
+        {
+          "headline": "Worker excused from using AI on basis of Humanist beliefs",
+          "url": "https://www.personneltoday.com/hr/usa-worker-ai-humanist-artificial-intelligence/",
+          "publishedAt": "2026-10-30T13:33:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "middle-east-82312e805f09",
+    "publisherId": "middle-east-alweeam-com-sa",
+    "name": "Al Weeam",
+    "url": "https://www.alweeam.com.sa/feed/",
+    "website": "https://alweeam.com.sa",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Saudi Arabia",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 423156,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "middle-east-82312e805f09",
+      "publisherId": "middle-east-alweeam-com-sa",
+      "name": "Al Weeam",
+      "url": "https://www.alweeam.com.sa/feed/",
+      "checkedAt": "2026-11-01T05:46:28.666Z",
+      "ok": true,
+      "status": 200,
+      "items": 11,
+      "datedItems": 11,
+      "latest": "2026-10-31T22:08:15.000Z",
+      "samples": [
+        {
+          "headline": "6 هجمات في شهر واحد.. كيف تحول مطار عدن إلى هدف دائم",
+          "url": "https://www.alweeam.com.sa/1299806/2026/6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d9%81%d9%8a-%d8%b4%d9%87%d8%b1-%d9%88%d8%a7%d8%ad%d8%af-%d9%83%d9%8a%d9%81-%d8%aa%d8%ad%d9%88%d9%84-%d9%85%d8%b7%d8%a7%d8%b1-%d8%b9%d8%af%d9%86-%d8%a5%d9%84%d9%89/",
+          "publishedAt": "2026-10-31T22:08:15.000Z"
+        },
+        {
+          "headline": "خادم الحرمين يصدر أمرين ملكيين بترقية 172 عضوًا بالنيابة العامة",
+          "url": "https://www.alweeam.com.sa/1299804/2026/%d8%ae%d8%a7%d8%af%d9%85-%d8%a7%d9%84%d8%ad%d8%b1%d9%85%d9%8a%d9%86-%d9%8a%d8%b5%d8%af%d8%b1-%d8%a3%d9%85%d8%b1%d9%8a%d9%86-%d9%85%d9%84%d9%83%d9%8a%d9%8a%d9%86-%d8%a8%d8%aa%d8%b1%d9%82%d9%8a%d8%a9-17/",
+          "publishedAt": "2026-10-31T21:12:58.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-02f9cd1edd8d9261",
+    "publisherId": "publisher-world-906f609e84ecf7de6840",
+    "name": "Punto Informatico",
+    "url": "https://www.punto-informatico.it/feed/",
+    "website": "https://www.punto-informatico.it/",
+    "topics": [
+      "energy-commodities",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Italy",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30534,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-02f9cd1edd8d9261",
+      "publisherId": "publisher-world-906f609e84ecf7de6840",
+      "name": "Punto Informatico",
+      "url": "https://www.punto-informatico.it/feed/",
+      "checkedAt": "2026-11-01T05:36:30.223Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T16:50:42.000Z",
+      "samples": [
+        {
+          "headline": "Proposto un nuovo standard per bloccare tutti i crawler AI",
+          "url": "https://www.punto-informatico.it/proposto-nuovo-standard-bloccare-tutti-crawler-ai/",
+          "publishedAt": "2026-10-31T16:50:42.000Z"
+        },
+        {
+          "headline": "Sam Altman: la DRAM serve per i data center, non per PC",
+          "url": "https://www.punto-informatico.it/sam-altman-dram-data-center-pc/",
+          "publishedAt": "2026-10-31T15:38:19.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b400977a405a9d09",
+    "publisherId": "publisher-world-75468bed5b8b8d81f6c4",
+    "name": "Podcasts Archives - Modern Retail",
+    "url": "https://www.modernretail.co/podcasts/feed/",
+    "website": "https://www.modernretail.co/podcasts/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 19442,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-b400977a405a9d09",
+      "publisherId": "publisher-world-75468bed5b8b8d81f6c4",
+      "name": "Podcasts Archives - Modern Retail",
+      "url": "https://www.modernretail.co/podcasts/feed/",
+      "checkedAt": "2026-11-01T05:46:29.638Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T04:00:00.000Z",
+      "samples": [
+        {
+          "headline": "What constitutes a wellness brand?",
+          "url": "https://www.modernretail.co/operations/what-is-a-wellness-brand/",
+          "publishedAt": "2026-10-31T04:00:00.000Z"
+        },
+        {
+          "headline": "The rise of &#8216;Adultoween&#8217; and how adults are driving Halloween spending",
+          "url": "https://www.modernretail.co/marketing/the-rise-of-adultoween-and-how-adults-are-driving-halloween-spending/",
+          "publishedAt": "2026-10-24T04:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d25877b19ba223f3",
+    "publisherId": "publisher-world-0e4fa5aa517e27e29ad8",
+    "name": "Mobile World Live",
+    "url": "https://www.mobileworldlive.com/feed/",
+    "website": "https://www.mobileworldlive.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 19836,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-d25877b19ba223f3",
+      "publisherId": "publisher-world-0e4fa5aa517e27e29ad8",
+      "name": "Mobile World Live",
+      "url": "https://www.mobileworldlive.com/feed/",
+      "checkedAt": "2026-11-01T05:46:30.153Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-30T17:15:44.000Z",
+      "samples": [
+        {
+          "headline": "SpaceX/SI cracks top-10 for cloud revenue ranking",
+          "url": "https://www.mobileworldlive.com/network-tech/spacex-si-cracks-top-10-tier-2-cloud-ranking-in-q3/",
+          "publishedAt": "2026-10-30T17:15:44.000Z"
+        },
+        {
+          "headline": "Telefonica, Minsait deliver digital euro set-up",
+          "url": "https://www.mobileworldlive.com/industry/telefonica-minsait-deliver-digital-euro-set-up/",
+          "publishedAt": "2026-10-30T16:16:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-cbtnews-com-dcfa8325ed",
+    "publisherId": "publisher-cbtnews-com-9fef837b4e",
+    "name": "CBT News",
+    "url": "https://www.cbtnews.com/feed/",
+    "website": "https://www.cbtnews.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 51500,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-cbtnews-com-dcfa8325ed",
+      "publisherId": "publisher-cbtnews-com-9fef837b4e",
+      "name": "CBT News",
+      "url": "https://www.cbtnews.com/feed/",
+      "checkedAt": "2026-11-01T05:36:31.417Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T09:01:22.000Z",
+      "samples": [
+        {
+          "headline": "Weekly roundup: Court denies VW and Scout’s attempt to end CA lawsuit,",
+          "url": "https://www.cbtnews.com/weekly-roundup-court-denies-vw-and-scouts-attempt-to-end-ca-lawsuit-fed-holds-rates-steady-for-now-cox-investigates-vinsolutions-cybersecurity-incident/",
+          "publishedAt": "2026-10-31T09:01:22.000Z"
+        },
+        {
+          "headline": "David Allison challenges dealerships to move beyond customer stereotypes",
+          "url": "https://www.cbtnews.com/customer-stereotypes/",
+          "publishedAt": "2026-10-30T18:32:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-13535e34e56f754b",
+    "publisherId": "publisher-world-6b830891b428ce18bbab",
+    "name": "RealClearDefense - Homepage",
+    "url": "https://www.realcleardefense.com/index.xml",
+    "website": "https://www.realcleardefense.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 32668,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-13535e34e56f754b",
+      "publisherId": "publisher-world-6b830891b428ce18bbab",
+      "name": "RealClearDefense - Homepage",
+      "url": "https://www.realcleardefense.com/index.xml",
+      "checkedAt": "2026-11-01T05:46:30.723Z",
+      "ok": true,
+      "status": 200,
+      "items": 32,
+      "datedItems": 32,
+      "latest": "2026-10-31T09:23:07.000Z",
+      "samples": [
+        {
+          "headline": "No Longer a ‘Great Power’",
+          "url": "https://www.realcleardefense.com/russia/links/no-longer-a-great-power-2026-10-31",
+          "publishedAt": "2026-10-31T09:23:07.000Z"
+        },
+        {
+          "headline": "Missile defence: Australian military’s $10 billion plan",
+          "url": "https://www.realcleardefense.com/indo-pacific-asia/links/missile-defence-australian-militarys-10-billion-plan-2026-10-31",
+          "publishedAt": "2026-10-31T09:22:08.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-07fe07b6b7815282",
+    "publisherId": "publisher-world-05da4372663fd768cc1f",
+    "name": "Comic Book Movies and Superhero Movie News – SuperHeroHype",
+    "url": "https://www.superherohype.com/feed",
+    "website": "https://www.superherohype.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 20726,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-07fe07b6b7815282",
+      "publisherId": "publisher-world-05da4372663fd768cc1f",
+      "name": "Comic Book Movies and Superhero Movie News – SuperHeroHype",
+      "url": "https://www.superherohype.com/feed",
+      "checkedAt": "2026-11-01T05:46:30.888Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T22:42:01.000Z",
+      "samples": [
+        {
+          "headline": "Winter Soldier, Iron Man, &#038; Storm Get Stunning New Looks &#038; Costumes",
+          "url": "https://www.superherohype.com/video-games/703253-winter-soldier-iron-man-storm-new-costumes",
+          "publishedAt": "2026-10-30T22:42:01.000Z"
+        },
+        {
+          "headline": "Batman DCU Casting Rumor Shut Down By James Gunn Days After Big",
+          "url": "https://www.superherohype.com/news/703231-batman-dcu-casting-rumor-shut-down-james-gunn-days-positive-update",
+          "publishedAt": "2026-10-30T22:25:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d1b213bdc5519c82",
+    "publisherId": "publisher-world-829d911d8e4c62845efb",
+    "name": "Retail",
+    "url": "https://www.supplychainbrain.com/rss/topic/1193-retail",
+    "website": "https://www.supplychainbrain.com/rss",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 20869,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-d1b213bdc5519c82",
+      "publisherId": "publisher-world-829d911d8e4c62845efb",
+      "name": "Retail",
+      "url": "https://www.supplychainbrain.com/rss/topic/1193-retail",
+      "checkedAt": "2026-11-01T05:46:30.929Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T06:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Comarch Named a Leader in the 2026 IDC MarketScape for Worldwide E-Invoicing",
+          "url": "https://www.supplychainbrain.com/articles/45109-comarch-named-a-leader-in-the-2026-idc-marketscape-for-worldwide-e-invoicing-compliance-solutions",
+          "publishedAt": "2026-11-01T06:00:00.000Z"
+        },
+        {
+          "headline": "10 Questions to Ask Before Choosing an e-Invoicing System Provider",
+          "url": "https://www.supplychainbrain.com/articles/45107-10-questions-to-ask-before-choosing-an-e-invoicing-system-provider",
+          "publishedAt": "2026-11-01T06:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f736b7a2ce244744",
+    "publisherId": "publisher-world-a5ba3f7d5d6208a184d1",
+    "name": "LinuxFr.org : les dépêches",
+    "url": "https://linuxfr.org/news.atom",
+    "website": "https://linuxfr.org/news",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 20879,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-f736b7a2ce244744",
+      "publisherId": "publisher-world-a5ba3f7d5d6208a184d1",
+      "name": "LinuxFr.org : les dépêches",
+      "url": "https://linuxfr.org/news.atom",
+      "checkedAt": "2026-11-01T05:46:30.976Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-30T14:56:38.000Z",
+      "samples": [
+        {
+          "headline": "Hadron, le futur de macOS court-circuite tout macOS",
+          "url": "https://linuxfr.org/news/hadron-le-futur-de-macos-court-circuite-tout-macos",
+          "publishedAt": "2026-10-30T14:56:38.000Z"
+        },
+        {
+          "headline": "Et si vous louiez votre prochain appareil électronique ?",
+          "url": "https://linuxfr.org/news/et-si-vous-louiez-votre-prochain-appareil-electronique",
+          "publishedAt": "2026-10-29T07:41:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-eb84e7f50782f280",
+    "publisherId": "publisher-world-4616c3984d54b7c692c7",
+    "name": "Latest from Tv Technology",
+    "url": "https://www.tvtechnology.com/feeds.xml",
+    "website": "https://www.tvtechnology.com/feeds.xml",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 21165,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-eb84e7f50782f280",
+      "publisherId": "publisher-world-4616c3984d54b7c692c7",
+      "name": "Latest from Tv Technology",
+      "url": "https://www.tvtechnology.com/feeds.xml",
+      "checkedAt": "2026-11-01T05:46:31.001Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T18:28:03.000Z",
+      "samples": [
+        {
+          "headline": "House Members Push for Anna Gomez’s FCC Renomination",
+          "url": "https://www.tvtechnology.com/regulatory-legal/fcc/house-members-push-for-anna-gomezs-fcc-renomination",
+          "publishedAt": "2026-10-30T18:28:03.000Z"
+        },
+        {
+          "headline": "ITU Updates Handbook on Precise Frequency, Time Systems",
+          "url": "https://www.tvtechnology.com/standards/itu-updates-handbook-on-precise-frequency-time-systems",
+          "publishedAt": "2026-10-30T17:15:43.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-59663167646c2d90",
+    "publisherId": "publisher-world-44816c61f7b8f7a642d1",
+    "name": "BlockchainReporter",
+    "url": "https://blockchainreporter.net/feed/",
+    "website": "https://blockchainreporter.net",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Seychelles",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 33629,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-59663167646c2d90",
+      "publisherId": "publisher-world-44816c61f7b8f7a642d1",
+      "name": "BlockchainReporter",
+      "url": "https://blockchainreporter.net/feed/",
+      "checkedAt": "2026-11-01T05:36:31.864Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T14:14:45.000Z",
+      "samples": [
+        {
+          "headline": "Polymarket Gold and Silver Markets Go Live as Chainlink Powers the Push",
+          "url": "https://blockchainreporter.net/polymarket-gold-silver-markets-go-live/",
+          "publishedAt": "2026-10-31T14:14:45.000Z"
+        },
+        {
+          "headline": "Circle Begins CCTP V1 Deprecation: Legacy USDC Burn Limits Start Falling Today",
+          "url": "https://blockchainreporter.net/circle-cctp-v1-deprecation-legacy-usdc-burn-limits/",
+          "publishedAt": "2026-10-31T11:49:18.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-dailymirror-lk-3ab8b1babd",
+    "publisherId": "publisher-dailymirror-lk-baf986794a",
+    "name": "www.dailymirror.lk",
+    "url": "https://www.dailymirror.lk/rss/business_24_7/395",
+    "website": "https://www.dailymirror.lk/RSS_Feeds/business_24_7",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Sri Lanka",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 21229,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-dailymirror-lk-3ab8b1babd",
+      "publisherId": "publisher-dailymirror-lk-baf986794a",
+      "name": "www.dailymirror.lk",
+      "url": "https://www.dailymirror.lk/rss/business_24_7/395",
+      "checkedAt": "2026-11-01T05:46:31.066Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 9,
+      "latest": "2026-10-28T07:57:00.000Z",
+      "samples": [
+        {
+          "headline": "Over 300 to receive ACSM Marketing Diplomas",
+          "url": "https://www.dailymirror.lk/business/Over-300-to-receive-ACSM-Marketing-Diplomas/215-353654",
+          "publishedAt": "2026-10-28T07:57:00.000Z"
+        },
+        {
+          "headline": "Nestlé NESTOMALT Wins Gold at the Dragons of Asia Awards 2026",
+          "url": "https://www.dailymirror.lk/business/Nestl%C3%A9-NESTOMALT-Wins-Gold-at-the-Dragons-of-Asia-Awards-2026/215-352901",
+          "publishedAt": "2026-10-20T02:45:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-08fe82b8031c4b0a",
+    "publisherId": "publisher-world-5bbb41cc37c2f0111a9e",
+    "name": "20il",
+    "url": "https://www.20il.co.il/feed/",
+    "website": "https://www.20il.co.il/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 494428,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-08fe82b8031c4b0a",
+      "publisherId": "publisher-world-5bbb41cc37c2f0111a9e",
+      "name": "20il",
+      "url": "https://www.20il.co.il/feed/",
+      "checkedAt": "2026-11-01T05:46:31.139Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T09:26:41.000Z",
+      "samples": [
+        {
+          "headline": "ChatGPT סיכם את ה־PDF &#8211; האם הוא הבין גם את התרשימים?",
+          "url": "https://www.20il.co.il/chatgpt-pdf-charts-check/",
+          "publishedAt": "2026-10-30T09:26:41.000Z"
+        },
+        {
+          "headline": "טראמפ על ממשלת אחדות בראשות נתניהו: ״אבדוק את העניין״",
+          "url": "https://www.20il.co.il/trump-netanyahu-unity-government-2026/",
+          "publishedAt": "2026-10-28T19:08:45.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6e5df107536b661f",
+    "publisherId": "publisher-world-a91d6c5c80f23e6deb96",
+    "name": "DCN Archives - constructconnect.com",
+    "url": "https://canada.constructconnect.com/feed?site_branch=dcn",
+    "website": "https://canada.constructconnect.com",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 21277,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-6e5df107536b661f",
+      "publisherId": "publisher-world-a91d6c5c80f23e6deb96",
+      "name": "DCN Archives - constructconnect.com",
+      "url": "https://canada.constructconnect.com/feed?site_branch=dcn",
+      "checkedAt": "2026-11-01T05:46:31.540Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-10-30T12:44:20.000Z",
+      "samples": [
+        {
+          "headline": "RFP issued for Windsor hospital diagnostic and treatment block",
+          "url": "https://canada.constructconnect.com/dcn/news/infrastructure/2026/10/rfp-issued-for-windsor-hospital-diagnostic-and-treatment-block",
+          "publishedAt": "2026-10-30T12:44:20.000Z"
+        },
+        {
+          "headline": "CSA Group, WorkSafeBC developing national standard for rigging and hoisting competencies",
+          "url": "https://canada.constructconnect.com/dcn/news/ohs/2026/10/csa-group-worksafebc-developing-national-standard-for-rigging-and-hoisting-competencies",
+          "publishedAt": "2026-10-30T10:35:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b0dfac8f6b4373e8",
+    "publisherId": "publisher-world-235f06ed320434679440",
+    "name": "AMBCrypto",
+    "url": "https://ambcrypto.com/feed/",
+    "website": "https://ambcrypto.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Estonia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 21722,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-b0dfac8f6b4373e8",
+      "publisherId": "publisher-world-235f06ed320434679440",
+      "name": "AMBCrypto",
+      "url": "https://ambcrypto.com/feed/",
+      "checkedAt": "2026-11-01T05:46:31.910Z",
+      "ok": true,
+      "status": 200,
+      "items": 16,
+      "datedItems": 16,
+      "latest": "2026-11-01T05:00:05.000Z",
+      "samples": [
+        {
+          "headline": "Cumberland&#8217;s warning to Hyperliquid perp traders: &#8216;The world will track your positions&#8217;",
+          "url": "https://ambcrypto.com/cumberlands-warning-to-hyperliquid-perp-traders-the-world-will-track-your-positions/",
+          "publishedAt": "2026-11-01T05:00:05.000Z"
+        },
+        {
+          "headline": "XRP ETFs see $8.43M in inflows after breach of $1.25 — November",
+          "url": "https://ambcrypto.com/xrp-etfs-see-8-43m-in-inflows-after-breach-of-1-25-november-rally-ahead/",
+          "publishedAt": "2026-11-01T03:00:33.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-87615eef1ed9",
+    "publisherId": "publisher-medianama-com",
+    "name": "MEDIANAMA",
+    "url": "https://www.medianama.com/feed/",
+    "website": "https://www.medianama.com/",
+    "topics": [
+      "gcc-india",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 21966,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-87615eef1ed9",
+      "publisherId": "publisher-medianama-com",
+      "name": "MEDIANAMA",
+      "url": "https://www.medianama.com/feed/",
+      "checkedAt": "2026-11-01T05:46:31.917Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T06:34:21.000Z",
+      "samples": [
+        {
+          "headline": "Special newsletter: Unanswered questions, October edition",
+          "url": "https://www.medianama.com/2026/10/223-special-newsletter-unanswered-questions-october-edition/",
+          "publishedAt": "2026-10-31T06:34:21.000Z"
+        },
+        {
+          "headline": "AU Small Finance Bank probes ‘potential data leak&#8217; as hackers claim breach",
+          "url": "https://www.medianama.com/2026/10/223-au-small-finance-bank-data-leak-dark-web/",
+          "publishedAt": "2026-10-31T04:34:58.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c2117ab085f8e373",
+    "publisherId": "publisher-world-4ee04491a55db8edb540",
+    "name": "teltarif.de - TK-IT News komplett",
+    "url": "https://www.teltarif.de/feed/news/20.rss2",
+    "website": "https://www.teltarif.de/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 22260,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-c2117ab085f8e373",
+      "publisherId": "publisher-world-4ee04491a55db8edb540",
+      "name": "teltarif.de - TK-IT News komplett",
+      "url": "https://www.teltarif.de/feed/news/20.rss2",
+      "checkedAt": "2026-11-01T05:46:32.107Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T20:56:00.000Z",
+      "samples": [
+        {
+          "headline": "Anker-Angebot: Zwei Powerstations für den nächsten Stromausfall",
+          "url": "https://www.teltarif.de/nr0/powerstations-fuer-den-naechsten-stromausfall/news/106711.html",
+          "publishedAt": "2026-10-31T20:56:00.000Z"
+        },
+        {
+          "headline": "Apple TV gegen Netflix: Warum weniger manchmal mehr ist",
+          "url": "https://www.teltarif.de/nr0/apple-tv-streaming-apple-originals-ted-lasso-serien/news/107223.html",
+          "publishedAt": "2026-10-31T18:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-cleantechnica-com-befffecf30",
+    "publisherId": "publisher-cleantechnica-com-09dc5fa52b",
+    "name": "CleanTechnica",
+    "url": "https://cleantechnica.com/feed/",
+    "website": "https://cleantechnica.com/",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3854,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-cleantechnica-com-befffecf30",
+      "publisherId": "publisher-cleantechnica-com-09dc5fa52b",
+      "name": "CleanTechnica",
+      "url": "https://cleantechnica.com/feed/",
+      "checkedAt": "2026-11-01T05:35:34.570Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T18:43:17.000Z",
+      "samples": [
+        {
+          "headline": "Record Demand Catches (Some) OEMs with Their Pants Down — Europe September",
+          "url": "https://cleantechnica.com/2026/10/31/record-demand-catches-some-oems-with-their-pants-down-europe-september-2026/",
+          "publishedAt": "2026-10-31T18:43:17.000Z"
+        },
+        {
+          "headline": "Elon Musk&#8217;s Attack Ads Are Backfiring As Midterms Near",
+          "url": "https://cleantechnica.com/2026/10/31/elon-musks-attack-ads-are-backfiring-as-midterms-near/",
+          "publishedAt": "2026-10-31T17:54:23.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-e6940ce94e84",
+    "publisherId": "publisher-lsa-conso-fr",
+    "name": "- Actualités A la une",
+    "url": "https://www.lsa-conso.fr/arc/outboundfeeds/rss/",
+    "website": "https://www.lsa-conso.fr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 22642,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-e6940ce94e84",
+      "publisherId": "publisher-lsa-conso-fr",
+      "name": "- Actualités A la une",
+      "url": "https://www.lsa-conso.fr/arc/outboundfeeds/rss/",
+      "checkedAt": "2026-11-01T05:46:32.581Z",
+      "ok": true,
+      "status": 200,
+      "items": 27,
+      "datedItems": 27,
+      "latest": "2026-10-31T13:30:00.000Z",
+      "samples": [
+        {
+          "headline": "« Nice possède une véritable culture du running » : Decathlon ouvre",
+          "url": "https://www.lsa-conso.fr/distributeurs-non-alimentaires/mode-sport/decathlon/nice-possede-une-veritable-culture-du-running-decathlon-ouvre-un-nouveau-magasin-dedie-entierement-a-la-course-a-pied.7VJ36QBSBRCXDPZ36B6NWL4BDM.html",
+          "publishedAt": "2026-10-31T13:30:00.000Z"
+        },
+        {
+          "headline": "Carburant : E.Leclerc baisse le prix du gazole de 21 centimes dès",
+          "url": "https://www.lsa-conso.fr/distributeurs-alimentaires/carburant-eleclerc-baisse-le-prix-du-gazole-de-21-centimes-des-ce-dimanche-1er-novembre.A6R5PQUKIFCELLVQHYPKDBHO2M.html",
+          "publishedAt": "2026-10-31T12:05:43.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-31d42ee178ac9c17",
+    "publisherId": "publisher-world-3fc5fa4e493998a2941d",
+    "name": "TechRound",
+    "url": "https://techround.co.uk/feed/",
+    "website": "https://techround.co.uk/",
+    "topics": [
+      "venture-capital",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 36405,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-31d42ee178ac9c17",
+      "publisherId": "publisher-world-3fc5fa4e493998a2941d",
+      "name": "TechRound",
+      "url": "https://techround.co.uk/feed/",
+      "checkedAt": "2026-11-01T05:36:00.141Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T15:00:05.000Z",
+      "samples": [
+        {
+          "headline": "Top Deep Tech Startups In Singapore To Watch In 2027",
+          "url": "https://techround.co.uk/startups/top-deep-tech-startups-in-singapore-to-watch-in-2027/",
+          "publishedAt": "2026-10-30T15:00:05.000Z"
+        },
+        {
+          "headline": "Hidden Ship Activity In The Strait Of Hormuz Dodged Standard Tracking –",
+          "url": "https://techround.co.uk/tech/hidden-ship-activity-in-the-strait-of-hormuz-dodged-standard-tracking-how-did-satellite-radio-data-catch-it/",
+          "publishedAt": "2026-10-30T14:05:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-58a702b14595",
+    "publisherId": "publisher-retailgazette-co-uk",
+    "name": "Retail Gazette",
+    "url": "https://www.retailgazette.co.uk/feed/",
+    "website": "https://www.retailgazette.co.uk",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 23636,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-58a702b14595",
+      "publisherId": "publisher-retailgazette-co-uk",
+      "name": "Retail Gazette",
+      "url": "https://www.retailgazette.co.uk/feed/",
+      "checkedAt": "2026-11-01T05:46:33.153Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T11:50:50.000Z",
+      "samples": [
+        {
+          "headline": "Tesco agrees €1.7bn sale of Czech and Slovak businesses",
+          "url": "https://www.retailgazette.co.uk/blog/2026/10/tesco-agrees-e1-7bn/",
+          "publishedAt": "2026-10-30T11:50:50.000Z"
+        },
+        {
+          "headline": "Sainsbury&#8217;s joins Retail Trust&#8217;s call for shoppers to respect retail staff",
+          "url": "https://www.retailgazette.co.uk/blog/2026/10/sainsburys-retail-trust/",
+          "publishedAt": "2026-10-30T11:39:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d9de93dc35fa72e4",
+    "publisherId": "publisher-world-4e50cb114eaeb11e694c",
+    "name": "SeaNews - Maritime News",
+    "url": "https://www.seanews.com.tr/rss.xml",
+    "website": "https://www.seanews.com.tr",
+    "topics": [
+      "real-estate-infrastructure",
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 550519,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-d9de93dc35fa72e4",
+      "publisherId": "publisher-world-4e50cb114eaeb11e694c",
+      "name": "SeaNews - Maritime News",
+      "url": "https://www.seanews.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:36:34.092Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T11:00:23.000Z",
+      "samples": [
+        {
+          "headline": "Dr. Cahit İstikbal: Consensus Essential for Maritime Agreements in Eastern Mediterranean",
+          "url": "https://www.seanews.com.tr/article/istikbal-consent-products-in-the-eastern-mediterranean-mvwai5rj",
+          "publishedAt": "2026-10-31T11:00:23.000Z"
+        },
+        {
+          "headline": "Surging Russian Oil Freight Costs Driven by Black Sea Tensions and Demand",
+          "url": "https://www.seanews.com.tr/article/russian-oil-freight-costs-surge-amid-market-fluctuations-mvw8cox1",
+          "publishedAt": "2026-10-31T10:00:09.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-autoremarketing-com-0d9ad0fabe",
+    "publisherId": "publisher-autoremarketing-com-01dc9e2065",
+    "name": "Get Automotive News & Industry Insights | Auto Remarketing",
+    "url": "https://www.autoremarketing.com/ar/feed/",
+    "website": "https://www.autoremarketing.com/ar/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 96472,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-autoremarketing-com-0d9ad0fabe",
+      "publisherId": "publisher-autoremarketing-com-01dc9e2065",
+      "name": "Get Automotive News & Industry Insights | Auto Remarketing",
+      "url": "https://www.autoremarketing.com/ar/feed/",
+      "checkedAt": "2026-11-01T05:36:34.687Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-29T17:39:06.000Z",
+      "samples": [
+        {
+          "headline": "Dealer group M&#038;A: Succession plan sales in New York, Kansas",
+          "url": "https://www.autoremarketing.com/ar/retail/dealer-group-ma-succession-plan-sales-in-new-york-kansas/",
+          "publishedAt": "2026-10-29T17:39:06.000Z"
+        },
+        {
+          "headline": "AI helps Lithia improve used profitability, though pricing still a challenge",
+          "url": "https://www.autoremarketing.com/ar/retail/ai-helps-lithia-improve-used-profitability-though-pricing-still-a-challenge/",
+          "publishedAt": "2026-10-29T15:19:58.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ce05424e7db91aea",
+    "publisherId": "publisher-world-1cfeae64786d1e96b756",
+    "name": "新着リリース",
+    "url": "https://kyodonewsprwire.jp/feed/release",
+    "website": "https://kyodonewsprwire.jp",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Japan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 24489,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-ce05424e7db91aea",
+      "publisherId": "publisher-world-1cfeae64786d1e96b756",
+      "name": "新着リリース",
+      "url": "https://kyodonewsprwire.jp/feed/release",
+      "checkedAt": "2026-11-01T05:46:35.052Z",
+      "ok": true,
+      "status": 200,
+      "items": 24,
+      "datedItems": 24,
+      "latest": "2026-10-31T09:00:00.000Z",
+      "samples": [
+        {
+          "headline": "いよいよ来週末！【11月7日・8日開催】さがみはらフェスタ2026 出演者・イベント詳細を公開！",
+          "url": "https://kyodonewsprwire.jp/release/202610319098",
+          "publishedAt": "2026-10-31T09:00:00.000Z"
+        },
+        {
+          "headline": "Aokumo、サイバー攻撃の連鎖を可視化する無料ツール「SaibaRadar」を公開 ― Aokumo AIで自社環境のリスク分析から対応まで支援",
+          "url": "https://kyodonewsprwire.jp/release/202610319099",
+          "publishedAt": "2026-10-31T08:10:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-driving-ca-5a6444a3f0",
+    "publisherId": "publisher-driving-ca-611e87e61d",
+    "name": "New and Used Car Reviews, Comparisons and News | Driving",
+    "url": "https://driving.ca/feed/atom",
+    "website": "https://driving.ca",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 25220,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-driving-ca-5a6444a3f0",
+      "publisherId": "publisher-driving-ca-611e87e61d",
+      "name": "New and Used Car Reviews, Comparisons and News | Driving",
+      "url": "https://driving.ca/feed/atom",
+      "checkedAt": "2026-11-01T05:46:35.125Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T19:18:56.000Z",
+      "samples": [
+        {
+          "headline": "Bugatti CEO has his Bugatti stolen, chases it in Porsche",
+          "url": "https://driving.ca/auto-news/crashes/mate-rimac-bugatti-chiron-stolen-chase-porsche-croatia-austria-police",
+          "publishedAt": "2026-10-30T19:18:56.000Z"
+        },
+        {
+          "headline": "SUV Review: 2027 Nissan Rogue e-Power Hybrid",
+          "url": "https://driving.ca/reviews/2027-nissan-rogue-e-power-hybrid-suv-review",
+          "publishedAt": "2026-10-30T12:00:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f8019e0e7eddc1b9",
+    "publisherId": "publisher-world-f49b82a0b1469ed17442",
+    "name": "THE Journal: All Current Articles",
+    "url": "https://thejournal.com/rss-feeds/all-articles.aspx",
+    "website": "https://thejournal.com/rss-feeds/all-articles.aspx",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 25374,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-f8019e0e7eddc1b9",
+      "publisherId": "publisher-world-f49b82a0b1469ed17442",
+      "name": "THE Journal: All Current Articles",
+      "url": "https://thejournal.com/rss-feeds/all-articles.aspx",
+      "checkedAt": "2026-11-01T05:46:35.195Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-28T22:20:00.000Z",
+      "samples": [
+        {
+          "headline": "Ransomware Attacks Move Beyond Enterprise Systems to Theaten Employees' Families",
+          "url": "https://thejournal.com/articles/2026/10/28/ransomware-attacks-move-beyond-enterprise-systems-to-theaten-employees-families.aspx",
+          "publishedAt": "2026-10-28T22:20:00.000Z"
+        },
+        {
+          "headline": "Researchers Find AI Is Accelerating Vulnerability Discovery",
+          "url": "https://thejournal.com/articles/2026/10/28/researchers-find-ai-is-accelerating-vulnerability-discovery.aspx",
+          "publishedAt": "2026-10-28T22:04:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2fe3a2533f17be2d",
+    "publisherId": "publisher-world-446159d457116631cd05",
+    "name": "Clinical Trials Arena",
+    "url": "https://www.clinicaltrialsarena.com/feed/",
+    "website": "https://www.clinicaltrialsarena.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 25404,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-2fe3a2533f17be2d",
+      "publisherId": "publisher-world-446159d457116631cd05",
+      "name": "Clinical Trials Arena",
+      "url": "https://www.clinicaltrialsarena.com/feed/",
+      "checkedAt": "2026-11-01T05:46:35.553Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T11:11:26.000Z",
+      "samples": [
+        {
+          "headline": "Geron winds down Phase III rare blood cancer trial after muted efficacy",
+          "url": "https://www.clinicaltrialsarena.com/news/geron-phase-iii-myelofibrosis-trial-termination-rare-blood-cancer/",
+          "publishedAt": "2026-10-30T11:11:26.000Z"
+        },
+        {
+          "headline": "Starton and Stanford to study STAR-LLD combination in MM",
+          "url": "https://www.clinicaltrialsarena.com/news/starton-stanford-star-lld-combination-trial/",
+          "publishedAt": "2026-10-30T10:02:16.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-07e0ef712110",
+    "publisherId": "publisher-splash247-com",
+    "name": "Splash247",
+    "url": "https://splash247.com/feed/",
+    "website": "https://splash247.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 25923,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-07e0ef712110",
+      "publisherId": "publisher-splash247-com",
+      "name": "Splash247",
+      "url": "https://splash247.com/feed/",
+      "checkedAt": "2026-11-01T05:46:35.992Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T10:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Swedish owner Veritas books up to six chemical tankers in China",
+          "url": "https://splash247.com/swedish-owner-veritas-books-up-to-six-chemical-tankers-in-china/",
+          "publishedAt": "2026-10-30T10:30:00.000Z"
+        },
+        {
+          "headline": "Evalend drops newcastlemax option at Dajin Heavy",
+          "url": "https://splash247.com/evalend-drops-newcastlemax-option-at-dajin-heavy/",
+          "publishedAt": "2026-10-30T10:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-eb098810371051a1",
+    "publisherId": "publisher-world-42b979ec76dc79ca779c",
+    "name": "Schaeffler Technologies: Pressemitteilungen",
+    "url": "https://www.schaeffler.de/de/_global/rss/rss-feed-press.jsp",
+    "website": "https://www.schaeffler.de",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 26213,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-eb098810371051a1",
+      "publisherId": "publisher-world-42b979ec76dc79ca779c",
+      "name": "Schaeffler Technologies: Pressemitteilungen",
+      "url": "https://www.schaeffler.de/de/_global/rss/rss-feed-press.jsp",
+      "checkedAt": "2026-11-01T05:46:36.882Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-28T08:58:29.000Z",
+      "samples": [
+        {
+          "headline": "Science Based Targets initiative (SBTi) validates Schaeffler's climate targets by 2035",
+          "url": "https://www.schaeffler.de/de/news_medien/pressemitteilungen/pressemitteilungen_detail.jsp?id=88223878&ref=rss",
+          "publishedAt": "2026-10-28T08:58:29.000Z"
+        },
+        {
+          "headline": "Science Based Targets initiative (SBTi) validiert Klimaziele von Schaeffler für das Jahr",
+          "url": "https://www.schaeffler.de/de/news_medien/pressemitteilungen/pressemitteilungen_detail.jsp?id=88223877&ref=rss",
+          "publishedAt": "2026-10-28T08:58:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3535ebfd50ed9f4d",
+    "publisherId": "publisher-world-c3824f42e08d06e42811",
+    "name": "КОЛЕСА.ру – автоновости, тест-драйвы, каталог авто, отзывы, дилеры, общение",
+    "url": "https://www.kolesa.ru/export/rss.xml",
+    "website": "https://www.kolesa.ru",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Russia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 26475,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-3535ebfd50ed9f4d",
+      "publisherId": "publisher-world-c3824f42e08d06e42811",
+      "name": "КОЛЕСА.ру – автоновости, тест-драйвы, каталог авто, отзывы, дилеры, общение",
+      "url": "https://www.kolesa.ru/export/rss.xml",
+      "checkedAt": "2026-11-01T05:46:36.940Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-11-01T03:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Как подготовить автомобиль к холодам: что проверить до заморозков",
+          "url": "https://www.kolesa.ru/article/kak-podgotovit-avtomobil-k-xolodam-cto-proverit-do-zamorozkov",
+          "publishedAt": "2026-11-01T03:00:00.000Z"
+        },
+        {
+          "headline": "Новый Hyundai Porter: первые изображения",
+          "url": "https://www.kolesa.ru/news/novyi-hyundai-porter-pervye-izobrazeniia",
+          "publishedAt": "2026-10-31T10:13:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d67fc135aa10380d",
+    "publisherId": "publisher-world-d9a55b7ac9def2feb4a1",
+    "name": "Middle East News 247",
+    "url": "https://menews247.com/feed/",
+    "website": "https://menews247.com",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 626944,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-d67fc135aa10380d",
+      "publisherId": "publisher-world-d9a55b7ac9def2feb4a1",
+      "name": "Middle East News 247",
+      "url": "https://menews247.com/feed/",
+      "checkedAt": "2026-11-01T05:46:37.284Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T14:52:57.000Z",
+      "samples": [
+        {
+          "headline": "IDeaS Expands Strategic Relationship with Accor Through Selection of Optix Business Intelligence",
+          "url": "https://menews247.com/ideas-expands-strategic-relationship-with-accor-through-selection-of-optix-business-intelligence/",
+          "publishedAt": "2026-10-30T14:52:57.000Z"
+        },
+        {
+          "headline": "Your Favourite Parota Just Got a Spicy Makeover!",
+          "url": "https://menews247.com/your-favourite-parota-just-got-a-spicy-makeover/",
+          "publishedAt": "2026-10-30T14:00:09.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f06b5e3a8d8ea4f0",
+    "publisherId": "publisher-world-da2226168f5243a10651",
+    "name": "Airforce Technology",
+    "url": "https://www.airforce-technology.com/feed/",
+    "website": "https://www.airforce-technology.com/",
+    "topics": [
+      "sovereign-wealth",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 26980,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-f06b5e3a8d8ea4f0",
+      "publisherId": "publisher-world-da2226168f5243a10651",
+      "name": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/feed/",
+      "checkedAt": "2026-11-01T05:46:37.470Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T13:05:23.000Z",
+      "samples": [
+        {
+          "headline": "Leonardo DRS raises 2026 guidance after strong third-quarter growth",
+          "url": "https://www.airforce-technology.com/news/leonardo-drs-2026-guidance/",
+          "publishedAt": "2026-10-30T13:05:23.000Z"
+        },
+        {
+          "headline": "Bombardier and BAE Systems sign MoU on future Canadian combat air work",
+          "url": "https://www.airforce-technology.com/news/bombardier-bae-systems-canada-combat-air/",
+          "publishedAt": "2026-10-29T12:39:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-c4b18fe278db",
+    "publisherId": "publisher-dailyguardian-ae",
+    "name": "Daily Guardian UAE",
+    "url": "https://dailyguardian.ae/feed/",
+    "website": "https://dailyguardian.ae",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-c4b18fe278db",
+      "publisherId": "publisher-dailyguardian-ae",
+      "name": "Daily Guardian UAE",
+      "url": "https://dailyguardian.ae/feed/",
+      "checkedAt": "2026-11-01T05:46:37.471Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T01:54:51.000Z",
+      "samples": [
+        {
+          "headline": "Android’s new ‘SMS of Death’ exploit can crash your phone without you",
+          "url": "https://dailyguardian.ae/androids-new-sms-of-death-exploit-can-crash-your-phone-without-you-doing-anything/",
+          "publishedAt": "2026-11-01T01:54:51.000Z"
+        },
+        {
+          "headline": "Windows 11 Insider builds bring expanded Search features and new privacy controls",
+          "url": "https://dailyguardian.ae/windows-11-insider-builds-bring-expanded-search-features-and-new-privacy-controls/",
+          "publishedAt": "2026-11-01T00:53:55.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-7e1dadb51d81",
+    "publisherId": "publisher-gulftime-ae",
+    "name": "The Gulf Time Newspaper",
+    "url": "https://gulftime.ae/feed/",
+    "website": "https://gulftime.ae/",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-7e1dadb51d81",
+      "publisherId": "publisher-gulftime-ae",
+      "name": "The Gulf Time Newspaper",
+      "url": "https://gulftime.ae/feed/",
+      "checkedAt": "2026-11-01T05:46:37.749Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T10:55:37.000Z",
+      "samples": [
+        {
+          "headline": "VISION DEVELOPMENTS Marks the Groundbreaking of SERA GARDENS",
+          "url": "https://gulftime.ae/vision-developments-marks-the-groundbreaking-of-sera-gardens/",
+          "publishedAt": "2026-10-31T10:55:37.000Z"
+        },
+        {
+          "headline": "Binghatti-Backed Investment Fund Delivers a Net Return of 194%",
+          "url": "https://gulftime.ae/binghatti-backed-investment-fund-delivers-a-net-return-of-194/",
+          "publishedAt": "2026-10-31T10:50:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-066c569e9be102e3",
+    "publisherId": "publisher-world-fefe4806eb6a79141f07",
+    "name": "Dubai Observer",
+    "url": "https://www.dubaiobserver.ae/feed",
+    "website": "https://www.dubaiobserver.ae",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-066c569e9be102e3",
+      "publisherId": "publisher-world-fefe4806eb6a79141f07",
+      "name": "Dubai Observer",
+      "url": "https://www.dubaiobserver.ae/feed",
+      "checkedAt": "2026-11-01T05:46:37.762Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-26T07:00:14.000Z",
+      "samples": [
+        {
+          "headline": "ElevateVia Launches Verified Fundraising Platform Connecting Founders and Investors Worldwide",
+          "url": "https://www.dubaiobserver.ae/elevatevia-verified-fundraising-platform-launch-uae",
+          "publishedAt": "2026-10-26T07:00:14.000Z"
+        },
+        {
+          "headline": "Vivo V80 Redefines Smartphone Photography in the Middle East",
+          "url": "https://www.dubaiobserver.ae/vivo-v80-zeiss-camera-smartphone-uae",
+          "publishedAt": "2026-10-22T12:08:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-196562c77ceb1646",
+    "publisherId": "publisher-world-77d33c112f197d31fd79",
+    "name": "The News of Israel - newsofisrael.com",
+    "url": "https://www.newsofisrael.com/rss/",
+    "website": "https://www.newsofisrael.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Israel",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-196562c77ceb1646",
+      "publisherId": "publisher-world-77d33c112f197d31fd79",
+      "name": "The News of Israel - newsofisrael.com",
+      "url": "https://www.newsofisrael.com/rss/",
+      "checkedAt": "2026-11-01T05:46:38.131Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-30T17:03:17.000Z",
+      "samples": [
+        {
+          "headline": "Profit Factor Definition: Meaning in Trading and Investing",
+          "url": "https://www.newsofisrael.com/glossary/profit-factor-definition-meaning-in-trading-and-investing-4/",
+          "publishedAt": "2026-10-30T17:03:17.000Z"
+        },
+        {
+          "headline": "Trading Regulation in United Kingdom (2026): Retail Guide",
+          "url": "https://www.newsofisrael.com/regulation/trading-regulation-in-united-kingdom-2026-retail-guide-2/",
+          "publishedAt": "2026-10-29T00:02:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-9593269d305df7e3",
+    "publisherId": "publisher-world-6825af4f6916f63575f7",
+    "name": "Trending Topics",
+    "url": "https://www.trendingtopics.eu/feed/",
+    "website": "https://www.trendingtopics.eu/",
+    "topics": [
+      "venture-capital",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Austria",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 27758,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-9593269d305df7e3",
+      "publisherId": "publisher-world-6825af4f6916f63575f7",
+      "name": "Trending Topics",
+      "url": "https://www.trendingtopics.eu/feed/",
+      "checkedAt": "2026-11-01T05:46:38.355Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T07:44:05.000Z",
+      "samples": [
+        {
+          "headline": "France Moves to Tax Every Gigabyte at 5.5 Euro Cents, Alarming VLC",
+          "url": "https://www.trendingtopics.eu/france-gigabyte-tax-vlc/",
+          "publishedAt": "2026-10-31T07:44:05.000Z"
+        },
+        {
+          "headline": "Gigabyte-Steuer: Frankreich will 5,5 Euro-Cent pro GB, VLC schlägt Alarm",
+          "url": "https://www.trendingtopics.eu/frankreich-gigabyte-steuer-vlc/",
+          "publishedAt": "2026-10-31T07:44:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fe0d87313f133213",
+    "publisherId": "publisher-world-f39644541a5a0b62e3bd",
+    "name": "Airports of Thailand, PLC.",
+    "url": "https://www.airportthai.co.th/feed/",
+    "website": "https://www.airportthai.co.th/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Thailand",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 44023,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-fe0d87313f133213",
+      "publisherId": "publisher-world-f39644541a5a0b62e3bd",
+      "name": "Airports of Thailand, PLC.",
+      "url": "https://www.airportthai.co.th/feed/",
+      "checkedAt": "2026-11-01T05:36:37.871Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T08:00:47.000Z",
+      "samples": [
+        {
+          "headline": "🎃 Happy Halloween Day 2026 🎃No tricks, just &#8220;TREAT&#8221; with love from",
+          "url": "https://www.airportthai.co.th/%f0%9f%8e%83-happy-halloween-day-2026-%f0%9f%8e%83no-tricks-just-treat-with-love-from-aot-%f0%9f%92%99%e2%9c%88%ef%b8%8f/",
+          "publishedAt": "2026-10-31T08:00:47.000Z"
+        },
+        {
+          "headline": "AOT ✈️ ใส่ใจ&#8230;เพื่อนบ้านและสิ่งแวดล้อม 💚💙เพื่อการเดินทางที่ยั่งยืนWe care deeply-for you, our communities,and the world we",
+          "url": "https://www.airportthai.co.th/aot-%e2%9c%88%ef%b8%8f-%e0%b9%83%e0%b8%aa%e0%b9%88%e0%b9%83%e0%b8%88-%e0%b9%80%e0%b8%9e%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b8%99%e0%b8%9a%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b8%aa/",
+          "publishedAt": "2026-10-30T02:13:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-31d8544cac782f2f",
+    "publisherId": "publisher-world-e0c5c9cdd5d08997f867",
+    "name": "CarExpert",
+    "url": "https://www.carexpert.com.au/feed",
+    "website": "https://www.carexpert.com.au",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Australia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 28045,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-31d8544cac782f2f",
+      "publisherId": "publisher-world-e0c5c9cdd5d08997f867",
+      "name": "CarExpert",
+      "url": "https://www.carexpert.com.au/feed",
+      "checkedAt": "2026-11-01T05:46:38.356Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T21:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Alfa Romeo Giulia Quadrifoglio prices slashed by up to $15,000",
+          "url": "https://www.carexpert.com.au/car-news/alfa-romeo-giulia-quadrifoglio-prices-slashed-by-up-to-dollar15000",
+          "publishedAt": "2026-10-31T21:00:00.000Z"
+        },
+        {
+          "headline": "Maserati: 100 years of racing passion, Italian genius and the art of",
+          "url": "https://www.carexpert.com.au/car-news/maserati-100-years-of-racing-passion-italian-genius-and-the-art-of-performance",
+          "publishedAt": "2026-10-31T20:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-9d225f3a9e1e641a",
+    "publisherId": "publisher-world-d1956fee1c9d556600f8",
+    "name": "Latest from Guitar Player",
+    "url": "https://www.guitarplayer.com/feeds.xml",
+    "website": "https://www.guitarplayer.com/feeds.xml",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 28085,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-9d225f3a9e1e641a",
+      "publisherId": "publisher-world-d1956fee1c9d556600f8",
+      "name": "Latest from Guitar Player",
+      "url": "https://www.guitarplayer.com/feeds.xml",
+      "checkedAt": "2026-11-01T05:46:38.419Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T17:45:55.000Z",
+      "samples": [
+        {
+          "headline": "How William Ackerman and Windham Hill changed the sound of acoustic guitar:",
+          "url": "https://www.guitarplayer.com/guitarists/how-william-ackerman-and-windham-hill-changed-the-sound-of-acoustic-guitar-michael-hedges-took-it-to-a-whole-other-level",
+          "publishedAt": "2026-10-31T17:45:55.000Z"
+        },
+        {
+          "headline": "Al Di Meola says an acid trip landed him the gig of",
+          "url": "https://www.guitarplayer.com/guitarists/al-di-meola-the-beatles-and-acid",
+          "publishedAt": "2026-10-31T05:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-837eea04f59a2921",
+    "publisherId": "publisher-world-a7c389908fa881c793e8",
+    "name": "Home | Building Design + Construction",
+    "url": "https://www.bdcnetwork.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
+    "website": "https://www.bdcnetwork.com/",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 28249,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-837eea04f59a2921",
+      "publisherId": "publisher-world-a7c389908fa881c793e8",
+      "name": "Home | Building Design + Construction",
+      "url": "https://www.bdcnetwork.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D",
+      "checkedAt": "2026-11-01T05:46:38.441Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-10-30T18:46:12.000Z",
+      "samples": [
+        {
+          "headline": "Major League Soccer’s new global headquarters conceived as ‘office as a stadium’",
+          "url": "https://www.bdcnetwork.com/building-sector-reports/office-buildings/headquarters/article/55410326/major-league-soccers-new-global-headquarters-conceived-as-office-as-a-stadium",
+          "publishedAt": "2026-10-30T18:46:12.000Z"
+        },
+        {
+          "headline": "Top 130 Medical Office Building Architecture Firms for 2026",
+          "url": "https://www.bdcnetwork.com/giants-400/article/55415585/top-130-medical-office-building-architecture-firms-for-2026",
+          "publishedAt": "2026-10-30T14:56:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4458ebbb09847cf1",
+    "publisherId": "publisher-world-0537a8cc2a97fcaa3056",
+    "name": "Ny Teknik – startsida",
+    "url": "https://www.nyteknik.se/?lab_viewport=rss",
+    "website": "https://www.nyteknik.se",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Sweden",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 28695,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-4458ebbb09847cf1",
+      "publisherId": "publisher-world-0537a8cc2a97fcaa3056",
+      "name": "Ny Teknik – startsida",
+      "url": "https://www.nyteknik.se/?lab_viewport=rss",
+      "checkedAt": "2026-11-01T05:46:38.908Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 38,
+      "latest": "2026-11-01T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Fler ingenjörer tar jobb utanför hemlänet – och höjer lönerna",
+          "url": "https://www.nyteknik.se/karriaer/haer-aer-ingenjoerernas-knep-foer-att-hoeja-loenen-jobba-i-andra-laen/4508762",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        },
+        {
+          "headline": "Trots hybridkriget: Inga hotanalyser om Vattenfalls nya danska havsvindparker",
+          "url": "https://www.nyteknik.se/energi/trots-hybridkriget-inga-hotanalyser-om-vattenfalls-nya-danska-havsvindparker/4509044",
+          "publishedAt": "2026-10-31T07:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-dailycoffeenews-com-add7db25ae",
+    "publisherId": "publisher-dailycoffeenews-com-0a41b17387",
+    "name": "Daily Coffee News by Roast Magazine",
+    "url": "https://dailycoffeenews.com/feed/",
+    "website": "https://dailycoffeenews.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 45935,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-dailycoffeenews-com-add7db25ae",
+      "publisherId": "publisher-dailycoffeenews-com-0a41b17387",
+      "name": "Daily Coffee News by Roast Magazine",
+      "url": "https://dailycoffeenews.com/feed/",
+      "checkedAt": "2026-11-01T05:46:39.150Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T13:38:46.000Z",
+      "samples": [
+        {
+          "headline": "Popular San Francisco Coffee Company Closes Both Cafes After Landlord Disputes",
+          "url": "https://dailycoffeenews.com/2026/10/30/popular-san-francisco-coffee-company-closes-both-cafes-after-landlord-disputes/",
+          "publishedAt": "2026-10-30T13:38:46.000Z"
+        },
+        {
+          "headline": "Weekly Coffee News: FAO Grant Opportunity + Multiple Home Brewer Launches",
+          "url": "https://dailycoffeenews.com/2026/10/30/weekly-coffee-news-fao-grant-opportunity-multiple-home-brewer-launches/",
+          "publishedAt": "2026-10-30T12:50:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2e1d0ea178674c53",
+    "publisherId": "publisher-world-15b5c1fa65f23ec30ace",
+    "name": "DWDL.de - Aktuelle Meldungen",
+    "url": "https://www.dwdl.de/rss/allethemen.xml",
+    "website": "https://www.dwdl.de",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 29008,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-2e1d0ea178674c53",
+      "publisherId": "publisher-world-15b5c1fa65f23ec30ace",
+      "name": "DWDL.de - Aktuelle Meldungen",
+      "url": "https://www.dwdl.de/rss/allethemen.xml",
+      "checkedAt": "2026-11-01T05:46:39.266Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T09:18:00.000Z",
+      "samples": [
+        {
+          "headline": "Lisa Ortgies: \"Wer sich als Demokrat versteht, muss auch Feminist sein\"",
+          "url": "https://www.dwdl.de/nahaufnahme/108407/lisa_ortgies_wer_sich_als_demokrat_versteht_muss_auch_feminist_sein/",
+          "publishedAt": "2026-10-31T09:18:00.000Z"
+        },
+        {
+          "headline": "\"Gefragt - Gejagt\" endet stark, beste \"Dinner\"-Woche 2026",
+          "url": "https://www.dwdl.de/zahlenzentrale/108409/gefragt__gejagt_endet_stark_beste_dinnerwoche_2026/",
+          "publishedAt": "2026-10-31T08:55:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a9fde6ae05db6e7a",
+    "publisherId": "publisher-world-d87a23f35abfd05d2335",
+    "name": "Atatürk Üniversitesi",
+    "url": "https://atauni.edu.tr/feed/",
+    "website": "https://atauni.edu.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 29069,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-a9fde6ae05db6e7a",
+      "publisherId": "publisher-world-d87a23f35abfd05d2335",
+      "name": "Atatürk Üniversitesi",
+      "url": "https://atauni.edu.tr/feed/",
+      "checkedAt": "2026-11-01T05:46:39.438Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T15:22:57.000Z",
+      "samples": [
+        {
+          "headline": "Atatürk Üniversitesi, TYÇ Logo Kullanımında Zirvedeki Yerini Bakan Işıkhan Tarafından Verilen Ödülle",
+          "url": "https://atauni.edu.tr/ataturk-universitesi-tyc-logo-kullaniminda-zirvedeki-yerini-bakan-isikhan-tarafindan-verilen-odulle-taclandirdi/",
+          "publishedAt": "2026-10-28T15:22:57.000Z"
+        },
+        {
+          "headline": "29 Ekim Cumhuriyet Bayramımız Kutlu Olsun",
+          "url": "https://atauni.edu.tr/29-ekim-cumhuriyet-bayramimiz-kutlu-olsun/",
+          "publishedAt": "2026-10-28T15:15:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-bandt-com-au-b1be3a610f",
+    "publisherId": "publisher-bandt-com-au-b51135273d",
+    "name": "B&TB&T",
+    "url": "https://www.bandt.com.au/feed/",
+    "website": "https://www.bandt.com.au/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Australia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 29902,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-bandt-com-au-b1be3a610f",
+      "publisherId": "publisher-bandt-com-au-b51135273d",
+      "name": "B&TB&T",
+      "url": "https://www.bandt.com.au/feed/",
+      "checkedAt": "2026-11-01T05:46:39.884Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T02:03:00.000Z",
+      "samples": [
+        {
+          "headline": "Lazy Girl Hacks &#038; Navigating Mid-Life Headline Mamamia&#8217;s New Podcast Slate Opening",
+          "url": "https://www.bandt.com.au/lazy-girl-hacks-navigating-mid-life-headline-mamamias-new-podcast-slate-opening-door-for-less-obvious-brands/",
+          "publishedAt": "2026-10-30T02:03:00.000Z"
+        },
+        {
+          "headline": "Five By Five Global Rebrands To FbF",
+          "url": "https://www.bandt.com.au/five-by-five-global-rebrands-to-fbf/",
+          "publishedAt": "2026-10-30T01:35:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8c190d5d38bf6a58",
+    "publisherId": "publisher-world-43342e6f63e9a9481955",
+    "name": "Analiz Gazetesi",
+    "url": "https://analizgazetesi.com.tr/modules/blog/rss.php?cid=1",
+    "website": "https://analizgazetesi.com.tr/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 696093,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-8c190d5d38bf6a58",
+      "publisherId": "publisher-world-43342e6f63e9a9481955",
+      "name": "Analiz Gazetesi",
+      "url": "https://analizgazetesi.com.tr/modules/blog/rss.php?cid=1",
+      "checkedAt": "2026-11-01T05:46:39.931Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T23:30:37.000Z",
+      "samples": [
+        {
+          "headline": "Cüzdan dolmuyor, borç büyüyor",
+          "url": "https://analizgazetesi.com.tr/haber/cuzdan-dolmuyor-borc-buyuyor-9753/",
+          "publishedAt": "2026-10-31T23:30:37.000Z"
+        },
+        {
+          "headline": "Türkiye'de markalaşma sorunu var",
+          "url": "https://analizgazetesi.com.tr/haber/turkiyede-markalasma-sorunu-var--3115/",
+          "publishedAt": "2026-10-31T22:22:25.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-2697e1b9fe57",
+    "publisherId": "publisher-mlbtraderumors-com",
+    "name": "MLB Trade Rumors",
+    "url": "https://www.mlbtraderumors.com/feed",
+    "website": "https://www.mlbtraderumors.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30109,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-2697e1b9fe57",
+      "publisherId": "publisher-mlbtraderumors-com",
+      "name": "MLB Trade Rumors",
+      "url": "https://www.mlbtraderumors.com/feed",
+      "checkedAt": "2026-11-01T05:46:39.972Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-11-01T04:15:37.000Z",
+      "samples": [
+        {
+          "headline": "Rays Exercise Club Option On Drew Rasmussen",
+          "url": "https://www.mlbtraderumors.com/2026/10/rays-exercise-club-option-on-drew-rasmussen.html",
+          "publishedAt": "2026-11-01T04:15:37.000Z"
+        },
+        {
+          "headline": "Orioles Make Multiple Roster Moves",
+          "url": "https://www.mlbtraderumors.com/2026/10/orioles-make-multiple-roster-moves.html",
+          "publishedAt": "2026-11-01T04:11:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8108e0c04243f39b",
+    "publisherId": "publisher-world-d06a26bb848843ba24aa",
+    "name": "value-press.com",
+    "url": "https://www.value-press.com/rss/index.rdf",
+    "website": "https://www.value-press.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Japan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30228,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-8108e0c04243f39b",
+      "publisherId": "publisher-world-d06a26bb848843ba24aa",
+      "name": "value-press.com",
+      "url": "https://www.value-press.com/rss/index.rdf",
+      "checkedAt": "2026-11-01T05:46:40.223Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T02:00:00.000Z",
+      "samples": [
+        {
+          "headline": "さいとうちほ先生大特集！最新作発売記念で『少女革命ウテナ』など名作が大量無料｜フラコミlike!",
+          "url": "https://www.value-press.com/pressrelease/383287",
+          "publishedAt": "2026-11-01T02:00:00.000Z"
+        },
+        {
+          "headline": "「犬の日」11月1日、相棒（AIペット）と一緒に相手を見つけるAIマッチングアプリ「Feeel」が正式リリース！ルッキズム・スペック主義に挑む",
+          "url": "https://www.value-press.com/pressrelease/383589",
+          "publishedAt": "2026-11-01T02:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4c87d4f898fb42ce",
+    "publisherId": "publisher-world-12870756cd63b904712e",
+    "name": "Bytemarks Café",
+    "url": "https://www.hawaiipublicradio.org/podcast/bytemarks-cafe/rss.xml",
+    "website": "https://www.hawaiipublicradio.org/podcast/bytemarks-cafe",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30415,
+    "discoveryCategory": "Podcasts: Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-4c87d4f898fb42ce",
+      "publisherId": "publisher-world-12870756cd63b904712e",
+      "name": "Bytemarks Café",
+      "url": "https://www.hawaiipublicradio.org/podcast/bytemarks-cafe/rss.xml",
+      "checkedAt": "2026-11-01T05:46:40.366Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 17,
+      "latest": "2026-10-31T05:41:00.000Z",
+      "samples": [
+        {
+          "headline": "Bytemarks Cafe - October 30: Processing Food Waste",
+          "url": "https://www.hawaiipublicradio.org/podcast/bytemarks-cafe/2026-10-30/bytemarks-cafe-october-30-processing-food-waste",
+          "publishedAt": "2026-10-31T05:41:00.000Z"
+        },
+        {
+          "headline": "Bytemarks Cafe - October 23: Hawaii Annual Innovation Challenge",
+          "url": "https://www.hawaiipublicradio.org/podcast/bytemarks-cafe/2026-10-23/bytemarks-cafe-october-23-hawaii-annual-innovation-challenge",
+          "publishedAt": "2026-10-24T05:27:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-55a7d5ce0f70",
+    "publisherId": "publisher-thedriven-io",
+    "name": "The Driven",
+    "url": "https://thedriven.io/feed/",
+    "website": "https://thedriven.io/",
+    "topics": [
+      "real-estate-infrastructure",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Australia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30549,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-55a7d5ce0f70",
+      "publisherId": "publisher-thedriven-io",
+      "name": "The Driven",
+      "url": "https://thedriven.io/feed/",
+      "checkedAt": "2026-11-01T05:46:40.401Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T23:57:03.000Z",
+      "samples": [
+        {
+          "headline": "Ambitious “35 by 35” electrification targets will require a rapid transition to",
+          "url": "https://thedriven.io/2026/10/31/ambitious-35-by-35-electrification-targets-will-require-a-rapid-transition-to-electric-vehicles/",
+          "publishedAt": "2026-10-30T23:57:03.000Z"
+        },
+        {
+          "headline": "EV truck solutions provider helps operators deploy electric trucks quicker with portable",
+          "url": "https://thedriven.io/2026/10/31/ev-truck-solutions-provider-helps-operators-deploy-electric-trucks-quicker-with-portable-charging-skids/",
+          "publishedAt": "2026-10-30T23:51:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-58271ceea3cd",
+    "publisherId": "publisher-publishingperspectives-com",
+    "name": "Publishing Perspectives",
+    "url": "https://publishingperspectives.com/feed/",
+    "website": "https://publishingperspectives.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30699,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-58271ceea3cd",
+      "publisherId": "publisher-publishingperspectives-com",
+      "name": "Publishing Perspectives",
+      "url": "https://publishingperspectives.com/feed/",
+      "checkedAt": "2026-11-01T05:46:40.478Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T09:10:13.000Z",
+      "samples": [
+        {
+          "headline": "In Letter to the Court, Textbook Authors Complain of Unfair Process, Splits",
+          "url": "https://publishingperspectives.com/2026/10/in-letter-to-the-court-textbook-authors-complain-of-unfair-process-splits-in-anthropic-settlement/",
+          "publishedAt": "2026-10-30T09:10:13.000Z"
+        },
+        {
+          "headline": "&#8216;We Must Be Brave. We Must Be Vocal’: Publishing Perspectives Talks to",
+          "url": "https://publishingperspectives.com/2026/10/we-must-be-brave-we-must-be-vocal-publishing-perspectives-talks-to-ipa-president-gvantsa-jobava/",
+          "publishedAt": "2026-10-30T08:59:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-0c94cfe9164f",
+    "publisherId": "publisher-e-marketing-fr",
+    "name": "E-marketing.fr",
+    "url": "https://www.e-marketing.fr/feed",
+    "website": "https://www.e-marketing.fr/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30795,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-0c94cfe9164f",
+      "publisherId": "publisher-e-marketing-fr",
+      "name": "E-marketing.fr",
+      "url": "https://www.e-marketing.fr/feed",
+      "checkedAt": "2026-11-01T05:46:40.691Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T09:14:30.000Z",
+      "samples": [
+        {
+          "headline": "Bexley se joue des convenances pour séduire les trentenaires",
+          "url": "https://www.e-marketing.fr/marques-1296/strategie-de-marque-2250/bexley-se-joue-des-convenances-pour-seduire-les-trentenaires-175977",
+          "publishedAt": "2026-10-30T09:14:30.000Z"
+        },
+        {
+          "headline": "Retail media : Vusion finalise l&#8217;acquisition d&#8217;In-Store Media",
+          "url": "https://www.e-marketing.fr/retail-1095/veille-tribune-2204/retail-media-vusion-finalise-lacquisition-din-store-media-175971",
+          "publishedAt": "2026-10-30T08:00:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-a63ca3104f39",
+    "publisherId": "publisher-rionegro-com-ar",
+    "name": "Diario Río Negro",
+    "url": "https://www.rionegro.com.ar/feed/",
+    "website": "https://www.rionegro.com.ar",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Argentina",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30893,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-a63ca3104f39",
+      "publisherId": "publisher-rionegro-com-ar",
+      "name": "Diario Río Negro",
+      "url": "https://www.rionegro.com.ar/feed/",
+      "checkedAt": "2026-11-01T05:46:40.742Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T03:25:00.000Z",
+      "samples": [
+        {
+          "headline": "Dos cuentas regresivas para Weretilneck",
+          "url": "https://www.rionegro.com.ar/opinion/dos-cuentas-regresivas-para-weretilneck/",
+          "publishedAt": "2026-11-01T03:25:00.000Z"
+        },
+        {
+          "headline": "Necrológicas de hoy, domingo 1 de noviembre de 2026",
+          "url": "https://www.rionegro.com.ar/servicios/necrologicas-de-hoy-domingo-1-de-noviembre-de-2026/",
+          "publishedAt": "2026-11-01T03:20:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-78d0a32588b7",
+    "publisherId": "publisher-ritzau-dk",
+    "name": "Via Ritzau - seneste pressemeddelelser",
+    "url": "https://via.ritzau.dk/rss/releases/latest",
+    "website": "https://via.ritzau.dk/rss/releases/latest?lang=da",
+    "topics": [
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Denmark",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 30917,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-78d0a32588b7",
+      "publisherId": "publisher-ritzau-dk",
+      "name": "Via Ritzau - seneste pressemeddelelser",
+      "url": "https://via.ritzau.dk/rss/releases/latest",
+      "checkedAt": "2026-11-01T05:46:41.135Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-11-01T05:37:40.000Z",
+      "samples": [
+        {
+          "headline": "Oktobers bilsalg var grønt - men rundt om hjørnet venter højere afgifter",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15258102/oktobers-bilsalg-var-gront-men-rundt-om-hjornet-venter-hojere-afgifter?lang=da",
+          "publishedAt": "2026-11-01T05:37:40.000Z"
+        },
+        {
+          "headline": "Ny analyse: Dårlige betalingsvaner koster SMV’erne 12 mia. kr. om året",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15259916/ny-analyse-darlige-betalingsvaner-koster-smverne-12-mia-kr-om-aret?lang=da",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-538a91d70102f4ca",
+    "publisherId": "publisher-world-73729e8fa87d094fe818",
+    "name": "The AI Journal",
+    "url": "https://aijourn.com/feed/",
+    "website": "https://aijourn.com",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 31137,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-538a91d70102f4ca",
+      "publisherId": "publisher-world-73729e8fa87d094fe818",
+      "name": "The AI Journal",
+      "url": "https://aijourn.com/feed/",
+      "checkedAt": "2026-11-01T05:35:35.624Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T14:43:28.000Z",
+      "samples": [
+        {
+          "headline": "How AI Is Reshaping Buyer Targeting and the Role of M&#038;A Advisors",
+          "url": "https://aijourn.com/how-ai-is-reshaping-buyer-targeting-and-the-role-of-ma-advisors/",
+          "publishedAt": "2026-10-31T14:43:28.000Z"
+        },
+        {
+          "headline": "Why AI adoption is outpacing marketing impact",
+          "url": "https://aijourn.com/why-ai-adoption-is-outpacing-marketing-impact/",
+          "publishedAt": "2026-10-31T14:40:57.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7d8e3add6cfcd592",
+    "publisherId": "publisher-world-fdf755c5ff278138b303",
+    "name": "Auto Plus",
+    "url": "https://www.autoplus.fr/feed",
+    "website": "https://www.autoplus.fr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 31417,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-7d8e3add6cfcd592",
+      "publisherId": "publisher-world-fdf755c5ff278138b303",
+      "name": "Auto Plus",
+      "url": "https://www.autoplus.fr/feed",
+      "checkedAt": "2026-11-01T05:46:41.539Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T19:27:07.000Z",
+      "samples": [
+        {
+          "headline": "Une Audi R8 affronte une Nissan GT-R dans une course de dragster",
+          "url": "https://www.autoplus.fr/actualite/insolite/une-audi-r8-affronte-une-nissan-gt-r-dans-une-course-de-dragster-qui-se-termine-en-huit-secondes-1474160.html",
+          "publishedAt": "2026-10-31T19:27:07.000Z"
+        },
+        {
+          "headline": "Une Land Rover Discovery de 1989 oubliée dans une grange refait surface",
+          "url": "https://www.autoplus.fr/actualite/insolite/une-land-rover-discovery-de-1989-oubliee-dans-une-grange-refait-surface-apres-des-annees-1474159.html",
+          "publishedAt": "2026-10-31T18:20:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-70df4849a046a1d9",
+    "publisherId": "publisher-world-3d40956df30452ed49e4",
+    "name": "Defence Industry Europe",
+    "url": "https://defence-industry.eu/feed/",
+    "website": "https://defence-industry.eu",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Poland",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 50233,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-70df4849a046a1d9",
+      "publisherId": "publisher-world-3d40956df30452ed49e4",
+      "name": "Defence Industry Europe",
+      "url": "https://defence-industry.eu/feed/",
+      "checkedAt": "2026-11-01T05:36:41.005Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T21:33:15.000Z",
+      "samples": [
+        {
+          "headline": "Lockheed Martin CEO says F-35 framework backs decade of production and 850",
+          "url": "https://defence-industry.eu/lockheed-martin-ceo-says-f-35-framework-backs-decade-of-production-and-850-u-s-jets/",
+          "publishedAt": "2026-10-31T21:33:15.000Z"
+        },
+        {
+          "headline": "Defense Intelligence Agency says Russian nuclear satellite program could threaten thousands of",
+          "url": "https://defence-industry.eu/defense-intelligence-agency-says-russian-nuclear-satellite-program-could-threaten-thousands-of-spacecraft/",
+          "publishedAt": "2026-10-31T18:03:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-cb1bb0138cb10f29",
+    "publisherId": "publisher-world-c9bce6478b07ec6d7c61",
+    "name": "Via Medica",
+    "url": "https://viamedica.pl/rss.xml",
+    "website": "https://viamedica.pl/rss.xml",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Poland",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 32135,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-cb1bb0138cb10f29",
+      "publisherId": "publisher-world-c9bce6478b07ec6d7c61",
+      "name": "Via Medica",
+      "url": "https://viamedica.pl/rss.xml",
+      "checkedAt": "2026-11-01T05:46:41.638Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 6,
+      "latest": "2026-10-30T09:37:23.000Z",
+      "samples": [
+        {
+          "headline": "Dni nadciśnienia tętniczego i cukrzycy 2027",
+          "url": "https://viamedica.pl/wydarzenia/konferencje/dni-nadcisnienia-tetniczego-i-cukrzycy-2027",
+          "publishedAt": "2026-10-30T09:37:23.000Z"
+        },
+        {
+          "headline": "Bądź jak ROBERT LANGDON. Sztuka interpretacji badań klinicznych w raku prostaty",
+          "url": "https://viamedica.pl/wydarzenia/konferencje/badz-jak-robert-langdon-sztuka-interpretacji-badan-klinicznych-w-raku",
+          "publishedAt": "2026-10-29T14:30:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8db0121e90a87715",
+    "publisherId": "publisher-world-696c0c345b03e3085dd4",
+    "name": "TAT Newsroom",
+    "url": "https://www.tatnews.org/feed/",
+    "website": "https://www.tatnews.org/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Thailand",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 32330,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-8db0121e90a87715",
+      "publisherId": "publisher-world-696c0c345b03e3085dd4",
+      "name": "TAT Newsroom",
+      "url": "https://www.tatnews.org/feed/",
+      "checkedAt": "2026-11-01T05:46:42.199Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T09:58:00.000Z",
+      "samples": [
+        {
+          "headline": "Amazing Thailand Grand Diwali Festival 2026 lights up three provinces this November",
+          "url": "https://www.tatnews.org/2026/10/amazing-thailand-grand-diwali-festival-2026-lights-up-three-provinces-this-november/",
+          "publishedAt": "2026-10-30T09:58:00.000Z"
+        },
+        {
+          "headline": "TAT spotlights Thai wellness as Phuket hosts Global Wellness Summit 2026",
+          "url": "https://www.tatnews.org/2026/10/tat-spotlights-thai-wellness-as-phuket-hosts-global-wellness-summit-2026/",
+          "publishedAt": "2026-10-30T07:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1de0f73da91e4a04",
+    "publisherId": "publisher-world-e0df0a4b791327a9201a",
+    "name": "Corporate Compliance Insights",
+    "url": "https://www.corporatecomplianceinsights.com/feed/",
+    "website": "https://www.corporatecomplianceinsights.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 51380,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-1de0f73da91e4a04",
+      "publisherId": "publisher-world-e0df0a4b791327a9201a",
+      "name": "Corporate Compliance Insights",
+      "url": "https://www.corporatecomplianceinsights.com/feed/",
+      "checkedAt": "2026-11-01T05:46:42.382Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T14:45:29.000Z",
+      "samples": [
+        {
+          "headline": "Cyber Framework Provider HITRUST Launches Risk-Scoring Subsidiary",
+          "url": "https://www.corporatecomplianceinsights.com/cyber-framework-provider-hitrust-launches-risk-scoring-subsidiary/",
+          "publishedAt": "2026-10-30T14:45:29.000Z"
+        },
+        {
+          "headline": "On Theranos &#038; Holmes, We Can See Everything — the Fraud Is",
+          "url": "https://www.corporatecomplianceinsights.com/theranos-holmes-we-can-see-everything-fraud-still-clear/",
+          "publishedAt": "2026-10-30T11:00:53.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-48b29f5035e9c43f",
+    "publisherId": "publisher-world-5ffc794c5cc727d654bf",
+    "name": "Everyeye.it - Videogiochi",
+    "url": "https://www.everyeye.it/feed/feed_news_rss.asp",
+    "website": "https://www.everyeye.it",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Italy",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 32434,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-48b29f5035e9c43f",
+      "publisherId": "publisher-world-5ffc794c5cc727d654bf",
+      "name": "Everyeye.it - Videogiochi",
+      "url": "https://www.everyeye.it/feed/feed_news_rss.asp",
+      "checkedAt": "2026-11-01T05:46:42.477Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:02:00.000Z",
+      "samples": [
+        {
+          "headline": "PlayStation: il futuro senza dischi è inevitabile secondo il papà della console",
+          "url": "https://www.everyeye.it/notizie/playstation-futuro-dischi-inevitabile-secondo-pap-console-906455.html",
+          "publishedAt": "2026-11-01T05:02:00.000Z"
+        },
+        {
+          "headline": "Ricordi quei pomeriggi in cui sfogliavi il manuale del videogioco appena comprato?",
+          "url": "https://www.everyeye.it/notizie/ricordi-quei-pomeriggi-sfogliavi-manuale-videogioco-appena-comprato-903128.html",
+          "publishedAt": "2026-11-01T04:52:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-9a5d5ce6c553",
+    "publisherId": "publisher-ntb-no",
+    "name": "NTB Kommunikasjon - siste pressemeldinger",
+    "url": "https://kommunikasjon.ntb.no/rss/releases/latest",
+    "website": "https://kommunikasjon.ntb.no/rss/releases/latest?lang=no",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Norway",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 33169,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-9a5d5ce6c553",
+      "publisherId": "publisher-ntb-no",
+      "name": "NTB Kommunikasjon - siste pressemeldinger",
+      "url": "https://kommunikasjon.ntb.no/rss/releases/latest",
+      "checkedAt": "2026-11-01T05:46:42.960Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-11-01T05:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Fire omkom i trafikken i oktober",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19125272/fire-omkom-i-trafikken-i-oktober?lang=no",
+          "publishedAt": "2026-11-01T05:30:00.000Z"
+        },
+        {
+          "headline": "Inga fra Rindal er Norges beste gresskarutskjærer!",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19123619/inga-fra-rindal-er-norges-beste-gresskarutskjaerer?lang=no",
+          "publishedAt": "2026-10-31T08:23:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-developingtelecoms-com-8a5d394001",
+    "publisherId": "publisher-developingtelecoms-com-fe226dd061",
+    "name": "Developing Telecoms | Telecom news portal for emerging markets - Developing Telecoms",
+    "url": "https://developingtelecoms.com/?format=feed&type=rss",
+    "website": "https://developingtelecoms.com/telecom-business/features.html",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 83358,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-developingtelecoms-com-8a5d394001",
+      "publisherId": "publisher-developingtelecoms-com-fe226dd061",
+      "name": "Developing Telecoms | Telecom news portal for emerging markets - Developing Telecoms",
+      "url": "https://developingtelecoms.com/?format=feed&type=rss",
+      "checkedAt": "2026-11-01T05:36:42.247Z",
+      "ok": true,
+      "status": 200,
+      "items": 34,
+      "datedItems": 34,
+      "latest": "2026-10-30T11:25:24.000Z",
+      "samples": [
+        {
+          "headline": "GSMA urges Gabon to cut smartphone taxes to boost mobile internet use",
+          "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/21054-gsma-urges-gabon-to-cut-smartphone-taxes-to-boost-mobile-internet-use.html",
+          "publishedAt": "2026-10-30T11:25:24.000Z"
+        },
+        {
+          "headline": "Are emerging markets pressing pause on data centres?",
+          "url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/21053-are-emerging-markets-pressing-pause-on-data-centres.html",
+          "publishedAt": "2026-10-30T10:52:51.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c88ef1a979aab328",
+    "publisherId": "publisher-world-f0b5cb6c9e7fa686133a",
+    "name": "University of Mississippi Medical Center - News Feed - the University of Mississippi Medical Center",
+    "url": "https://umc.edu/feed/rss/news/ummc/",
+    "website": "https://umc.edu/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 33389,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-c88ef1a979aab328",
+      "publisherId": "publisher-world-f0b5cb6c9e7fa686133a",
+      "name": "University of Mississippi Medical Center - News Feed - the University of Mississippi Medical Center",
+      "url": "https://umc.edu/feed/rss/news/ummc/",
+      "checkedAt": "2026-11-01T05:46:42.961Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-26T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Impact of cancer center includes a $1.9 billion statewide economic boost",
+          "url": "https://umc.edu/news/News_Articles/2026/10/Economic-Impact-CCRI.html",
+          "publishedAt": "2026-10-26T05:00:00.000Z"
+        },
+        {
+          "headline": "Photos: CCRI Groundbreaking",
+          "url": "https://umc.edu/news/News_Articles/2026/10/Photos-CCRI-Groundbreaking.html",
+          "publishedAt": "2026-10-26T05:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-2e3275458fa7",
+    "publisherId": "publisher-bruzz-be",
+    "name": "BRUZZ - Topic 'Economie'",
+    "url": "https://www.bruzz.be/topic/economie/rss.xml",
+    "website": "https://www.bruzz.be/topic/economie",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Belgium",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 34105,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-2e3275458fa7",
+      "publisherId": "publisher-bruzz-be",
+      "name": "BRUZZ - Topic 'Economie'",
+      "url": "https://www.bruzz.be/topic/economie/rss.xml",
+      "checkedAt": "2026-11-01T05:46:43.905Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T07:00:11.000Z",
+      "samples": [
+        {
+          "headline": "Brussel blokkeert hogere gokbelasting ondanks toenemende Vlaamse druk",
+          "url": "https://www.bruzz.be/actua/politiek/brussel-blokkeert-hogere-gokbelasting-ondanks-toenemende-vlaamse-druk-2026-10-31",
+          "publishedAt": "2026-10-31T07:00:11.000Z"
+        },
+        {
+          "headline": "Viage zal casino van Brussel zes maanden langer openhouden",
+          "url": "https://www.bruzz.be/actua/economie/viage-zal-casino-van-brussel-6-maanden-langer-openhouden-2026-10-29",
+          "publishedAt": "2026-10-29T10:20:19.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d2dd073188948584",
+    "publisherId": "publisher-world-d4e1adff8fc249473940",
+    "name": "Gazzetta del Mezzogiorno",
+    "url": "https://www.lagazzettadelmezzogiorno.it/rss.jsp?sezione=482",
+    "website": "https://www.lagazzettadelmezzogiorno.it",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Italy",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 34330,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-d2dd073188948584",
+      "publisherId": "publisher-world-d4e1adff8fc249473940",
+      "name": "Gazzetta del Mezzogiorno",
+      "url": "https://www.lagazzettadelmezzogiorno.it/rss.jsp?sezione=482",
+      "checkedAt": "2026-11-01T05:46:43.906Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 4,
+      "latest": "2026-09-14T02:02:00.000Z",
+      "samples": [
+        {
+          "headline": "Lo speciale della Gazzetta su energia, ecologia e ambiente",
+          "url": "https://www.lagazzettadelmezzogiorno.it/news/energia--ambiente-ed-ecologia/2129753/lo-speciale-della-gazzetta-su-energia-ecologia-e-ambiente.html",
+          "publishedAt": "2026-09-14T02:02:00.000Z"
+        },
+        {
+          "headline": "Con la &#171;Gazzetta&#187; un inserto sulla Puglia dei borghi e dei cammini",
+          "url": "https://www.lagazzettadelmezzogiorno.it/news/speciali/2069124/con-la-gazzetta-un-inserto-sulla-puglia-dei-borghi-e-dei-cammini.html",
+          "publishedAt": "2026-07-27T02:51:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-54f806f2abdf",
+    "publisherId": "publisher-gamers-de",
+    "name": "Gamers DE – Aktuelle Spiele News und Reviews",
+    "url": "https://www.gamers.de/feed/",
+    "website": "https://www.gamers.de/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 34685,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-54f806f2abdf",
+      "publisherId": "publisher-gamers-de",
+      "name": "Gamers DE – Aktuelle Spiele News und Reviews",
+      "url": "https://www.gamers.de/feed/",
+      "checkedAt": "2026-11-01T05:46:43.994Z",
+      "ok": true,
+      "status": 200,
+      "items": 14,
+      "datedItems": 14,
+      "latest": "2026-11-01T03:00:52.000Z",
+      "samples": [
+        {
+          "headline": "Pikmin 4 auf Switch 2 kostenlos testen: Demo startet am 2. November",
+          "url": "https://www.gamers.de/2026/11/01/pikmin-4-switch-2-demo-kostenlos-testen/",
+          "publishedAt": "2026-11-01T03:00:52.000Z"
+        },
+        {
+          "headline": "War Thunder kündigt Leopard 2A8 an: Kampfpanzer wird zur begehrten Trophäe",
+          "url": "https://www.gamers.de/2026/10/31/war-thunder-leopard-2a8-coveted-trophy/",
+          "publishedAt": "2026-10-31T10:45:34.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-98036f3bab92f244",
+    "publisherId": "publisher-world-76e9df5b06dfb15e829a",
+    "name": "Canard PC",
+    "url": "https://www.canardpc.com/feed/",
+    "website": "https://www.canardpc.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 34756,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-98036f3bab92f244",
+      "publisherId": "publisher-world-76e9df5b06dfb15e829a",
+      "name": "Canard PC",
+      "url": "https://www.canardpc.com/feed/",
+      "checkedAt": "2026-11-01T05:46:44.168Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T14:00:43.000Z",
+      "samples": [
+        {
+          "headline": "Télex",
+          "url": "https://www.canardpc.com/news/telex-425/",
+          "publishedAt": "2026-10-30T14:00:43.000Z"
+        },
+        {
+          "headline": "The Last Wizard",
+          "url": "https://www.canardpc.com/jeu-de-plateau/test-jeu-de-plateau/the-last-wizard/",
+          "publishedAt": "2026-10-30T09:00:23.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c13ba91640ed1c99",
+    "publisherId": "publisher-world-2a1fa9e814119cf892ae",
+    "name": "MarkeZine:新着一覧",
+    "url": "https://markezine.jp/rss/new/20/index.xml",
+    "website": "https://markezine.jp/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Japan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 34941,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-c13ba91640ed1c99",
+      "publisherId": "publisher-world-2a1fa9e814119cf892ae",
+      "name": "MarkeZine:新着一覧",
+      "url": "https://markezine.jp/rss/new/20/index.xml",
+      "checkedAt": "2026-11-01T05:46:44.437Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-30T09:30:00.000Z",
+      "samples": [
+        {
+          "headline": "AI経由の購買にどう備える？自律型AIコマース時代に選ばれる顧客体験の条件【12/3開催】",
+          "url": "https://markezine.jp/article/detail/77988",
+          "publishedAt": "2026-10-30T09:30:00.000Z"
+        },
+        {
+          "headline": "「ほしいものをつくれば売れる」1.5万社に選ばれる「GO BUSINESS」、顧客起点組織のつくり方",
+          "url": "https://markezine.jp/article/detail/77839",
+          "publishedAt": "2026-10-30T02:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-b61fa98a3928ad7a",
+    "publisherId": "publisher-world-5877253006aacf211dfb",
+    "name": "تجارتی خبریں",
+    "url": "https://jang.com.pk/rss/1/3",
+    "website": "https://jang.com.pk/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Pakistan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 35943,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-b61fa98a3928ad7a",
+      "publisherId": "publisher-world-5877253006aacf211dfb",
+      "name": "تجارتی خبریں",
+      "url": "https://jang.com.pk/rss/1/3",
+      "checkedAt": "2026-11-01T05:46:44.546Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T18:10:47.000Z",
+      "samples": [
+        {
+          "headline": "ایف بی آر نے اکتوبر میں ہدف سے کم محصولات اکٹھے کیے،",
+          "url": "https://jang.com.pk/news/1629447",
+          "publishedAt": "2026-10-31T18:10:47.000Z"
+        },
+        {
+          "headline": "فیول پرائس ایڈجسٹمنٹ بڑھنے کا خدشہ، ماہانہ بل میں 6 ہزار سے",
+          "url": "https://jang.com.pk/news/1629439",
+          "publishedAt": "2026-10-31T17:10:28.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-5ab4f075c758",
+    "publisherId": "publisher-unq-edu-ar",
+    "name": "Agencia de Noticias Científicas de la UNQ",
+    "url": "https://agencia.unq.edu.ar/?feed=rss2",
+    "website": "https://agencia.unq.edu.ar",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Argentina",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 37269,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-5ab4f075c758",
+      "publisherId": "publisher-unq-edu-ar",
+      "name": "Agencia de Noticias Científicas de la UNQ",
+      "url": "https://agencia.unq.edu.ar/?feed=rss2",
+      "checkedAt": "2026-11-01T05:46:45.122Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T17:01:12.000Z",
+      "samples": [
+        {
+          "headline": "Finlandia abre una investigación a Google por supuestos daños ambientales",
+          "url": "https://agencia.unq.edu.ar/?p=39953",
+          "publishedAt": "2026-10-30T17:01:12.000Z"
+        },
+        {
+          "headline": "Carrera espacial: ¿quién es el científico argentino que investiga desde la Antártida",
+          "url": "https://agencia.unq.edu.ar/?p=39943",
+          "publishedAt": "2026-10-30T16:01:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f94de681f4e52ef0",
+    "publisherId": "publisher-world-def2ac84e708003aea5a",
+    "name": "Emirati Times",
+    "url": "https://emiratitimes.com/feed/",
+    "website": "https://emiratitimes.com/",
+    "topics": [
+      "gcc-india",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "United Arab Emirates",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 871610,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-f94de681f4e52ef0",
+      "publisherId": "publisher-world-def2ac84e708003aea5a",
+      "name": "Emirati Times",
+      "url": "https://emiratitimes.com/feed/",
+      "checkedAt": "2026-11-01T05:46:45.384Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-27T14:21:39.000Z",
+      "samples": [
+        {
+          "headline": "How UAE banking access could change BTC/USD trading",
+          "url": "https://emiratitimes.com/how-uae-banking-access-could-change-btc-usd-trading/",
+          "publishedAt": "2026-10-27T14:21:39.000Z"
+        },
+        {
+          "headline": "JETOUR advances its travel strategy in the Middle East and beyond",
+          "url": "https://emiratitimes.com/jetour-travel-strategy-middle-east-g700/",
+          "publishedAt": "2026-09-24T17:52:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-0eaddfa8accb",
+    "publisherId": "publisher-elsiglodetorreon-com-mx",
+    "name": "Portada, El Siglo de Torreón",
+    "url": "https://www.elsiglodetorreon.com.mx/index.xml",
+    "website": "https://www.elsiglodetorreon.com.mx/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Mexico",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 38201,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-0eaddfa8accb",
+      "publisherId": "publisher-elsiglodetorreon-com-mx",
+      "name": "Portada, El Siglo de Torreón",
+      "url": "https://www.elsiglodetorreon.com.mx/index.xml",
+      "checkedAt": "2026-11-01T05:46:46.178Z",
+      "ok": true,
+      "status": 200,
+      "items": 13,
+      "datedItems": 13,
+      "latest": "2026-11-01T04:34:26.000Z",
+      "samples": [
+        {
+          "headline": "Activan Plan DN-III-E por tormenta tropical \"Vance\" en Sonora: hay 2 muertos",
+          "url": "https://www.elsiglodetorreon.com.mx/noticia/2026/activan-plan-dn-iii-e-por-tormenta-tropical-vance-en-sonora-hay-2-muertos-y-249-viviendas-afectadas.html",
+          "publishedAt": "2026-11-01T04:11:54.000Z"
+        },
+        {
+          "headline": "Red de empresas de José Alfredo Hernández Casillas obtuvo contratos por 2",
+          "url": "https://www.elsiglodetorreon.com.mx/noticia/2026/red-de-empresas-de-jose-alfredo-hernandez-casillas-obtuvo-contratos-por-2-mil-561-mdp.html",
+          "publishedAt": "2026-11-01T00:33:45.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-c0e0cacdd13b7972",
+    "publisherId": "publisher-world-4d252ce2a63234b78f8d",
+    "name": "UC Today",
+    "url": "https://uctoday.com/feed.xml",
+    "website": "https://uctoday.com/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 38274,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-c0e0cacdd13b7972",
+      "publisherId": "publisher-world-4d252ce2a63234b78f8d",
+      "name": "UC Today",
+      "url": "https://uctoday.com/feed.xml",
+      "checkedAt": "2026-11-01T05:46:46.247Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T09:01:00.000Z",
+      "samples": [
+        {
+          "headline": "Work Management News: October’s AI Giants Have to Show Their Work",
+          "url": "https://uctoday.com/work-management-news-octobers-ai-giants-have-to-show-their-work",
+          "publishedAt": "2026-10-31T09:01:00.000Z"
+        },
+        {
+          "headline": "This Week in UC&C: AI at Work Moves From Seats to Meters",
+          "url": "https://uctoday.com/this-week-in-uc-c-ai-at-work-moves-from-seats-to-meters",
+          "publishedAt": "2026-10-30T15:01:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0a64b321456defe6",
+    "publisherId": "publisher-world-690a4c7d99b2a12a4f51",
+    "name": "Bioenergy Insight Magazine",
+    "url": "https://www.bioenergy-news.com/feed/?post_type=news",
+    "website": "https://www.bioenergy-news.com",
+    "topics": [
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 242870,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-0a64b321456defe6",
+      "publisherId": "publisher-world-690a4c7d99b2a12a4f51",
+      "name": "Bioenergy Insight Magazine",
+      "url": "https://www.bioenergy-news.com/feed/?post_type=news",
+      "checkedAt": "2026-11-01T05:46:46.473Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T20:05:54.000Z",
+      "samples": [
+        {
+          "headline": "Schroders Greencoat eyes European biomethane scale through Dutch platform acquisition",
+          "url": "https://www.bioenergy-news.com/news/schroders-greencoat-eyes-european-biomethane-scale-through-dutch-platform-acquisition/",
+          "publishedAt": "2026-10-30T20:05:54.000Z"
+        },
+        {
+          "headline": "Enea and KGS plan six biomethane plants at Polish sugar factories",
+          "url": "https://www.bioenergy-news.com/news/enea-and-kgs-plan-six-biomethane-plants-at-polish-sugar-factories/",
+          "publishedAt": "2026-10-30T07:42:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "availability-e1c0b240f5e7",
+    "publisherId": "publisher-siliconcanals-com-36e70fb013",
+    "name": "Silicon Canals",
+    "url": "https://siliconcanals.com/feed/",
+    "website": "https://siliconcanals.com/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Singapore",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 38605,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "availability-e1c0b240f5e7",
+      "publisherId": "publisher-siliconcanals-com-36e70fb013",
+      "name": "Silicon Canals",
+      "url": "https://siliconcanals.com/feed/",
+      "checkedAt": "2026-11-01T05:46:46.608Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-09-22T14:30:40.000Z",
+      "samples": [
+        {
+          "headline": "Researchers tracked the passwords 154 people used online for an average of",
+          "url": "https://siliconcanals.com/d-researchers-tracked-the-passwords-154-people-used-online-for-an-average-of-147-days-and-found-them-logging-into-26-websites-with-fewer-than-10-unique-passwords-roughly-60-percent-were-reused/",
+          "publishedAt": "2026-09-22T14:30:40.000Z"
+        },
+        {
+          "headline": "A telemarketer refused to keep his webcam on for nine hours a",
+          "url": "https://siliconcanals.com/d-a-telemarketer-refused-to-keep-his-webcam-on-for-nine-hours-a-day-while-working-from-home-and-was-fired-the-next-day-a-dutch-court-ruled-the-demand-invaded-his-privacy-and-ordered-his-employ/",
+          "publishedAt": "2026-09-22T14:15:27.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-2605806f1a25",
+    "publisherId": "publisher-reinsurancene-ws",
+    "name": "ReinsuranceNe.ws",
+    "url": "https://www.reinsurancene.ws/feed/",
+    "website": "https://www.reinsurancene.ws/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 38607,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-2605806f1a25",
+      "publisherId": "publisher-reinsurancene-ws",
+      "name": "ReinsuranceNe.ws",
+      "url": "https://www.reinsurancene.ws/feed/",
+      "checkedAt": "2026-11-01T05:46:46.613Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T17:00:03.000Z",
+      "samples": [
+        {
+          "headline": "RiverStone International completes $1.6bn LPT reinsurance transactions with QBE",
+          "url": "https://www.reinsurancene.ws/riverstone-international-completes-1-6bn-lpt-reinsurance-transactions-with-qbe/",
+          "publishedAt": "2026-10-30T17:00:03.000Z"
+        },
+        {
+          "headline": "Chubb bolsters its Global Claims team",
+          "url": "https://www.reinsurancene.ws/chubb-bolsters-its-global-claims-team/",
+          "publishedAt": "2026-10-30T16:30:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-dd88001444941bf7",
+    "publisherId": "publisher-world-94f7fd87c22c1fcd4ab3",
+    "name": "Visordown",
+    "url": "https://www.visordown.com/rss",
+    "website": "https://www.visordown.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 38908,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-dd88001444941bf7",
+      "publisherId": "publisher-world-94f7fd87c22c1fcd4ab3",
+      "name": "Visordown",
+      "url": "https://www.visordown.com/rss",
+      "checkedAt": "2026-11-01T05:46:47.378Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T17:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Clarke PRO20 12 Piece 6 - 19mm Combination Spanner Set review",
+          "url": "https://www.visordown.com/features/clarke-pro20-12-piece-6-19mm-combination-spanner-set-review",
+          "publishedAt": "2026-10-31T17:00:00.000Z"
+        },
+        {
+          "headline": "Marc the Mature: Marquez edges closer to 2026 MotoGP title with clever",
+          "url": "https://www.visordown.com/news/marc-mature-marquez-edges-closer-2026-motogp-title-clever-sepang-tactics",
+          "publishedAt": "2026-10-31T10:48:18.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-pbctoday-co-uk-c9814ddb10",
+    "publisherId": "publisher-pbctoday-co-uk-27c8733e3a",
+    "name": "Planning, Building & Construction Today",
+    "url": "https://www.pbctoday.co.uk/news/feed/",
+    "website": "https://www.pbctoday.co.uk/news/",
+    "topics": [
+      "real-estate-infrastructure",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 62104,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-pbctoday-co-uk-c9814ddb10",
+      "publisherId": "publisher-pbctoday-co-uk-27c8733e3a",
+      "name": "Planning, Building & Construction Today",
+      "url": "https://www.pbctoday.co.uk/news/feed/",
+      "checkedAt": "2026-11-01T05:36:46.283Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T15:07:39.000Z",
+      "samples": [
+        {
+          "headline": "Hospitality architects TEREYN secure third consecutive national award following Independent Hotel Show",
+          "url": "https://www.pbctoday.co.uk/news/planning-construction-news/tereyn-secure-third-consecutive-national-award-following-independent-hotel-show/167182/",
+          "publishedAt": "2026-10-30T15:07:39.000Z"
+        },
+        {
+          "headline": "Drugs and alcohol on site: Policy and practicalities",
+          "url": "https://www.pbctoday.co.uk/news/health-safety-news/drugs-and-alcohol-on-site-policy-and-practicalities/167166/",
+          "publishedAt": "2026-10-30T14:24:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-6a6df1594d7b",
+    "publisherId": "publisher-sprudge-com",
+    "name": "Sprudge Coffee",
+    "url": "https://sprudge.com/feed",
+    "website": "https://sprudge.com",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 39321,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-6a6df1594d7b",
+      "publisherId": "publisher-sprudge-com",
+      "name": "Sprudge Coffee",
+      "url": "https://sprudge.com/feed",
+      "checkedAt": "2026-11-01T05:46:47.674Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T12:00:55.000Z",
+      "samples": [
+        {
+          "headline": "Coffee Gear That&#8217;s Scary Good",
+          "url": "https://sprudge.com/coffee-gear-thats-scary-good-1535418.html",
+          "publishedAt": "2026-10-31T12:00:55.000Z"
+        },
+        {
+          "headline": "La Marzocco And Porsche Team Up For A 911 Carrera RS 2.7",
+          "url": "https://sprudge.com/la-marzocco-and-porsche-team-up-for-a-911-carrera-rs-2-7-espresso-machine-collection-1532478.html",
+          "publishedAt": "2026-10-30T12:00:31.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-943f863b2797e047",
+    "publisherId": "publisher-world-f934389063839e322b7c",
+    "name": "Aktuelle Nachrichten auf Filmportal.de",
+    "url": "https://www.filmportal.de/feed/news",
+    "website": "https://www.filmportal.de/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 39812,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-943f863b2797e047",
+      "publisherId": "publisher-world-f934389063839e322b7c",
+      "name": "Aktuelle Nachrichten auf Filmportal.de",
+      "url": "https://www.filmportal.de/feed/news",
+      "checkedAt": "2026-11-01T05:46:47.740Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T09:56:42.000Z",
+      "samples": [
+        {
+          "headline": "Das Kuratorium junger deutscher Film fördert 22 Kinofilmprojekte mit 3,2 Mio. Euro",
+          "url": "https://www.filmportal.de/nachrichten/das-kuratorium-junger-deutscher-film-foerdert-22-kinofilmprojekte-mit-32-mio-euro",
+          "publishedAt": "2026-10-30T09:56:42.000Z"
+        },
+        {
+          "headline": "\"Block 10\" mit Gästen im Kino des DFF",
+          "url": "https://www.filmportal.de/nachrichten/block-10-mit-gaesten-im-kino-des-dff",
+          "publishedAt": "2026-10-29T14:35:49.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-vegconomist-com-14f24e36c4",
+    "publisherId": "publisher-vegconomist-com-e2aa6f77e4",
+    "name": "vegconomist – the vegan business magazine",
+    "url": "https://vegconomist.com/feed/",
+    "website": "https://vegconomist.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 39865,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-vegconomist-com-14f24e36c4",
+      "publisherId": "publisher-vegconomist-com-e2aa6f77e4",
+      "name": "vegconomist – the vegan business magazine",
+      "url": "https://vegconomist.com/feed/",
+      "checkedAt": "2026-11-01T05:46:48.017Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T13:04:46.000Z",
+      "samples": [
+        {
+          "headline": "Baker &#038; Baker Buys Scottish Free-From Bakery Lazy Day Foods, Plans International",
+          "url": "https://vegconomist.com/investments-finance/investments-acquisitions/baker-baker-buys-scottish-free-from-bakery-lazy-day-foods-plans-international-push-vegan-brand/",
+          "publishedAt": "2026-10-30T13:04:46.000Z"
+        },
+        {
+          "headline": "Veganic Summit Returns for Fourth Year With Program on Farming Without Animal",
+          "url": "https://vegconomist.com/fairs-events/veganic-summit-returns-fourth-year-program-farming-without-animal-inputs/",
+          "publishedAt": "2026-10-30T12:45:37.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-9ecacf6ccace",
+    "publisherId": "publisher-medicaldevice-network-com",
+    "name": "Medical Device Network",
+    "url": "https://www.medicaldevice-network.com/feed/",
+    "website": "https://www.medicaldevice-network.com/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 39988,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-9ecacf6ccace",
+      "publisherId": "publisher-medicaldevice-network-com",
+      "name": "Medical Device Network",
+      "url": "https://www.medicaldevice-network.com/feed/",
+      "checkedAt": "2026-11-01T05:46:48.037Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T12:55:57.000Z",
+      "samples": [
+        {
+          "headline": "Abbott’s paravalvular leak treatment secures FDA approval",
+          "url": "https://www.medicaldevice-network.com/news/abbott-paravalvular-leak-treatment-secures-fda-approval/",
+          "publishedAt": "2026-10-30T12:55:57.000Z"
+        },
+        {
+          "headline": "Baxter’s shares fall as Q3 probability dips despite revenue growth",
+          "url": "https://www.medicaldevice-network.com/news/baxter-shares-fall-as-q3-probability-dips-despite-revenue-growth/",
+          "publishedAt": "2026-10-30T10:59:48.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-8d4d87ac4ca0",
+    "publisherId": "publisher-mactech-com",
+    "name": "MacTech.com",
+    "url": "https://www.mactech.com/feed/",
+    "website": "https://www.mactech.com/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 40258,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-5000-8d4d87ac4ca0",
+      "publisherId": "publisher-mactech-com",
+      "name": "MacTech.com",
+      "url": "https://www.mactech.com/feed/",
+      "checkedAt": "2026-11-01T05:46:48.733Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T14:14:53.000Z",
+      "samples": [
+        {
+          "headline": "Apple’s hard negotiation tactics with NAND memory suppliers may have come back",
+          "url": "https://www.mactech.com/2026/10/30/apples-hard-negotiation-tactics-with-nand-memory-suppliers-may-have-come-back-to-bite-it-in-the-butt/",
+          "publishedAt": "2026-10-30T14:14:53.000Z"
+        },
+        {
+          "headline": "Apple makes deal to acquire company focused onagentic data engineering tech",
+          "url": "https://www.mactech.com/2026/10/30/apple-makes-deal-to-acquire-company-focused-onagentic-data-engineering-tech/",
+          "publishedAt": "2026-10-30T12:56:56.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-7eae814209",
+    "publisherId": "publisher-leonardo-it-7eae814209",
+    "name": "Leonardo.it",
+    "url": "https://leonardo.it/feed/",
+    "website": "https://leonardo.it/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Italy",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 40441,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-7eae814209",
+      "publisherId": "publisher-leonardo-it-7eae814209",
+      "name": "Leonardo.it",
+      "url": "https://leonardo.it/feed/",
+      "checkedAt": "2026-11-01T05:46:48.898Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T01:25:37.000Z",
+      "samples": [
+        {
+          "headline": "Maranza: dalla musica di Jovanotti al dialetto meridionale, la storia di una",
+          "url": "https://leonardo.it/news/maranza-significato-origine-jovanotti/",
+          "publishedAt": "2026-11-01T01:25:37.000Z"
+        },
+        {
+          "headline": "Manovra da 26 miliardi: taglio Irpef fino a 55mila euro e risorse",
+          "url": "https://leonardo.it/lifestyle/manovra-26-miliardi-taglio-irpef/",
+          "publishedAt": "2026-11-01T01:25:23.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3b08d2f7222a7a58",
+    "publisherId": "publisher-world-c84805d1589b72b9e300",
+    "name": "Supply Chain Management Review Podcast Network",
+    "url": "https://www.scmr.com/rss/podcasts",
+    "website": "https://www.scmr.com/rss/podcasts/",
+    "topics": [
+      "energy-commodities",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 40939,
+    "discoveryCategory": "Podcasts: Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-3b08d2f7222a7a58",
+      "publisherId": "publisher-world-c84805d1589b72b9e300",
+      "name": "Supply Chain Management Review Podcast Network",
+      "url": "https://www.scmr.com/rss/podcasts",
+      "checkedAt": "2026-11-01T05:46:49.349Z",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "datedItems": 2,
+      "latest": "2026-10-19T14:04:00.000Z",
+      "samples": [
+        {
+          "headline": "Frictionless Supply Chain: Turmoil in trade policy",
+          "url": "https://www.scmr.com/podcast/frictionless-supply-chain-turmoil-in-trade-policy",
+          "publishedAt": "2026-10-19T14:04:00.000Z"
+        },
+        {
+          "headline": "Frictionless Supply Chain: The New Tech Titans of China",
+          "url": "https://www.scmr.com/podcast/frictionless-supply-chain-the-new-tech-titans-of-china",
+          "publishedAt": "2026-07-20T18:51:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-cf0dedc7cdf4",
+    "publisherId": "publisher-wastedive-com",
+    "name": "Waste Dive - Latest News",
+    "url": "https://www.wastedive.com/feeds/news/",
+    "website": "https://www.wastedive.com/news/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 41218,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-expand-cf0dedc7cdf4",
+      "publisherId": "publisher-wastedive-com",
+      "name": "Waste Dive - Latest News",
+      "url": "https://www.wastedive.com/feeds/news/",
+      "checkedAt": "2026-11-01T05:46:49.735Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T16:26:00.000Z",
+      "samples": [
+        {
+          "headline": "Q3 earnings results for major waste and recycling companies in 2026",
+          "url": "https://www.wastedive.com/news/waste-recycling-earnings-results-q3-2026/873335/",
+          "publishedAt": "2026-10-30T16:26:00.000Z"
+        },
+        {
+          "headline": "Republic’s environmental services segment grows after pivot",
+          "url": "https://www.wastedive.com/news/republics-environmental-services-segment-sees-growth-q3-strategy/873306/",
+          "publishedAt": "2026-10-30T16:25:00.000Z"
+        }
+      ]
+    }
+  }
+]

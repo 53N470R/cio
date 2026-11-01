@@ -1,0 +1,3942 @@
+[
+  {
+    "id": "feed-world-02a182b116a45d19",
+    "publisherId": "publisher-world-4736e12c8fa80330b7ba",
+    "name": "HORECA TREND",
+    "url": "https://www.horecatrend.com/feed/",
+    "website": "https://www.horecatrend.com",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-02a182b116a45d19",
+      "publisherId": "publisher-world-4736e12c8fa80330b7ba",
+      "name": "HORECA TREND",
+      "url": "https://www.horecatrend.com/feed/",
+      "checkedAt": "2026-11-01T05:48:30.062Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-10-31T06:53:09.000Z",
+      "samples": [
+        {
+          "headline": "Octo Restaurant’ta Mevsim Değişiyor",
+          "url": "https://www.horecatrend.com/2026/10/31/octo-restaurantta-mevsim-degisiyor/",
+          "publishedAt": "2026-10-31T06:53:09.000Z"
+        },
+        {
+          "headline": "Ela Excellence Resort Belek’te 2027 Yaz Sezonu İçin Erken Rezervasyon Dönemi Başladı",
+          "url": "https://www.horecatrend.com/2026/10/31/ela-excellence-resort-belekte-2027-yaz-sezonu-icin-erken-rezervasyon-donemi-basladi/",
+          "publishedAt": "2026-10-31T06:50:45.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-3519dc0f776eed4e",
+    "publisherId": "publisher-world-e3aa4bb0fc44c47cc019",
+    "name": "ITPNews",
+    "url": "https://itpnews.com/persian/feed/",
+    "website": "https://itpnews.com/persian/",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-3519dc0f776eed4e",
+      "publisherId": "publisher-world-e3aa4bb0fc44c47cc019",
+      "name": "ITPNews",
+      "url": "https://itpnews.com/persian/feed/",
+      "checkedAt": "2026-11-01T05:48:30.112Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T13:05:00.000Z",
+      "samples": [
+        {
+          "headline": "برآورد گردش مالی ۵۰۰ میلیارد دلاری ایران و آفریقا،صادرات جنین دام به",
+          "url": "https://itpnews.com/persian/16664/%d8%a8%d8%b1%d8%a2%d9%88%d8%b1%d8%af-%da%af%d8%b1%d8%af%d8%b4-%d9%85%d8%a7%d9%84%db%8c-%db%b5%db%b0%db%b0-%d9%85%db%8c%d9%84%db%8c%d8%a7%d8%b1%d8%af-%d8%af%d9%84%d8%a7%d8%b1%db%8c-%d8%a7%db%8c%d8%b1/",
+          "publishedAt": "2026-10-31T13:05:00.000Z"
+        },
+        {
+          "headline": "صنعت شترمرغ همدان در انتظار رونق؛ از نهاده‌های گران تا نبود کشتارگاه",
+          "url": "https://itpnews.com/persian/16661/%d8%b5%d9%86%d8%b9%d8%aa-%d8%b4%d8%aa%d8%b1%d9%85%d8%b1%d8%ba-%d9%87%d9%85%d8%af%d8%a7%d9%86-%d8%af%d8%b1-%d8%a7%d9%86%d8%aa%d8%b8%d8%a7%d8%b1-%d8%b1%d9%88%d9%86%d9%82%d8%9b-%d8%a7%d8%b2-%d9%86%d9%87/",
+          "publishedAt": "2026-10-31T12:45:50.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-f992eba941a2c80c",
+    "publisherId": "publisher-world-422195b482404dec4c66",
+    "name": "عاشق عُمان",
+    "url": "https://ol.om/feed/",
+    "website": "https://ol.om",
+    "topics": [
+      "gcc-india",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Oman",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-f992eba941a2c80c",
+      "publisherId": "publisher-world-422195b482404dec4c66",
+      "name": "عاشق عُمان",
+      "url": "https://ol.om/feed/",
+      "checkedAt": "2026-11-01T05:48:30.140Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:25:36.000Z",
+      "samples": [
+        {
+          "headline": "ديوان البلاط السلطاني يعلن وظائف شاغرة",
+          "url": "https://ol.om/8219267/",
+          "publishedAt": "2026-11-01T05:25:36.000Z"
+        },
+        {
+          "headline": "شركة بهجة العقارية تعلن وظيفة شاغرة",
+          "url": "https://ol.om/8219264/",
+          "publishedAt": "2026-11-01T00:49:19.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-85136c1ef5a82b87",
+    "publisherId": "publisher-world-60bed0e0bb9230a63800",
+    "name": "Profi Traktör",
+    "url": "https://profitraktor.com.tr/feed/",
+    "website": "https://profitraktor.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-85136c1ef5a82b87",
+      "publisherId": "publisher-world-60bed0e0bb9230a63800",
+      "name": "Profi Traktör",
+      "url": "https://profitraktor.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:48:30.142Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T14:02:18.000Z",
+      "samples": [
+        {
+          "headline": "TürkTraktör Şirket Lideri Matthieu Séjourné: “Çiftçilerimizin farklı üretim koşullarındaki ihtiyaçlarına yanıt veren",
+          "url": "https://profitraktor.com.tr/turktraktor-sirket-lideri-matthieu-sejourne-ciftcilerimizin-farkli-uretim-kosullarindaki-ihtiyaclarina-yanit-veren-cozumler-gelistiriyoruz/",
+          "publishedAt": "2026-10-30T14:02:18.000Z"
+        },
+        {
+          "headline": "Zoomlion, 1.600 HP gücündeki hibrit traktörünü tanıttı",
+          "url": "https://profitraktor.com.tr/zoomlion-1-600-hp-gucundeki-hibrit-traktorunu-tanitti/",
+          "publishedAt": "2026-10-28T10:02:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d46379f48c1c25fd",
+    "publisherId": "publisher-world-7ca06acf994cfb853d20",
+    "name": "رمز ارز نیوز",
+    "url": "https://ramzarz.news/feed/",
+    "website": "https://ramzarz.news/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-d46379f48c1c25fd",
+      "publisherId": "publisher-world-7ca06acf994cfb853d20",
+      "name": "رمز ارز نیوز",
+      "url": "https://ramzarz.news/feed/",
+      "checkedAt": "2026-11-01T05:48:30.194Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T11:56:57.000Z",
+      "samples": [
+        {
+          "headline": "خروج ۶۴۳ میلیون دلار از ETFهای بیت کوین؛ اکتبر در روز آخر",
+          "url": "https://ramzarz.news/news/us-bitcoin-etfs-643m-outflow/",
+          "publishedAt": "2026-10-31T11:56:57.000Z"
+        },
+        {
+          "headline": "واکنش‌های سیاسی به هک بایننس؛ اختلاف بر سر مقررات در آستانه انتخابات",
+          "url": "https://ramzarz.news/news/binance-hack-political-reactions/",
+          "publishedAt": "2026-10-31T11:04:39.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-71668d6e3fad9999",
+    "publisherId": "publisher-world-39ff0bbf75767748d470",
+    "name": "Sektörce Haberler – Firmaların Tercihi",
+    "url": "https://sektorce.com.tr/feed/",
+    "website": "https://sektorce.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-71668d6e3fad9999",
+      "publisherId": "publisher-world-39ff0bbf75767748d470",
+      "name": "Sektörce Haberler – Firmaların Tercihi",
+      "url": "https://sektorce.com.tr/feed/",
+      "checkedAt": "2026-11-01T05:48:30.228Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T10:21:12.000Z",
+      "samples": [
+        {
+          "headline": "Kadro Planında Kocaelispor Transferleri Bütçeyi Nasıl Etkiler",
+          "url": "https://sektorce.com.tr/kadro-planinda-kocaelispor-transferleri-butceyi-nasil-etkiler/",
+          "publishedAt": "2026-10-31T10:21:12.000Z"
+        },
+        {
+          "headline": "Kocaelispor Maç Bileti Nasıl Alınır? Satın Alma Sırası",
+          "url": "https://sektorce.com.tr/kocaelispor-mac-bileti-nasil-alinir-satin-alma-sirasi/",
+          "publishedAt": "2026-10-30T10:36:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-49a30847bcd2e649",
+    "publisherId": "publisher-world-5e5c32a1bdaef0c5b824",
+    "name": "Turizm FM | Haber Radyosu | Güncel Turizm Haberleri | Turizm Gazetesi",
+    "url": "https://www.turizmfm.com.tr/rss.xml",
+    "website": "https://www.turizmfm.com.tr",
+    "topics": [
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": null,
+    "discoveryCategory": "Business & Economy",
+    "currentCheck": {
+      "id": "feed-world-49a30847bcd2e649",
+      "publisherId": "publisher-world-5e5c32a1bdaef0c5b824",
+      "name": "Turizm FM | Haber Radyosu | Güncel Turizm Haberleri | Turizm Gazetesi",
+      "url": "https://www.turizmfm.com.tr/rss.xml",
+      "checkedAt": "2026-11-01T05:48:30.868Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T16:14:57.000Z",
+      "samples": [
+        {
+          "headline": "Alanya'da Otel Personel Lojmanına Uyuşturucu Operasyonu: 2 Kişi Tutuklandı",
+          "url": "https://www.turizmfm.com.tr/alanya-da-otel-personel-lojmanina-uyusturucu-operasyonu-2-kisi-tutuklandi/4165/",
+          "publishedAt": "2026-10-30T16:14:57.000Z"
+        },
+        {
+          "headline": "CSO Ada Ankara Kasım 2026 Programı Açıklandı: İşte Konserler ve Etkinlikler",
+          "url": "https://www.turizmfm.com.tr/cso-ada-ankara-kasim-2026-programi-aciklandi-iste-konserler-ve-etkinlikler/4164/",
+          "publishedAt": "2026-10-30T15:24:48.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-20762d71c8c3f3b6",
+    "publisherId": "publisher-world-6d374df6088086328a5f",
+    "name": "New Atlas: Technology-Innovation-Outdoor News",
+    "url": "https://newatlas.com/index.rss",
+    "website": "https://newatlas.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Australia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 1877,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-20762d71c8c3f3b6",
+      "publisherId": "publisher-world-6d374df6088086328a5f",
+      "name": "New Atlas: Technology-Innovation-Outdoor News",
+      "url": "https://newatlas.com/index.rss",
+      "checkedAt": "2026-11-01T05:48:49.955Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T04:03:00.000Z",
+      "samples": [
+        {
+          "headline": "Kawasaki throttles forth with its own middleweight adventure tourer",
+          "url": "https://newatlas.com/motorcycles/kawasaki-kle650/",
+          "publishedAt": "2026-11-01T04:03:00.000Z"
+        },
+        {
+          "headline": "Daimler's newest active safety tech helps big rigs avoid big crashes",
+          "url": "https://newatlas.com/automotive/daimler-big-rig-safety-systems/",
+          "publishedAt": "2026-11-01T01:03:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fb77a34ef45034ce",
+    "publisherId": "publisher-world-c7c2ea02e70aa2bd09e8",
+    "name": "INSIDE",
+    "url": "https://www.inside.com.tw/feed/rss",
+    "website": "https://www.inside.com.tw/feed/rss",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Taiwan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 46389,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-fb77a34ef45034ce",
+      "publisherId": "publisher-world-c7c2ea02e70aa2bd09e8",
+      "name": "INSIDE",
+      "url": "https://www.inside.com.tw/feed/rss",
+      "checkedAt": "2026-11-01T05:48:30.895Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T02:00:00.000Z",
+      "samples": [
+        {
+          "headline": "雙 11 終身雲端跳水價 pCloud 三合一新方案不怕 iPhone 18 Pro 漲價",
+          "url": "https://www.inside.com.tw/article/42756-pCloud",
+          "publishedAt": "2026-11-01T02:00:00.000Z"
+        },
+        {
+          "headline": "在太空跑 AI 模型是什麼感覺？Google 衛星用一首俳句回答",
+          "url": "https://www.inside.com.tw/article/42787-google-project-suncatcher-satellite-tpu-gemma-4-first-response",
+          "publishedAt": "2026-10-31T14:48:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ec9626ba63c59da7",
+    "publisherId": "publisher-world-daedb60dbd7b760220f9",
+    "name": "Archivo Digital UPM: No conditions. Results ordered -Date Deposited.",
+    "url": "https://oa.upm.es/cgi/latest_tool?output=Atom",
+    "website": "https://oa.upm.es/",
+    "topics": [
+      "real-estate-infrastructure",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Spain",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3239,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-ec9626ba63c59da7",
+      "publisherId": "publisher-world-daedb60dbd7b760220f9",
+      "name": "Archivo Digital UPM: No conditions. Results ordered -Date Deposited.",
+      "url": "https://oa.upm.es/cgi/latest_tool?output=Atom",
+      "checkedAt": "2026-11-01T05:36:03.512Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T08:10:00.000Z",
+      "samples": [
+        {
+          "headline": "Improving naturalness in a text to speech system with a new fundamental",
+          "url": "https://oa.upm.es/id/eprint/98460",
+          "publishedAt": "2026-10-31T08:10:00.000Z"
+        },
+        {
+          "headline": "Development of Spanish corpora for speech research (ALBAYZIN)",
+          "url": "https://oa.upm.es/id/eprint/98316",
+          "publishedAt": "2026-10-31T08:06:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5565f252cfde00ba",
+    "publisherId": "publisher-world-625c2460cf954e51e5c2",
+    "name": "IC3.gov News",
+    "url": "https://www.ic3.gov/PSA/rss",
+    "website": "https://www.ic3.gov/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2124,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-5565f252cfde00ba",
+      "publisherId": "publisher-world-625c2460cf954e51e5c2",
+      "name": "IC3.gov News",
+      "url": "https://www.ic3.gov/PSA/rss",
+      "checkedAt": "2026-11-01T05:48:49.956Z",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "datedItems": 5,
+      "latest": "2026-10-23T18:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Suspicious Letters Containing White Powder Mailed to State and Local Election Officials,",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261023-2",
+          "publishedAt": "2026-10-23T18:00:00.000Z"
+        },
+        {
+          "headline": "Critical Vulnerability Alert: PHP Core",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261023",
+          "publishedAt": "2026-10-23T17:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-84addb78cc46f151",
+    "publisherId": "publisher-world-fec09e6fa80d6ff79101",
+    "name": "Raspberry Pi Official Magazine",
+    "url": "https://magazine.raspberrypi.com/feed",
+    "website": "https://magazine.raspberrypi.com/articles",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2143,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-84addb78cc46f151",
+      "publisherId": "publisher-world-fec09e6fa80d6ff79101",
+      "name": "Raspberry Pi Official Magazine",
+      "url": "https://magazine.raspberrypi.com/feed",
+      "checkedAt": "2026-11-01T05:48:49.956Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-10-29T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Liverpool MakeFest 2026 report",
+          "url": "https://magazine.raspberrypi.com/articles/liverpool-makefest-2026-report",
+          "publishedAt": "2026-10-29T00:00:00.000Z"
+        },
+        {
+          "headline": "D&D Book",
+          "url": "https://magazine.raspberrypi.com/articles/dd-book",
+          "publishedAt": "2026-10-27T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-insideevs-com-f0054128f4",
+    "publisherId": "publisher-insideevs-com-899ed3d612",
+    "name": "InsideEVs",
+    "url": "https://insideevs.com/rss/google/",
+    "website": "https://insideevs.com/",
+    "topics": [
+      "venture-capital",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 5438,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-insideevs-com-f0054128f4",
+      "publisherId": "publisher-insideevs-com-899ed3d612",
+      "name": "InsideEVs",
+      "url": "https://insideevs.com/rss/google/",
+      "checkedAt": "2026-11-01T05:36:04.186Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T19:28:44.000Z",
+      "samples": [
+        {
+          "headline": "Waymo's Public Fast-Charging Problem Is Infuriating EV Drivers",
+          "url": "https://insideevs.com/news/813929/waymo-ev-charging-problem-california/",
+          "publishedAt": "2026-10-30T19:28:44.000Z"
+        },
+        {
+          "headline": "Tesla's Cybercab Is Built In A Radical New Way. Here's How It",
+          "url": "https://insideevs.com/news/813774/tesla-cybercab-factory-munro-live/",
+          "publishedAt": "2026-10-30T15:57:11.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-be75911a3bf40221",
+    "publisherId": "publisher-world-25898004b6afe233aac0",
+    "name": "Mac4Ever - Flux Intégral",
+    "url": "https://www.mac4ever.com/flux/rss/content/all",
+    "website": "https://www.mac4ever.com",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 50980,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-be75911a3bf40221",
+      "publisherId": "publisher-world-25898004b6afe233aac0",
+      "name": "Mac4Ever - Flux Intégral",
+      "url": "https://www.mac4ever.com/flux/rss/content/all",
+      "checkedAt": "2026-11-01T05:36:04.274Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T17:14:26.000Z",
+      "samples": [
+        {
+          "headline": "Test de l'iPhone Duo : révolution ou catastrophe ?",
+          "url": "https://www.mac4ever.com/iphone/198810-test-de-l-iphone-duo-revolution-ou-catastrophe",
+          "publishedAt": "2026-10-31T17:14:26.000Z"
+        },
+        {
+          "headline": "Dernier jour pour un Mac propre et sécurisé pour Halloween : -40",
+          "url": "https://www.mac4ever.com/securite/198811-dernier-jour-pour-un-mac-propre-et-securise-pour-halloween-40-sur-intego-one-advanced",
+          "publishedAt": "2026-10-31T15:53:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-f8262b7a9b3f",
+    "publisherId": "publisher-sciencenews-org",
+    "name": "Science News",
+    "url": "https://www.sciencenews.org/feed",
+    "website": "https://www.sciencenews.org",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2217,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-f8262b7a9b3f",
+      "publisherId": "publisher-sciencenews-org",
+      "name": "Science News",
+      "url": "https://www.sciencenews.org/feed",
+      "checkedAt": "2026-11-01T05:48:49.956Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T17:39:47.000Z",
+      "samples": [
+        {
+          "headline": "This Halloween, amateur astronomers may be in for a dwarf planet treat",
+          "url": "https://www.sciencenews.org/article/halloween-astronomers-dwarf-planet",
+          "publishedAt": "2026-10-30T17:39:47.000Z"
+        },
+        {
+          "headline": "&#8216;Exhumed&#8217; recounts the true story of America’s first vampire",
+          "url": "https://www.sciencenews.org/article/exhumed-aaron-mahnke-vampire-book",
+          "publishedAt": "2026-10-30T17:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-445ced5ae44d",
+    "publisherId": "publisher-testingcatalog-com",
+    "name": "TestingCatalog",
+    "url": "https://www.testingcatalog.com/rss/",
+    "website": "https://www.testingcatalog.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 52927,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-445ced5ae44d",
+      "publisherId": "publisher-testingcatalog-com",
+      "name": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/rss/",
+      "checkedAt": "2026-11-01T05:36:05.123Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T11:49:47.000Z",
+      "samples": [
+        {
+          "headline": "Cloud execution is coming to Antigravity soon",
+          "url": "https://www.testingcatalog.com/cloud-execution-is-coming-to-antigravity-soon/",
+          "publishedAt": "2026-10-31T11:49:47.000Z"
+        },
+        {
+          "headline": "SpaceXSI prepares Texting and Tasks hub support for Grok Bot",
+          "url": "https://www.testingcatalog.com/spacexsi-prepares-texting-and-tasks-hub-support-for-grok-bot/",
+          "publishedAt": "2026-10-30T23:23:32.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fa2d10ccbd234055",
+    "publisherId": "publisher-world-0fb8bf390bc85de22ff0",
+    "name": "School of Future Media",
+    "url": "https://hkums.hku.hk/feed/",
+    "website": "https://hkums.hku.hk/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Hong Kong SAR China",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2304,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-fa2d10ccbd234055",
+      "publisherId": "publisher-world-0fb8bf390bc85de22ff0",
+      "name": "School of Future Media",
+      "url": "https://hkums.hku.hk/feed/",
+      "checkedAt": "2026-11-01T05:48:49.957Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 4,
+      "latest": "2026-10-26T03:29:08.000Z",
+      "samples": [
+        {
+          "headline": "Grace Wang",
+          "url": "https://hkums.hku.hk/2026/10/grace-wang/",
+          "publishedAt": "2026-10-26T03:29:08.000Z"
+        },
+        {
+          "headline": "HKU Information Day 2026 for UG Admissions",
+          "url": "https://hkums.hku.hk/2026/09/hku-information-day-2026-for-ug-admission/",
+          "publishedAt": "2026-09-24T07:15:12.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-95f097714f161b43",
+    "publisherId": "publisher-world-c8d88f86f1826fa48c92",
+    "name": "Simply Psychology",
+    "url": "https://www.simplypsychology.org/feed",
+    "website": "https://www.simplypsychology.org",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3716,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-95f097714f161b43",
+      "publisherId": "publisher-world-c8d88f86f1826fa48c92",
+      "name": "Simply Psychology",
+      "url": "https://www.simplypsychology.org/feed",
+      "checkedAt": "2026-11-01T05:36:05.563Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T15:30:41.000Z",
+      "samples": [
+        {
+          "headline": "My Doctoral Research Is Autistic Masking: Here Are My Current Understandings Of",
+          "url": "https://www.simplypsychology.org/autistic-camouflaging-understandings.html",
+          "publishedAt": "2026-10-29T15:30:41.000Z"
+        },
+        {
+          "headline": "Initiative vs. Guilt In Psychosocial Development",
+          "url": "https://www.simplypsychology.org/erikson-initiative-vs-guilt.html",
+          "publishedAt": "2026-10-28T17:13:57.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-csv-e0e2190b4276",
+    "publisherId": "publisher-shiftdelete-net",
+    "name": "ShiftDelete",
+    "url": "https://shiftdelete.net/feed",
+    "website": "https://shiftdelete.net/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 56236,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-csv-e0e2190b4276",
+      "publisherId": "publisher-shiftdelete-net",
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/feed",
+      "checkedAt": "2026-11-01T05:36:05.761Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:30:01.000Z",
+      "samples": [
+        {
+          "headline": "Modern Warfare 4 Itaewon Görüntülerini Kaldırıyor: Activision Özür Diledi",
+          "url": "https://shiftdelete.net/modern-warfare-4-itaewon-goruntuleri-kaldiriliyor",
+          "publishedAt": "2026-11-01T05:30:01.000Z"
+        },
+        {
+          "headline": "HMD Pulse Pro 2nd Edition Ortaya Çıktı: Helio G99 ile Geliyor",
+          "url": "https://shiftdelete.net/hmd-pulse-pro-2nd-edition-helio-g99",
+          "publishedAt": "2026-11-01T05:15:02.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-f0b14a3a449f",
+    "publisherId": "publisher-hackaday-com",
+    "name": "Blog – Hackaday",
+    "url": "https://hackaday.com/blog/feed/",
+    "website": "https://hackaday.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2419,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-f0b14a3a449f",
+      "publisherId": "publisher-hackaday-com",
+      "name": "Blog – Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "checkedAt": "2026-11-01T05:48:50.200Z",
+      "ok": true,
+      "status": 200,
+      "items": 7,
+      "datedItems": 7,
+      "latest": "2026-11-01T05:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Huge PalmOS Development Archive Goes Online, Thanks to Personal Backups",
+          "url": "https://hackaday.com/2026/10/31/huge-palmos-development-archive-goes-online-thanks-to-personal-backups/",
+          "publishedAt": "2026-11-01T05:00:00.000Z"
+        },
+        {
+          "headline": "Upgrading an Action Camera with an External Battery",
+          "url": "https://hackaday.com/2026/10/31/upgrading-an-action-camera-with-an-external-battery/",
+          "publishedAt": "2026-11-01T02:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1b2e619293a7464e",
+    "publisherId": "publisher-world-a10b2b14cb905eacd7b1",
+    "name": "Terra Daily",
+    "url": "https://terradaily.com/feed/",
+    "website": "https://terradaily.com",
+    "topics": [
+      "energy-commodities",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Singapore",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 56744,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-1b2e619293a7464e",
+      "publisherId": "publisher-world-a10b2b14cb905eacd7b1",
+      "name": "Terra Daily",
+      "url": "https://terradaily.com/feed/",
+      "checkedAt": "2026-11-01T05:36:05.835Z",
+      "ok": true,
+      "status": 200,
+      "items": 9,
+      "datedItems": 9,
+      "latest": "2026-09-22T00:10:31.000Z",
+      "samples": [
+        {
+          "headline": "Michael Peterson and Geoffrey Stano measured where the longest lightning flashes on",
+          "url": "https://terradaily.com/td-michael-peterson-and-geoffrey-stano-measured-where-the-longest-lightning-flashes-on-earth-actually-touch-down-and-found-that-the-largest-put-ground-strikes-along-eighty-percent-of-their-length-of/",
+          "publishedAt": "2026-09-22T00:10:31.000Z"
+        },
+        {
+          "headline": "The IRS has opened a new Office of Conservation Easements to centralise",
+          "url": "https://terradaily.com/td-the-irs-has-opened-a-new-office-of-conservation-easements-to-centralise-policy-enforcement-and-case-resolution-strategy-on-syndicated-easement-disputes-and-is-simultaneously-changing-how-it-settles/",
+          "publishedAt": "2026-09-21T15:00:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5a79891d37f3b413",
+    "publisherId": "publisher-world-df922ad1f125f737532e",
+    "name": "Latest from Windows Central",
+    "url": "https://www.windowscentral.com/feeds.xml",
+    "website": "https://www.windowscentral.com/feeds.xml",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2625,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-5a79891d37f3b413",
+      "publisherId": "publisher-world-df922ad1f125f737532e",
+      "name": "Latest from Windows Central",
+      "url": "https://www.windowscentral.com/feeds.xml",
+      "checkedAt": "2026-11-01T05:48:50.400Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T22:00:01.000Z",
+      "samples": [
+        {
+          "headline": "Microsoft explains why Windows 11 users cannot drag the taskbar to reposition",
+          "url": "https://www.windowscentral.com/microsoft/windows-11/its-a-deliberate-design-decision-not-a-missing-capability-microsoft-confirms-windows-11-wont-ever-let-you-move-the-taskbar-by-dragging-it-like-on-windows-10",
+          "publishedAt": "2026-10-31T22:00:01.000Z"
+        },
+        {
+          "headline": "XBOX made generational leaps with each console — So, what happens next?",
+          "url": "https://www.windowscentral.com/gaming/xbox/xbox-generational-leaps-how-far-will-helix-jump",
+          "publishedAt": "2026-10-31T15:19:19.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fca22d31c55205f3",
+    "publisherId": "publisher-world-f433b0df132ef3723ae4",
+    "name": "FIU News - Florida International University",
+    "url": "https://news.fiu.edu/feed",
+    "website": "https://news.fiu.edu/feed/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2749,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-fca22d31c55205f3",
+      "publisherId": "publisher-world-f433b0df132ef3723ae4",
+      "name": "FIU News - Florida International University",
+      "url": "https://news.fiu.edu/feed",
+      "checkedAt": "2026-11-01T05:48:50.441Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T15:54:00.000Z",
+      "samples": [
+        {
+          "headline": "Renowned South Florida restaurateur feeds hospitality workers’ need for housing",
+          "url": "https://news.fiu.edu/2026/renowned-south-florida-restaurateur-feeds-hospitality-workers-need-for-housing",
+          "publishedAt": "2026-10-30T15:54:00.000Z"
+        },
+        {
+          "headline": "Racing Bulldozers: FIU biologist helps discover four new frog species",
+          "url": "https://news.fiu.edu/2026/racing-bulldozers-fiu-biologist-helps-discover-four-new-frog-species",
+          "publishedAt": "2026-10-30T15:19:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ad7558c763d1c74a",
+    "publisherId": "publisher-world-4c04cdf49bcfe12bfc3a",
+    "name": "벤처스퀘어",
+    "url": "https://www.venturesquare.net/feed/",
+    "website": "https://www.venturesquare.net",
+    "topics": [
+      "venture-capital",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "South Korea",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 64179,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-ad7558c763d1c74a",
+      "publisherId": "publisher-world-4c04cdf49bcfe12bfc3a",
+      "name": "벤처스퀘어",
+      "url": "https://www.venturesquare.net/feed/",
+      "checkedAt": "2026-11-01T05:36:07.042Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T23:00:28.000Z",
+      "samples": [
+        {
+          "headline": "[최앤리의 스타트업 법률 가이드] 벤처투자 계약의 기준이 바뀐다…RCPS·상장 의무·창업자 책임까지",
+          "url": "https://www.venturesquare.net/1121115/",
+          "publishedAt": "2026-10-31T23:00:28.000Z"
+        },
+        {
+          "headline": "쇼피, 10.10 메가데이서 한국 셀러 판매 7배 증가…현지 풀필먼트 판매는 10배",
+          "url": "https://www.venturesquare.net/1124576/",
+          "publishedAt": "2026-10-31T14:15:47.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-03aef98d7d5a",
+    "publisherId": "publisher-itmedia-co-jp",
+    "name": "TechFactory「エレクトロニクス」 最新記事一覧",
+    "url": "https://rss.itmedia.co.jp/rss/2.0/tf_electronics.xml",
+    "website": "https://techfactory.itmedia.co.jp/tf/subtop/electronics/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Japan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 2770,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-03aef98d7d5a",
+      "publisherId": "publisher-itmedia-co-jp",
+      "name": "TechFactory「エレクトロニクス」 最新記事一覧",
+      "url": "https://rss.itmedia.co.jp/rss/2.0/tf_electronics.xml",
+      "checkedAt": "2026-11-01T05:48:50.453Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 5,
+      "latest": "2026-09-11T02:00:00.000Z",
+      "samples": [
+        {
+          "headline": "ams OSRAMが繰り出す「攻めの一手」 マイクロLEDで狙う新天地",
+          "url": "https://techfactory.itmedia.co.jp/tf/article/2609/11/2000001388/",
+          "publishedAt": "2026-09-11T02:00:00.000Z"
+        },
+        {
+          "headline": "GaN市場でInfineonが5位から2位に急浮上 AIが変える勢力図",
+          "url": "https://techfactory.itmedia.co.jp/tf/article/2609/10/2000001389/",
+          "publishedAt": "2026-09-10T12:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a3b347585472ae2b",
+    "publisherId": "publisher-world-0d8db9dc9f5602f4ee52",
+    "name": "TechGig: Technology News | Latest Tech, AI, Startup & Developer Updates : techgig.com",
+    "url": "https://techgig.com/rss/ai",
+    "website": "https://techgig.com/news/ai",
+    "topics": [
+      "venture-capital",
+      "gcc-india",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 65576,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-a3b347585472ae2b",
+      "publisherId": "publisher-world-0d8db9dc9f5602f4ee52",
+      "name": "TechGig: Technology News | Latest Tech, AI, Startup & Developer Updates : techgig.com",
+      "url": "https://techgig.com/rss/ai",
+      "checkedAt": "2026-11-01T05:36:07.120Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T23:25:53.000Z",
+      "samples": [
+        {
+          "headline": "RepoSeance: open-source AI tool helps debug complex codebases",
+          "url": "https://techgig.com/news/ai/reposeance-open-source-ai-tool-helps-debug-complex-codebases/135414202",
+          "publishedAt": "2026-10-31T23:25:53.000Z"
+        },
+        {
+          "headline": "Google, OpenAI, Anthropic pledge new AI scraping controls",
+          "url": "https://techgig.com/news/ai/google-openai-anthropic-pledge-new-ai-scraping-controls/135414200",
+          "publishedAt": "2026-10-31T23:25:47.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7cc75a25e2ee386a",
+    "publisherId": "publisher-world-cded093de641c6759dcd",
+    "name": "دیجیاتو",
+    "url": "https://digiato.com/feed",
+    "website": "https://digiato.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": true,
+    "country": "Iran",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 68197,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-7cc75a25e2ee386a",
+      "publisherId": "publisher-world-cded093de641c6759dcd",
+      "name": "دیجیاتو",
+      "url": "https://digiato.com/feed",
+      "checkedAt": "2026-11-01T05:48:30.939Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:37:13.000Z",
+      "samples": [
+        {
+          "headline": "بایننس ۹۰ درصد از دارایی‌های سرقت‌شده در هک ۶.۳ میلیارد دلاری خود",
+          "url": "https://digiato.com/cryptocurrency/binance-replaces-stolen-crypto-reopens-withdrawals",
+          "publishedAt": "2026-11-01T05:37:13.000Z"
+        },
+        {
+          "headline": "مدیرعامل اپل: نمی‌خواهیم صرفاً به‌خاطر هوش مصنوعی محصولی عرضه کنیم",
+          "url": "https://digiato.com/artificial-intelligence/apple-ceo-ai-products-not-ai-for-ais-sake",
+          "publishedAt": "2026-11-01T05:18:15.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2cb6acc3694a6809",
+    "publisherId": "publisher-world-9b4b0bfd925b1bc5870b",
+    "name": "Код.ру",
+    "url": "https://kod.ru/rss",
+    "website": "https://kod.ru",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Russia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 68380,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-2cb6acc3694a6809",
+      "publisherId": "publisher-world-9b4b0bfd925b1bc5870b",
+      "name": "Код.ру",
+      "url": "https://kod.ru/rss",
+      "checkedAt": "2026-11-01T05:48:31.037Z",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "datedItems": 15,
+      "latest": "2026-10-31T20:51:42.000Z",
+      "samples": [
+        {
+          "headline": "OpenAI объединит лимиты ChatGPT и Codex в общий счётчик токенов",
+          "url": "https://kod.ru/openai-obshchii-limit-chatgpt-codex",
+          "publishedAt": "2026-10-31T20:51:42.000Z"
+        },
+        {
+          "headline": "GTA VI может получить русский дубляж от GamesVoice — студия оставила намёк",
+          "url": "https://kod.ru/gta-vi-russkii-dubliazh-coming",
+          "publishedAt": "2026-10-31T12:58:26.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1c7a13add3a76c4a",
+    "publisherId": "publisher-world-b46b27db44fa501bbafd",
+    "name": "Drive Tesla",
+    "url": "https://driveteslacanada.ca/feed/",
+    "website": "https://driveteslacanada.ca/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Canada",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 69808,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-1c7a13add3a76c4a",
+      "publisherId": "publisher-world-b46b27db44fa501bbafd",
+      "name": "Drive Tesla",
+      "url": "https://driveteslacanada.ca/feed/",
+      "checkedAt": "2026-11-01T05:36:07.791Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T16:34:00.000Z",
+      "samples": [
+        {
+          "headline": "Tesla Plans Six New Superchargers in Malaysia by Year-End",
+          "url": "https://driveteslacanada.ca/news/tesla-malaysia-six-new-supercharger-stations-2026/",
+          "publishedAt": "2026-10-31T16:34:00.000Z"
+        },
+        {
+          "headline": "SpaceX President Gwynne Shotwell Gifts Over 2 Million Shares to U.S. Children",
+          "url": "https://driveteslacanada.ca/news/spacex-gwynne-shotwell-gifts-2-million-shares-children/",
+          "publishedAt": "2026-10-31T15:50:44.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0e42a7e14be66cf0",
+    "publisherId": "publisher-world-5c69a966a2cd8ff33e15",
+    "name": "Mobile Time",
+    "url": "https://www.mobiletime.com.br/feed/",
+    "website": "https://www.mobiletime.com.br",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Brazil",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 71794,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-0e42a7e14be66cf0",
+      "publisherId": "publisher-world-5c69a966a2cd8ff33e15",
+      "name": "Mobile Time",
+      "url": "https://www.mobiletime.com.br/feed/",
+      "checkedAt": "2026-11-01T05:36:08.292Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T22:27:24.000Z",
+      "samples": [
+        {
+          "headline": "Top da Autopass chega a 140 mil usuários fazendo recarga de bilhete",
+          "url": "https://www.mobiletime.com.br/noticias/30/10/2026/top-autopass-recarga-sp/",
+          "publishedAt": "2026-10-30T22:27:24.000Z"
+        },
+        {
+          "headline": "Os 16 anos do fofo Om Nom, de Cut the Rope",
+          "url": "https://www.mobiletime.com.br/museu-movel/30/10/2026/cut-the-rope-om-nom/",
+          "publishedAt": "2026-10-30T22:16:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-cf7b79b920989aa6",
+    "publisherId": "publisher-world-18f8806a214a7eaa3117",
+    "name": "EVWorld.com RSStream",
+    "url": "https://evworld.com/xml/rss7.xml",
+    "website": "https://evworld.com",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 71876,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-cf7b79b920989aa6",
+      "publisherId": "publisher-world-18f8806a214a7eaa3117",
+      "name": "EVWorld.com RSStream",
+      "url": "https://evworld.com/xml/rss7.xml",
+      "checkedAt": "2026-11-01T05:36:08.693Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T21:49:15.000Z",
+      "samples": [
+        {
+          "headline": "Rivian third-quarter earnings beat estimates as software revenue, R2 deliveries rise",
+          "url": "https://evworld.com/php/rss_redirect.php?rssid=121178",
+          "publishedAt": "2026-10-31T21:49:15.000Z"
+        },
+        {
+          "headline": "Lucid Group (LCID) Could Be 79% Undervalued As Uber And Nuro Deal",
+          "url": "https://evworld.com/php/rss_redirect.php?rssid=121177",
+          "publishedAt": "2026-10-31T21:46:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-0dee643aff57213d",
+    "publisherId": "publisher-world-9ddd5de6e05fbef2432f",
+    "name": "Techzine.nl",
+    "url": "https://www.techzine.nl/feed/",
+    "website": "https://www.techzine.nl/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Netherlands",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 75499,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-0dee643aff57213d",
+      "publisherId": "publisher-world-9ddd5de6e05fbef2432f",
+      "name": "Techzine.nl",
+      "url": "https://www.techzine.nl/feed/",
+      "checkedAt": "2026-11-01T05:48:31.112Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T16:25:18.000Z",
+      "samples": [
+        {
+          "headline": "Gemanipuleerde Claude Code-extensie in Cursor plaatst SSH-backdoor",
+          "url": "https://www.techzine.nl/nieuws/security/583426/gemanipuleerde-claude-code-extensie-in-cursor-plaatst-ssh-backdoor/",
+          "publishedAt": "2026-10-30T16:25:18.000Z"
+        },
+        {
+          "headline": "DDoS-aanval zorgt voor storing bij DigiD en Belastingdienst",
+          "url": "https://www.techzine.nl/nieuws/security/583413/ddos-aanval-zorgt-voor-storing-bij-digid-en-belastingdienst/",
+          "publishedAt": "2026-10-30T13:54:35.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-7ee1ba4f40df",
+    "publisherId": "publisher-australianaviation-com-au",
+    "name": "Australian Aviation",
+    "url": "https://australianaviation.com.au/feed/",
+    "website": "https://australianaviation.com.au",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Australia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 78489,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-7ee1ba4f40df",
+      "publisherId": "publisher-australianaviation-com-au",
+      "name": "Australian Aviation",
+      "url": "https://australianaviation.com.au/feed/",
+      "checkedAt": "2026-11-01T05:36:10.440Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T12:00:26.000Z",
+      "samples": [
+        {
+          "headline": "Australian AI Awards 2026 winners unveiled",
+          "url": "https://australianaviation.com.au/2026/10/australian-ai-awards-2026-winners-unveiled/",
+          "publishedAt": "2026-10-30T12:00:26.000Z"
+        },
+        {
+          "headline": "Exclusive: Sydney curfew could leave business jets out in the cold",
+          "url": "https://australianaviation.com.au/2026/10/exclusive-sydney-curfew-could-leave-business-jets-out-in-the-cold/",
+          "publishedAt": "2026-10-30T05:51:22.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-835b97719cdd3652",
+    "publisherId": "publisher-world-162d12982c7f999e3708",
+    "name": "Phoca",
+    "url": "https://www.phoca.cz/?format=feed&type=rss",
+    "website": "https://www.phoca.cz/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Czechia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3480,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-835b97719cdd3652",
+      "publisherId": "publisher-world-162d12982c7f999e3708",
+      "name": "Phoca",
+      "url": "https://www.phoca.cz/?format=feed&type=rss",
+      "checkedAt": "2026-11-01T05:48:50.463Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-27T13:51:07.000Z",
+      "samples": [
+        {
+          "headline": "Which Joomla 6 Template Framework Should You Choose for Your Website? YOOtheme",
+          "url": "https://www.phoca.cz/reviews/1533-which-joomla-6-template-framework-should-you-choose-for-your-website-yootheme-pro-helix-ultimate-and-astroid-compared",
+          "publishedAt": "2026-10-27T13:51:07.000Z"
+        },
+        {
+          "headline": "Phoca Download Version 6.1.6 Released - Security Release",
+          "url": "https://www.phoca.cz/news/1532-phoca-download-version-6-1-6-released-security-release",
+          "publishedAt": "2026-10-26T09:01:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-77240115c44c0647",
+    "publisherId": "publisher-world-730a0474b9fe83950fe6",
+    "name": "neurology.org",
+    "url": "https://www.neurology.org/action/showFeed?type=etoc&feed=rss&jc=wnl",
+    "website": "https://www.neurology.org",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3602,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-77240115c44c0647",
+      "publisherId": "publisher-world-730a0474b9fe83950fe6",
+      "name": "neurology.org",
+      "url": "https://www.neurology.org/action/showFeed?type=etoc&feed=rss&jc=wnl",
+      "checkedAt": "2026-11-01T05:48:50.614Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T07:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Association Between Epilepsy and Young-Onset Dementia",
+          "url": "https://www.neurology.org/doi/abs/10.1212/WNL.0000000000218700?af=R",
+          "publishedAt": "2026-10-14T07:00:00.000Z"
+        },
+        {
+          "headline": "Association Between Systemic Fluoroquinolones and Risk of Peripheral Neuropathy",
+          "url": "https://www.neurology.org/doi/abs/10.1212/WNL.0000000000218699?af=R",
+          "publishedAt": "2026-10-20T07:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-52f950c33ed2",
+    "publisherId": "publisher-notebookcheck-net",
+    "name": "Notebookcheck.net: News RSS Feed",
+    "url": "https://www.notebookcheck.net/News.152.100.html",
+    "website": "https://www.notebookcheck.net/News.152.100.html",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Romania",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3625,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-52f950c33ed2",
+      "publisherId": "publisher-notebookcheck-net",
+      "name": "Notebookcheck.net: News RSS Feed",
+      "url": "https://www.notebookcheck.net/News.152.100.html",
+      "checkedAt": "2026-11-01T05:48:50.664Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T02:18:00.000Z",
+      "samples": [
+        {
+          "headline": "The Sims 3 may get biggest upgrade in years thanks to new",
+          "url": "https://www.notebookcheck.net/The-Sims-3-may-get-biggest-upgrade-in-years-thanks-to-new-mod.1439056.0.html",
+          "publishedAt": "2026-11-01T02:18:00.000Z"
+        },
+        {
+          "headline": "Call of Duty: Modern Warfare 2 appears set for re-release on modern",
+          "url": "https://www.notebookcheck.net/Call-of-Duty-Modern-Warfare-2-appears-set-for-re-release-on-modern-consoles.1439055.0.html",
+          "publishedAt": "2026-11-01T02:17:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2c3d82ba114f3c2e",
+    "publisherId": "publisher-world-4b9e61913343bfe1d17d",
+    "name": "Linux.com",
+    "url": "https://www.linux.com/feed/",
+    "website": "https://www.linux.com",
+    "topics": [
+      "sovereign-wealth",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3630,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-2c3d82ba114f3c2e",
+      "publisherId": "publisher-world-4b9e61913343bfe1d17d",
+      "name": "Linux.com",
+      "url": "https://www.linux.com/feed/",
+      "checkedAt": "2026-11-01T05:48:50.843Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 4,
+      "latest": "2026-09-25T12:55:00.000Z",
+      "samples": [
+        {
+          "headline": "The Impact of Digital Sovereignty on Open Source Companies",
+          "url": "https://www.linux.com/contributed/the-impact-of-digital-sovereignty-on-open-source-companies/",
+          "publishedAt": "2026-09-25T12:55:00.000Z"
+        },
+        {
+          "headline": "Docker Commits to Bringing the Sandbox Kit Spec to the CNCF",
+          "url": "https://www.linux.com/featured/docker-commits-to-bringing-the-sandbox-kit-spec-to-the-cncf/",
+          "publishedAt": "2026-09-24T16:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-8dedfe5e72a8",
+    "publisherId": "publisher-eweek-com",
+    "name": "eWEEK",
+    "url": "https://www.eweek.com/feed/",
+    "website": "https://www.eweek.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3652,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-8dedfe5e72a8",
+      "publisherId": "publisher-eweek-com",
+      "name": "eWEEK",
+      "url": "https://www.eweek.com/feed/",
+      "checkedAt": "2026-11-01T05:48:51.015Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T17:24:42.562Z",
+      "samples": [
+        {
+          "headline": "Anthropic Says Claude Built Five Exploit Chains Across Major Software",
+          "url": "https://www.eweek.com/news/anthropic-claude-five-exploit-chains/",
+          "publishedAt": "2026-10-30T17:24:42.562Z"
+        },
+        {
+          "headline": "Samsung Warns AI Memory Shortage Could Worsen in 2027",
+          "url": "https://www.eweek.com/news/samsung-ai-memory-chip-shortage-2027-apac/",
+          "publishedAt": "2026-10-29T16:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-63d44c92da5d88b3",
+    "publisherId": "publisher-world-a8e0989f98901227ebd6",
+    "name": "AI타임스 - 전체기사",
+    "url": "https://cdn.aitimes.com/rss/gn_rss_allArticle.xml",
+    "website": "https://www.aitimes.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "South Korea",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 86298,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-63d44c92da5d88b3",
+      "publisherId": "publisher-world-a8e0989f98901227ebd6",
+      "name": "AI타임스 - 전체기사",
+      "url": "https://cdn.aitimes.com/rss/gn_rss_allArticle.xml",
+      "checkedAt": "2026-11-01T05:36:10.975Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T03:16:28.000Z",
+      "samples": [
+        {
+          "headline": "젠슨 황 주변 중국 스파이 의혹, 싱가포르·대만까지 번져",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=216858",
+          "publishedAt": "2026-11-01T03:16:28.000Z"
+        },
+        {
+          "headline": "앤트로픽, 클로드로 기존 게임 복제 금지…정상 작업까지 차단 논란",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=216862",
+          "publishedAt": "2026-11-01T02:59:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-0f2407620c0a",
+    "publisherId": "publisher-norwegianscitechnews-com",
+    "name": "Norwegian SciTech News",
+    "url": "https://norwegianscitechnews.com/feed/",
+    "website": "https://norwegianscitechnews.com/",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Norway",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 86966,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-0f2407620c0a",
+      "publisherId": "publisher-norwegianscitechnews-com",
+      "name": "Norwegian SciTech News",
+      "url": "https://norwegianscitechnews.com/feed/",
+      "checkedAt": "2026-11-01T05:36:11.005Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T03:05:45.000Z",
+      "samples": [
+        {
+          "headline": "Using hydrogen to spark ammonia engines into life",
+          "url": "https://norwegianscitechnews.com/2026/10/using-hydrogen-to-spark-ammonia-engines-into-life/",
+          "publishedAt": "2026-10-29T03:05:45.000Z"
+        },
+        {
+          "headline": "Moving towards emission-free aluminium production",
+          "url": "https://norwegianscitechnews.com/2026/10/moving-towards-emission-free-aluminium-production/",
+          "publishedAt": "2026-10-28T03:00:01.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-fa7dba7404009971",
+    "publisherId": "publisher-world-a52e7509154cb5418002",
+    "name": "SciTechDaily",
+    "url": "https://scitechdaily.com/feed/",
+    "website": "https://scitechdaily.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3793,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-fa7dba7404009971",
+      "publisherId": "publisher-world-a52e7509154cb5418002",
+      "name": "SciTechDaily",
+      "url": "https://scitechdaily.com/feed/",
+      "checkedAt": "2026-11-01T05:48:51.065Z",
+      "ok": true,
+      "status": 200,
+      "items": 24,
+      "datedItems": 24,
+      "latest": "2026-11-01T00:39:15.000Z",
+      "samples": [
+        {
+          "headline": "New X-Ray Technology Captures 4.6 Times More Light Without Losing Sharpness",
+          "url": "https://scitechdaily.com/new-x-ray-technology-captures-4-6-times-more-light-without-losing-sharpness/",
+          "publishedAt": "2026-11-01T00:39:15.000Z"
+        },
+        {
+          "headline": "“The Closest Thing to Magic” – Researchers Create an Invisible Pipe That",
+          "url": "https://scitechdaily.com/the-closest-thing-to-magic-researchers-create-an-invisible-pipe-that-moves-liquids-through-thin-air/",
+          "publishedAt": "2026-10-31T23:28:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1ba0bcbd71599e12",
+    "publisherId": "publisher-world-4d8fdab6c1446845ff6c",
+    "name": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/feed/",
+    "website": "https://www.quantamagazine.org",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3798,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-1ba0bcbd71599e12",
+      "publisherId": "publisher-world-4d8fdab6c1446845ff6c",
+      "name": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/feed/",
+      "checkedAt": "2026-11-01T05:48:51.127Z",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "datedItems": 5,
+      "latest": "2026-10-30T14:52:05.000Z",
+      "samples": [
+        {
+          "headline": "A New Map of &#8216;Empty&#8217; Space Challenges a Tranquil Picture of the",
+          "url": "https://www.quantamagazine.org/a-new-map-of-empty-space-challenges-a-tranquil-picture-of-the-galaxy-20261030/",
+          "publishedAt": "2026-10-30T14:52:05.000Z"
+        },
+        {
+          "headline": "How Do You Take a Picture of a Black Hole?",
+          "url": "https://www.quantamagazine.org/how-do-you-take-a-picture-of-a-black-hole-20261029/",
+          "publishedAt": "2026-10-29T15:11:57.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4f79baa592f48a6c",
+    "publisherId": "publisher-world-51da533fac5106b90aa4",
+    "name": "Latest from Android Central",
+    "url": "https://www.androidcentral.com/feeds.xml",
+    "website": "https://www.androidcentral.com/feeds.xml",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 3858,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-4f79baa592f48a6c",
+      "publisherId": "publisher-world-51da533fac5106b90aa4",
+      "name": "Latest from Android Central",
+      "url": "https://www.androidcentral.com/feeds.xml",
+      "checkedAt": "2026-11-01T05:48:51.217Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T13:42:03.000Z",
+      "samples": [
+        {
+          "headline": "The Samsung News app is being discontinued, and there's no replacement yet",
+          "url": "https://www.androidcentral.com/apps-software/the-samsung-news-app-is-being-discontinued-and-theres-no-replacement-yet",
+          "publishedAt": "2026-10-31T13:42:03.000Z"
+        },
+        {
+          "headline": "The Galaxy S27's charging speeds are already looking disappointing",
+          "url": "https://www.androidcentral.com/phones/samsung-galaxy/the-galaxy-s27s-charging-speeds-are-already-looking-disappointing",
+          "publishedAt": "2026-10-30T20:25:47.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-e93fe10d08c3",
+    "publisherId": "publisher-genengnews-com",
+    "name": "GEN – Genetic Engineering and Biotechnology News",
+    "url": "https://www.genengnews.com/feed/",
+    "website": "https://www.genengnews.com/",
+    "topics": [
+      "venture-capital",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 10149,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-e93fe10d08c3",
+      "publisherId": "publisher-genengnews-com",
+      "name": "GEN – Genetic Engineering and Biotechnology News",
+      "url": "https://www.genengnews.com/feed/",
+      "checkedAt": "2026-11-01T05:36:11.429Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T19:17:01.000Z",
+      "samples": [
+        {
+          "headline": "Opentrons Raises $40M in Series E to Expand Its Robotics, Software, Data",
+          "url": "https://www.genengnews.com/topics/artificial-intelligence/opentrons-raises-40m-in-series-e-to-expand-its-robotics-software-data-infrastructure/",
+          "publishedAt": "2026-10-30T19:17:01.000Z"
+        },
+        {
+          "headline": "100 Million-Cell AI-Ready Dataset with Single-Cell and Proteomic Data Created by Parse",
+          "url": "https://www.genengnews.com/topics/omics/100-million-cell-ai-ready-dataset-with-single-cell-and-proteomic-data-created-by-parse-and-nomic/",
+          "publishedAt": "2026-10-30T19:13:34.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-01c7abd9b8f4",
+    "publisherId": "publisher-cnews-ru",
+    "name": "CNews.ru",
+    "url": "https://www.cnews.ru/inc/rss/corp.xml",
+    "website": "https://www.cnews.ru",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Russia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4133,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-01c7abd9b8f4",
+      "publisherId": "publisher-cnews-ru",
+      "name": "CNews.ru",
+      "url": "https://www.cnews.ru/inc/rss/corp.xml",
+      "checkedAt": "2026-11-01T05:48:51.229Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-26T15:38:00.000Z",
+      "samples": [
+        {
+          "headline": "«Деснол»: 61,4% представителей служб ТОиР не знакомы с HAZOP, RCA активно применяют",
+          "url": "https://corp.cnews.ru/news/line/2026-10-26_desnol_614_predstavitelej",
+          "publishedAt": "2026-10-26T15:38:00.000Z"
+        },
+        {
+          "headline": "Ученые Сеченовского Университета объяснили искажения при лазерном анализе урана",
+          "url": "https://corp.cnews.ru/news/line/2026-10-26_uchenye_sechenovskogo_universiteta",
+          "publishedAt": "2026-10-26T14:51:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-97e5fbdd2ac3",
+    "publisherId": "publisher-unibas-ch",
+    "name": "News | Home | Department of Biomedicine | University of Basel",
+    "url": "https://biomedizin.unibas.ch/en/feed/43870/feed.rss?cHash=2ea4af176a3469518975a06b083af69b",
+    "website": "https://biomedizin.unibas.ch/en/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Switzerland",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4166,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-97e5fbdd2ac3",
+      "publisherId": "publisher-unibas-ch",
+      "name": "News | Home | Department of Biomedicine | University of Basel",
+      "url": "https://biomedizin.unibas.ch/en/feed/43870/feed.rss?cHash=2ea4af176a3469518975a06b083af69b",
+      "checkedAt": "2026-11-01T05:48:51.286Z",
+      "ok": true,
+      "status": 200,
+      "items": 2,
+      "datedItems": 2,
+      "latest": "2026-10-27T08:00:00.000Z",
+      "samples": [
+        {
+          "headline": "A closer look at cellular signals in arthritic joints – Kyburz Lab",
+          "url": "https://biomedizin.unibas.ch/en/newsdetails/a-closer-look-at-cellular-signals-in-arthritic-joints-kyburz-lab/",
+          "publishedAt": "2026-10-27T08:00:00.000Z"
+        },
+        {
+          "headline": "Department of Biomedicine Newsletter No. 14",
+          "url": "https://biomedizin.unibas.ch/en/newsdetails/department-of-biomedicine-newsletter-no-14/",
+          "publishedAt": "2026-09-24T07:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1f3b9209110c9a51",
+    "publisherId": "publisher-world-cc86dae1bf724a3480b6",
+    "name": "IT之家",
+    "url": "https://www.ithome.com/rss/",
+    "website": "https://www.ithome.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "China",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4190,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-1f3b9209110c9a51",
+      "publisherId": "publisher-world-cc86dae1bf724a3480b6",
+      "name": "IT之家",
+      "url": "https://www.ithome.com/rss/",
+      "checkedAt": "2026-11-01T05:48:51.392Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:39:43.000Z",
+      "samples": [
+        {
+          "headline": "奕境 X9 汽车 10 月两周交付 3612 台，平均成交价超 34 万元",
+          "url": "https://www.ithome.com/1/020/718.htm",
+          "publishedAt": "2026-11-01T05:39:43.000Z"
+        },
+        {
+          "headline": "长安启源 10 月全球销量 63,648 辆：环比增长 22.24%，Q06 上市首月销量破万",
+          "url": "https://www.ithome.com/1/020/708.htm",
+          "publishedAt": "2026-11-01T05:13:33.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-78f888bad63297df",
+    "publisherId": "publisher-world-829125fbacc867f6b02e",
+    "name": "RSS-Feed Universität Würzburg: Neuigkeiten",
+    "url": "https://www.uni-wuerzburg.de/index.php?id=1334&type=100",
+    "website": "https://www.uni-wuerzburg.de/aktuelles/pressemitteilungen/single/news.xml",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4235,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-78f888bad63297df",
+      "publisherId": "publisher-world-829125fbacc867f6b02e",
+      "name": "RSS-Feed Universität Würzburg: Neuigkeiten",
+      "url": "https://www.uni-wuerzburg.de/index.php?id=1334&type=100",
+      "checkedAt": "2026-11-01T05:48:51.547Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-30T14:22:42.000Z",
+      "samples": [
+        {
+          "headline": "Post-COVID-Syndrom: Ergebnisse einer Therapiestudie",
+          "url": "https://www.uni-wuerzburg.de/aktuelles/pressemitteilungen/single/news/previtacov-studie/",
+          "publishedAt": "2026-10-30T14:22:42.000Z"
+        },
+        {
+          "headline": "60-jährige Suche beendet: Würzburger Chemiker isolieren langgesuchte Moleküle",
+          "url": "https://www.uni-wuerzburg.de/aktuelles/pressemitteilungen/single/news/oxoborane/",
+          "publishedAt": "2026-10-28T07:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7f324635d8201bf3",
+    "publisherId": "publisher-world-30f9de892191ec9cfd7b",
+    "name": "快科技资讯_最新资讯",
+    "url": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+    "website": "https://news.mydrivers.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "China",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4417,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-7f324635d8201bf3",
+      "publisherId": "publisher-world-30f9de892191ec9cfd7b",
+      "name": "快科技资讯_最新资讯",
+      "url": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+      "checkedAt": "2026-11-01T05:48:51.562Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T07:52:08.000Z",
+      "samples": [
+        {
+          "headline": "鸿蒙智行10月交付33537台 均价超40万元",
+          "url": "https://news.mydrivers.com/1/1162/1162210.htm",
+          "publishedAt": "2026-11-01T07:52:08.000Z"
+        },
+        {
+          "headline": "86岁传奇演员X教授离世 曾出演这五个游戏角色",
+          "url": "https://news.mydrivers.com/1/1162/1162209.htm",
+          "publishedAt": "2026-11-01T07:40:49.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a11881be9fccf055",
+    "publisherId": "publisher-world-36773997e3c30fdac752",
+    "name": "iXBT.com",
+    "url": "https://www.ixbt.com/export/rss.xml",
+    "website": "https://www.ixbt.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Russia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4446,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-a11881be9fccf055",
+      "publisherId": "publisher-world-36773997e3c30fdac752",
+      "name": "iXBT.com",
+      "url": "https://www.ixbt.com/export/rss.xml",
+      "checkedAt": "2026-11-01T05:48:51.616Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:34:00.000Z",
+      "samples": [
+        {
+          "headline": "Гуманоидного робота Max для Цукерберга помогли создать китайцы из Fourier",
+          "url": "https://www.ixbt.com/news/2026/11/01/gumanoidnogo-robota-max-dlia-cukerberga-pomogli-sozdat-kitaicy-iz-fourier.html",
+          "publishedAt": "2026-11-01T05:34:00.000Z"
+        },
+        {
+          "headline": "7 долларов за оригинальную батарею: Xiaomi снизила цены на замену аккумуляторов для",
+          "url": "https://www.ixbt.com/news/2026/11/01/7-dollarov-za-originalnuiu-batareiu-xiaomi-snizila-ceny-na-zamenu-akkumuliatorov-dlia-102-modelei-smartfonov.html",
+          "publishedAt": "2026-11-01T05:19:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8c335cb268262d52",
+    "publisherId": "publisher-world-645364463fcb74c5ea12",
+    "name": "CSUN News & Events",
+    "url": "https://news.csun.edu/feed/",
+    "website": "https://news.csun.edu",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4525,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-8c335cb268262d52",
+      "publisherId": "publisher-world-645364463fcb74c5ea12",
+      "name": "CSUN News & Events",
+      "url": "https://news.csun.edu/feed/",
+      "checkedAt": "2026-11-01T05:48:51.617Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T17:21:31.000Z",
+      "samples": [
+        {
+          "headline": "China Institute October Tea Talk Explores Personal Risk Management and AI-Assisted Academic",
+          "url": "https://news.csun.edu/alumni/china-institute-october-tea-talk-explores-personal-risk-management-and-ai-assisted-academic-research/",
+          "publishedAt": "2026-10-31T17:21:31.000Z"
+        },
+        {
+          "headline": "CARS &#038; FTS Timeline, Eligibility, &#038; Application Process (2026–2027)",
+          "url": "https://news.csun.edu/college-of-science-and-mathematics/cars-and-fts-timeline-eligibility-and-application-process-2026-2027/",
+          "publishedAt": "2026-10-31T00:27:32.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-b59925b39ad6",
+    "publisherId": "publisher-plymouth-ac-uk",
+    "name": "University of Plymouth news feed",
+    "url": "https://www.plymouth.ac.uk/feeds/news",
+    "website": "https://www.plymouth.ac.uk/feeds/news",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7227,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-b59925b39ad6",
+      "publisherId": "publisher-plymouth-ac-uk",
+      "name": "University of Plymouth news feed",
+      "url": "https://www.plymouth.ac.uk/feeds/news",
+      "checkedAt": "2026-11-01T05:36:13.341Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-10-29T08:01:05.000Z",
+      "samples": [
+        {
+          "headline": "Unique combination of monitoring technologies put to the test in Plymouth",
+          "url": "https://www.plymouth.ac.uk/news/unique-combination-of-monitoring-technologies-put-to-the-test-in-plymouth",
+          "publishedAt": "2026-10-29T08:01:05.000Z"
+        },
+        {
+          "headline": "Alumni return to share their passions at STEM Careers Fair",
+          "url": "https://www.plymouth.ac.uk/news/alumni-return-to-share-their-passions-at-stem-careers-fair",
+          "publishedAt": "2026-10-28T12:34:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-58501bec5a6f0ee4",
+    "publisherId": "publisher-world-7d6a48eb83fb9aab7ba0",
+    "name": "Qubit",
+    "url": "https://qubit.hu/feed",
+    "website": "https://qubit.hu/feed",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Hungary",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 106243,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-58501bec5a6f0ee4",
+      "publisherId": "publisher-world-7d6a48eb83fb9aab7ba0",
+      "name": "Qubit",
+      "url": "https://qubit.hu/feed",
+      "checkedAt": "2026-11-01T05:48:31.152Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T06:46:17.000Z",
+      "samples": [
+        {
+          "headline": "Magyarországon nincs halloween, csak rétesező halottak vannak",
+          "url": "https://qubit.hu/2026/10/31/magyarorszagon-nincs-halloween-csak-retesezo-halottak-vannak",
+          "publishedAt": "2026-10-31T06:46:17.000Z"
+        },
+        {
+          "headline": "A madaraknak is lehet jetlagjük",
+          "url": "https://qubit.hu/2026/10/30/a-madaraknak-is-lehet-jetlagjuk",
+          "publishedAt": "2026-10-30T15:37:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-725b27a27917",
+    "publisherId": "publisher-betanews-com",
+    "name": "BetaNews",
+    "url": "https://betanews.com/feed/",
+    "website": "https://betanews.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Poland",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4576,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-725b27a27917",
+      "publisherId": "publisher-betanews-com",
+      "name": "BetaNews",
+      "url": "https://betanews.com/feed/",
+      "checkedAt": "2026-11-01T05:48:51.739Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T05:03:00.000Z",
+      "samples": [
+        {
+          "headline": "Reddit jumps on the algorithm bandwagon with new For You feed",
+          "url": "https://betanews.com/article/reddit-jumps-on-the-algorithm-bandwagon-with-new-for-you-feed/",
+          "publishedAt": "2026-11-01T05:03:00.000Z"
+        },
+        {
+          "headline": "How to prevent your Discord messages appearing in Google search results",
+          "url": "https://betanews.com/article/how-to-prevent-your-discord-messages-appearing-in-google-search-results/",
+          "publishedAt": "2026-11-01T05:01:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-df7733006e81f00f",
+    "publisherId": "publisher-world-4af3f9e6da80f7c9185d",
+    "name": "RusCable.Ru - ������� ��������������",
+    "url": "https://www.ruscable.ru/rss/news.rss",
+    "website": "https://www.ruscable.ru",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Russia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 106740,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-df7733006e81f00f",
+      "publisherId": "publisher-world-4af3f9e6da80f7c9185d",
+      "name": "RusCable.Ru - ������� ��������������",
+      "url": "https://www.ruscable.ru/rss/news.rss",
+      "checkedAt": "2026-11-01T05:36:13.429Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T14:00:20.000Z",
+      "samples": [
+        {
+          "headline": "������������� ���� ��� ��� ������ ������ ���� ��������� �� �������� ������� �",
+          "url": "http://www.ruscable.ru/news/2026/10/30/Bezballastnyj_puty_dlya_VSM_proshyol_pervyj_etap_i/",
+          "publishedAt": "2026-10-30T14:00:20.000Z"
+        },
+        {
+          "headline": "���������� ���������� ��������� �������� ��� ����� 110 ������� �������� � ����������",
+          "url": "http://www.ruscable.ru/news/2026/10/30/Moskovskie_energetiki_uvelichili_moschnosty_dlya_b/",
+          "publishedAt": "2026-10-30T13:00:17.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6e5a9c9f613c4f91",
+    "publisherId": "publisher-world-c1264d2f5a4ec6301cad",
+    "name": "Latest from ITPro",
+    "url": "https://www.itpro.com/feeds.xml",
+    "website": "https://www.itpro.com/feeds.xml",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4634,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-6e5a9c9f613c4f91",
+      "publisherId": "publisher-world-c1264d2f5a4ec6301cad",
+      "name": "Latest from ITPro",
+      "url": "https://www.itpro.com/feeds.xml",
+      "checkedAt": "2026-11-01T05:48:51.740Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T16:31:08.000Z",
+      "samples": [
+        {
+          "headline": "The Binance hack explained",
+          "url": "https://www.itpro.com/security/cyber-attacks/the-binance-hack-explained-how-much-cryptocurrency-was-stolen-whos-behind-the-attack-and-was-a-single-compromised-laptop-to-blame",
+          "publishedAt": "2026-10-30T16:31:08.000Z"
+        },
+        {
+          "headline": "Lakeside Software taps Mark Benson to lead EMEA channel strategy",
+          "url": "https://www.itpro.com/business/leadership/lakeside-software-taps-mark-benson-to-lead-emea-channel-strategy",
+          "publishedAt": "2026-10-30T14:49:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-spacenews-com-a84245b26b",
+    "publisherId": "publisher-spacenews-com-b996110ca2",
+    "name": "SpaceNews",
+    "url": "https://spacenews.com/feed/",
+    "website": "https://spacenews.com/",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4657,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-spacenews-com-a84245b26b",
+      "publisherId": "publisher-spacenews-com-b996110ca2",
+      "name": "SpaceNews",
+      "url": "https://spacenews.com/feed/",
+      "checkedAt": "2026-11-01T05:48:51.741Z",
+      "ok": true,
+      "status": 200,
+      "items": 14,
+      "datedItems": 14,
+      "latest": "2026-10-30T18:54:34.000Z",
+      "samples": [
+        {
+          "headline": "ESI supplying solar array components to missile defense programs",
+          "url": "https://spacenews.com/esi-supplying-solar-array-components-to-missile-defense-programs/",
+          "publishedAt": "2026-10-30T18:54:34.000Z"
+        },
+        {
+          "headline": "Advice for optimizing the space industry with Laura Crabtree",
+          "url": "https://spacenews.com/advice-for-optimizing-the-space-industry-with-laura-crabtree/",
+          "publishedAt": "2026-10-29T15:01:09.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a77d28caf38e1cbd",
+    "publisherId": "publisher-world-8756f6946decc88ba1bd",
+    "name": "Government Technology State & Local Articles - e.Republic",
+    "url": "https://www.govtech.com/index.rss",
+    "website": "https://www.govtech.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4666,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-a77d28caf38e1cbd",
+      "publisherId": "publisher-world-8756f6946decc88ba1bd",
+      "name": "Government Technology State & Local Articles - e.Republic",
+      "url": "https://www.govtech.com/index.rss",
+      "checkedAt": "2026-11-01T05:48:51.851Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T23:22:39.000Z",
+      "samples": [
+        {
+          "headline": "Arriving Next Month, Connecticut’s Mobile ID Has One Catch",
+          "url": "https://www.govtech.com/gov-experience/arriving-next-month-connecticuts-mobile-id-has-one-catch",
+          "publishedAt": "2026-10-30T23:22:39.000Z"
+        },
+        {
+          "headline": "After ETS Breach, Experts Urge Stronger K-12 Cybersecurity",
+          "url": "https://www.govtech.com/education/k-12/after-ets-breach-experts-urge-stronger-k-12-cybersecurity",
+          "publishedAt": "2026-10-30T23:09:26.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-a307a34c8426775f",
+    "publisherId": "publisher-world-d275150a4c0000e6c0d4",
+    "name": "AstroGeo",
+    "url": "https://scilogs.spektrum.de/astrogeo/feed/",
+    "website": "https://scilogs.spektrum.de/astrogeo",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4724,
+    "discoveryCategory": "Podcasts: Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-a307a34c8426775f",
+      "publisherId": "publisher-world-d275150a4c0000e6c0d4",
+      "name": "AstroGeo",
+      "url": "https://scilogs.spektrum.de/astrogeo/feed/",
+      "checkedAt": "2026-11-01T05:48:51.880Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 8,
+      "latest": "2026-10-18T19:50:42.000Z",
+      "samples": [
+        {
+          "headline": "AstroGeo Podcast: Extragalaktische Nebel &#8211; ein Universum voller Welteninseln?",
+          "url": "https://scilogs.spektrum.de/astrogeo/astrogeo-podcast-extragalaktische-nebel-ein-universum-voller-welteninseln/",
+          "publishedAt": "2026-10-18T19:50:42.000Z"
+        },
+        {
+          "headline": "AstroGeo Podcast: Mysteriöser Merkur – der kleinste Planet wirft große Fragen auf",
+          "url": "https://scilogs.spektrum.de/astrogeo/astrogeo-podcast-mysterioeser-merkur-der-kleinste-planet-wirft-grosse-fragen-auf/",
+          "publishedAt": "2026-10-04T04:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-17f6508fbd755236",
+    "publisherId": "publisher-world-a1d7e3aac71d670cde86",
+    "name": "Domů",
+    "url": "https://www.ig.cas.cz/feed/",
+    "website": "https://www.ig.cas.cz/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Czechia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 4830,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-17f6508fbd755236",
+      "publisherId": "publisher-world-a1d7e3aac71d670cde86",
+      "name": "Domů",
+      "url": "https://www.ig.cas.cz/feed/",
+      "checkedAt": "2026-11-01T05:48:52.170Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T11:46:27.000Z",
+      "samples": [
+        {
+          "headline": "Zahájení výstavy 4. 11. &#8211; Viktor Kolář: Obležené město – Ostravské periferie",
+          "url": "https://www.ig.cas.cz/zahajeni-vystavy-4-11-viktor-kolar-oblezene-mesto-ostravske-periferie-na-pocatku-60-let/",
+          "publishedAt": "2026-10-29T11:46:27.000Z"
+        },
+        {
+          "headline": "Zemětřesení na Tachovsku, M 3,4",
+          "url": "https://www.ig.cas.cz/zemetreseni-na-tachovsku-m-34/",
+          "publishedAt": "2026-10-23T08:40:29.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-82330b0a59ca",
+    "publisherId": "publisher-linternaute-com",
+    "name": "High-tech : Derniers contenus",
+    "url": "https://www.linternaute.com/hightech/rss/",
+    "website": "https://www.linternaute.com/hightech/",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 5152,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-82330b0a59ca",
+      "publisherId": "publisher-linternaute-com",
+      "name": "High-tech : Derniers contenus",
+      "url": "https://www.linternaute.com/hightech/rss/",
+      "checkedAt": "2026-11-01T05:48:52.246Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T18:04:07.000Z",
+      "samples": [
+        {
+          "headline": "Black Friday iPhone 2026 : déjà -400 voire -600 euros ! Suivez",
+          "url": "https://www.linternaute.com/hightech/guide-high-tech/1751307-black-friday-iphone-2026-les-premieres-promos-sont-arrivees-les-vrais-prix-a-surveiller-sur-l-iphone-18-iphone-17-iphone-16/",
+          "publishedAt": "2026-10-31T18:04:07.000Z"
+        },
+        {
+          "headline": "Black Friday 2026 : les commerçants se fichent de la date officielle,",
+          "url": "https://www.linternaute.com/hightech/guide-high-tech/1414746-black-friday-2026-date-officielle-revelee-participants-et-promotions-a-venir/",
+          "publishedAt": "2026-10-31T16:11:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d46ecbecdc229131",
+    "publisherId": "publisher-world-f9155b671af5eb69c7ec",
+    "name": "FDA News: Approvals, Adcomms, Complete Response Letters and Guidances",
+    "url": "https://www.biospace.com/FDA.rss",
+    "website": "https://www.biospace.com/fda",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 5710,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-d46ecbecdc229131",
+      "publisherId": "publisher-world-f9155b671af5eb69c7ec",
+      "name": "FDA News: Approvals, Adcomms, Complete Response Letters and Guidances",
+      "url": "https://www.biospace.com/FDA.rss",
+      "checkedAt": "2026-11-01T05:48:52.292Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T11:17:00.000Z",
+      "samples": [
+        {
+          "headline": "HHS clears compounding pharmacies to manufacture 6 unapproved peptides",
+          "url": "https://www.biospace.com/drug-delivery/hhs-clears-compounding-pharmacies-to-manufacture-6-unapproved-peptides",
+          "publishedAt": "2026-10-29T11:17:00.000Z"
+        },
+        {
+          "headline": "New FDA draft guidance doubles down on expediting approvals of personalized gene",
+          "url": "https://www.biospace.com/fda/new-fda-draft-guidance-doubles-down-on-expediting-approvals-of-personalized-gene-therapies",
+          "publishedAt": "2026-10-28T14:33:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-d201ee9e1f803bc7",
+    "publisherId": "publisher-world-b9295d54b39258c264c0",
+    "name": "Computing",
+    "url": "https://www.computing.es/feed/",
+    "website": "https://www.computing.es/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Spain",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 138973,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-d201ee9e1f803bc7",
+      "publisherId": "publisher-world-b9295d54b39258c264c0",
+      "name": "Computing",
+      "url": "https://www.computing.es/feed/",
+      "checkedAt": "2026-11-01T05:48:31.178Z",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "datedItems": 12,
+      "latest": "2026-10-30T13:33:48.000Z",
+      "samples": [
+        {
+          "headline": "Oracle consagra la «libertad de elección» y el adiós al vendor lock-in",
+          "url": "https://www.computing.es/mercado-ti/oracle-consagra-la-libertad-de-eleccion-y-el-adios-al-vendor-lock-in-como-pilares-de-su-despliegue-de-ia-y-nube/",
+          "publishedAt": "2026-10-30T13:33:48.000Z"
+        },
+        {
+          "headline": "Solo el 13% de las empresas españolas controla el consumo energético asociado",
+          "url": "https://www.computing.es/sostenibilidad/solo-el-13-de-las-empresas-espanolas-controla-el-consumo-energetico-asociado-a-la-ia/",
+          "publishedAt": "2026-10-30T13:05:10.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-1a7ffe90330341e7",
+    "publisherId": "publisher-world-5145453ea2a0e55c5363",
+    "name": "IT-Online",
+    "url": "https://it-online.co.za/feed/",
+    "website": "https://it-online.co.za/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "South Africa",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 144321,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-1a7ffe90330341e7",
+      "publisherId": "publisher-world-5145453ea2a0e55c5363",
+      "name": "IT-Online",
+      "url": "https://it-online.co.za/feed/",
+      "checkedAt": "2026-11-01T05:48:31.186Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T15:32:03.000Z",
+      "samples": [
+        {
+          "headline": "Build the skills to stay relevant in an AI world",
+          "url": "https://it-online.co.za/2026/10/30/build-the-skills-to-stay-relevant-in-an-ai-world/",
+          "publishedAt": "2026-10-30T15:32:03.000Z"
+        },
+        {
+          "headline": "The secret to thriving in the AI workplace",
+          "url": "https://it-online.co.za/2026/10/30/the-secret-to-thriving-in-the-ai-workplace/",
+          "publishedAt": "2026-10-30T15:12:41.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-ef001f46722ed2e3",
+    "publisherId": "publisher-world-0d45763efccd6dfd5044",
+    "name": "GIGAZINE",
+    "url": "https://gigazine.net/news/rss_2.0/",
+    "website": "https://gigazine.net/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Japan",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6354,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-ef001f46722ed2e3",
+      "publisherId": "publisher-world-0d45763efccd6dfd5044",
+      "name": "GIGAZINE",
+      "url": "https://gigazine.net/news/rss_2.0/",
+      "checkedAt": "2026-11-01T05:48:52.293Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-11-01T03:00:00.000Z",
+      "samples": [
+        {
+          "headline": "なぜアメリカにはあんなにたくさん普段使わないモノを収納するための「セルフストレージ施設」があるのか？",
+          "url": "https://gigazine.net/news/20261101&",
+          "publishedAt": "2026-11-01T03:00:00.000Z"
+        },
+        {
+          "headline": "Apple純正マップがNASAやアメリカ軍基地の航空写真をぼかしはじめる",
+          "url": "https://gigazine.net/news/20261101&",
+          "publishedAt": "2026-11-01T02:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8f600f3a7ea7467c",
+    "publisherId": "publisher-world-215cc05e690171202bf8",
+    "name": "Feed Clubic",
+    "url": "https://www.clubic.com/feed/rss",
+    "website": "https://www.clubic.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6446,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-8f600f3a7ea7467c",
+      "publisherId": "publisher-world-215cc05e690171202bf8",
+      "name": "Feed Clubic",
+      "url": "https://www.clubic.com/feed/rss",
+      "checkedAt": "2026-11-01T05:48:52.353Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T16:55:00.000Z",
+      "samples": [
+        {
+          "headline": "Boulanger avance le Black Friday : le Dyson V16 Piston Animal passe",
+          "url": "https://www.clubic.com/bons-plans-636772-boulanger-avance-le-black-friday-le-dyson-v16-piston-animal-passe-a--23.html",
+          "publishedAt": "2026-10-31T16:55:00.000Z"
+        },
+        {
+          "headline": "L'IA de Google donne accès à des centaines de manuels gratuits et",
+          "url": "https://www.clubic.com/actualite-636994-l-ia-de-google-donne-acces-a-des-centaines-de-manuels-gratuits-et-aide-meme-a-les-reviser.html",
+          "publishedAt": "2026-10-31T16:50:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-4c2d75757aee",
+    "publisherId": "publisher-01net-com",
+    "name": "01net.com",
+    "url": "https://www.01net.com/feed/",
+    "website": "https://www.01net.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6522,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-4c2d75757aee",
+      "publisherId": "publisher-01net-com",
+      "name": "01net.com",
+      "url": "https://www.01net.com/feed/",
+      "checkedAt": "2026-11-01T05:48:52.459Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T19:40:55.000Z",
+      "samples": [
+        {
+          "headline": "Galaxy A56 : sans pitié sur les prix, AliExpress brade la version",
+          "url": "https://www.01net.com/bons-plans/galaxy-a56-sans-pitie-sur-les-prix-aliexpress-brade-la-version-256-go-a-57-du-jamais-vu.html",
+          "publishedAt": "2026-10-31T19:40:55.000Z"
+        },
+        {
+          "headline": "Meta Quest 3S : le casque VR se vend à prix incroyable",
+          "url": "https://www.01net.com/bons-plans/meta-quest-3s-le-casque-vr-se-vend-a-prix-incroyable-ce-dimanche-43.html",
+          "publishedAt": "2026-10-31T19:25:42.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-15f814dc65006089",
+    "publisherId": "publisher-world-601105867dcaf9fa98d6",
+    "name": "Indianweb2.com",
+    "url": "https://www.indianweb2.com/feeds/posts/default",
+    "website": "https://www.indianweb2.com/",
+    "topics": [
+      "venture-capital",
+      "gcc-india",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "India",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 156739,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-15f814dc65006089",
+      "publisherId": "publisher-world-601105867dcaf9fa98d6",
+      "name": "Indianweb2.com",
+      "url": "https://www.indianweb2.com/feeds/posts/default",
+      "checkedAt": "2026-11-01T05:48:32.387Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-11-01T05:17:19.096Z",
+      "samples": [
+        {
+          "headline": "India Lands World’s Largest Green Hydrogen Orders as Japan, Germany and Korea",
+          "url": "https://www.indianweb2.com/2026/11/india-lands-worlds-largest-green.html",
+          "publishedAt": "2026-11-01T05:17:19.096Z"
+        },
+        {
+          "headline": "Google’s AI Satellite Just Wrote a Poem From Space. Why That Matters",
+          "url": "https://www.indianweb2.com/2026/11/googles-ai-satellite-just-wrote-poem.html",
+          "publishedAt": "2026-11-01T04:37:06.164Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5358fcc71f8bfd84",
+    "publisherId": "publisher-world-5a40ff9199b3fa9b1098",
+    "name": "GEO - Aktuelle Artikel",
+    "url": "https://www.geo.de/feed/rss/geo/",
+    "website": "https://www.geo.de/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6753,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-5358fcc71f8bfd84",
+      "publisherId": "publisher-world-5a40ff9199b3fa9b1098",
+      "name": "GEO - Aktuelle Artikel",
+      "url": "https://www.geo.de/feed/rss/geo/",
+      "checkedAt": "2026-11-01T05:48:52.541Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-11-01T05:00:11.000Z",
+      "samples": [
+        {
+          "headline": "Vegane Ernährung: Nichts vom Tier auf dem Teller - was bringt das",
+          "url": "https://www.geo.de/wissen/vegane-ernaehrung--nichts-vom-tier-auf-dem-teller---was-bringt-das-fuers-klima--38483616.html",
+          "publishedAt": "2026-11-01T05:00:11.000Z"
+        },
+        {
+          "headline": "Städtereise: Ohne Grachten und Giebelhäuschen: So hip ist Eindhoven",
+          "url": "https://www.geo.de/reisen/staedtereise--ohne-grachten-und-giebelhaeuschen--so-hip-ist-eindhoven-38483590.html",
+          "publishedAt": "2026-11-01T04:48:07.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-33006d12f3ea",
+    "publisherId": "publisher-psypost-org",
+    "name": "PsyPost – Psychology News",
+    "url": "https://www.psypost.org/feed/",
+    "website": "https://www.psypost.org/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6755,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-33006d12f3ea",
+      "publisherId": "publisher-psypost-org",
+      "name": "PsyPost – Psychology News",
+      "url": "https://www.psypost.org/feed/",
+      "checkedAt": "2026-11-01T05:48:52.597Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T22:00:50.000Z",
+      "samples": [
+        {
+          "headline": "Narcissistic parents tend to lean on their children for emotional support, and",
+          "url": "https://www.psypost.org/how-parental-narcissism-links-to-depression-in-adult-children-across-cultures/",
+          "publishedAt": "2026-10-31T22:00:50.000Z"
+        },
+        {
+          "headline": "A policy-focused TikTok improved opinions of Kamala Harris, but trendier campaign clips",
+          "url": "https://www.psypost.org/the-limits-of-viral-politics-how-tiktok-shaped-voter-views-of-kamala-harris/",
+          "publishedAt": "2026-10-31T20:00:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-d65381be0047",
+    "publisherId": "publisher-simpleflying-com",
+    "name": "Simple Flying",
+    "url": "https://simpleflying.com/feed/",
+    "website": "https://simpleflying.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6780,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-d65381be0047",
+      "publisherId": "publisher-simpleflying-com",
+      "name": "Simple Flying",
+      "url": "https://simpleflying.com/feed/",
+      "checkedAt": "2026-11-01T05:48:52.615Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T04:00:17.000Z",
+      "samples": [
+        {
+          "headline": "Fleet Strategy: How Delta Air Lines Became The Only US Carrier Operating",
+          "url": "https://simpleflying.com/delta-air-lines-only-us-carrier-operating-airbus-newest-widebodies/",
+          "publishedAt": "2026-11-01T04:00:17.000Z"
+        },
+        {
+          "headline": "General Electric Built The GE9X So Powerful That It Set A World",
+          "url": "https://simpleflying.com/general-electric-built-the-ge9x-so-powerful-that-it-set-a-world-record-for-jet-engine-thrust/",
+          "publishedAt": "2026-11-01T02:00:27.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-54e27d8c15f1e3ae",
+    "publisherId": "publisher-world-e46aad3dc6ffbb192b7d",
+    "name": "Enerzine",
+    "url": "https://www.enerzine.com/feed",
+    "website": "https://www.enerzine.com",
+    "topics": [
+      "real-estate-infrastructure",
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 157755,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-54e27d8c15f1e3ae",
+      "publisherId": "publisher-world-e46aad3dc6ffbb192b7d",
+      "name": "Enerzine",
+      "url": "https://www.enerzine.com/feed",
+      "checkedAt": "2026-11-01T05:36:17.327Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-11-01T05:10:00.000Z",
+      "samples": [
+        {
+          "headline": "Saviez-vous que le changement climatique aurait mis fin à la prochaine période",
+          "url": "https://www.enerzine.com/saviez-vous-que-le-changement-climatique-aurait-mis-fin-a-la-prochaine-periode-glaciaire/198720-2026-11",
+          "publishedAt": "2026-11-01T05:10:00.000Z"
+        },
+        {
+          "headline": "Toyota estime avoir besoin de 400 000 robots pour son projet d&#8217;usines",
+          "url": "https://www.enerzine.com/toyota-estime-avoir-besoin-de-400-000-robots-pour-son-projet-dusines-automatisees/198709-2026-11",
+          "publishedAt": "2026-11-01T04:10:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-e632fb410569",
+    "publisherId": "publisher-zmescience-com",
+    "name": "ZME Science",
+    "url": "https://www.zmescience.com/feed/",
+    "website": "https://www.zmescience.com/",
+    "topics": [
+      "gcc-india",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Romania",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 6956,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-e632fb410569",
+      "publisherId": "publisher-zmescience-com",
+      "name": "ZME Science",
+      "url": "https://www.zmescience.com/feed/",
+      "checkedAt": "2026-11-01T05:48:52.762Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T15:05:00.000Z",
+      "samples": [
+        {
+          "headline": "The World’s First Laptop Weighed 24 Pounds and Had a Five-Inch Screen,",
+          "url": "https://www.zmescience.com/science/news-science/the-worlds-first-laptop-story2/",
+          "publishedAt": "2026-10-31T15:05:00.000Z"
+        },
+        {
+          "headline": "Did Humans Accidentally Prevent the Next Ice Age? A New Study Makes",
+          "url": "https://www.zmescience.com/ecology/climate/did-humans-accidentally-prevent-the-next-ice-age-a-new-study-makes-the-case/",
+          "publishedAt": "2026-10-30T19:52:44.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-maketecheasier-com-cc10a5451d",
+    "publisherId": "publisher-maketecheasier-com-3c2bda05b3",
+    "name": "Make Tech Easier",
+    "url": "https://maketecheasier.com/feed/",
+    "website": "https://maketecheasier.com/homepage/",
+    "topics": [
+      "energy-commodities",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Singapore",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 11244,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-maketecheasier-com-cc10a5451d",
+      "publisherId": "publisher-maketecheasier-com-3c2bda05b3",
+      "name": "Make Tech Easier",
+      "url": "https://maketecheasier.com/feed/",
+      "checkedAt": "2026-11-01T05:36:17.589Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T22:32:38.000Z",
+      "samples": [
+        {
+          "headline": "From the cockpit of an F-22, a pilot acted as an airborne",
+          "url": "https://maketecheasier.com/f-22-fury-drone-control/",
+          "publishedAt": "2026-10-31T22:32:38.000Z"
+        },
+        {
+          "headline": "In 2021, Boeing’s MQ-25 drone passed 325 pounds of fuel to a",
+          "url": "https://maketecheasier.com/mq-25-first-unmanned-aerial-refueling/",
+          "publishedAt": "2026-10-31T12:00:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-6976f3d304ca",
+    "publisherId": "publisher-pcgamesn-com",
+    "name": "PCGamesN",
+    "url": "https://www.pcgamesn.com/mainrss.xml",
+    "website": "https://www.pcgamesn.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7095,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-6976f3d304ca",
+      "publisherId": "publisher-pcgamesn-com",
+      "name": "PCGamesN",
+      "url": "https://www.pcgamesn.com/mainrss.xml",
+      "checkedAt": "2026-11-01T05:48:53.195Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T18:39:46.000Z",
+      "samples": [
+        {
+          "headline": "Take a closer look at Warframe&#039;s Tau star chart and frame 67,",
+          "url": "https://www.pcgamesn.com/warframe/devstream-198-tau-brysko-abilities",
+          "publishedAt": "2026-10-31T18:39:46.000Z"
+        },
+        {
+          "headline": "Ark Survival Ascended&#039;s most intimidating apex dinosaur is about to reclaim its",
+          "url": "https://www.pcgamesn.com/ark-survival-ascended/giganotosaurus-tlc-release-date",
+          "publishedAt": "2026-10-31T16:38:03.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-5bb23c9d8cde4519",
+    "publisherId": "publisher-world-13754767ed20dde2f7b7",
+    "name": "digital times",
+    "url": "https://times.lv/feed/",
+    "website": "https://times.lv/",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Latvia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 165137,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-5bb23c9d8cde4519",
+      "publisherId": "publisher-world-13754767ed20dde2f7b7",
+      "name": "digital times",
+      "url": "https://times.lv/feed/",
+      "checkedAt": "2026-11-01T05:36:17.666Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T10:05:23.000Z",
+      "samples": [
+        {
+          "headline": "Субботний юмор",
+          "url": "https://times.lv/2026/10/31/subbotniy-yumor-2/",
+          "publishedAt": "2026-10-31T10:05:23.000Z"
+        },
+        {
+          "headline": "Суровая китайская капча",
+          "url": "https://times.lv/2026/10/31/surovaya-kitayskaya-kapcha/",
+          "publishedAt": "2026-10-31T09:34:59.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-4b7aff3f3a65f3e3",
+    "publisherId": "publisher-world-3b6317a269cf9d135326",
+    "name": "Virtuelles Datenschutzbüro",
+    "url": "https://www.datenschutz.de/feed/",
+    "website": "https://www.datenschutz.de",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7148,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-4b7aff3f3a65f3e3",
+      "publisherId": "publisher-world-3b6317a269cf9d135326",
+      "name": "Virtuelles Datenschutzbüro",
+      "url": "https://www.datenschutz.de/feed/",
+      "checkedAt": "2026-11-01T05:48:53.342Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-28T08:06:57.000Z",
+      "samples": [
+        {
+          "headline": "&#8222;Datenschutz ist Grundpfeiler der Demokratie&#8220; &#8211; Tino Melzer zu Gast beim Foyergespräch",
+          "url": "https://www.datenschutz.de/datenschutz-ist-grundpfeiler-der-demokratie-tino-melzer-zu-gast-beim-foyergespraech-des-idz-im-theater-weimar/",
+          "publishedAt": "2026-10-28T08:06:57.000Z"
+        },
+        {
+          "headline": "Höchststand bei Datenschutzvorfällen: 40 Prozent mehr Meldungen",
+          "url": "https://www.datenschutz.de/hoechststand-bei-datenschutzvorfaellen-40-prozent-mehr-meldungen/",
+          "publishedAt": "2026-10-22T10:32:55.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6b1535146d6679dc",
+    "publisherId": "publisher-world-c8039a712a8afe0df1a7",
+    "name": "Chula Digital Collections",
+    "url": "https://digital.car.chula.ac.th/recent.rss",
+    "website": "https://digital.car.chula.ac.th",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "Thailand",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7255,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-6b1535146d6679dc",
+      "publisherId": "publisher-world-c8039a712a8afe0df1a7",
+      "name": "Chula Digital Collections",
+      "url": "https://digital.car.chula.ac.th/recent.rss",
+      "checkedAt": "2026-11-01T05:48:53.356Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T06:12:33.000Z",
+      "samples": [
+        {
+          "headline": "The Effects of an E-Learning Program on Knowledge, Beliefs, and Decision-Making Regarding",
+          "url": "https://digital.car.chula.ac.th/jhr/vol40/iss1/48",
+          "publishedAt": "2026-10-31T06:12:33.000Z"
+        },
+        {
+          "headline": "Product development & Innovation",
+          "url": "https://digital.car.chula.ac.th/halalinsight/vol2022/iss63/15",
+          "publishedAt": "2026-10-30T08:00:36.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-daf736d3811a3c6c",
+    "publisherId": "publisher-world-ec5fca648d669e5b4d0c",
+    "name": "TU Dortmund - News",
+    "url": "https://www.tu-dortmund.de/meldungen.xml",
+    "website": "https://www.tu-dortmund.de/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7298,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-daf736d3811a3c6c",
+      "publisherId": "publisher-world-ec5fca648d669e5b4d0c",
+      "name": "TU Dortmund - News",
+      "url": "https://www.tu-dortmund.de/meldungen.xml",
+      "checkedAt": "2026-11-01T05:48:53.539Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-29T14:35:21.000Z",
+      "samples": [
+        {
+          "headline": "Ruhr-Universität Bochum und TU Dortmund feiern Erfolg in der Exzellenzstrategie",
+          "url": "https://www.tu-dortmund.de/nachrichtendetail/ruhr-universitaet-bochum-und-tu-dortmund-feiern-erfolg-in-der-exzellenzstrategie-67486/",
+          "publishedAt": "2026-10-02T14:00:00.000Z"
+        },
+        {
+          "headline": "TU Dortmund startet studium+ für Bachelorstudierende",
+          "url": "https://www.tu-dortmund.de/nachrichtendetail/tu-dortmund-startet-studium-fuer-bachelorstudierende-68628/",
+          "publishedAt": "2026-10-29T14:35:21.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-466751e5d54d9f17",
+    "publisherId": "publisher-world-764a2694e2a549df3d7a",
+    "name": "Cnews.cz - články",
+    "url": "https://www.cnews.cz/rss/clanky/",
+    "website": "https://www.cnews.cz/clanky/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Czechia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 170821,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-466751e5d54d9f17",
+      "publisherId": "publisher-world-764a2694e2a549df3d7a",
+      "name": "Cnews.cz - články",
+      "url": "https://www.cnews.cz/rss/clanky/",
+      "checkedAt": "2026-11-01T05:48:32.442Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T12:30:12.000Z",
+      "samples": [
+        {
+          "headline": "Kultovní Need for Speed Underground 2 ožívá v prohlížeči. Závodit můžete zdarma",
+          "url": "https://www.cnews.cz/clanky/kultovni-need-for-speed-underground-2-oziva-v-prohlizeci-zavodit-muzete-zdarma-a-s-prateli/",
+          "publishedAt": "2026-10-31T12:30:12.000Z"
+        },
+        {
+          "headline": "Tahle SMS vypadá neškodně, přesto vám zablokuje telefon. Starší Androidy může proměnit",
+          "url": "https://www.cnews.cz/clanky/tahle-sms-vypada-neskodne-presto-vam-zablokuje-telefon-starsi-androidy-muze-promenit-i-v-tezitko/",
+          "publishedAt": "2026-10-30T14:51:04.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e99b5708cf1cfa6b",
+    "publisherId": "publisher-world-3857c3290a0407dd73e2",
+    "name": "Tech Advisor",
+    "url": "https://www.techadvisor.com/feed",
+    "website": "https://www.techadvisor.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "France",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7367,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-e99b5708cf1cfa6b",
+      "publisherId": "publisher-world-3857c3290a0407dd73e2",
+      "name": "Tech Advisor",
+      "url": "https://www.techadvisor.com/feed",
+      "checkedAt": "2026-11-01T05:48:53.860Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T12:00:20.000Z",
+      "samples": [
+        {
+          "headline": "Samsung Galaxy S26 FE gets first £200 price cut on Amazon UK",
+          "url": "https://www.techadvisor.com/article/3273633/samsung-galaxy-s26-fe-amazon-deal-with-29-off.html",
+          "publishedAt": "2026-10-31T12:00:20.000Z"
+        },
+        {
+          "headline": "Samsung confirms these Galaxy phones will get Android 17 this year",
+          "url": "https://www.techadvisor.com/article/3271581/samsung-confirms-these-galaxy-phones-will-get-android-17-this-year.html",
+          "publishedAt": "2026-10-31T11:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-dd3ea722a07fbcaf",
+    "publisherId": "publisher-world-3e6a2584117307c320ab",
+    "name": "TweakTown Reviews, Articles, Guides, and Gaming",
+    "url": "https://www.tweaktown.com/feeds/reviews.xml",
+    "website": "https://www.tweaktown.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Australia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7433,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-dd3ea722a07fbcaf",
+      "publisherId": "publisher-world-3e6a2584117307c320ab",
+      "name": "TweakTown Reviews, Articles, Guides, and Gaming",
+      "url": "https://www.tweaktown.com/feeds/reviews.xml",
+      "checkedAt": "2026-11-01T05:48:53.976Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T15:55:02.000Z",
+      "samples": [
+        {
+          "headline": "My PC missed Microsoft's new Secure Boot certificates, and Windows Update wasn't",
+          "url": "https://www.tweaktown.com/rss/click/guides/11653/?c=reviews",
+          "publishedAt": "2026-10-31T15:55:02.000Z"
+        },
+        {
+          "headline": "Acer Predator Nitro 16S AI Gaming Laptop Review - Built for PC",
+          "url": "https://www.tweaktown.com/rss/click/reviews/11662/?c=reviews",
+          "publishedAt": "2026-10-30T14:50:12.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-604dde2a1561",
+    "publisherId": "publisher-3dnews-ru",
+    "name": "3DNews - все новости сайта",
+    "url": "https://3dnews.ru/news/rss/",
+    "website": "https://3dnews.ru/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Russia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7456,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-604dde2a1561",
+      "publisherId": "publisher-3dnews-ru",
+      "name": "3DNews - все новости сайта",
+      "url": "https://3dnews.ru/news/rss/",
+      "checkedAt": "2026-11-01T05:48:54.028Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T21:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Binance закрыла 90 % дыры после кражи $6,3 млрд — вывод средств",
+          "url": "https://3dnews.ru/1150712",
+          "publishedAt": "2026-10-31T18:28:00.000Z"
+        },
+        {
+          "headline": "Рынок ПК уже не спасти: Intel перебрасывает мощности с обычных процессоров на",
+          "url": "https://3dnews.ru/1150709",
+          "publishedAt": "2026-10-31T16:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-8ec04f3cece942a1",
+    "publisherId": "publisher-world-6daad2243757091f9617",
+    "name": "Computer Bild - COMPUTER BILD",
+    "url": "https://www.computerbild.de/rss/35011529.xml",
+    "website": "https://www.computerbild.de/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7556,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-8ec04f3cece942a1",
+      "publisherId": "publisher-world-6daad2243757091f9617",
+      "name": "Computer Bild - COMPUTER BILD",
+      "url": "https://www.computerbild.de/rss/35011529.xml",
+      "checkedAt": "2026-11-01T05:48:54.073Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-31T19:15:00.000Z",
+      "samples": [
+        {
+          "headline": "HP Googlebook 14 im Test: Schlank, schnell und erstaunlich ausdauernd",
+          "url": "https://www.computerbild.de/artikel/Tests-Notebooks-HP-Googlebook-14-Test-Erfahrungen-42372575.html",
+          "publishedAt": "2026-10-31T19:15:00.000Z"
+        },
+        {
+          "headline": "Heißer Deal: Sehr beliebter Tefal-Optigrill jetzt für satte 99 Euro",
+          "url": "https://www.computerbild.de/artikel/Kueche-Deals-kontaktgrill-tefal-gc705d-optigrill-media-markt-angebot-42370649.html",
+          "publishedAt": "2026-10-31T16:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-79acdc31e3df3ba8",
+    "publisherId": "publisher-world-ce3a9e7f6565928f8ab7",
+    "name": "Universitas Gadjah Mada",
+    "url": "https://ugm.ac.id/id/feed/",
+    "website": "https://ugm.ac.id/id/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Indonesia",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 7773,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-79acdc31e3df3ba8",
+      "publisherId": "publisher-world-ce3a9e7f6565928f8ab7",
+      "name": "Universitas Gadjah Mada",
+      "url": "https://ugm.ac.id/id/feed/",
+      "checkedAt": "2026-11-01T05:48:54.364Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-31T12:07:32.000Z",
+      "samples": [
+        {
+          "headline": "Lepas Kontingen PIMNAS ke-39, Rektor UGM Dorong Mahasiswa Berpikir Kritis",
+          "url": "https://ugm.ac.id/id/berita/lepas-kontingen-pimnas-ke-39-rektor-ugm-dorong-mahasiswa-berpikir-kritis/",
+          "publishedAt": "2026-10-31T12:07:32.000Z"
+        },
+        {
+          "headline": "Cukai MBDK Kembali Ditunda, Pakar UGM Soroti Perilaku Konsumsi dan Dampak Bagi",
+          "url": "https://ugm.ac.id/id/berita/99127-2/",
+          "publishedAt": "2026-10-30T01:12:06.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-6a04c7629081",
+    "publisherId": "publisher-reseller-co-nz",
+    "name": "Semperis ‘doubling down’ on select A/NZ partners | Reseller News",
+    "url": "https://www.reseller.co.nz/feed/",
+    "website": "https://www.reseller.co.nz",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "New Zealand",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 183700,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-6a04c7629081",
+      "publisherId": "publisher-reseller-co-nz",
+      "name": "Semperis ‘doubling down’ on select A/NZ partners | Reseller News",
+      "url": "https://www.reseller.co.nz/feed/",
+      "checkedAt": "2026-11-01T05:48:32.442Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T03:59:12.000Z",
+      "samples": [
+        {
+          "headline": "Manage My Health inquiry exposes breach response and vendor accountability gaps",
+          "url": "https://www.reseller.co.nz/article/4242552/manage-my-health-inquiry-exposes-breach-response-and-vendor-accountability-gaps.html",
+          "publishedAt": "2026-10-30T03:59:12.000Z"
+        },
+        {
+          "headline": "In Pictures: Celebrating the winners of the Reseller News Innovation Awards 2026",
+          "url": "https://www.reseller.co.nz/article/4241500/in-pictures-celebrating-the-winners-of-the-reseller-news-innovation-awards-2026.html",
+          "publishedAt": "2026-10-30T00:55:50.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-5000-016ea9c92474",
+    "publisherId": "publisher-postonline-co-uk",
+    "name": "Technology - postonline.co.uk",
+    "url": "https://www.postonline.co.uk/feeds/rss/category/technology",
+    "website": "https://www.postonline.co.uk/feeds/rss/category/technology",
+    "topics": [
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 189342,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-5000-016ea9c92474",
+      "publisherId": "publisher-postonline-co-uk",
+      "name": "Technology - postonline.co.uk",
+      "url": "https://www.postonline.co.uk/feeds/rss/category/technology",
+      "checkedAt": "2026-11-01T05:36:18.752Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T09:27:52.000Z",
+      "samples": [
+        {
+          "headline": "Amazon on how insurers can get out of pilot purgatory",
+          "url": "https://www.postonline.co.uk/news/7961353/amazon-on-how-insurers-can-get-out-of-pilot-purgatory",
+          "publishedAt": "2026-10-30T09:27:52.000Z"
+        },
+        {
+          "headline": "Tokio Marine HCCI launches humanoid robot coverage",
+          "url": "https://www.postonline.co.uk/news/7961350/tokio-marine-launches-humanoid-robot-coverage",
+          "publishedAt": "2026-10-29T12:01:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-bb2a30024be46263",
+    "publisherId": "publisher-world-41c642d9d9c48fcc90a1",
+    "name": "Earth.com",
+    "url": "https://www.earth.com/rss/",
+    "website": "https://www.earth.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8256,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-bb2a30024be46263",
+      "publisherId": "publisher-world-41c642d9d9c48fcc90a1",
+      "name": "Earth.com",
+      "url": "https://www.earth.com/rss/",
+      "checkedAt": "2026-11-01T05:48:54.437Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-11-01T04:12:00.000Z",
+      "samples": [
+        {
+          "headline": "Perseverance was only meant to drive 12 miles on Mars but it",
+          "url": "https://www.earth.com/space/perseverance-distance-record/",
+          "publishedAt": "2026-11-01T04:12:00.000Z"
+        },
+        {
+          "headline": "An incredibly simple math error involving standard and metric units doomed a",
+          "url": "https://www.earth.com/space/an-incredibly-simple-math-error-involving-standard-and-metric-units-doomed-a-nasa-spacecraft-by-sending-it-just-35-miles-above-the-martian-surface/",
+          "publishedAt": "2026-10-31T22:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-678ed095150af8f8",
+    "publisherId": "publisher-world-29a583f1934f9fb9236b",
+    "name": "CyberScoop",
+    "url": "https://cyberscoop.com/feed/",
+    "website": "https://cyberscoop.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8383,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-678ed095150af8f8",
+      "publisherId": "publisher-world-29a583f1934f9fb9236b",
+      "name": "CyberScoop",
+      "url": "https://cyberscoop.com/feed/",
+      "checkedAt": "2026-11-01T05:48:54.469Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T21:30:00.000Z",
+      "samples": [
+        {
+          "headline": "China-backed threat group used agentic AI pentesting tool to compromise 140 sensitive",
+          "url": "https://cyberscoop.com/china-vapor-panda-agentic-ai-artex-campaign-crowdstrike/",
+          "publishedAt": "2026-10-30T21:30:00.000Z"
+        },
+        {
+          "headline": "Apple notifications alert victims in 99 countries about mercenary spyware infections",
+          "url": "https://cyberscoop.com/apple-spyware-notifications-pall-mall-process/",
+          "publishedAt": "2026-10-30T17:07:05.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-6e2c0a7df4d2cd5f",
+    "publisherId": "publisher-world-814a12857baf99adf6e2",
+    "name": "Sound On Sound Latest news",
+    "url": "https://www.soundonsound.com/latest_news.xml",
+    "website": "https://www.soundonsound.com/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8470,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-6e2c0a7df4d2cd5f",
+      "publisherId": "publisher-world-814a12857baf99adf6e2",
+      "name": "Sound On Sound Latest news",
+      "url": "https://www.soundonsound.com/latest_news.xml",
+      "checkedAt": "2026-11-01T05:48:54.494Z",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "datedItems": 30,
+      "latest": "2026-10-31T07:30:00.000Z",
+      "samples": [
+        {
+          "headline": "SOS Awards: Voting Open!",
+          "url": "https://www.soundonsound.com/news/sos-awards-voting-open-0",
+          "publishedAt": "2026-10-19T14:36:00.000Z"
+        },
+        {
+          "headline": "Audioscenic: Binaural technology update",
+          "url": "https://www.soundonsound.com/news/audioscenic-binaural-technology-update",
+          "publishedAt": "2026-10-31T07:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-2c852be37a74c650",
+    "publisherId": "publisher-world-76c4ffa283d321e1ca16",
+    "name": "GOOD",
+    "url": "https://www.good.is/feed/",
+    "website": "https://www.good.is/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8473,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-2c852be37a74c650",
+      "publisherId": "publisher-world-76c4ffa283d321e1ca16",
+      "name": "GOOD",
+      "url": "https://www.good.is/feed/",
+      "checkedAt": "2026-11-01T05:48:54.525Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T17:40:23.000Z",
+      "samples": [
+        {
+          "headline": "Ghost stories don’t just scare us – they remind us of historical",
+          "url": "https://www.good.is/ghost-stories-historical-injustices/",
+          "publishedAt": "2026-10-30T17:40:23.000Z"
+        },
+        {
+          "headline": "A scuff on your bag, a dent in your mug – and",
+          "url": "https://www.good.is/desire-for-perfect-products/",
+          "publishedAt": "2026-10-29T20:58:09.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-hothardware-com-3483cd52d9",
+    "publisherId": "publisher-hothardware-com-a73a2aace3",
+    "name": "HotHardware.com News Rss Feed",
+    "url": "https://hothardware.com/rss/news",
+    "website": "https://hothardware.com/rss/news",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8709,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-hothardware-com-3483cd52d9",
+      "publisherId": "publisher-hothardware-com-a73a2aace3",
+      "name": "HotHardware.com News Rss Feed",
+      "url": "https://hothardware.com/rss/news",
+      "checkedAt": "2026-11-01T05:48:54.526Z",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "datedItems": 25,
+      "latest": "2026-10-31T18:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Microsoft's DirectX Raytracing Trick Could Slash VRAM Use By Up To 90%",
+          "url": "https://hothardware.com/news/microsoft-dxr-clas-ptlas-indrect-rtas",
+          "publishedAt": "2026-10-31T18:30:00.000Z"
+        },
+        {
+          "headline": "Microsoft Just Gave Edge A 33% Speed Boost, Contributes Tech To Chromium",
+          "url": "https://hothardware.com/news/microsoft-just-gave-edge-a-33-speed-boost-contributes-tech-to-chromium-source",
+          "publishedAt": "2026-10-31T17:40:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-07b6849f62d6d951",
+    "publisherId": "publisher-world-6ae80d6cd8a6f29f0ea8",
+    "name": "Tech.co",
+    "url": "https://tech.co/feed",
+    "website": "https://tech.co/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8740,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-07b6849f62d6d951",
+      "publisherId": "publisher-world-6ae80d6cd8a6f29f0ea8",
+      "name": "Tech.co",
+      "url": "https://tech.co/feed",
+      "checkedAt": "2026-11-01T05:48:54.583Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T13:15:22.000Z",
+      "samples": [
+        {
+          "headline": "US Voters Are Opposed to Superintelligent AI",
+          "url": "https://tech.co/news/us-voters-are-opposed-to-superintelligent-ai",
+          "publishedAt": "2026-10-30T13:15:22.000Z"
+        },
+        {
+          "headline": "GoDaddy Pricing 2026: Website Builder &#038; Hosting Costs",
+          "url": "https://tech.co/website-builders/godaddy-pricing",
+          "publishedAt": "2026-10-29T11:49:38.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-54e599f98f49",
+    "publisherId": "publisher-tubitak-gov-tr",
+    "name": "TÜBİTAK Academic Journals",
+    "url": "https://journals.tubitak.gov.tr/recent.rss",
+    "website": "https://journals.tubitak.gov.tr",
+    "topics": [
+      "energy-commodities",
+      "technology",
+      "markets-macro"
+    ],
+    "middleEast": true,
+    "country": "Türkiye",
+    "selectionBasis": "identified Middle East publication; incoming items filtered by topic",
+    "majesticRank": 8747,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-54e599f98f49",
+      "publisherId": "publisher-tubitak-gov-tr",
+      "name": "TÜBİTAK Academic Journals",
+      "url": "https://journals.tubitak.gov.tr/recent.rss",
+      "checkedAt": "2026-11-01T05:48:32.617Z",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-21T14:03:14.000Z",
+      "samples": [
+        {
+          "headline": "Retraction notice to “Characterization of TFIIE-regulated genes by transcriptome analysis” [Turkish Journal",
+          "url": "https://journals.tubitak.gov.tr/biology/vol50/iss5/13",
+          "publishedAt": "2026-10-21T14:03:14.000Z"
+        },
+        {
+          "headline": "PGCC-derived daughter cells are associated with aggressive phenotypes in gastric cancer​",
+          "url": "https://journals.tubitak.gov.tr/biology/vol50/iss5/12",
+          "publishedAt": "2026-10-21T14:03:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-e7b766cc7783acad",
+    "publisherId": "publisher-world-5db9a3b77f1704e57b28",
+    "name": "Revista del Hospital Psiquiátrico de La Habana",
+    "url": "https://revhph.sld.cu/index.php/hph/gateway/plugin/WebFeedGatewayPlugin/atom",
+    "website": "https://revhph.sld.cu/index.php/hph",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Cuba",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8764,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-e7b766cc7783acad",
+      "publisherId": "publisher-world-5db9a3b77f1704e57b28",
+      "name": "Revista del Hospital Psiquiátrico de La Habana",
+      "url": "https://revhph.sld.cu/index.php/hph/gateway/plugin/WebFeedGatewayPlugin/atom",
+      "checkedAt": "2026-11-01T05:48:54.691Z",
+      "ok": true,
+      "status": 200,
+      "items": 40,
+      "datedItems": 14,
+      "latest": "2026-10-30T00:00:00.000Z",
+      "samples": [
+        {
+          "headline": "La satisfacción por compasión como mecanismo de resiliencia entre los bomberos voluntarios",
+          "url": "https://revhph.sld.cu/index.php/hph/article/view/1077",
+          "publishedAt": "2026-08-10T00:00:00.000Z"
+        },
+        {
+          "headline": "Relaciones afectivas con chatbots de inteligencia artificial y bienestar psicológico en hombres",
+          "url": "https://revhph.sld.cu/index.php/hph/article/view/1089",
+          "publishedAt": "2026-09-14T00:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-226bb52bc6843942",
+    "publisherId": "publisher-world-db59f7c375e26118efb1",
+    "name": "Chemistry World - News",
+    "url": "https://www.chemistryworld.com/409.rss",
+    "website": "https://www.chemistryworld.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United Kingdom",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 8771,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-226bb52bc6843942",
+      "publisherId": "publisher-world-db59f7c375e26118efb1",
+      "name": "Chemistry World - News",
+      "url": "https://www.chemistryworld.com/409.rss",
+      "checkedAt": "2026-11-01T05:48:54.717Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T09:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Resumption of basic chemistry research in Gaza put on indefinite hold following",
+          "url": "https://www.chemistryworld.com/news/resumption-of-basic-chemistry-research-in-gaza-put-on-indefinite-hold-following-israeli-airstrikes/4024427.article",
+          "publishedAt": "2026-10-30T09:30:00.000Z"
+        },
+        {
+          "headline": "Serbia’s academics hope for better future after student-led movement wins election",
+          "url": "https://www.chemistryworld.com/news/serbias-academics-hope-for-better-future-after-student-led-movement-wins-election/4024434.article",
+          "publishedAt": "2026-10-29T14:30:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-expand-2d0397a6eee8",
+    "publisherId": "publisher-spacedaily-com",
+    "name": "Space News From SpaceDaily.Com",
+    "url": "https://spacedaily.com/feed/",
+    "website": "https://spacedaily.com",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Singapore",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 9283,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-expand-2d0397a6eee8",
+      "publisherId": "publisher-spacedaily-com",
+      "name": "Space News From SpaceDaily.Com",
+      "url": "https://spacedaily.com/feed/",
+      "checkedAt": "2026-11-01T05:48:54.817Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-27T16:59:00.000Z",
+      "samples": [
+        {
+          "headline": "A small star is eating a brown dwarf so slowly that the",
+          "url": "https://spacedaily.com/a-small-star-is-eating-a-brown-dwarf-so-slowly-that-the-meal-could-last-billions-of-years-and-the-two-orbit-each-other-every-87-minutes-inside-a-space-that-would-fit-within-the-sun/",
+          "publishedAt": "2026-10-27T16:59:00.000Z"
+        },
+        {
+          "headline": "The coastwide Atlantic sturgeon abundance index has risen steadily since 2013, while",
+          "url": "https://spacedaily.com/atlantic-sturgeon-coastwide-index-hudson-juveniles/",
+          "publishedAt": "2026-10-21T17:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-baed48340cb7c075",
+    "publisherId": "publisher-world-3a33d143d80c3ea53084",
+    "name": "News: HHU - Heinrich-Heine-Universität Düsseldorf",
+    "url": "https://www.hhu.de/?type=9818",
+    "website": "https://www.hhu.de/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "Germany",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 9307,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-baed48340cb7c075",
+      "publisherId": "publisher-world-3a33d143d80c3ea53084",
+      "name": "News: HHU - Heinrich-Heine-Universität Düsseldorf",
+      "url": "https://www.hhu.de/?type=9818",
+      "checkedAt": "2026-11-01T05:48:54.818Z",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "datedItems": 5,
+      "latest": "2026-10-30T15:53:45.000Z",
+      "samples": [
+        {
+          "headline": "Krankheitsresistenter Reis für den Einsatz in Ostafrika",
+          "url": "https://www.hhu.de/news-einzelansicht/krankheitsresistenter-reis-fuer-den-einsatz-in-ostafrika",
+          "publishedAt": "2026-10-30T09:00:00.000Z"
+        },
+        {
+          "headline": "Biologin Elena Peeters erhält Förderpreis der Düsseldorfer Jonges 2026",
+          "url": "https://www.hhu.de/news-einzelansicht/biologin-elena-peeters-erhaelt-foerderpreis-der-duesseldorfer-jonges-2026",
+          "publishedAt": "2026-10-30T15:53:45.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-7969d4a7e9d0bae3",
+    "publisherId": "publisher-world-cdb65f5bc14731851035",
+    "name": "National Radio Astronomy Observatory",
+    "url": "https://public.nrao.edu/feed/",
+    "website": "https://public.nrao.edu/",
+    "topics": [
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 9365,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-7969d4a7e9d0bae3",
+      "publisherId": "publisher-world-cdb65f5bc14731851035",
+      "name": "National Radio Astronomy Observatory",
+      "url": "https://public.nrao.edu/feed/",
+      "checkedAt": "2026-11-01T05:48:55.152Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 5,
+      "latest": "2026-09-16T12:19:17.000Z",
+      "samples": [
+        {
+          "headline": "NSF NRAO Helps Lead Radio Astronomy’s New Golden Age",
+          "url": "https://public.nrao.edu/blogs/nsf-nrao-helps-lead-radio-astronomys-new-golden-age/",
+          "publishedAt": "2026-09-16T12:19:17.000Z"
+        },
+        {
+          "headline": "PROVOCA: Building STEM Pathways Through Mentorship",
+          "url": "https://public.nrao.edu/blogs/provoca-building-stem-pathways-through-mentorship/",
+          "publishedAt": "2026-09-08T12:00:00.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "feed-world-cd24d802f8d6cd90",
+    "publisherId": "publisher-world-d39a11b2aae82d8b5d6f",
+    "name": "Archaeology Magazine",
+    "url": "https://archaeology.org/feed/",
+    "website": "https://archaeology.org/",
+    "topics": [
+      "gcc-india",
+      "technology"
+    ],
+    "middleEast": false,
+    "country": "United States",
+    "selectionBasis": "established financial/sector publication or major news outlet",
+    "majesticRank": 9419,
+    "discoveryCategory": "Science & Technology",
+    "currentCheck": {
+      "id": "feed-world-cd24d802f8d6cd90",
+      "publisherId": "publisher-world-d39a11b2aae82d8b5d6f",
+      "name": "Archaeology Magazine",
+      "url": "https://archaeology.org/feed/",
+      "checkedAt": "2026-11-01T05:48:55.337Z",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T19:00:00.000Z",
+      "samples": [
+        {
+          "headline": "Roman Coins Recovered in Hungary",
+          "url": "https://archaeology.org/news/2026/10/30/roman-coins-recovered-in-hungary/",
+          "publishedAt": "2026-10-30T19:00:00.000Z"
+        },
+        {
+          "headline": "Australia Repatriates Ancient Sculptures to China",
+          "url": "https://archaeology.org/news/2026/10/30/australia-repatriates-ancient-sculptures-to-china/",
+          "publishedAt": "2026-10-30T18:30:00.000Z"
+        }
+      ]
+    }
+  }
+]

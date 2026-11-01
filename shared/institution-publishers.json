@@ -92,10 +92,8 @@
     "domain": "kia.gov.kw",
     "website": "https://www.kia.gov.kw/press-room/",
     "query": "Kuwait Investment Authority",
-    "sourceIds": [
-      "institution-kia-gov-kw"
-    ],
-    "reason": "Verified official feed; production check pending"
+    "sourceIds": [],
+    "reason": "Former feed is inactive after current selection/verification; official website remains a reference"
   },
   {
     "name": "QIA — Qatar Investment Authority",

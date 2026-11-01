@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import evidence from "../docs/source-evidence/2026-10-26-toward-fifty-thousand.json";
-import { SOURCES } from "../worker/providers";
+import { ARCHIVE_SOURCES as SOURCES } from './helpers/archive-catalogue';
 
 test("expanded catalogue counts verified publishers and explicitly records whether the 50000 target was met", () => {
   const publishers = new Set(SOURCES.map(source => source.publisherId));

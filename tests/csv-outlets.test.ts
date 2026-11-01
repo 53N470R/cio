@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import evidence from "../docs/source-evidence/2026-10-26-csv-outlets.json";
 import directory from "../shared/middle-east-publishers.json";
-import { SOURCES } from "../worker/providers";
+import { ARCHIVE_SOURCES as SOURCES } from './helpers/archive-catalogue';
 
 test("both CSV inventories are accounted for without claiming the unachieved 50000 target", () => {
   assert.deepEqual(evidence.inputFiles.map(input => input.rows), [373, 871]);

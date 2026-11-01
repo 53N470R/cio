@@ -433,6 +433,7 @@ export function SourcesPage() {
   const { value } = usePreferences();
   const [statusFilter, setStatusFilter] = useState("all");
   const [cursorHistory, setCursorHistory] = useState<string[]>([]);
+  const [showMiddleEast, setShowMiddleEast] = useState(false);
   const summary = useQuery({
     queryKey: ["source-summary"],
     refetchInterval: (query) => ((query.state.data as ReturnType<typeof sourceAvailability> | undefined)?.pendingPublishers ?? 0) > 0 ? 60_000 : 21_600_000,
@@ -502,7 +503,7 @@ export function SourcesPage() {
       <Panel title="Requested investment institutions" eyebrow="OFFICIAL SOURCES & COVERAGE">
         <p>Direct official feeds are identified below. Reference pages are excluded from connected-source totals; coverage links search reporting already collected across the site.</p>
         {institutionPublishers.map((institution) => {
-          const feeds = requestedSources.filter(source => institution.sourceIds.includes(source.id));
+          const feeds = requestedSources.filter(source => (institution.sourceIds as string[]).includes(source.id));
           const connected = feeds.some(source => feedCheckState(source).status === "available");
           const failed = feeds.some(source => feedCheckState(source).status === "failed");
           return <p key={institution.domain}>
@@ -514,9 +515,9 @@ export function SourcesPage() {
       </Panel>
       <Panel title="Requested Middle East outlets" eyebrow={`${middleEastPublishers.length} REQUESTED ENTRIES`}>
         <p>Only configured feeds contribute to source totals. Reference links do not ingest news. News fetching starts daily at 9 am IST, subject to scheduler delays and the free run budget. Unprocessed feeds remain due; local verification does not guarantee production access.</p>
-        <details>
+        <details onToggle={event=>setShowMiddleEast(event.currentTarget.open)}>
           <summary>View all {middleEastPublishers.length} outlets and connection status</summary>
-          {middleEastPublishers.map((publisher) => {
+          {showMiddleEast && middleEastPublishers.map((publisher) => {
             const feeds = requestedSources.filter((source) => (publisher.sourceIds as string[]).includes(source.id));
             const available = feeds.some((source) => feedCheckState(source).status === "available");
             const failed = feeds.some((source) => feedCheckState(source).status === "failed");
@@ -624,12 +625,12 @@ export function SourcesPage() {
           </div>
           <Panel title="Coverage & methodology">
             <div className="prose">
-              <p>Feed-directory metadata includes the InfoBubble public RSS database, with GDELT, Tranco and Majestic attribution, under ODbL-1.0. <a href="/source-directory/index.json" target="_blank" rel="noreferrer">Download the complete directory</a>{" · "}<a href="/source-directory/ATTRIBUTION.txt" target="_blank" rel="noreferrer">Attribution and license scope</a>. Publisher content retains its own rights. New publisher identities are deduplicated by registered domain, name and feed content; separate sites can share an owner.</p>
+              <p>The active list focuses on business, investment and sector coverage. Publisher familiarity varies by market. Feed-directory metadata includes InfoBubble, GDELT, Tranco and Majestic attribution under ODbL-1.0. <a href="/source-directory/index.json" target="_blank" rel="noreferrer">Download the active directory</a>{" · "}<a href="/source-directory/ATTRIBUTION.txt" target="_blank" rel="noreferrer">Attribution and license scope</a>{" · "}<a href="/source-directory/archive-index.json" target="_blank" rel="noreferrer">Inactive discovery archive</a>. Publisher content retains its own rights. New publisher identities are deduplicated by registered domain, name and feed content; separate sites can share an owner.</p>
               <p>
                 All {availability.totalFeeds} configured feed endpoints from{" "}
                 {availability.totalPublishers} publishers
                 are available through the paginated directory. News is served from stored records.
-                News fetching starts daily at 9 am IST. The bounded free job processes a portion of due feeds each run; a full catalogue rotation can take multiple days. “Next eligible request” is the earliest permitted retry, not a reserved execution time. Provider failures and their actual check dates remain visible.
+                News fetching starts daily at 9 am IST. The daily job processes this active topic-focused list within its free workload budget; failures and unfinished feeds remain due. “Next eligible request” is the earliest permitted retry, not a reserved execution time. Provider failures and their actual check dates remain visible.
               </p>
               <p>
                 Coverage is an observed sample of central banks, regulators,
