@@ -1,5 +1,5 @@
 {
-  "publisherCount": 2677,
+  "publisherCount": 2685,
   "selectionDate": "2026-11-01",
   "topicOnly": true,
   "scope": "Institutional Capital, Strategic Sectors and Markets. Broad identified Middle East news coverage plus established global/regional financial and sector publications. No claim of universal publisher discovery or household recognition.",
@@ -218,7 +218,16 @@
     "feed-world-3faf8048f3741d61",
     "feed-world-59a32496d2ad55ce",
     "feed-5000-1a9e6a4a8079",
-    "focus-private-equity-wire"
+    "focus-private-equity-wire",
+    "focus-institutional-asset-manager",
+    "focus-private-banker-international",
+    "focus-ipe-real-assets",
+    "focus-family-business-united",
+    "focus-asian-private-banker",
+    "focus-cre-herald",
+    "focus-family-business-magazine",
+    "focus-enterprise-egypt",
+    "focus-finance-middle-east"
   ],
   "sourceIds": [
     "reserve-bank-of-india-738b09bdedfc",
@@ -2897,6 +2906,15 @@
     "feed-world-3e33b737ccfff8a0",
     "feed-world-caf66236a5b8af91",
     "feed-world-2b2ab73e00f9bf0c",
-    "focus-private-equity-wire"
+    "focus-private-equity-wire",
+    "focus-institutional-asset-manager",
+    "focus-private-banker-international",
+    "focus-ipe-real-assets",
+    "focus-family-business-united",
+    "focus-asian-private-banker",
+    "focus-cre-herald",
+    "focus-family-business-magazine",
+    "focus-enterprise-egypt",
+    "focus-finance-middle-east"
   ]
 }

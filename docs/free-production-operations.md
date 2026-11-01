@@ -6,7 +6,7 @@ Cloudflare serves the public website and three private notebooks. Turso stores t
 
 Production Worker INGESTION_RUNNER=github disables its cron database work and signed ingestion routes. The GitHub workflow runs daily at 09:00 IST (03:30 UTC); GitHub may delay a scheduled start. CIO_INGESTION_ENABLED=true enables the job on main. The approved CIO_INGESTION_TOKEN is an encrypted private-repository Actions secret; it covers the database, including notes, and must never be exposed to PR workflows or browser code.
 
-The active list contains 2,677 publisher identities / 2,677 primary feeds, including 973 identified Middle East publishers. 1,736 regional directory references distinguish verified feeds from reference-only outlets. The original 48,946-publisher archive is inactive discovery metadata. See topic-focused-source-catalogue.md for evidence, coverage and limitations.
+The active list contains 2,685 publisher identities / 2,686 feeds, including 975 identified Middle East publishers. 1,737 regional directory references distinguish verified feeds from reference-only outlets. The original 48,946-publisher archive is inactive discovery metadata. See topic-focused-source-catalogue.md for evidence, coverage and limitations.
 
 A run allows forty refresh minutes, a forty-three-minute job ceiling, 60,000 changed rows and 4,000 logical DB calls. Maximum scheduled minutes are 1,333 per 31-day month, excluding manual runs and other repositories. The account's paid Actions overage budget was verified at $0 with usage blocked. Free minutes are shared. Workload counters do not measure Turso billed reads and do not guarantee every feed fits every run.
 

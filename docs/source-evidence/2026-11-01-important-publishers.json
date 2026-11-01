@@ -1,0 +1,1015 @@
+{
+  "checkedAt": "2026-11-01T12:57:55.710Z",
+  "newPublishers": 8,
+  "newFeeds": 9,
+  "totalPublishers": 2685,
+  "totalFeeds": 2686,
+  "methodology": "Publisher-advertised RSS/Atom discovery followed by bounded HTTP fetch and the production feed parser; at least two dated items within 120 days. Existing publishers/endpoints are excluded from new-publisher totals. IPE Real Assets shares the existing IPE publisher identity. Headline/link/date only, topic filtering, normal daily run and existing free budgets retained.",
+  "selected": [
+    {
+      "name": "Institutional Asset Manager",
+      "website": "https://institutionalassetmanager.co.uk/",
+      "feeds": [
+        "https://institutionalassetmanager.co.uk/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://institutionalassetmanager.co.uk/",
+      "checkedAt": "2026-11-01T12:54:34.007Z",
+      "ok": true,
+      "source": {
+        "id": "focus-institutional-asset-manager",
+        "publisherId": "institutionalassetmanager.co.uk",
+        "name": "Institutional Asset Manager",
+        "url": "https://institutionalassetmanager.co.uk/feed/",
+        "website": "https://institutionalassetmanager.co.uk/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:54:33.972Z",
+        "discoveryUrl": "https://institutionalassetmanager.co.uk/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T09:46:04.000Z",
+      "samples": [
+        {
+          "headline": "The non-event the market wanted",
+          "url": "https://institutionalassetmanager.co.uk/the-non-event-the-market-wanted/",
+          "publishedAt": "2026-10-30T09:46:04.000Z"
+        },
+        {
+          "headline": "Diamonds in the dust: finding value beyond big tech",
+          "url": "https://institutionalassetmanager.co.uk/diamonds-in-the-dust-finding-value-beyond-big-tech/",
+          "publishedAt": "2026-10-28T11:19:55.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Private Banker International",
+      "website": "https://www.privatebankerinternational.com/",
+      "feeds": [
+        "https://www.privatebankerinternational.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.privatebankerinternational.com/",
+      "checkedAt": "2026-11-01T12:54:35.127Z",
+      "ok": true,
+      "source": {
+        "id": "focus-private-banker-international",
+        "publisherId": "privatebankerinternational.com",
+        "name": "Private Banker International",
+        "url": "https://www.privatebankerinternational.com/feed/",
+        "website": "https://www.privatebankerinternational.com/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:54:33.972Z",
+        "discoveryUrl": "https://www.privatebankerinternational.com/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-30T09:30:00.000Z",
+      "samples": [
+        {
+          "headline": "Sports leagues and owners seek institutional capital for liquidity and",
+          "url": "https://www.privatebankerinternational.com/news/sports-leaguesseek-institutional-capital-for-liquidity/",
+          "publishedAt": "2026-10-30T09:30:00.000Z"
+        },
+        {
+          "headline": "LGT Capital Partners names Sascha Gruber as new CEO",
+          "url": "https://www.privatebankerinternational.com/news/lgt-capital-partners-names-new-ceo/",
+          "publishedAt": "2026-10-30T07:56:51.000Z"
+        }
+      ]
+    },
+    {
+      "name": "IPE Real Assets",
+      "website": "https://realassets.ipe.com/",
+      "feeds": [
+        "https://realassets.ipe.com/7994.rss"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://realassets.ipe.com/",
+      "checkedAt": "2026-11-01T12:54:34.999Z",
+      "ok": true,
+      "source": {
+        "id": "focus-ipe-real-assets",
+        "publisherId": "publisher-ipe-com-2833f2c4a5",
+        "name": "IPE Real Assets",
+        "url": "https://realassets.ipe.com/7994.rss",
+        "website": "https://realassets.ipe.com/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:54:33.972Z",
+        "discoveryUrl": "https://realassets.ipe.com/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 5,
+      "datedItems": 5,
+      "latest": "2026-10-30T10:47:00.000Z",
+      "samples": [
+        {
+          "headline": "LGPS pools: consider the RIF way forward",
+          "url": "https://realassets.ipe.com/comment/lgps-pools-consider-the-rif-way-forward/10139157.article",
+          "publishedAt": "2026-10-30T10:47:00.000Z"
+        },
+        {
+          "headline": "Cyber and security risk in infrastructure investment",
+          "url": "https://realassets.ipe.com/analysis/cyber-and-security-risk-in-infrastructure-investment/10139086.article",
+          "publishedAt": "2026-10-26T08:51:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Family Business United",
+      "website": "https://familybusinessunited.com/",
+      "feeds": [
+        "https://www.familybusinessunited.com/blog-feed.xml"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.familybusinessunited.com/",
+      "checkedAt": "2026-11-01T12:54:35.401Z",
+      "ok": true,
+      "source": {
+        "id": "focus-family-business-united",
+        "publisherId": "familybusinessunited.com",
+        "name": "Family Business United",
+        "url": "https://www.familybusinessunited.com/blog-feed.xml",
+        "website": "https://familybusinessunited.com/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:54:33.972Z",
+        "discoveryUrl": "https://www.familybusinessunited.com/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-31T12:12:34.000Z",
+      "samples": [
+        {
+          "headline": "Family Business Festive Food Parcel Returns To Bring Festive Cheer",
+          "url": "https://www.familybusinessunited.com/post/family-business-festive-food-parcel-returns-to-bring-festive-cheer-to-families-in-need",
+          "publishedAt": "2026-10-31T12:12:34.000Z"
+        },
+        {
+          "headline": "Westcombe Group Receives Planning Approval For Five-Star Hotel Indigo",
+          "url": "https://www.familybusinessunited.com/post/westcombe-group-receives-planning-approval-for-five-star-hotel-indigo",
+          "publishedAt": "2026-10-30T17:05:43.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Asian Private Banker",
+      "website": "https://asianprivatebanker.com/",
+      "feeds": [
+        "https://asianprivatebanker.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://asianprivatebanker.com/",
+      "checkedAt": "2026-11-01T12:54:35.544Z",
+      "ok": true,
+      "source": {
+        "id": "focus-asian-private-banker",
+        "publisherId": "asianprivatebanker.com",
+        "name": "Asian Private Banker",
+        "url": "https://asianprivatebanker.com/feed/",
+        "website": "https://asianprivatebanker.com/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:54:33.972Z",
+        "discoveryUrl": "https://asianprivatebanker.com/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T14:00:00.000Z",
+      "samples": [
+        {
+          "headline": "An introduction to infrastructure debt",
+          "url": "https://asianprivatebanker.com/asset-management/an-introduction-to-infrastructure-debt/",
+          "publishedAt": "2026-10-30T14:00:00.000Z"
+        },
+        {
+          "headline": "India’s wealthy turn offshore as appetite for alternatives grows: Barclays",
+          "url": "https://asianprivatebanker.com/investments/indias-wealthy-turn-offshore-as-appetite-for-alternatives-grows-barclays-pb/",
+          "publishedAt": "2026-10-30T08:08:32.000Z"
+        }
+      ]
+    },
+    {
+      "name": "CRE Herald",
+      "website": "https://www.creherald.com/",
+      "feeds": [
+        "https://www.creherald.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.creherald.com/",
+      "checkedAt": "2026-11-01T12:54:34.481Z",
+      "ok": true,
+      "source": {
+        "id": "focus-cre-herald",
+        "publisherId": "creherald.com",
+        "name": "CRE Herald",
+        "url": "https://www.creherald.com/feed/",
+        "website": "https://www.creherald.com/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:54:33.972Z",
+        "discoveryUrl": "https://www.creherald.com/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 20,
+      "datedItems": 20,
+      "latest": "2026-10-30T13:48:42.000Z",
+      "samples": [
+        {
+          "headline": "Muse advances £640m North West Quadrant scheme in Slough",
+          "url": "https://www.creherald.com/muse-advances-640m-north-west-quadrant-scheme-in-slough/",
+          "publishedAt": "2026-10-30T13:48:42.000Z"
+        },
+        {
+          "headline": "Landsec completes £516m acquisition of Metrocentre",
+          "url": "https://www.creherald.com/landsec-completes-516m-acquisition-of-metrocentre/",
+          "publishedAt": "2026-10-30T12:55:38.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Family Business Magazine",
+      "website": "https://familybusinessmagazine.com/",
+      "feeds": [
+        "https://www.familybusinessmagazine.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.familybusinessmagazine.com/",
+      "checkedAt": "2026-11-01T12:54:35.273Z",
+      "ok": true,
+      "source": {
+        "id": "focus-family-business-magazine",
+        "publisherId": "familybusinessmagazine.com",
+        "name": "Family Business Magazine",
+        "url": "https://www.familybusinessmagazine.com/feed/",
+        "website": "https://familybusinessmagazine.com/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:54:33.972Z",
+        "discoveryUrl": "https://www.familybusinessmagazine.com/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 10,
+      "datedItems": 10,
+      "latest": "2026-10-29T23:33:59.000Z",
+      "samples": [
+        {
+          "headline": "How Leading Families Plan for Elite College Admissions",
+          "url": "https://www.familybusinessmagazine.com/webinars/how-leading-families-plan-for-elite-college-admissions/",
+          "publishedAt": "2026-10-29T23:33:59.000Z"
+        },
+        {
+          "headline": "Moral ecology: A new way of seeing family enterprise practices",
+          "url": "https://www.familybusinessmagazine.com/wealth-goals/moral-ecology-a-new-way-of-seeing-family-enterprise-practices/",
+          "publishedAt": "2026-10-28T18:57:52.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Enterprise Egypt",
+      "website": "https://enterpriseam.com/egypt/",
+      "feeds": [
+        "https://enterpriseam.com/egypt/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://enterpriseam.com/egypt/",
+      "checkedAt": "2026-11-01T12:56:47.408Z",
+      "ok": true,
+      "source": {
+        "id": "focus-enterprise-egypt",
+        "publisherId": "enterpriseam.com",
+        "name": "Enterprise Egypt",
+        "url": "https://enterpriseam.com/egypt/feed/",
+        "website": "https://enterpriseam.com/egypt/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:56:47.385Z",
+        "discoveryUrl": "https://enterpriseam.com/egypt/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 7,
+      "datedItems": 7,
+      "latest": "2026-10-31T22:00:00.000Z",
+      "samples": [
+        {
+          "headline": "The country’s first locally assembled EV rolls off the line",
+          "url": "https://enterpriseam.com/egypt/2026/11/01/the-countrys-first-locally-assembled-ev-rolls-off-the-line-at-el-nasr/",
+          "publishedAt": "2026-10-31T22:00:00.000Z"
+        },
+        {
+          "headline": "CBE hikes for the first time since March 2024, raising",
+          "url": "https://enterpriseam.com/egypt/2026/11/01/cbe-hikes-for-the-first-time-since-march-2024-raising-rates-100-bps-and-moving-its-inflation-target-to-4q-2027/",
+          "publishedAt": "2026-10-31T22:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Finance Middle East",
+      "website": "https://www.financemiddleeast.com/",
+      "feeds": [
+        "https://www.financemiddleeast.com/feed/",
+        "https://rss.com/podcasts/chequepoint/2178533/",
+        "https://rss.com/podcasts/chequepoint/2166097/",
+        "https://rss.com/podcasts/chequepoint/2172111/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.financemiddleeast.com/",
+      "checkedAt": "2026-11-01T12:56:47.406Z",
+      "ok": true,
+      "source": {
+        "id": "focus-finance-middle-east",
+        "publisherId": "financemiddleeast.com",
+        "name": "Finance Middle East",
+        "url": "https://www.financemiddleeast.com/feed/",
+        "website": "https://www.financemiddleeast.com/",
+        "reliability": "editorial",
+        "intervalSeconds": 21600,
+        "excerptMaxCharacters": 0,
+        "directHeadlineLink": true,
+        "investmentOnly": true,
+        "verifiedAt": "2026-11-01T12:56:47.385Z",
+        "discoveryUrl": "https://www.financemiddleeast.com/",
+        "contentPolicy": "Publicly distributed feed headlines, publication dates and original links only; relevant investment observations. No excerpts, images, full-article fetching or access circumvention. Editorial reporting is not official confirmation; publisher rights and access conditions apply."
+      },
+      "items": 40,
+      "datedItems": 40,
+      "latest": "2026-10-30T12:20:03.000Z",
+      "samples": [
+        {
+          "headline": "How AI is Reshaping the Economics of Energy, from Innovation",
+          "url": "https://www.financemiddleeast.com/fintech/ai/how-ai-is-reshaping-the-economics-of-energy-from-innovation-to-investment/",
+          "publishedAt": "2026-10-30T12:20:03.000Z"
+        },
+        {
+          "headline": "2PointZero Posts AED 9.5B Profit as Energy Investments Expand Across",
+          "url": "https://www.financemiddleeast.com/analysis/2pointzero-posts-aed-9-5b-profit-as-energy-investments-expand-across-u-s-and-africa/",
+          "publishedAt": "2026-10-30T07:11:41.000Z"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Entrackr",
+      "website": "https://entrackr.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "Inc42",
+      "website": "https://inc42.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "Renewables Now",
+      "website": "https://renewablesnow.com/",
+      "ok": false,
+      "error": "HTTP 403",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Offshore Energy",
+      "website": "https://www.offshore-energy.biz/",
+      "ok": false,
+      "error": "Provider redirect refused; review the configured feed URL",
+      "reason": "Provider redirect refused; review the configured feed URL"
+    },
+    {
+      "name": "pv magazine",
+      "website": "https://www.pv-magazine.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "InvestmentNews",
+      "website": "https://www.investmentnews.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "Commercial Observer",
+      "website": "https://commercialobserver.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "AsianInvestor",
+      "website": "https://www.asianinvestor.net/",
+      "ok": false,
+      "error": "Invalid or oversized XML feed",
+      "reason": "Invalid or oversized XML feed"
+    },
+    {
+      "name": "MENAbytes",
+      "website": "https://www.menabytes.com/",
+      "ok": false,
+      "error": "Fewer than two recent dated items",
+      "reason": "Fewer than two recent dated items"
+    },
+    {
+      "name": "Enterprise",
+      "website": "https://enterprise.news/",
+      "ok": true,
+      "reason": "Advertised MENA-India edition announces its closure; active Egypt edition selected instead"
+    },
+    {
+      "name": "WealthManagement.com",
+      "website": "https://www.wealthmanagement.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "REBusinessOnline",
+      "website": "https://rebusinessonline.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "Tech.eu",
+      "website": "https://tech.eu/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "IPE",
+      "website": "https://www.ipe.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "Oilprice.com",
+      "website": "https://oilprice.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "Alternative Credit Investor",
+      "website": "https://alternativecreditinvestor.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "Hedgeweek",
+      "website": "https://hedgeweek.com/",
+      "ok": true,
+      "reason": "Already active; not counted again"
+    },
+    {
+      "name": "Wealth Adviser",
+      "website": "https://www.wealthadviser.co/",
+      "ok": true,
+      "reason": "Current feed content does not match the established wealth-investment brand"
+    },
+    {
+      "name": "Trade Finance Global",
+      "website": "https://www.tradefinanceglobal.com/",
+      "ok": false,
+      "error": "HTTP 403",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Economy Middle East",
+      "website": "https://economymiddleeast.com/",
+      "ok": false,
+      "error": "Fewer than two recent dated items",
+      "reason": "Fewer than two recent dated items"
+    },
+    {
+      "name": "WAYA",
+      "website": "https://waya.media/",
+      "ok": false,
+      "error": "Invalid or oversized XML feed",
+      "reason": "Invalid or oversized XML feed"
+    }
+  ],
+  "discovery": [
+    {
+      "name": "Arabian Gulf Business Insight",
+      "website": "https://www.agbi.com/",
+      "feeds": [],
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "name": "Gulf Business",
+      "website": "https://gulfbusiness.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Arabian Business",
+      "website": "https://www.arabianbusiness.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Wamda",
+      "website": "https://www.wamda.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.wamda.com/"
+    },
+    {
+      "name": "MENAbytes",
+      "website": "https://www.menabytes.com/",
+      "feeds": [
+        "https://www.menabytes.com/feed/",
+        "https://www.menabytes.com/feed/atom/",
+        "https://www.menabytes.com/feed/rss/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.menabytes.com/"
+    },
+    {
+      "name": "Enterprise",
+      "website": "https://enterprise.news/",
+      "feeds": [
+        "https://enterpriseam.com/mena-india/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://enterpriseam.com/mena-india/"
+    },
+    {
+      "name": "Forbes Middle East",
+      "website": "https://www.forbesmiddleeast.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.forbesmiddleeast.com/"
+    },
+    {
+      "name": "Hedgeweek",
+      "website": "https://hedgeweek.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://hedgeweek.com/"
+    },
+    {
+      "name": "Institutional Asset Manager",
+      "website": "https://institutionalassetmanager.co.uk/",
+      "feeds": [
+        "https://institutionalassetmanager.co.uk/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://institutionalassetmanager.co.uk/"
+    },
+    {
+      "name": "Funds Europe",
+      "website": "https://www.funds-europe.com/",
+      "feeds": [],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1077)>"
+    },
+    {
+      "name": "Investment Week",
+      "website": "https://www.investmentweek.co.uk/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.investmentweek.co.uk/"
+    },
+    {
+      "name": "InvestmentNews",
+      "website": "https://www.investmentnews.com/",
+      "feeds": [
+        "https://www.investmentnews.com/rss"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.investmentnews.com/"
+    },
+    {
+      "name": "WealthManagement.com",
+      "website": "https://www.wealthmanagement.com/",
+      "feeds": [
+        "https://www.wealthmanagement.com/rss.xml"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.wealthmanagement.com/"
+    },
+    {
+      "name": "Sifted",
+      "website": "https://sifted.eu/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://sifted.eu/"
+    },
+    {
+      "name": "Tech.eu",
+      "website": "https://tech.eu/",
+      "feeds": [
+        "https://tech.eu/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://tech.eu/"
+    },
+    {
+      "name": "EU-Startups",
+      "website": "https://www.eu-startups.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "VCCircle",
+      "website": "https://www.vccircle.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.vccircle.com/"
+    },
+    {
+      "name": "DealStreetAsia",
+      "website": "https://www.dealstreetasia.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.dealstreetasia.com/"
+    },
+    {
+      "name": "Inc42",
+      "website": "https://inc42.com/",
+      "feeds": [
+        "https://inc42.com/feed/",
+        "https://inc42.com/web-stories/feed/",
+        "https://inc42.com/my-inc42/#myFeed"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://inc42.com/"
+    },
+    {
+      "name": "Entrackr",
+      "website": "https://entrackr.com/",
+      "feeds": [
+        "https://entrackr.com/rss"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://entrackr.com/"
+    },
+    {
+      "name": "YourStory",
+      "website": "https://yourstory.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://yourstory.com/"
+    },
+    {
+      "name": "Renewables Now",
+      "website": "https://renewablesnow.com/",
+      "feeds": [
+        "https://renewablesnow.com/feeds/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://renewablesnow.com/"
+    },
+    {
+      "name": "Renewable Energy World",
+      "website": "https://www.renewableenergyworld.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "pv magazine",
+      "website": "https://www.pv-magazine.com/",
+      "feeds": [
+        "https://www.pv-magazine.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.pv-magazine.com/"
+    },
+    {
+      "name": "Energy Voice",
+      "website": "https://www.energyvoice.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Offshore Energy",
+      "website": "https://www.offshore-energy.biz/",
+      "feeds": [
+        "https://www.offshore-energy.biz/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.offshore-energy.biz/"
+    },
+    {
+      "name": "Oilprice.com",
+      "website": "https://oilprice.com/",
+      "feeds": [
+        "https://oilprice.com/rss/main"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://oilprice.com/"
+    },
+    {
+      "name": "MINING.COM",
+      "website": "https://www.mining.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "World Oil",
+      "website": "https://www.worldoil.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.worldoil.com/"
+    },
+    {
+      "name": "Commercial Observer",
+      "website": "https://commercialobserver.com/",
+      "feeds": [
+        "https://commercialobserver.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://commercialobserver.com/"
+    },
+    {
+      "name": "REBusinessOnline",
+      "website": "https://rebusinessonline.com/",
+      "feeds": [
+        "https://rebusinessonline.com/feed/",
+        "https://rebusinessonline.com/feed/atom/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://rebusinessonline.com/"
+    },
+    {
+      "name": "CRE Herald",
+      "website": "https://www.creherald.com/",
+      "feeds": [
+        "https://www.creherald.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.creherald.com/"
+    },
+    {
+      "name": "The Asset",
+      "website": "https://www.theasset.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.theasset.com/",
+      "error": "expected string or bytes-like object, got 'NoneType'"
+    },
+    {
+      "name": "GlobalCapital",
+      "website": "https://www.globalcapital.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.globalcapital.com/"
+    },
+    {
+      "name": "AsianInvestor",
+      "website": "https://www.asianinvestor.net/",
+      "feeds": [
+        "https://www.asianinvestor.net/page/rss/433317"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.asianinvestor.net/"
+    },
+    {
+      "name": "IPE",
+      "website": "https://www.ipe.com/",
+      "feeds": [
+        "https://www.ipe.com/8126.rss",
+        "https://www.ipe.com/8128.rss",
+        "https://www.ipe.com/8132.rss",
+        "https://www.ipe.com/8133.rss"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.ipe.com/"
+    },
+    {
+      "name": "IPE Real Assets",
+      "website": "https://realassets.ipe.com/",
+      "feeds": [
+        "https://realassets.ipe.com/7994.rss"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://realassets.ipe.com/"
+    },
+    {
+      "name": "Pensions & Investments",
+      "website": "https://www.pionline.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "WealthBriefing",
+      "website": "https://www.wealthbriefing.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.wealthbriefing.com/"
+    },
+    {
+      "name": "Family Wealth Report",
+      "website": "https://www.familywealthreport.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.familywealthreport.com/"
+    },
+    {
+      "name": "Private Banker International",
+      "website": "https://www.privatebankerinternational.com/",
+      "feeds": [
+        "https://www.privatebankerinternational.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.privatebankerinternational.com/"
+    },
+    {
+      "name": "Infrastructure Intelligence",
+      "website": "https://www.infrastructure-intelligence.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Infrastructure Global",
+      "website": "https://www.infrastructureglobal.com/",
+      "feeds": [],
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1077)>"
+    },
+    {
+      "name": "Alternative Credit Investor",
+      "website": "https://alternativecreditinvestor.com/",
+      "feeds": [
+        "https://alternativecreditinvestor.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://alternativecreditinvestor.com/"
+    },
+    {
+      "name": "Alternatives Watch",
+      "website": "https://www.alternativeswatch.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.alternativeswatch.com/"
+    },
+    {
+      "name": "Wealth Adviser",
+      "website": "https://www.wealthadviser.co/",
+      "feeds": [
+        "https://www.wealthadviser.co/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.wealthadviser.co/"
+    },
+    {
+      "name": "Family Business Magazine",
+      "website": "https://familybusinessmagazine.com/",
+      "feeds": [
+        "https://www.familybusinessmagazine.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.familybusinessmagazine.com/"
+    },
+    {
+      "name": "Family Business United",
+      "website": "https://familybusinessunited.com/",
+      "feeds": [
+        "https://www.familybusinessunited.com/blog-feed.xml"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.familybusinessunited.com/"
+    },
+    {
+      "name": "Campden Wealth",
+      "website": "https://www.campdenwealth.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.campdenwealth.com/"
+    },
+    {
+      "name": "Asian Private Banker",
+      "website": "https://asianprivatebanker.com/",
+      "feeds": [
+        "https://asianprivatebanker.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://asianprivatebanker.com/"
+    },
+    {
+      "name": "Citywire",
+      "website": "https://citywire.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://citywire.com/"
+    },
+    {
+      "name": "Economy Middle East",
+      "website": "https://economymiddleeast.com/",
+      "feeds": [
+        "https://economymiddleeast.com/web-stories/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://economymiddleeast.com/"
+    },
+    {
+      "name": "Finance Middle East",
+      "website": "https://www.financemiddleeast.com/",
+      "feeds": [
+        "https://www.financemiddleeast.com/feed/",
+        "https://rss.com/podcasts/chequepoint/2178533/",
+        "https://rss.com/podcasts/chequepoint/2166097/",
+        "https://rss.com/podcasts/chequepoint/2172111/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.financemiddleeast.com/"
+    },
+    {
+      "name": "Economy Saudi Arabia",
+      "website": "https://economysaudi.com/",
+      "feeds": [],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "name": "Fast Company Middle East",
+      "website": "https://fastcompanyme.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://fastcompanyme.com/"
+    },
+    {
+      "name": "GCC Business News",
+      "website": "https://www.gccbusinessnews.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Finance World",
+      "website": "https://thefinanceworld.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "WAYA",
+      "website": "https://waya.media/",
+      "feeds": [
+        "https://waya.media/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://waya.media/"
+    },
+    {
+      "name": "Enterprise Egypt",
+      "website": "https://enterpriseam.com/egypt/",
+      "feeds": [
+        "https://enterpriseam.com/egypt/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://enterpriseam.com/egypt/"
+    },
+    {
+      "name": "Crowdfund Insider",
+      "website": "https://www.crowdfundinsider.com/",
+      "feeds": [],
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "FinTech Futures",
+      "website": "https://www.fintechfutures.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.fintechfutures.com/"
+    },
+    {
+      "name": "Global Trade Review",
+      "website": "https://www.gtreview.com/",
+      "feeds": [],
+      "status": 200,
+      "discoveryUrl": "https://www.gtreview.com/"
+    },
+    {
+      "name": "Trade Finance Global",
+      "website": "https://www.tradefinanceglobal.com/",
+      "feeds": [
+        "https://www.tradefinanceglobal.com/feed/"
+      ],
+      "status": 200,
+      "discoveryUrl": "https://www.tradefinanceglobal.com/"
+    }
+  ]
+}

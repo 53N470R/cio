@@ -5,10 +5,10 @@
   "attribution": "CIO Atlas; derivative of InfoBubble World RSS Database, with GDELT, Tranco and Majestic credits. See ATTRIBUTION.txt.",
   "attributionFile": "ATTRIBUTION.txt",
   "scope": "Active topic-focused feed-directory metadata; historical discovery list is archive-index.json. Publisher content retains its own rights. Setup verification does not imply current production availability.",
-  "revision": "4ffcd54200db30703a2064a14d25e0cf5dce76bed0c90ced57ea6977b587bfe8",
-  "generation": 10,
-  "publishers": 2677,
-  "feeds": 2677,
+  "revision": "375d84e087b693660c4f817d43c0f925825a3bb21d6b8df99b594de7fd5b930d",
+  "generation": 11,
+  "publishers": 2685,
+  "feeds": 2686,
   "files": [
     {
       "path": "active-sources-000.json",
@@ -19,14 +19,14 @@
     {
       "path": "active-sources-001.json",
       "count": 1000,
-      "bytes": 743274,
-      "sha256": "df3f48b9652fa9787f8808230dafec39b77a07d179624818f76f6533bb061f66"
+      "bytes": 743212,
+      "sha256": "1c5717d35254bf6e1b5968f161a768596ec8cb3d5d94b244a80d18c6e5921ea8"
     },
     {
       "path": "active-sources-002.json",
-      "count": 677,
-      "bytes": 500416,
-      "sha256": "1e74fe062f35dc9482305d41d996cf20560b86143923354467e8a7d1873c42e0"
+      "count": 686,
+      "bytes": 506901,
+      "sha256": "8ce8eb84dcce579afbbb27479cf0a566bbaae72cd3b96e678cfbad632ee888c3"
     }
   ]
 }

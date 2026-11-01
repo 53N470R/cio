@@ -4450,9 +4450,11 @@
     "name": "Enterprise Egypt",
     "website": "https://enterprise.news",
     "region": "Egypt",
-    "status": "reference",
-    "sourceIds": [],
-    "reason": "No active, currently verified public feed selected; official website is a reference only",
+    "status": "verified",
+    "sourceIds": [
+      "focus-enterprise-egypt"
+    ],
+    "reason": "Advertised public feed passed production parser and dated-item verification; production availability and import times are tracked separately",
     "provenance": "https://www.newsmedialists.com/egypt/newspapers"
   },
   {
@@ -19312,5 +19314,17 @@
     ],
     "reason": "Current public feed check passed; actual production check dates and errors are shown separately",
     "provenance": "https://github.com/infobubble/infobubble-support/blob/main/Sources/all.sources.by.hostnames.rss.yaml"
+  },
+  {
+    "number": 1737,
+    "name": "Finance Middle East",
+    "website": "https://www.financemiddleeast.com/",
+    "region": "United Arab Emirates",
+    "status": "verified",
+    "sourceIds": [
+      "focus-finance-middle-east"
+    ],
+    "reason": "Advertised public feed passed production parser and dated-item verification; production availability and import times are tracked separately",
+    "provenance": "https://www.financemiddleeast.com/"
   }
 ]

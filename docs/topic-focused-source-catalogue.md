@@ -1,8 +1,8 @@
 # Topic-focused source catalogue — 1 November 2026
 
-The active allowlist contains 2,677 publisher/institution identities and 2,677 current working primary feeds, including 973 identified Middle East outlets. The latest user instruction replaces the earlier fixed 1,100 target: coverage follows Institutional Capital, Strategic Sectors and Markets, with broad Middle East coverage and established global financial/sector publications.
+The active allowlist contains 2,685 publisher/institution identities and 2,686 active feeds, including 975 identified Middle East outlets. The latest user instruction replaces the earlier fixed 1,100 target: coverage follows Institutional Capital, Strategic Sectors and Markets, with broad Middle East coverage and established global financial/sector publications.
 
-The regional reference directory accounts for 1,736 identified or previously supplied outlets. Reference entries without a verified active feed do not ingest news or contribute to connected-source counts. These figures do not claim discovery of literally every Middle East publisher or universal household recognition. Global, regional and specialist outlets serve different audiences.
+The regional reference directory accounts for 1,737 identified or previously supplied outlets. Reference entries without a verified active feed do not ingest news or contribute to connected-source counts. These figures do not claim discovery of literally every Middle East publisher or universal household recognition. Global, regional and specialist outlets serve different audiences.
 
 The original 48,946-publisher / 49,232-endpoint discovery collection remains inactive canonical metadata and a historical downloadable directory. Retiring a source preserves stored articles, events, bookmarks, private notes and accounts. Only selected IDs receive the new catalogue revision; old source rows are retained and excluded from active counts and due selection.
 
@@ -12,6 +12,8 @@ Majestic Million by Majestic 12 (CC BY 3.0), https://majestic.com/reports/majest
 
 Editorial and issuer feeds persist only observations classified into the website's topics. Existing attributed-feed excerpt limits remain; no full-article/paywall scraping is introduced. Official institutional feeds retain their existing treatment. Restricted or unverified premium services remain references, including Reuters, Bloomberg, Financial Times, The National and Zawya.
 
-Daily ingestion starts at 09:00 IST through GitHub Actions, subject to scheduler delays. 215 recognized/core sources get the first turn, then the oldest-due queue advances. Provider backoff, actual failure dates and validators are preserved. A current local feed check is not a claim that production has imported it or a guarantee of future availability.
+Daily ingestion starts at 09:00 IST through GitHub Actions, subject to scheduler delays. 224 recognized/core sources get the first turn, then the oldest-due queue advances. Provider backoff, actual failure dates and validators are preserved. A current local feed check is not a claim that production has imported it or a guarantee of future availability.
 
 The focused run allows forty minutes of refresh work, a forty-three-minute total timeout, 60,000 changed rows and 4,000 logical DB calls, stopping at wave boundaries. Once-daily maximum scheduled runner time is 1,333 minutes in a 31-day month, excluding manual runs and other repositories. The existing $0 paid-overage budget remains. Logical calls and changed rows do not measure billed scanned reads; monitor actual Turso usage. Unfinished sources remain due, so a complete daily sweep is not guaranteed until measured.
+
+Additional important publishers (1 November): Institutional Asset Manager, Private Banker International, Asian Private Banker, Family Business Magazine, Family Business United, CRE Herald, Enterprise Egypt and Finance Middle East. The additional IPE Real Assets feed shares IPE’s existing publisher identity. Existing connected brands were not counted again. Evidence: source-evidence/2026-11-01-important-publishers.json.
