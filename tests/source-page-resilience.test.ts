@@ -13,7 +13,7 @@ test('a failed source refresh retains the last successful directory and labels i
  const client=new QueryClient({defaultOptions:{queries:{retry:false,staleTime:Infinity,gcTime:Infinity}}});
  const source:SourceHealth={...SOURCES[0],name:'Saved publisher canary',lastModified:null,lastAttempt:'2026-11-01T00:00:00Z',lastSuccess:null,lastPublished:null,nextFetch:null,failures:1,lastError:'Publisher unavailable',itemCount:0,etag:null};
  const summaryKey=['source-summary'];
- const pageKey=['source-pages','failed','test-revision',undefined];
+ const pageKey=['source-pages','all','test-revision',undefined];
  client.setQueryData(summaryKey,{...sourceAvailability([source]),revision:'test-revision'});
  client.setQueryData(pageKey,{items:[source],revision:'test-revision',nextCursor:null,total:1});
  client.setQueryData(['requested-source-status','test-revision'],[]);
@@ -21,5 +21,6 @@ test('a failed source refresh retains the last successful directory and labels i
  const html=renderToStaticMarkup(h(QueryClientProvider,{client},h(MemoryRouter,null,h(SourcesPage))));
  assert.match(html,/Saved publisher canary/);
  assert.match(html,/Showing saved source status/);
+ assert.match(html,/<option value="all" selected="">All feeds/);
  client.clear();
 });

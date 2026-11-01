@@ -431,7 +431,7 @@ export function BriefPage() {
 }
 export function SourcesPage() {
   const { value } = usePreferences();
-  const [statusFilter, setStatusFilter] = useState("failed");
+  const [statusFilter, setStatusFilter] = useState("all");
   const [cursorHistory, setCursorHistory] = useState<string[]>([]);
   const summary = useQuery({
     queryKey: ["source-summary"],
