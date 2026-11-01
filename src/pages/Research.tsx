@@ -625,7 +625,7 @@ export function SourcesPage() {
           </div>
           <Panel title="Coverage & methodology">
             <div className="prose">
-              <p>The active list focuses on business, investment and sector coverage. Publisher familiarity varies by market. Feed-directory metadata includes InfoBubble, GDELT, Tranco and Majestic attribution under ODbL-1.0. <a href="/source-directory/index.json" target="_blank" rel="noreferrer">Download the active directory</a>{" · "}<a href="/source-directory/ATTRIBUTION.txt" target="_blank" rel="noreferrer">Attribution and license scope</a>{" · "}<a href="/source-directory/archive-index.json" target="_blank" rel="noreferrer">Inactive discovery archive</a>. Publisher content retains its own rights. New publisher identities are deduplicated by registered domain, name and feed content; separate sites can share an owner.</p>
+              <p>The active list focuses on business, investment and sector coverage. Publisher familiarity varies by market. Feed-directory metadata is available under ODbL-1.0, with separate attribution for InfoBubble, GDELT, Tranco and Majestic (CC BY 3.0). <a href="/source-directory/index.json" target="_blank" rel="noreferrer">Download the active directory</a>{" · "}<a href="/source-directory/ATTRIBUTION.txt" target="_blank" rel="noreferrer">Attribution and license scope</a>{" · "}<a href="/source-directory/archive-index.json" target="_blank" rel="noreferrer">Inactive discovery archive</a>. Publisher content retains its own rights. New publisher identities are deduplicated by registered domain, name and feed content; separate sites can share an owner.</p>
               <p>
                 All {availability.totalFeeds} configured feed endpoints from{" "}
                 {availability.totalPublishers} publishers
@@ -658,7 +658,7 @@ export function SourcesPage() {
               </p>
               <p>
                 Reuters, Bloomberg, Financial Times, The National and Zawya are
-                not connected. CNBC returned access denied during evaluation. No
+                not connected. Current CNBC status is shown individually above. No
                 restricted pages are scraped. Historical currency context comes
                 from the ECB’s daily reference-rate feed; WTI spot history comes
                 from the U.S. Energy Information Administration.
