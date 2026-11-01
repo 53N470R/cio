@@ -20,6 +20,8 @@ export async function refreshWithinBudget(env: Env, maxMs = 9 * 60_000) {
   try {
     // Idempotent additive performance migration before scheduled cleanup work.
     await db.batch([
+      db.prepare("CREATE INDEX IF NOT EXISTS sources_pending_probe ON sources(json_extract(definition,'$._catalogueRevision'),COALESCE(json_extract(definition,'$._probeAfter'),''),id) WHERE last_attempt IS NULL AND json_extract(definition,'$._probeAt') IS NULL"),
+      db.prepare('DROP INDEX IF EXISTS sources_probe_due'),
       db.prepare('CREATE INDEX IF NOT EXISTS fetches_expiry ON source_fetches(fetched_at,id)'),
       db.prepare('CREATE INDEX IF NOT EXISTS ingestion_runs_completed ON ingestion_runs(completed_at DESC)'),
       db.prepare('CREATE INDEX IF NOT EXISTS events_effective_time ON events(COALESCE(published_at,detected_at) DESC)'),

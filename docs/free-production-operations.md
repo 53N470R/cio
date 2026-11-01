@@ -36,3 +36,9 @@ This reliability release preserves the live catalogue of 48,946 publisher identi
 ## Source-status failures
 
 On 1 November, the public summary and paginated sources endpoints both returned HTTP 200. No 17:00 cutoff exists in the application. The latest private Turso quota could not be inspected without renewed account sign-in, so storage exhaustion is unconfirmed. Previous account evidence showed a critical read allowance, rather than confirmed storage exhaustion. The sources page now preserves its last successful list and visibly marks saved status when a later refresh fails. Without any saved data, the error and retry control remain visible.
+
+## Read-budget handover — 1 November 2026
+
+The first GitHub run succeeded: 1,152 feeds checked, 327 new articles, 302 events, 27 source failures; 290 logical database calls and 4,525 changed rows. These are not billed read counts. Production configuration now selects INGESTION_RUNNER=github, disabling all Worker cron database activity and its signed ingestion routes after deployment. The GitHub schedule stays at four bounded runs daily.
+
+Migration 0009 indexes only unattempted, unprobed sources so even an empty first-pass queue avoids scanning the full catalogue. The runner applies it idempotently. Storage and existing notes/news are preserved. Daily billed-read usage still needs checking against the monthly allowance; there is no claim of a guaranteed full six-hour catalogue rotation or a hard monthly read cap.

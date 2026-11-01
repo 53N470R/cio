@@ -33,6 +33,7 @@
   "secrets": { "required": ["TURSO_AUTH_TOKEN"] },
   "vars": {
     "DATABASE_PROVIDER": "turso",
+    "INGESTION_RUNNER": "github",
     "TURSO_DATABASE_URL": "libsql://cio-atlas-mehnats.aws-ap-south-1.turso.io",
     "ENVIRONMENT": "production",
     "AUTH_MODE": "public",
