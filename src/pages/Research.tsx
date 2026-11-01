@@ -513,7 +513,7 @@ export function SourcesPage() {
         })}
       </Panel>
       <Panel title="Requested Middle East outlets" eyebrow={`${middleEastPublishers.length} REQUESTED ENTRIES`}>
-        <p>Only configured feeds contribute to source totals. Reference links do not ingest news. New feeds join six-hour news cycles; local verification does not guarantee provider access from Cloudflare.</p>
+        <p>Only configured feeds contribute to source totals. Reference links do not ingest news. News fetching starts daily at 9 am IST, subject to scheduler delays and the free run budget. Unprocessed feeds remain due; local verification does not guarantee production access.</p>
         <details>
           <summary>View all {middleEastPublishers.length} outlets and connection status</summary>
           {middleEastPublishers.map((publisher) => {

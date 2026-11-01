@@ -252,7 +252,7 @@ export function Shell() {
               : sources.data?.totalPublishers
                 ? `${healthy}/${availability.totalPublishers} publishers available${sources.isError ? " · saved status; refresh failed" : ""}`
                 : "Checking sources"}
-            <span className="strip-divider">|</span>6h refresh
+            <span className="strip-divider">|</span>Daily refresh · 9 am IST
           </span>
           <button
             onClick={() => refresh.mutate()}

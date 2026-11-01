@@ -1,17 +1,17 @@
 # Free production operations — 27 October 2026
 
-Cloudflare serves the website and private notebooks. The six-hour GitHub Actions workflow performs bounded Node ingestion once enabled. No AI service or paid upgrade is required.
+Cloudflare serves the website and private notebooks. The daily GitHub Actions workflow performs bounded Node ingestion once enabled. No AI service or paid upgrade is required.
 
 ## Handover
 
 1. Store the approved database token in the private repository Actions secret `CIO_INGESTION_TOKEN`. It covers the whole database, including notes; restrict repository maintainers and workflow edits. Never expose it to pull-request workflows or browser code. Turso dashboard tokens cannot be individually revoked.
-2. Set repository Actions variable `CIO_INGESTION_ENABLED=true` and manually run `Six-hour news refresh` on main. Verify actual checked-source counts and a successful run.
+2. Set repository Actions variable `CIO_INGESTION_ENABLED=true` and manually run `Daily news refresh · 09:00 IST` on main. Verify actual checked-source counts and a successful run.
 3. Only after that verification, set production Worker `INGESTION_RUNNER=github` in wrangler.jsonc and publish. This disables Worker ingestion and feed-check routes and its scheduled work; Node retains the global ingestion lease.
 4. For rollback, disable the repository variable first, wait for the active job to finish, then restore Cloudflare mode. Avoid two independent schedulers.
 
-The workflow runs at 00:00, 06:00, 12:00 and 18:00 IST, subject to GitHub scheduling delays. It stops after nine minutes of refresh work, 30,000 changed rows or 3,000 logical database calls, at a wave boundary. The entire job has a twelve-minute timeout. These are workload guards, not a measurement of Turso billed rows scanned. Unprocessed feeds remain due. A full 49,232-feed rotation every six hours is not guaranteed.
+The workflow starts daily at 09:00 IST (03:30 UTC), subject to GitHub scheduling delays. It stops after nine minutes of refresh work, 30,000 changed rows or 3,000 logical database calls, at a wave boundary. The entire job has a twelve-minute timeout. These are workload guards, not a measurement of Turso billed rows scanned. Unprocessed feeds remain due. A full 49,232-feed rotation every six hours is not guaranteed.
 
-At four twelve-minute runs daily, a 31-day month has at most 1,488 scheduled runner minutes, excluding manual runs and other repositories. The account Actions paid-overage budget was verified at $0 with usage blocked. Included free minutes are shared and may still be exhausted. GitHub schedules do not provide an uptime SLA.
+At one twelve-minute run daily, a 31-day month has at most 372 scheduled runner minutes, excluding manual runs and other repositories. The account Actions paid-overage budget was verified at $0 with usage blocked. Included free minutes are shared and may still be exhausted. GitHub schedules do not provide an uptime SLA.
 
 ## Database and availability
 
@@ -39,6 +39,10 @@ On 1 November, the public summary and paginated sources endpoints both returned 
 
 ## Read-budget handover — 1 November 2026
 
-The first GitHub run succeeded: 1,152 feeds checked, 327 new articles, 302 events, 27 source failures; 290 logical database calls and 4,525 changed rows. These are not billed read counts. Production configuration now selects INGESTION_RUNNER=github, disabling all Worker cron database activity and its signed ingestion routes after deployment. The GitHub schedule stays at four bounded runs daily.
+The first GitHub run succeeded: 1,152 feeds checked, 327 new articles, 302 events, 27 source failures; 290 logical database calls and 4,525 changed rows. These are not billed read counts. Production configuration now selects INGESTION_RUNNER=github, disabling all Worker cron database activity and its signed ingestion routes after deployment. The schedule was subsequently changed to one bounded daily run at 09:00 IST.
 
 Migration 0009 indexes only unattempted, unprobed sources so even an empty first-pass queue avoids scanning the full catalogue. The runner applies it idempotently. Storage and existing notes/news are preserved. Daily billed-read usage still needs checking against the monthly allowance; there is no claim of a guaranteed full six-hour catalogue rotation or a hard monthly read cap.
+
+## Daily schedule — 1 November 2026
+
+The GitHub workflow now starts daily at 09:00 IST. The website badge uses the same daily schedule. Feed minimum intervals remain six hours as eligibility/backoff settings, but do not trigger fetching independently; production Worker scheduling is disabled in GitHub mode. The job preserves its nine-minute refresh / twelve-minute total limit, so updating every catalogue source each day is not guaranteed. Existing history is retained. A live events API check on 1 November returned an event fetched on 1 November, so an individual source showing 27 October does not establish a site-wide ingestion stop.
