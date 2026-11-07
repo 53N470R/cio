@@ -44,10 +44,14 @@ function filterSql(f: Filters, user = ""): { sql: string; args: any[] } {
   const parts: string[] = ["1=1"];
   const args: any[] = [];
   if (f.domain && f.domain !== "global") {
-    parts.push(
-      "EXISTS (SELECT 1 FROM event_domains d WHERE d.event_id=e.id AND d.domain=?)",
-    );
-    args.push(f.domain);
+    if (f.domain === "private-markets") {
+      // Reuse indexed classifications immediately; no historical-table rewrite.
+      parts.push("e.id IN (SELECT event_id FROM event_domains WHERE domain IN (?,?,?,?))");
+      args.push("private-markets", "private-equity", "venture-capital", "private-credit");
+    } else {
+      parts.push("EXISTS (SELECT 1 FROM event_domains d WHERE d.event_id=e.id AND d.domain=?)");
+      args.push(f.domain);
+    }
   }
   if (f.q?.trim()) {
     // Literal, ANDed words span headline and structured classification fields.

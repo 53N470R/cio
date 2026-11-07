@@ -1,3 +1,4 @@
+import {LinkedInFamilyOfficesPage} from "./pages/LinkedInFamilyOffices";
 import { AccountProvider } from "./accounts";
 import React from "react";
 import { createRoot } from "react-dom/client";
@@ -26,6 +27,7 @@ createRoot(document.getElementById("root")!).render(
           <BrowserRouter>
             <Routes>
               <Route element={<Shell />}>
+                <Route path="linkedin-family-offices" element={<LinkedInFamilyOfficesPage />} />
                 <Route index element={<DashboardPage />} />
                 <Route path="event/:id" element={<DetailPage />} />
                 <Route path="notifications" element={<NotificationsPage />} />

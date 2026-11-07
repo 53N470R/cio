@@ -269,7 +269,7 @@ app.use("/api/*", async (c, next) => {
   url.searchParams.sort();
   url.searchParams.set(
     "_cio_edge_cache",
-    `public-research-v4-translated-${c.env.DATABASE_PROVIDER ?? "d1"}-${catalogueManifest.revision}`,
+    `public-research-v5-private-markets-${c.env.DATABASE_PROVIDER ?? "d1"}-${catalogueManifest.revision}`,
   );
   const key = new Request(url.toString());
   const staleUrl = new URL(url);

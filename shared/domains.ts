@@ -36,11 +36,13 @@ export const DOMAIN_GROUPS = [
       ["macro", "Global Macro"],
       ["commodities-fx", "Commodities & FX"],
       ["public-markets", "Public Markets"],
+      ["private-markets", "Private Markets"],
     ],
   },
   {
     label: "Research",
     items: [
+      ["linkedin-family-offices", "LinkedIn · Family Offices"],
       ["brief", "CIO Daily Brief"],
       ["watchlists", "Watchlists"],
       ["saved", "Saved Intelligence"],
@@ -115,6 +117,7 @@ export const classificationRules: [string, RegExp][] = [
     "commodities-fx",
     /\b(commodity|commodities|foreign exchange|brent|wti|gold price|exchange rate|oil price)\b/i,
   ],
+  ["private-markets", /\b(private markets?|private capital|private assets?|private funds?|unlisted investments?|private infrastructure|private real estate|private secondaries|gp led|lp led)\b/i],
   [
     "public-markets",
     /\b(stock market|equities|stock exchange|ipo|public offering|s&p 500|nasdaq|sensex|nifty|tadawul)\b/i,

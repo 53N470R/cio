@@ -270,6 +270,7 @@ export function extractEvent(article: Article): InvestmentEvent | null {
     ? "none"
     : (capitalPatterns.find(([, r]) => r.test(article.headline))?.[0] ??
       "none");
+  if (domains.some(domain => ["private-equity", "venture-capital", "private-credit"].includes(domain))) domains.push("private-markets");
   if (!domains.length && capitalKind === "none") return null;
   domains.unshift("global");
   if (capitalKind !== "none") domains.push("capital-flows", "deals");

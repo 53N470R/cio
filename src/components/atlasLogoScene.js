@@ -6,7 +6,11 @@ export function mountAtlasLogo(element){
  const listen=(target,type,handler,options={})=>target.addEventListener(type,handler,{...options,signal:life.signal});
  let disposed=false,visible=true,frame=0,time=0,pulse=0,previous=performance.now(),activeUntil=0,down=null,dragged=false;
  const pointer=new THREE.Vector2(),follow=new THREE.Vector2(),turn=new THREE.Vector2();
- const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});
+ const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power',failIfMajorPerformanceCaveat:true});
+ // Decorative animation must not compete with the primary explorer on CPU-only graphics.
+ const gl=renderer.getContext(),info=gl.getExtension('WEBGL_debug_renderer_info');
+ const device=info?String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)):String(gl.getParameter(gl.RENDERER));
+ if(/swiftshader|llvmpipe|software|basic render driver/i.test(device)){renderer.dispose();renderer.forceContextLoss();throw Error('Static Atlas fallback on software graphics');}
  renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));renderer.setClearColor(0,0);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;
  const canvas=renderer.domElement;canvas.setAttribute('aria-hidden','true');element.append(canvas);
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(38,1,.1,30);camera.position.set(0,.15,7);
