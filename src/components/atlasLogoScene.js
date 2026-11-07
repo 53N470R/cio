@@ -44,14 +44,15 @@ export function mountAtlasLogo(element){
  function start(){if(!frame&&!disposed&&visible&&!document.hidden){previous=performance.now();frame=requestAnimationFrame(tick);}}
  function energize(){pulse=1;activeUntil=performance.now()+1800;start();}
  function resize(){if(disposed)return;const r=element.getBoundingClientRect();renderer.setSize(Math.max(1,r.width),Math.max(1,r.height),false);camera.aspect=r.width/Math.max(1,r.height);camera.updateProjectionMatrix();render(0);start();}
- listen(canvas,'pointerdown',event=>{if(event.button!==0)return;down={id:event.pointerId,x:event.clientX,y:event.clientY};dragged=false;canvas.setPointerCapture(event.pointerId);activeUntil=performance.now()+1000;start();});
+ listen(canvas,'pointerdown',event=>{if(event.button!==0)return;event.preventDefault();down={id:event.pointerId,x:event.clientX,y:event.clientY};dragged=false;canvas.setPointerCapture(event.pointerId);activeUntil=performance.now()+1000;start();});
  listen(canvas,'pointermove',event=>{const r=canvas.getBoundingClientRect();if(down&&down.id===event.pointerId){const dx=event.clientX-down.x,dy=event.clientY-down.y;if(Math.abs(dx)+Math.abs(dy)>2)dragged=true;turn.x+=dx*.018;turn.y=THREE.MathUtils.clamp(turn.y+dy*.012,-1.2,1.2);down.x=event.clientX;down.y=event.clientY;}else pointer.set((event.clientX-r.left)/r.width*2-1,(event.clientY-r.top)/r.height*2-1);activeUntil=performance.now()+700;start();});
  const release=event=>{down=null;if(canvas.hasPointerCapture(event.pointerId))canvas.releasePointerCapture(event.pointerId);};
  listen(canvas,'pointerup',release);listen(canvas,'pointercancel',release);listen(canvas,'lostpointercapture',()=>{down=null;});
  listen(canvas,'pointerleave',()=>{pointer.set(0,0);activeUntil=performance.now()+700;start();});
- listen(canvas,'click',event=>{if(dragged){event.preventDefault();event.stopPropagation();dragged=false;}else energize();});
+ listen(element,'click',event=>{if(dragged){event.preventDefault();event.stopPropagation();dragged=false;}else energize();});
  listen(canvas,'wheel',event=>{event.preventDefault();camera.position.z=THREE.MathUtils.clamp(camera.position.z+event.deltaY*.004,5.2,9);activeUntil=performance.now()+300;start();},{passive:false});
- listen(element,'keydown',event=>{if(event.key===' '){event.preventDefault();energize();}if(event.key.toLowerCase()==='r'){turn.set(0,0);camera.position.z=7;energize();}});
+ const keyTarget=element.closest('a')??element;
+ listen(keyTarget,'keydown',event=>{if(event.key===' '&&keyTarget.tagName==='A'){event.preventDefault();energize();}if(event.key.toLowerCase()==='r'){turn.set(0,0);camera.position.z=7;energize();}});
  listen(document,'visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(frame);frame=0;}else start();});
  listen(media,'change',start);
  const ro=new ResizeObserver(resize);ro.observe(element);
