@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { Move } from "lucide-react";
 import { api, ApiError } from "../api";
 import { useAccount } from "../accounts";
 import {
@@ -20,11 +21,68 @@ type Draft = { title: string; content: string };
 export function Notes() {
   const { user, checking, epoch, openLogin } = useAccount();
   const [expanded, setExpanded] = useState(false);
+  const panel = useRef<HTMLElement>(null);
+  const [position, setPosition] = useState({right:16,bottom:80});
+  const currentPosition = useRef(position);
+  const drag = useRef<{id:number;x:number;y:number;right:number;bottom:number}|null>(null);
+  const place = useCallback((next:{right:number;bottom:number},save=false) => {
+    const rect=panel.current?.getBoundingClientRect();
+    const bounded={
+      right:Math.max(8,Math.min(next.right,window.innerWidth-(rect?.width??320)-8)),
+      bottom:Math.max(8,Math.min(next.bottom,window.innerHeight-(rect?.height??44)-8)),
+    };
+    currentPosition.current=bounded;
+    setPosition(previous=>previous.right===bounded.right&&previous.bottom===bounded.bottom?previous:bounded);
+    if(save)try{localStorage.setItem('cio-notes-position-v1',JSON.stringify(bounded));}catch{/* Browser storage is optional. */}
+  },[]);
+  useEffect(()=>{
+    try{const saved=JSON.parse(localStorage.getItem('cio-notes-position-v1')??'null');
+      if(saved&&Number.isFinite(saved.right)&&Number.isFinite(saved.bottom))place(saved);
+      else place(currentPosition.current);
+    }catch{place(currentPosition.current);}
+    const fit=()=>place(currentPosition.current);
+    window.addEventListener('resize',fit);
+    const observer=new ResizeObserver(fit);
+    if(panel.current)observer.observe(panel.current);
+    return()=>{window.removeEventListener('resize',fit);observer.disconnect();};
+  },[place]);
   return (
     <aside
       className={`shared-notes${expanded ? " notes-expanded" : ""}`}
       aria-label="Private notes"
+      ref={panel}
+      style={{right:position.right,bottom:position.bottom}}
     >
+      <button
+        type="button"
+        className="notes-move-handle"
+        aria-label="Move notes"
+        title="Drag to move notes. Arrow keys move; Home resets."
+        onPointerDown={event=>{
+          if(event.button!==0)return;
+          event.preventDefault();event.currentTarget.focus();
+          drag.current={id:event.pointerId,x:event.clientX,y:event.clientY,...currentPosition.current};
+          event.currentTarget.setPointerCapture(event.pointerId);
+        }}
+        onPointerMove={event=>{
+          const start=drag.current;if(!start||start.id!==event.pointerId)return;
+          place({right:start.right-(event.clientX-start.x),bottom:start.bottom-(event.clientY-start.y)});
+        }}
+        onPointerUp={event=>{
+          if(drag.current?.id!==event.pointerId)return;
+          drag.current=null;place(currentPosition.current,true);
+          if(event.currentTarget.hasPointerCapture(event.pointerId))event.currentTarget.releasePointerCapture(event.pointerId);
+        }}
+        onPointerCancel={()=>{drag.current=null;place(currentPosition.current,true);}}
+        onLostPointerCapture={()=>{drag.current=null;}}
+        onKeyDown={event=>{
+          const step=event.shiftKey?40:12;
+          const movement:{[key:string]:{right:number;bottom:number}}={ArrowLeft:{right:step,bottom:0},ArrowRight:{right:-step,bottom:0},ArrowUp:{right:0,bottom:step},ArrowDown:{right:0,bottom:-step}};
+          if(event.key==='Home'){event.preventDefault();place({right:16,bottom:80},true);return;}
+          const delta=movement[event.key];if(!delta)return;event.preventDefault();
+          place({right:currentPosition.current.right+delta.right,bottom:currentPosition.current.bottom+delta.bottom},true);
+        }}
+      ><Move size={13} aria-hidden="true" />Move</button>
       <details>
         <summary>
           Notes {user && <span className="notes-owner">· {user.username}</span>}

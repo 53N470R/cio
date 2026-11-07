@@ -2573,3 +2573,8 @@ kbd {
 .translation-note summary { cursor: pointer; color: var(--gold); }
 .translation-note div { margin-top: 7px; padding: 8px 10px; background: var(--panel-alt); border: 1px solid var(--border); border-radius: 4px; }
 .translation-note p { margin: 0 0 5px; overflow-wrap: anywhere; }
+
+.shared-notes { max-height: calc(100dvh - 16px); overflow: auto; }
+.shared-notes > details > summary { padding-right: 90px; }
+.shared-notes .notes-move-handle { position: absolute; top: 6px; right: 8px; cursor: grab; touch-action: none; user-select: none; }
+.shared-notes .notes-move-handle:active { cursor: grabbing; }
