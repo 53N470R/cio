@@ -1,3 +1,4 @@
+import {CioMark} from "./CioMark";
 import {displayHeadline, displaySummary} from "../../shared/translations";
 import {TranslationNote} from "./TranslationNote";
 import { AccountMenu } from "../accounts";
@@ -107,10 +108,8 @@ export function Shell() {
         />
       )}
       <aside className={`sidebar ${mobile ? "mobile-open" : ""}`}>
-        <Link className="brand" to="/">
-          <span className="brand-symbol">
-            A<span />
-          </span>
+        <Link className="brand" to="/" aria-label="CIO Atlas home">
+          <span className="brand-symbol"><CioMark /></span>
           {!collapsed && (
             <span>
               CIO <b>ATLAS</b>
