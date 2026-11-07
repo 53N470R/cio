@@ -1,3 +1,4 @@
+import type {NewsTranslation} from "./translations";
 export type Verification = "source_supported" | "review_required" | "verified";
 export type EventStatus = "announced" | "completed" | "unknown";
 export type CapitalKind =
@@ -16,6 +17,8 @@ export interface Evidence {
   reason?: string;
 }
 export interface Article {
+  originalLanguage?: string;
+  translation?: NewsTranslation;
   directHeadlineLink?: boolean;
   clusterMatch?: {
     method: "transaction_identity";
@@ -198,6 +201,7 @@ export interface MarketSeries {
   error?: string;
 }
 export interface Notification {
+  translation?: NewsTranslation;
   id: string;
   eventId: string;
   domain: string;
@@ -216,6 +220,8 @@ export interface BriefSection {
     sourceName: string;
     url: string;
     directHeadlineLink?: boolean;
+    originalLanguage?: string;
+    translation?: NewsTranslation;
   }[];
 }
 export interface DailyBrief {
@@ -226,6 +232,8 @@ export interface DailyBrief {
   questions: string[];
 }
 export interface Env {
+  TRANSLATION_ENABLED?: string;
+  AI?: { run(model: string, input: Record<string, unknown>): Promise<unknown> };
   INGESTION_RUNNER?: "cloudflare" | "github";
   API_RATE_LIMITER?: {
     limit(input: { key: string }): Promise<{ success: boolean }>;

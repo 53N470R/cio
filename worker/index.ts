@@ -1,3 +1,4 @@
+import {ensureTranslationSchema, withTranslations, processTranslations} from "./translations";
 import { allowRequest, validResearchQuery } from "./request-guard";
 import noteAccounts from "./note-accounts.json";
 import { createPrivateWorkspace } from "./private-workspace";
@@ -268,7 +269,7 @@ app.use("/api/*", async (c, next) => {
   url.searchParams.sort();
   url.searchParams.set(
     "_cio_edge_cache",
-    `public-research-v3-${c.env.DATABASE_PROVIDER ?? "d1"}-${catalogueManifest.revision}`,
+    `public-research-v4-translated-${c.env.DATABASE_PROVIDER ?? "d1"}-${catalogueManifest.revision}`,
   );
   const key = new Request(url.toString());
   const staleUrl = new URL(url);
@@ -304,6 +305,10 @@ app.use("/api/*", async (c, next) => {
     } catch { /* Preserve the original failure when no saved copy exists. */ }
   }
 });
+async function translated<T extends {headline:string;summary?:string}>(c:any,items:T[]):Promise<T[]> {
+  if(c.env.TRANSLATION_ENABLED!=="true")return items;
+  try{const db=c.get("store").db;await ensureTranslationSchema(db);return await withTranslations(db,items,true);}catch{return items;}
+}
 app.get("/api/dashboard", async (c) => {
   const store = c.get("store"),
     user = c.get("userId"),
@@ -326,10 +331,10 @@ app.get("/api/dashboard", async (c) => {
   ]);
   return c.json({
     stats,
-    events: [
+    events: await translated(c,[
       ...capital.items,
       ...list.items.filter((e) => !capital.items.some((c) => c.id === e.id)),
-    ].slice(0, 12),
+    ].slice(0, 12)),
     counts,
     sources,
     configuredSourceCount: SOURCES.length,
@@ -337,14 +342,17 @@ app.get("/api/dashboard", async (c) => {
     coverageStart: times?.coverageStart ?? null,
   });
 });
-app.get("/api/events", async (c) =>
-  c.json(await c.get("store").events(c.get("userId"), filters(c.req.query()))),
-);
+app.get("/api/events", async (c) => {
+  const page=await c.get("store").events(c.get("userId"),filters(c.req.query()));
+  return c.json({...page,items:await translated(c,page.items)});
+});
 app.get("/api/events/:id", async (c) => {
   const detail = await c
     .get("store")
     .detail(c.get("userId"), c.req.param("id"));
-  return detail ? c.json(detail) : c.json({ error: "Event not found" }, 404);
+  if(!detail)return c.json({error:"Event not found"},404);
+  const [event]=await translated(c,[detail.event]);
+  return c.json({...detail,event,sources:await translated(c,detail.sources),related:await translated(c,detail.related)});
 });
 app.post("/api/events/:id/review", async (c) => {
   const b = await body(
@@ -381,7 +389,7 @@ app.get("/api/notifications", async (c) => {
     )
     .bind(user)
     .first<number>("total");
-  return c.json({ items, total, page: f.page, limit: f.limit });
+  return c.json({ items: await translated(c,items as any[]), total, page: f.page, limit: f.limit });
 });
 app.post("/api/notifications/read", async (c) => {
   const b = await body(
@@ -453,7 +461,8 @@ app.get("/api/brief", async (c) => {
   const date = c.req.query("date") ?? new Date().toISOString().slice(0, 10);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(Date.parse(date)))
     return c.json({ error: "Invalid date" }, 400);
-  return c.json(await c.get("store").brief(date));
+  const brief=await c.get("store").brief(date);
+  return c.json({...brief,sections:await Promise.all(brief.sections.map(async section=>({...section,events:await translated(c,section.events)})))});
 });
 app.get("/api/source-summary", async (c) => {
   await c.get("store").initializeSources();
@@ -632,6 +641,7 @@ app.onError((err, c) => {
 export default {
   fetch: app.fetch,
   scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext) {
+    if(env.TRANSLATION_ENABLED==="true"&&env.AI)ctx.waitUntil((async()=>{const db=databaseFor(env);await ensureTranslationSchema(db);await processTranslations(db,env);})().catch(()=>{console.error("Translation queue deferred");}));
     if (env.INGESTION_RUNNER === "github") return;
     ctx.waitUntil(
       controller.cron === DAILY_REFRESH_CRON

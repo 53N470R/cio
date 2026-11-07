@@ -1,3 +1,4 @@
+import {ensureTranslationSchema} from "../worker/translations";
 import { appendFile } from 'node:fs/promises';
 import { ingest } from '../worker/ingestion';
 import { databaseFor } from '../worker/database';
@@ -35,6 +36,7 @@ export async function refreshWithinBudget(env: Env, maxMs = 40 * 60_000, sourceI
       db.prepare('CREATE INDEX IF NOT EXISTS ingestion_runs_completed ON ingestion_runs(completed_at DESC)'),
       db.prepare('CREATE INDEX IF NOT EXISTS events_effective_time ON events(COALESCE(published_at,detected_at) DESC)'),
     ]);
+    if (env.TRANSLATION_ENABLED === 'true') await ensureTranslationSchema(db);
     // marketSeries retains its 24-hour stored-data freshness guard.
     await Promise.all(['USD', 'INR'].map(currency => marketSeries(store, currency, '1900-01-01', new Date().toISOString().slice(0,10))));
     const priority = sourceIds ? [] : dailyPrioritySources();
@@ -66,7 +68,7 @@ export async function refreshWithinBudget(env: Env, maxMs = 40 * 60_000, sourceI
 }
 if (process.argv[1]?.endsWith('scheduled-ingestion.ts')) {
   const env = {
-    DATABASE_PROVIDER: 'turso', ENVIRONMENT: 'production', AUTH_MODE: 'public',
+    DATABASE_PROVIDER: 'turso', ENVIRONMENT: 'production', AUTH_MODE: 'public', TRANSLATION_ENABLED: 'true',
     TURSO_DATABASE_URL: process.env.TURSO_DATABASE_URL,
     TURSO_AUTH_TOKEN: process.env.TURSO_AUTH_TOKEN,
     FEED_CONTACT: 'https://cio.strr.tech',

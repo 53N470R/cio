@@ -2568,3 +2568,8 @@ kbd {
 .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
 /* Keep profile controls above an expanded notebook so logout remains reachable. */
 .topbar:has(.account-menu details[open]) { z-index:60; }
+
+.translation-note { display: block; margin: 7px 0; color: var(--muted); font-size: 10px; line-height: 1.5; }
+.translation-note summary { cursor: pointer; color: var(--gold); }
+.translation-note div { margin-top: 7px; padding: 8px 10px; background: var(--panel-alt); border: 1px solid var(--border); border-radius: 4px; }
+.translation-note p { margin: 0 0 5px; overflow-wrap: anywhere; }

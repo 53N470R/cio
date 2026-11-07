@@ -1,3 +1,5 @@
+import {displayHeadline, displaySummary} from "../../shared/translations";
+import {TranslationNote} from "../components/TranslationNote";
 import { lazy, Suspense, useEffect, useRef } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useMutation, useQuery } from "@tanstack/react-query";
@@ -74,7 +76,8 @@ export function DetailPage() {
         <div className="eyebrow">
           INTELLIGENCE REPORT <span> / </span> {e.eventType.toUpperCase()}
         </div>
-        <h1>{e.headline}</h1>
+        <h1>{displayHeadline(e)}</h1>
+        <TranslationNote item={e} />
         <div className="detail-meta">
           <a href={e.url} target="_blank" rel="noreferrer">
             {e.sourceName}
@@ -99,7 +102,7 @@ export function DetailPage() {
         <div>
           <Panel title="Source summary" eyebrow="FACTUAL REPORTING">
             <p className="source-summary">
-              {e.summary ||
+              {displaySummary(e) ||
                 "The source feed provided a headline only. Consult the original release for transaction details."}
             </p>
             <a
@@ -258,7 +261,8 @@ export function DetailPage() {
                     {s.sourceName}
                     <ArrowUpRight size={12} />
                   </strong>
-                  <p>{s.headline}</p>
+                  <p>{displayHeadline(s)}</p>
+                  <TranslationNote item={s} />
                   <small>
                     Published {formatTime(s.publishedAt, value.timezone)}
                     <br />

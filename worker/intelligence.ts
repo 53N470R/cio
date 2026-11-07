@@ -96,7 +96,7 @@ export async function parseFeed(
     ? root.item ?? root.entry ?? doc["rdf:RDF"]?.item ?? []
     : (Array.isArray(urls) ? urls : [urls]).map((url: any) => {
       const news = url[`${newsPrefix}:news`];
-      return { link: url.loc, title: news?.[`${newsPrefix}:title`], pubDate: news?.[`${newsPrefix}:publication_date`] };
+      return { link: url.loc, title: news?.[`${newsPrefix}:title`], pubDate: news?.[`${newsPrefix}:publication_date`], language: news?.[`${newsPrefix}:publication`]?.[`${newsPrefix}:language`] };
     });
   return (
     await Promise.all(
@@ -156,6 +156,7 @@ export async function parseFeed(
             .replace(/[^\p{L}\p{N}]+/gu, " ")
             .trim();
           return {
+            originalLanguage: String(item.language ?? item["@_xml:lang"] ?? root?.language ?? root?.["@_xml:lang"] ?? "").trim() || undefined,
             directHeadlineLink: source.directHeadlineLink || undefined,
             id: await stableId(url),
             rawPublishedAt: rawDate ? String(rawDate) : undefined,

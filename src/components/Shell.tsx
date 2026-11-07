@@ -1,3 +1,5 @@
+import {displayHeadline, displaySummary} from "../../shared/translations";
+import {TranslationNote} from "./TranslationNote";
 import { AccountMenu } from "../accounts";
 import { Notes } from "./Notes";
 import { sourceAvailability } from "../../shared/source-availability";
@@ -355,7 +357,8 @@ export function Shell() {
                     }
                   >
                     <span>
-                      {e.headline}
+                      {displayHeadline(e)}
+                      {e.translation?.state==='ready' && e.translation.originalLanguage!=='en' && <small>Originally in {e.translation.languageName} · machine translated</small>}
                       <small>
                         {e.sourceName} ·{" "}
                         {formatTime(e.publishedAt, value.timezone)}

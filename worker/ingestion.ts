@@ -1,3 +1,4 @@
+import {queueTranslations} from "./translations";
 import { newsRefreshDue } from "./news-schedule";
 import { databaseFor } from "./database";
 import type { Database, DatabaseStatement } from "../shared/database";
@@ -219,6 +220,9 @@ export async function ingest(
             .map(article => extracted.get(article) ?? null)
             .filter((e): e is NonNullable<typeof e> => e !== null),
         );
+        if (env.TRANSLATION_ENABLED === "true") {
+          try { await queueTranslations(db, chunk, at); } catch { console.warn("News translation queue deferred"); }
+        }
         result.newArticles += saved.articles;
         result.newEvents += saved.events;
       }

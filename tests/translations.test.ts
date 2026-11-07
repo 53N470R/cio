@@ -1,0 +1,60 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {testDatabase} from './helpers/sqlite';
+import {queueTranslations,processTranslations,withTranslations,validateTranslation,TRANSLATION_DAILY_NEURONS} from '../worker/translations';
+import {parseFeed} from '../worker/intelligence';
+import {displayHeadline} from '../shared/translations';
+const at='2026-11-07T12:00:00.000Z';
+const item={headline:'صندوق يستثمر 50 مليون دولار',summary:'',originalLanguage:'ar'};
+test('feed language metadata survives ingestion as original language',async()=>{
+ const rows=await parseFeed('<rss version="2.0"><channel><language>ar</language><item><title>صندوق يستثمر 50 مليون دولار</title><link>https://example.com/news</link><pubDate>Sat, 07 Nov 2026 11:00:00 GMT</pubDate></item></channel></rss>',{id:'test',name:'Publisher'},at);
+ assert.equal(rows[0].originalLanguage,'ar');assert.equal(rows[0].headline,item.headline);
+});
+test('translations are shared across publishers and keep originals unchanged',async()=>{
+ const db=testDatabase();await queueTranslations(db,[item,{...item}],at);let calls=0;
+ const AI={async run(_model:string,input:Record<string,any>){calls++;const data=JSON.parse(input.messages[1].content);return {response:JSON.stringify({items:data.map((r:any)=>({id:r.id,language:'ar',headline:'Fund invests 50 million dollars',summary:''}))})};}};
+ assert.equal((await processTranslations(db,{AI},at)).processed,1);
+ const [row]=await withTranslations(db,[item],true);assert.equal(row.headline,item.headline);assert.equal(displayHeadline(row),'Fund invests 50 million dollars');assert.equal(row.translation?.languageName,'Arabic');
+ assert.equal((await processTranslations(db,{AI},at)).processed,0);assert.equal(calls,1);
+});
+test('bad numeric translations and invented excerpts are rejected',()=>{
+ assert.throws(()=>validateTranslation(item,{language:'ar',headline:'Fund invests 500 million dollars',summary:''}),/numeric/);
+ assert.throws(()=>validateTranslation(item,{language:'ar',headline:'Fund invests 50 million dollars',summary:'Invented'}),/excerpt/);
+ assert.throws(()=>validateTranslation({headline:'Investment of 12 dollars',summary:''},{language:'en',headline:'Investment of 21 dollars',summary:''}),/numeric/);
+ assert.throws(()=>validateTranslation({headline:'Fund raises capital',summary:''},{language:'en',headline:'Fund completes fundraising',summary:''}),/unchanged/);
+});
+test('quota exhaustion retains queued originals and blocks further calls that UTC day',async()=>{
+ const db=testDatabase();await queueTranslations(db,[item],at);let calls=0;const AI={async run(){calls++;throw Error('daily neurons quota exceeded');}};
+ assert.equal((await processTranslations(db,{AI},at)).deferred,true);
+ assert.equal(await db.prepare("SELECT count FROM rate_limits WHERE key='news-translation-budget'").first('count'),TRANSLATION_DAILY_NEURONS);
+ await queueTranslations(db,[{...item,headline:'صندوق يستثمر 60 مليون دولار'}],at);
+ assert.equal((await processTranslations(db,{AI},at)).budgetReached,true);assert.equal(calls,1);
+ const row=await db.prepare('SELECT headline,state FROM news_translations LIMIT 1').first<any>();assert.equal(row.state,'pending');assert.ok(row.headline);
+});
+test('translation outage does not break existing research responses',async()=>{
+ const db=testDatabase();assert.deepEqual(await withTranslations(db,[item],false),[item]);
+ assert.equal((await processTranslations(db,{},at)).disabled,true);
+});
+test('one broken item does not block other translations in its batch',async()=>{
+ const db=testDatabase();const other={...item,headline:'صندوق يستثمر 60 مليون دولار'};await queueTranslations(db,[item,other],at);
+ const AI={async run(_model:string,input:Record<string,any>){const data=JSON.parse(input.messages[1].content);return {response:JSON.stringify({items:data.map((r:any)=>({id:r.id,language:'ar',headline:r.headline.includes('50')?'Fund invests 500 million dollars':'Fund invests 60 million dollars',summary:''}))})};}};
+ assert.equal((await processTranslations(db,{AI},at)).processed,1);
+ const ready=await db.prepare("SELECT count(*) count FROM news_translations WHERE state='ready'").first('count');assert.equal(ready,1);
+});
+test('concurrent workers share a lease and cannot translate the same item twice',async()=>{
+ const db=testDatabase();await queueTranslations(db,[item],at);let calls=0;
+ const AI={async run(_model:string,input:Record<string,any>){calls++;const data=JSON.parse(input.messages[1].content);return {response:JSON.stringify({items:data.map((r:any)=>({id:r.id,language:'ar',headline:'Fund invests 50 million dollars',summary:''}))})};}};
+ await Promise.all([processTranslations(db,{AI},at),processTranslations(db,{AI},at)]);assert.equal(calls,1);
+});
+test('translated cards disclose original language and preserve escaped original text',async()=>{
+ const {createElement}=await import('react');const {renderToStaticMarkup}=await import('react-dom/server');const {TranslationNote}=await import('../src/components/TranslationNote');
+ const html=renderToStaticMarkup(createElement(TranslationNote,{item:{...item,translation:{state:'ready',originalLanguage:'ar',languageName:'Arabic',headline:'Fund invests 50 million dollars',summary:''}}}));
+ assert.match(html,/Originally in Arabic/);assert.match(html,/lang="ar"/);assert.ok(html.includes(item.headline));
+});
+test('explicit publisher restrictions prevent translation requests',async()=>{
+ const {SOURCES}=await import('../worker/providers');const {translationPermitted}=await import('../worker/translations');
+ const restricted=SOURCES.find(s=>/rewritten source content/i.test(s.contentPolicy));assert.ok(restricted);
+ const record={...item,sourceId:restricted.id};assert.equal(translationPermitted(record),false);
+ const db=testDatabase();await queueTranslations(db,[record],at);assert.equal(await db.prepare('SELECT count(*) count FROM news_translations').first('count'),0);
+ assert.equal((await withTranslations(db,[record],true))[0].translation?.state,'restricted');
+});

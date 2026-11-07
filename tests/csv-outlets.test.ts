@@ -1,3 +1,4 @@
+import {SOURCE_BY_ID} from "../worker/providers";
 import test from "node:test";
 import assert from "node:assert/strict";
 import evidence from "../docs/source-evidence/2026-10-26-csv-outlets.json";
@@ -16,7 +17,7 @@ test("both CSV inventories are accounted for without claiming the unachieved 500
   for (const outlet of evidence.outlets) {
     const row = directory.find(row => row.website === outlet.website);
     assert.ok(row, outlet.domain);
-    for (const id of row.sourceIds) assert.ok(SOURCES.some(source => source.id === id));
+    for (const id of row.sourceIds) assert.ok(SOURCES.some(source => source.id === id) || SOURCE_BY_ID.has(id));
     if (!row.sourceIds.length) assert.ok(row.reason);
   }
 });

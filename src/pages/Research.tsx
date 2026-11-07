@@ -1,3 +1,5 @@
+import {displayHeadline, displaySummary} from "../../shared/translations";
+import {TranslationNote} from "../components/TranslationNote";
 import institutionPublishers from "../../shared/institution-publishers.json";
 import middleEastPublishers from "../../shared/middle-east-publishers.json";
 import { REQUIRED_PUBLISHERS } from "../../shared/required-publishers";
@@ -143,8 +145,9 @@ export function NotificationsPage() {
                     {n.watched && <span className="watch-label">WATCHED</span>}
                   </div>
                   <Link to={`/event/${n.eventId}`} className="event-headline">
-                    {n.headline}
+                    {displayHeadline(n)}
                   </Link>
+                  <TranslationNote item={n} />
                   <div className="notification-domains">
                     {n.domain
                       .split(",")
@@ -391,8 +394,9 @@ export function BriefPage() {
                           target={e.directHeadlineLink ? "_blank" : undefined}
                           rel={e.directHeadlineLink ? "noreferrer" : undefined}
                         >
-                          {e.headline}
+                          {displayHeadline(e)}
                         </Link>
+                        <TranslationNote item={e} />
                         <a href={e.url} target="_blank" rel="noreferrer">
                           {e.sourceName}
                           <ArrowUpRight size={11} />

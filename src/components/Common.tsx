@@ -1,3 +1,5 @@
+import {displayHeadline, displaySummary} from "../../shared/translations";
+import {TranslationNote} from "./TranslationNote";
 import {
   AlertTriangle,
   ArrowUpRight,
@@ -143,10 +145,11 @@ export function EventItem({
           target={event.directHeadlineLink ? "_blank" : undefined}
           rel={event.directHeadlineLink ? "noreferrer" : undefined}
         >
-          {event.headline}
+          {displayHeadline(event)}
         </Link>
+        <TranslationNote item={event} />
         <p className="event-excerpt">
-          {event.summary ||
+          {displaySummary(event) ||
             "Open the original source for the full announcement."}
         </p>
         <div className="event-foot">
