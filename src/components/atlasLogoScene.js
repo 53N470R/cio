@@ -10,7 +10,7 @@ export function mountAtlasLogo(element){
  renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));renderer.setClearColor(0,0);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;
  const canvas=renderer.domElement;canvas.setAttribute('aria-hidden','true');element.append(canvas);
  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(38,1,.1,30);camera.position.set(0,.15,7);
- const pmrem=new THREE.PMREMGenerator(renderer),room=new RoomEnvironment(),environment=pmrem.fromScene(room,.04);scene.environment=environment.texture;scene.environmentIntensity=1.2;room.dispose();pmrem.dispose();
+ const pmrem=new THREE.PMREMGenerator(renderer),room=new RoomEnvironment(),environment=pmrem.fromScene(room,.04,.1,100,{size:64});scene.environment=environment.texture;scene.environmentIntensity=1.2;room.dispose();pmrem.dispose();
  const key=new THREE.DirectionalLight(0xffe2bd,5);key.position.set(-3,5,4);scene.add(key);
  const rim=new THREE.DirectionalLight(0xa7d5ef,4);rim.position.set(4,1,-3);scene.add(rim);
  const light=new THREE.PointLight(0xff905d,18,15);light.position.set(2,-1,2);scene.add(light);
@@ -43,7 +43,7 @@ export function mountAtlasLogo(element){
  function tick(now){frame=0;if(disposed||!visible||document.hidden)return;const dt=Math.min((now-previous)/1000,.05);previous=now;render(dt);if(!media.matches||pulse>0||down||now<activeUntil)frame=requestAnimationFrame(tick);}
  function start(){if(!frame&&!disposed&&visible&&!document.hidden){previous=performance.now();frame=requestAnimationFrame(tick);}}
  function energize(){pulse=1;activeUntil=performance.now()+1800;start();}
- function resize(){if(disposed)return;const r=element.getBoundingClientRect();renderer.setSize(Math.max(1,r.width),Math.max(1,r.height),false);camera.aspect=r.width/Math.max(1,r.height);camera.updateProjectionMatrix();render(0);start();}
+ function resize(){if(disposed)return;const width=element.clientWidth,height=element.clientHeight;renderer.setSize(Math.max(1,width),Math.max(1,height),false);camera.aspect=width/Math.max(1,height);camera.updateProjectionMatrix();render(0);start();}
  listen(canvas,'pointerdown',event=>{if(event.button!==0)return;event.preventDefault();down={id:event.pointerId,x:event.clientX,y:event.clientY};dragged=false;canvas.setPointerCapture(event.pointerId);activeUntil=performance.now()+1000;start();});
  listen(canvas,'pointermove',event=>{const r=canvas.getBoundingClientRect();if(down&&down.id===event.pointerId){const dx=event.clientX-down.x,dy=event.clientY-down.y;if(Math.abs(dx)+Math.abs(dy)>2)dragged=true;turn.x+=dx*.018;turn.y=THREE.MathUtils.clamp(turn.y+dy*.012,-1.2,1.2);down.x=event.clientX;down.y=event.clientY;}else pointer.set((event.clientX-r.left)/r.width*2-1,(event.clientY-r.top)/r.height*2-1);activeUntil=performance.now()+700;start();});
  const release=event=>{down=null;if(canvas.hasPointerCapture(event.pointerId))canvas.releasePointerCapture(event.pointerId);};
