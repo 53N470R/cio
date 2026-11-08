@@ -15,3 +15,12 @@ Each inference reserves a conservative token-based estimate against an 8,000-neu
 Invalid output, changed numeric tokens, invented excerpts, unrecognized language codes and unchanged non-English output are rejected. Good items in a partial batch can complete independently. Machine translation is never official verification or investment advice.
 
 Deployment requires the Worker `AI` binding and `TRANSLATION_ENABLED=true` (included in Wrangler). The existing minute Cron runs the translation queue even when news ingestion runs in GitHub. If Workers AI is unavailable or its first-use setup requires account-owner acceptance, leave original news available and complete that account step before claiming translation is live. Set `TRANSLATION_ENABLED=false` to disable translation; existing news, notes and translations are retained.
+
+
+## Reservation accounting and live updates (8 November 2026)
+
+Completed AI requests now reconcile the conservative reservation against provider-reported prompt/completion tokens. Missing or invalid usage keeps the reservation; failures cannot bypass the 8,000-neuron internal daily guard. No publisher restrictions, evidence checks or account-wide free quotas are bypassed. Historical reservations cannot be inferred accurately from text and are not automatically reset.
+
+Pending cards receive a translation key. Visible cards batch their keys into a read-only indexed lookup once per minute; completed translations replace headlines and excerpts automatically. This endpoint never starts AI work, and avoids rereading all source status and event statistics. Normal news ingestion cadence remains unchanged.
+
+The authenticated account translation-status endpoint exposes only aggregate counts, the next eligible translation time and the internal daily counter for troubleshooting. It does not expose notebooks, credentials or unpublished account data.

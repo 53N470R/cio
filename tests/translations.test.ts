@@ -67,3 +67,21 @@ test('pending translations display no queue notice or translated claim',async()=
   assert.equal(displayHeadline(pending),item.headline);
  }
 });
+
+test('measured provider usage returns unused reservations without bypassing the daily limit',async()=>{
+ const db=testDatabase();await queueTranslations(db,[item],at);
+ const AI={async run(_model:string,input:Record<string,any>){const data=JSON.parse(input.messages[1].content);return {usage:{prompt_tokens:100,completion_tokens:100},response:JSON.stringify({items:data.map((r:any)=>({id:r.id,language:'ar',headline:'Fund invests 50 million dollars',summary:''}))})};}};
+ assert.equal((await processTranslations(db,{AI},at)).processed,1);
+ assert.equal(await db.prepare("SELECT count FROM rate_limits WHERE key='news-translation-budget'").first('count'),9);
+});
+
+test('public translation polling reads only requested cached translations and never queues work',async()=>{
+ const db=testDatabase();await queueTranslations(db,[item],at);
+ const {translationKey}=await import('../worker/translations');const key=await translationKey(item);
+ const {default:worker}=await import('../worker/index');
+ const env={DB:db,AUTH_MODE:'public',ENVIRONMENT:'production'} as any;
+ const response=await worker.fetch(new Request('https://cio.example/api/translations?ids='+key),env,{} as any);
+ assert.equal(response.status,200);const data=await response.json() as any;assert.equal(data[key].state,'pending');assert.equal(data[key].key,key);
+ assert.equal(await db.prepare('SELECT COUNT(*) count FROM news_translations').first('count'),1);
+ assert.equal((await worker.fetch(new Request('https://cio.example/api/translations?ids=bad'),env,{} as any)).status,400);
+});

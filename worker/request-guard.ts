@@ -32,6 +32,7 @@ export function validResearchQuery(url: URL): boolean {
     path === "/api/source-summary"
   )
     allowed = [];
+  else if (path === "/api/translations") allowed = ["ids"];
   else if (path === "/api/sources")
     allowed = ["requested", "ids", "limit", "status", "cursor"];
   else if (path === "/api/market") allowed = ["currency", "from", "to"];

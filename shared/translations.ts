@@ -1,4 +1,5 @@
 export interface NewsTranslation {
+  key?: string;
   state: 'pending' | 'ready' | 'restricted';
   originalLanguage?: string;
   languageName?: string;

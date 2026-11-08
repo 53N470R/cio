@@ -192,7 +192,7 @@ app.use("*", async (c, next) => {
       return c.json({ items: [], total: 0, page: 1, limit: 30 });
     if (
       c.req.path.startsWith("/api/") &&
-      !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|source-summary|market|brief)$/.test(
+      !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|source-summary|market|brief|translations)$/.test(
         c.req.path,
       )
     )
@@ -261,7 +261,7 @@ app.use("/api/*", async (c, next) => {
     !cache ||
     c.env.AUTH_MODE !== "public" ||
     c.req.method !== "GET" ||
-    !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|source-summary|market|brief)$/.test(
+    !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|source-summary|market|brief|translations)$/.test(
       c.req.path,
     )
   )
@@ -285,7 +285,7 @@ app.use("/api/*", async (c, next) => {
   await next();
   if (c.res.status === 200) {
     const copy = new Response(c.res.clone().body, c.res);
-    copy.headers.set("Cache-Control", "public, max-age=300");
+    copy.headers.set("Cache-Control", c.req.path === "/api/translations" ? "public, max-age=60" : "public, max-age=300");
     copy.headers.delete("Set-Cookie");
     try {
       await cache.put(key, copy.clone());
@@ -310,6 +310,12 @@ async function translated<T extends {headline:string;summary?:string}>(c:any,ite
   if(c.env.TRANSLATION_ENABLED!=="true")return items;
   try{const db=c.get("store").db;await ensureTranslationSchema(db);return await withTranslations(db,items,true);}catch{return items;}
 }
+app.get('/api/translations', async c => {
+  const ids = [...new Set((c.req.query('ids') ?? '').split(','))];
+  if (!ids.length || ids.length > 100 || ids.some(id => !/^[a-f0-9]{64}$/.test(id))) return c.json({error:'Invalid translation identifiers'},400);
+  const rows = await c.get('store').db.prepare(`SELECT id,state,record FROM news_translations WHERE id IN (${ids.map(()=>'?').join(',')})`).bind(...ids).all<{id:string;state:string;record:string|null}>();
+  return c.json(Object.fromEntries(rows.results.map(row => [row.id, row.state==='ready' && row.record ? JSON.parse(row.record) : {state:'pending',key:row.id}])));
+});
 app.get("/api/dashboard", async (c) => {
   const store = c.get("store"),
     user = c.get("userId"),

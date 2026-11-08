@@ -1,3 +1,4 @@
+import {useLiveTranslation} from "../live-translations";
 import {displayHeadline, displaySummary} from "../../shared/translations";
 import {TranslationNote} from "./TranslationNote";
 import {
@@ -105,12 +106,13 @@ export function BookmarkButton({ event }: { event: EventRecord }) {
   );
 }
 export function EventItem({
-  event,
+  event: originalEvent,
   index,
 }: {
   event: EventRecord;
   index?: number;
 }) {
+  const event = useLiveTranslation(originalEvent);
   const { value } = usePreferences();
   const sector = event.domains.find(
     (d) => !["global", "deals", "capital-flows"].includes(d),
