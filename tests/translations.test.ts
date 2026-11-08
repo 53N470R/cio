@@ -58,3 +58,12 @@ test('explicit publisher restrictions prevent translation requests',async()=>{
  const db=testDatabase();await queueTranslations(db,[record],at);assert.equal(await db.prepare('SELECT count(*) count FROM news_translations').first('count'),0);
  assert.equal((await withTranslations(db,[record],true))[0].translation?.state,'restricted');
 });
+
+test('pending translations display no queue notice or translated claim',async()=>{
+ const {createElement}=await import('react');const {renderToStaticMarkup}=await import('react-dom/server');const {TranslationNote}=await import('../src/components/TranslationNote');
+ for(const originalLanguage of [undefined,'en','ar']) {
+  const pending={...item,translation:{state:'pending' as const,originalLanguage,languageName:originalLanguage==='ar'?'Arabic':undefined}};
+  assert.equal(renderToStaticMarkup(createElement(TranslationNote,{item:pending})), '');
+  assert.equal(displayHeadline(pending),item.headline);
+ }
+});
