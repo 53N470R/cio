@@ -42,7 +42,6 @@ export const DOMAIN_GROUPS = [
   {
     label: "Research",
     items: [
-      ["linkedin-family-offices", "LinkedIn · Family Offices"],
       ["brief", "CIO Daily Brief"],
       ["watchlists", "Watchlists"],
       ["saved", "Saved Intelligence"],
