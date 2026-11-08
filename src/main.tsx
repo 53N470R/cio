@@ -21,8 +21,8 @@ import "./styles.css";
 createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <QueryClientProvider client={queryClient}>
-      <PreferencesProvider>
-        <AccountProvider>
+      <AccountProvider>
+        <PreferencesProvider>
           <BrowserRouter>
             <Routes>
               <Route element={<Shell />}>
@@ -39,8 +39,8 @@ createRoot(document.getElementById("root")!).render(
               </Route>
             </Routes>
           </BrowserRouter>
-        </AccountProvider>
-      </PreferencesProvider>
+        </PreferencesProvider>
+      </AccountProvider>
     </QueryClientProvider>
   </React.StrictMode>,
 );

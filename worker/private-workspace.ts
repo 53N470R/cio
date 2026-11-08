@@ -158,7 +158,7 @@ export function createPrivateWorkspace(definitions: readonly NoteAccount[]) {
   )
     throw new Error("Invalid fixed-account configuration");
   const app = new Hono<Bindings>();
-  const routes = ["/api/auth/*", "/api/notes", "/api/notes/*"];
+  const routes = ["/api/auth/*", "/api/notes", "/api/notes/*", "/api/account/preferences"];
   for (const route of routes)
     app.use(route, async (c, next) => {
       c.header("Cache-Control", "private, no-store");
@@ -227,6 +227,24 @@ export function createPrivateWorkspace(definitions: readonly NoteAccount[]) {
     }
     return row;
   }
+  app.get("/api/account/preferences", async (c) => {
+    const s = (await session(c))!;
+    const record = await databaseFor(c.env).prepare('SELECT record FROM preferences WHERE user_id=?').bind(s.user_id).first<string>('record');
+    return c.json(record ? JSON.parse(record) : {});
+  });
+  app.put("/api/account/preferences", async (c) => {
+    const s = (await session(c))!;
+    const data = await body(c, 4096);
+    if (data.owner !== s.user_id) throw new RequestError(403, 'The signed-in account changed. Reload before saving.');
+    if (!['dark','light'].includes(String(data.theme)) || !['executive','terminal'].includes(String(data.mode)) || typeof data.timezone !== 'string' || data.timezone.length > 80) throw new RequestError(400, 'Invalid preferences.');
+    try { new Intl.DateTimeFormat('en', {timeZone:data.timezone}).format(); } catch { throw new RequestError(400, 'Invalid timezone.'); }
+    const db = databaseFor(c.env), at = new Date().toISOString();
+    await db.batch([
+      db.prepare('INSERT OR IGNORE INTO users(id,created_at) VALUES(?,?)').bind(s.user_id, at),
+      db.prepare('INSERT INTO preferences(user_id,record,updated_at) VALUES(?,?,?) ON CONFLICT(user_id) DO UPDATE SET record=excluded.record,updated_at=excluded.updated_at').bind(s.user_id, JSON.stringify({theme:data.theme, mode:data.mode, timezone:data.timezone}), at),
+    ]);
+    return c.json({ok:true});
+  });
   app.get("/api/auth/session", async (c) => {
     const s = await session(c, false);
     return c.json({ user: s ? { username: s.user_id } : null });

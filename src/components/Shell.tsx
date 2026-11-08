@@ -278,8 +278,7 @@ export function Shell() {
         )}
         {syncError && (
           <div className="inline-alert" role="status">
-            Preferences remain in this browser. Database synchronization is
-            unavailable; retry a preference change when connected.
+            Your latest preferences are saved on this device. Account sync will retry automatically.
           </div>
         )}
         <main id="main-content">

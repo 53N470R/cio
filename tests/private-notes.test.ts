@@ -444,3 +444,20 @@ test('account-wide logout revokes all own sessions, preserves other owners and r
  assert.equal((await request('notes',{cookie:other})).status,200);
  assert.equal((await request('auth/logout-all',{method:'POST',body:{}})).status,401);
 });
+
+test('all three account preferences save privately, reject wrong owners and cross-origin writes',async()=>{
+ const {request,login}=await fixture();
+ assert.equal((await request('account/preferences')).status,401);
+ for(const [i,username] of ['jayesh','jatin','strr'].entries()) {
+  const cookie=await login(username);
+  assert.deepEqual(await (await request('account/preferences',{cookie})).json(),{});
+  const preferences={theme:i===1?'light':'dark',mode:i===2?'terminal':'executive',timezone:'Asia/Kolkata'};
+  assert.equal((await request('account/preferences',{method:'PUT',cookie,body:{...preferences,owner:username}})).status,200);
+  const response=await request('account/preferences',{cookie});
+  assert.match(response.headers.get('cache-control')!,/no-store/);
+  assert.deepEqual(await response.json(),preferences);
+  assert.equal((await request('account/preferences',{method:'PUT',cookie,body:{...preferences,owner:'other'}})).status,403);
+  assert.equal((await request('account/preferences',{method:'PUT',cookie,origin:'https://evil.example',body:{...preferences,owner:username}})).status,403);
+  assert.equal((await request('account/preferences',{method:'PUT',cookie,body:{...preferences,owner:username,timezone:'Invalid/Zone'}})).status,400);
+ }
+});
