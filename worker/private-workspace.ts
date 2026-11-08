@@ -158,7 +158,7 @@ export function createPrivateWorkspace(definitions: readonly NoteAccount[]) {
   )
     throw new Error("Invalid fixed-account configuration");
   const app = new Hono<Bindings>();
-  const routes = ["/api/auth/*", "/api/notes", "/api/notes/*", "/api/account/preferences"];
+  const routes = ["/api/auth/*", "/api/notes", "/api/notes/*", "/api/account/preferences", "/api/account/translation-status"];
   for (const route of routes)
     app.use(route, async (c, next) => {
       c.header("Cache-Control", "private, no-store");
@@ -227,6 +227,15 @@ export function createPrivateWorkspace(definitions: readonly NoteAccount[]) {
     }
     return row;
   }
+  app.get("/api/account/translation-status", async (c) => {
+    await session(c);
+    const db = databaseFor(c.env);
+    const day = Math.floor(Date.now()/86400000);
+    const budget = await db.prepare("SELECT window,count FROM rate_limits WHERE key='news-translation-budget'").first();
+    const states = await db.prepare('SELECT state,COUNT(*) count FROM news_translations GROUP BY state').all();
+    const next = await db.prepare("SELECT MIN(next_attempt) nextAttempt FROM news_translations WHERE state='pending'").first();
+    return c.json({day,budget,states:states.results,next});
+  });
   app.get("/api/account/preferences", async (c) => {
     const s = (await session(c))!;
     const record = await databaseFor(c.env).prepare('SELECT record FROM preferences WHERE user_id=?').bind(s.user_id).first<string>('record');
