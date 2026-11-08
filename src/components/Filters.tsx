@@ -3,13 +3,13 @@ import { Filter } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { Filters } from "../../shared/types";
 export function useFilters(
-  defaultPeriod = "30",
+  defaultPeriod = "1",
 ): [Filters, (key: string, value: string) => void, string] {
   const [p, set] = useSearchParams();
   const rawPeriod = p.get("period") ?? (p.get("q") ? "all" : defaultPeriod);
   const period = ["1", "7", "30", "90", "all", "custom"].includes(rawPeriod)
     ? rawPeriod
-    : "30";
+    : "1";
   const [clock, setClock] = useState(Date.now);
   useEffect(() => {
     const timer = setInterval(() => setClock(Date.now()), 21_600_000);

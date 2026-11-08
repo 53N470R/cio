@@ -25,7 +25,7 @@ export default function MarketChart({
   defaultCurrency?: string;
 }) {
   const [currency, setCurrency] = useState(defaultCurrency),
-    [window, setWindow] = useState("30"),
+    [window, setWindow] = useState("1"),
     [percentage, setPercentage] = useState(false),
     [fromCustom, setFromCustom] = useState(""),
     [toCustom, setToCustom] = useState("");
