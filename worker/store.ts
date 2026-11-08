@@ -46,8 +46,8 @@ function filterSql(f: Filters, user = ""): { sql: string; args: any[] } {
   if (f.domain && f.domain !== "global") {
     if (f.domain === "private-markets") {
       // Reuse indexed classifications immediately; no historical-table rewrite.
-      parts.push("e.id IN (SELECT event_id FROM event_domains WHERE domain IN (?,?,?,?))");
-      args.push("private-markets", "private-equity", "venture-capital", "private-credit");
+      parts.push("e.id IN (SELECT event_id FROM event_domains WHERE domain IN (?,?,?) UNION SELECT d.event_id FROM event_domains d JOIN events p ON p.id=d.event_id WHERE d.domain=? AND (p.capital_kind!='none' OR instr(lower(p.headline),'venture capital')>0 OR instr(lower(p.headline),'venture fund')>0 OR instr(lower(p.headline),'funding')>0 OR instr(lower(p.headline),'fundrais')>0 OR instr(lower(p.headline),'investment')>0 OR instr(lower(p.headline),'valuation')>0))");
+      args.push("private-markets", "private-equity", "private-credit", "venture-capital");
     } else {
       parts.push("EXISTS (SELECT 1 FROM event_domains d WHERE d.event_id=e.id AND d.domain=?)");
       args.push(f.domain);

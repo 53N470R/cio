@@ -270,7 +270,9 @@ export function extractEvent(article: Article): InvestmentEvent | null {
     ? "none"
     : (capitalPatterns.find(([, r]) => r.test(article.headline))?.[0] ??
       "none");
-  if (domains.some(domain => ["private-equity", "venture-capital", "private-credit"].includes(domain))) domains.push("private-markets");
+  const privateCore = domains.some(domain => ["private-equity", "private-credit"].includes(domain));
+  const privateVenture = domains.includes("venture-capital") && (capitalKind !== "none" || /\b(venture capital|venture fund|funding|fundrais(?:e|ing)|investment|investor|valuation|seed round|series [a-f])\b/i.test(normalized) || internationalInvestmentDomains(normalized).includes("venture-capital"));
+  if (privateCore || privateVenture) domains.push("private-markets");
   if (!domains.length && capitalKind === "none") return null;
   domains.unshift("global");
   if (capitalKind !== "none") domains.push("capital-flows", "deals");
