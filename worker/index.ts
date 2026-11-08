@@ -1,3 +1,4 @@
+import {triggerDailyNews} from "./news-trigger";
 import {ensureTranslationSchema, withTranslations, processTranslations} from "./translations";
 import { allowRequest, validResearchQuery } from "./request-guard";
 import noteAccounts from "./note-accounts.json";
@@ -642,7 +643,10 @@ export default {
   fetch: app.fetch,
   scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext) {
     if(env.TRANSLATION_ENABLED==="true"&&env.AI)ctx.waitUntil((async()=>{const db=databaseFor(env);await ensureTranslationSchema(db);await processTranslations(db,env);})().catch(()=>{console.error("Translation queue deferred");}));
-    if (env.INGESTION_RUNNER === "github") return;
+    if (env.INGESTION_RUNNER === "github") {
+      if (controller.cron === "* * * * *") ctx.waitUntil(triggerDailyNews(env, controller.scheduledTime));
+      return;
+    }
     ctx.waitUntil(
       controller.cron === DAILY_REFRESH_CRON
         ? refreshCurrencies(new Store(databaseFor(env))).then(() => undefined)

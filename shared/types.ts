@@ -235,6 +235,7 @@ export interface Env {
   TRANSLATION_ENABLED?: string;
   AI?: { run(model: string, input: Record<string, unknown>): Promise<unknown> };
   INGESTION_RUNNER?: "cloudflare" | "github";
+  GITHUB_NEWS_TRIGGER_TOKEN?: string;
   API_RATE_LIMITER?: {
     limit(input: { key: string }): Promise<{ success: boolean }>;
   };
