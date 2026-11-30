@@ -27,6 +27,8 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Prepare the active source catalogue
+        run: npm run catalogue:prepare
       - name: Refresh due sources within the free run budget
         run: node --import tsx scripts/scheduled-ingestion.ts
         env:
