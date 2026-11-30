@@ -129,3 +129,8 @@ test('equivalent Chinese and English number magnitudes preserve numeric evidence
  assert.throws(()=>validateTranslation({headline:'用户2100万',summary:''},{language:'zh',headline:'210 million users',summary:''}),/numeric/);
  assert.throws(()=>validateTranslation({headline:'投资2.5亿美元',summary:''},{language:'zh',headline:'Investment of 25 million dollars',summary:''}),/numeric/);
 });
+
+test('numeric HTML character references are text formatting, not financial figures',()=>{
+ assert.equal(validateTranslation({headline:'Depuis l&#8217;arrivée: 22 %',summary:''},{language:'fr',headline:'Since arrival: 22%',summary:''}).state,'ready');
+ assert.throws(()=>validateTranslation({headline:'&#8377; 50',summary:''},{language:'hi',headline:'INR 500',summary:''}),/numeric/);
+});
