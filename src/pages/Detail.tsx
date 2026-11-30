@@ -114,7 +114,7 @@ export function DetailPage() {
               independently confirmed.
             </div>
           </Panel>
-          <Panel
+          {!!e.officialEvidence?.length && <Panel
             collapsible title="Official announcement cross-check"
             eyebrow="AUTOMATIC EVIDENCE MATCHING"
           >
@@ -144,14 +144,8 @@ export function DetailPage() {
                   </p>
                 ))}
               </>
-            ) : (
-              <p>
-                Awaiting official corroboration. No matching announcement has
-                been linked from the connected official and issuer feeds. This
-                does not establish whether the report is true or false.
-              </p>
-            )}
-          </Panel>
+            ) : null}
+          </Panel>}
           <RelatedNews key={e.id} eventId={e.id} />
           <Panel title="Investment details" eyebrow="STRUCTURED EXTRACTION">
             <dl className="details-grid">
