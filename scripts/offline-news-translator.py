@@ -16,6 +16,8 @@ def main():
     for line in sys.stdin:
         batch = json.loads(line)
         completed = []
+        tasks = []
+        source_batch = []
         for row in batch:
             hint = row.get('original_language')
             if hint not in tokenizer.lang_code_to_id:
@@ -32,9 +34,13 @@ def main():
             sources = [tokenizer.convert_ids_to_tokens(tokenizer.encode(text)) for text in texts]
             if any(len(source) > 1000 for source in sources):
                 continue  # Never silently truncate news evidence.
-            translated = translator.translate_batch(sources, target_prefix=[[tokenizer.lang_code_to_token['en']]] * len(sources), beam_size=3, max_decoding_length=512)
-            output = [tokenizer.decode(tokenizer.convert_tokens_to_ids(result.hypotheses[0][1:]), skip_special_tokens=True) for result in translated]
-            completed.append(dict(id=row['id'], language=language, headline=output[0], summary=output[1] if len(output) > 1 else ''))
+            tasks.append((row, language, len(source_batch), len(sources)))
+            source_batch.extend(sources)
+        if source_batch:
+            translated = translator.translate_batch(source_batch, target_prefix=[[tokenizer.lang_code_to_token['en']]] * len(source_batch), beam_size=3, max_decoding_length=512, max_batch_size=16)
+            for row, language, start, count in tasks:
+                output = [tokenizer.decode(tokenizer.convert_tokens_to_ids(result.hypotheses[0][1:]), skip_special_tokens=True) for result in translated[start:start + count]]
+                completed.append(dict(id=row['id'], language=language, headline=output[0], summary=output[1] if len(output) > 1 else ''))
         print(json.dumps({'items': completed}), flush=True)
 
 

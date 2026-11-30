@@ -5,6 +5,7 @@ on:
     paths:
       - 'scripts/offline-news-translat*'
       - 'scripts/prepare-offline-translator.py'
+      - 'worker/translations.ts'
       - '.github/workflows/news-translations.yml'
   workflow_dispatch:
   workflow_run:

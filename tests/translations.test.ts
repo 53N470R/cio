@@ -121,3 +121,11 @@ test('official same-host English article paths skip AI while explicit language w
  await queueTranslations(db,[{...base,originalLanguage:'fr'},{...base,headline:'External article',url:'https://unrelated.example/en/news'}],at);
  assert.equal(await db.prepare('SELECT count(*) FROM news_translations').first('count(*)'),2);
 });
+
+test('equivalent Chinese and English number magnitudes preserve numeric evidence',()=>{
+ for(const [original,english] of [['用户2100万','21 million users'],['小米开源40亿参数模型Xiaomi-Lens-0','Xiaomi releases a 4 billion parameter model Xiaomi-Lens-0'],['投资2.5亿美元','Investment of 250 million dollars']]) {
+  assert.equal(validateTranslation({headline:original,summary:''},{language:'zh',headline:english,summary:''}).state,'ready');
+ }
+ assert.throws(()=>validateTranslation({headline:'用户2100万',summary:''},{language:'zh',headline:'210 million users',summary:''}),/numeric/);
+ assert.throws(()=>validateTranslation({headline:'投资2.5亿美元',summary:''},{language:'zh',headline:'Investment of 25 million dollars',summary:''}),/numeric/);
+});
