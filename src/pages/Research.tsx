@@ -649,7 +649,7 @@ export function SourcesPage() {
               </p>
               <p>
                 Rule-based extraction recognizes explicit monetary mentions and
-                supported headline formats. Uncertain figures require review and
+                supported headline formats. Uncertain figures are flagged internally and
                 are excluded from reported capital totals. Source-supported
                 means the cited text supports the extraction; it is not
                 independent verification.
@@ -658,7 +658,7 @@ export function SourcesPage() {
                 Repeated canonical links and normalized identical headlines are
                 deduplicated. Supported transaction headlines also match by
                 named parties, amount, currency, status and publication window.
-                Ambiguous matches remain separate for review. Article excerpts
+                Ambiguous matches remain separate. Article excerpts
                 are capped, attributed and linked to the original publication.
               </p>
               <p>
@@ -839,7 +839,7 @@ export function HealthPage() {
       <PageHeading
         eyebrow="PIPELINE OBSERVABILITY"
         title="System Health"
-        description="A successful fetch is a transport result. It does not imply verified intelligence."
+        description="A successful fetch is a transport result. It does not establish the accuracy of a report."
       />
       {query.isPending ? (
         <Loading />

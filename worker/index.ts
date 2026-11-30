@@ -31,9 +31,6 @@ const filterSchema = z.object({
   from: z.iso.datetime().optional(),
   to: z.iso.datetime().optional(),
   status: z.enum(["announced", "completed", "unknown"]).optional(),
-  verification: z
-    .enum(["verified", "source_supported", "review_required"])
-    .optional(),
   page: z.coerce.number().int().min(1).max(10000).default(1),
   limit: z.coerce.number().int().min(1).max(100).default(30),
   bookmarked: z.enum(["true", "false"]).optional(),
@@ -369,15 +366,6 @@ app.get("/api/events/:id", async (c) => {
   if(!detail)return c.json({error:"Event not found"},404);
   const [event]=await translated(c,[detail.event]);
   return c.json({...detail,event,sources:await translated(c,detail.sources),related:await translated(c,detail.related)});
-});
-app.post("/api/events/:id/review", async (c) => {
-  const b = await body(
-    c.req.raw,
-    z.object({ confirmEvidence: z.literal(true) }),
-  );
-  return (await c.get("store").review(c.req.param("id")))
-    ? c.json({ ok: b.confirmEvidence })
-    : c.json({ error: "Event not found" }, 404);
 });
 app.get("/api/statistics", async (c) =>
   c.json(

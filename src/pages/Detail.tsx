@@ -3,8 +3,8 @@ import {displayHeadline, displaySummary} from "../../shared/translations";
 import {TranslationNote} from "../components/TranslationNote";
 import { lazy, Suspense, useEffect, useRef } from "react";
 import { Link, useParams } from "react-router-dom";
-import { useMutation, useQuery } from "@tanstack/react-query";
-import { ArrowLeft, ArrowUpRight, CheckCircle2, Eye } from "lucide-react";
+import { useQuery } from "@tanstack/react-query";
+import { ArrowLeft, ArrowUpRight, Eye } from "lucide-react";
 import { api, invalidate, write } from "../api";
 import type { EventDetail } from "../../shared/types";
 import { DOMAIN_NAMES } from "../../shared/domains";
@@ -27,11 +27,6 @@ export function DetailPage() {
   const query = useQuery({
     queryKey: ["event", id],
     queryFn: () => api<EventDetail>(`/events/${id}`),
-  });
-  const review = useMutation({
-    mutationFn: () =>
-      write(`/events/${id}/review`, "POST", { confirmEvidence: true }),
-    onSuccess: invalidate,
   });
   useEffect(() => {
     if (query.data && id && seen.current !== id) {
@@ -65,7 +60,7 @@ export function DetailPage() {
       "Event occurrence",
       e.occurredAt
         ? formatTime(e.occurredAt, value.timezone)
-        : "Exact date not verified",
+        : "Exact date not recorded",
     ],
   ];
   return (
@@ -116,7 +111,7 @@ export function DetailPage() {
             </a>
             <div className="panel-bottom">
               Feed excerpt only. Source statements and extraction have not been
-              independently confirmed unless explicitly reviewed.
+              independently confirmed.
             </div>
           </Panel>
           <Panel
@@ -127,8 +122,7 @@ export function DetailPage() {
               <>
                 <p>
                   Matching official or issuer announcements are linked below.
-                  This supports the event identity; individual claims still
-                  require review.
+                  This supports the event identity; individual claims are not independently confirmed.
                 </p>
                 {e.officialEvidence.map((item) => (
                   <p key={item.url}>
@@ -177,7 +171,7 @@ export function DetailPage() {
               <MarketChart
                 anchor={e.announcedAt ?? e.publishedAt}
                 anchorLabel={
-                  e.announcedAt ? "Verified announcement" : "Source publication"
+                  e.announcedAt ? "Announcement" : "Source publication"
                 }
                 defaultCurrency={
                   e.domains.includes("oil-gas")
@@ -209,7 +203,7 @@ export function DetailPage() {
           </Panel>
         </div>
         <aside>
-          <Panel collapsible title="Evidence & verification" eyebrow="REVIEW DESK">
+          <Panel collapsible title="Source evidence" eyebrow="EXTRACTED EVIDENCE">
             <div className="evidence-intro">
               <Eye size={16} />
               <div>
@@ -231,26 +225,6 @@ export function DetailPage() {
                 </div>
               ))}
             </div>
-            {e.verification !== "verified" ? (
-              <div className="review-action">
-                <p>
-                  Confirm only after checking the cited source. This marks your
-                  review of the extraction.
-                </p>
-                <button
-                  onClick={() => review.mutate()}
-                  disabled={review.isPending}
-                >
-                  <CheckCircle2 size={14} /> Confirm extraction reviewed
-                </button>
-                {review.isError && <p role="alert">{review.error.message}</p>}
-              </div>
-            ) : (
-              <div className="panel-bottom">
-                <CheckCircle2 size={13} /> Extraction reviewed by a workspace
-                user.
-              </div>
-            )}
           </Panel>
           <Panel
             collapsible title="Traceable sources"

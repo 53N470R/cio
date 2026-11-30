@@ -32,7 +32,6 @@ export function useFilters(
       from: from?.length === 10 ? `${from}T00:00:00.000Z` : from,
       to,
       status: p.get("status") ?? undefined,
-      verification: p.get("verification") ?? undefined,
       page: Number(p.get("page") ?? 1),
     },
     (key, value) => {
@@ -99,7 +98,7 @@ export function FiltersBar({
           />
         </div>
       )}
-      <details className="advanced-filters" open={!!filters.status || !!filters.verification || !!filters.q}><summary><Filter size={13} /> Filters{filters.status || filters.verification || filters.q ? " · active" : ""}</summary><div className="filter-controls">
+      <details className="advanced-filters" open={!!filters.status || !!filters.q}><summary><Filter size={13} /> Filters{filters.status || filters.q ? " · active" : ""}</summary><div className="filter-controls">
         <select
           aria-label="Event status"
           value={filters.status ?? ""}
@@ -109,16 +108,6 @@ export function FiltersBar({
           <option value="announced">Announced</option>
           <option value="completed">Completed</option>
           <option value="unknown">Not applicable</option>
-        </select>
-        <select
-          aria-label="Verification filter"
-          value={filters.verification ?? ""}
-          onChange={(e) => set("verification", e.target.value)}
-        >
-          <option value="">All evidence</option>
-          <option value="source_supported">Source-supported</option>
-          <option value="review_required">Requires review</option>
-          <option value="verified">Verified</option>
         </select>
         <input
           aria-label="Search intelligence"

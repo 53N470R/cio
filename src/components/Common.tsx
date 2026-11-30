@@ -5,7 +5,6 @@ import {
   AlertTriangle,
   ArrowUpRight,
   Bookmark,
-  Check,
   LoaderCircle,
 } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -75,13 +74,10 @@ export function Money({
   );
 }
 export function Verification({ value }: { value: string }) {
-  return (
-    <span className={`tag verification ${value}`}>
-      {value === "verified" ? <Check size={11} /> : null}
-      {value.replaceAll("_", " ")}
-    </span>
-  );
+  if(value !== 'source_supported') return null;
+  return <span className="tag verification source_supported">Source-supported</span>;
 }
+
 export function BookmarkButton({ event }: { event: EventRecord }) {
   const mutation = useMutation({
     mutationFn: () =>
@@ -217,23 +213,6 @@ export function StatCards({ stats }: { stats: Statistics }) {
         <strong>{stats.supportedCount.toLocaleString()}</strong>
         <small>Directly supported by feed text</small>
       </div>
-      <div>
-        <span className="metric-label">Manually verified</span>
-        <strong>{stats.verifiedCount.toLocaleString()}</strong>
-        <small>Reviewed against cited evidence</small>
-      </div>
-      <div>
-        <span
-          className="metric-label"
-          title="An extracted amount, currency, investor role or completion claim is uncertain. Check the cited source before including it in capital totals."
-        >
-          Awaiting review
-        </span>
-        <strong className={stats.reviewCount ? "gold" : ""}>
-          {stats.reviewCount.toLocaleString()}
-        </strong>
-        <small>Excluded from capital totals</small>
-      </div>
     </div>
   );
 }
@@ -307,7 +286,7 @@ export function CapitalTable({ stats }: { stats: Statistics }) {
       )}
       <div className="panel-bottom">
         {stats.undisclosedCount} capital events with undisclosed amounts{" "}
-        <span>·</span> {stats.reviewCount} review-required events excluded
+        <span>·</span> Uncertain amounts are excluded
       </div>
     </>
   );

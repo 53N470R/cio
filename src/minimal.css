@@ -200,3 +200,5 @@ summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; bor
 
 .sidebar-collapsed .nav-group-label { display: none; }
 .account-login, .shared-notes .notes-move-handle { background: transparent; color: var(--text); }
+
+.stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

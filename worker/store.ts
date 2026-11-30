@@ -424,20 +424,6 @@ export class Store {
         lastModified: s.last_modified,
       }));
   }
-  async review(id: string) {
-    const row = await this.db
-      .prepare("SELECT record FROM events WHERE id=?")
-      .bind(id)
-      .first<string>("record");
-    if (!row) return false;
-    const e = JSON.parse(row);
-    e.verification = "verified";
-    await this.db
-      .prepare("UPDATE events SET verification='verified',record=? WHERE id=?")
-      .bind(JSON.stringify(e), id)
-      .run();
-    return true;
-  }
   async brief(date: string): Promise<DailyBrief> {
     const titles: [string, string[]][] = [
       ["Global developments", ["global"]],
