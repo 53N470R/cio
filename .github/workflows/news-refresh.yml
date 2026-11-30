@@ -32,6 +32,6 @@ jobs:
       - name: Refresh due sources within the free run budget
         run: node --import tsx scripts/scheduled-ingestion.ts
         env:
-          TURSO_DATABASE_URL: libsql://cio-atlas-mehnats.aws-ap-south-1.turso.io
+          TURSO_DATABASE_URL: libsql://cio-atlas-53n470r.aws-ap-south-1.turso.io
           TURSO_AUTH_TOKEN: ${{ secrets.CIO_INGESTION_TOKEN }}
           CIO_SOURCE_IDS: ${{ inputs.source_ids }}

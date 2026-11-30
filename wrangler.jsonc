@@ -36,7 +36,7 @@
     "DATABASE_PROVIDER": "turso",
     "INGESTION_RUNNER": "github",
     "TRANSLATION_ENABLED": "true",
-    "TURSO_DATABASE_URL": "libsql://cio-atlas-mehnats.aws-ap-south-1.turso.io",
+    "TURSO_DATABASE_URL": "libsql://cio-atlas-53n470r.aws-ap-south-1.turso.io",
     "ENVIRONMENT": "production",
     "AUTH_MODE": "public",
     "ACCESS_TEAM_DOMAIN": "",
