@@ -192,36 +192,6 @@ export function DashboardPage() {
               >
                 <CapitalTable stats={dashboard.data.stats} />
               </Panel>
-              <Panel collapsible title="Observed event activity" eyebrow="PUBLICATION DATE">
-                <p className="panel-note">
-                  Number of stored events by source publication date. Undated
-                  records use detection date.
-                </p>
-                {dashboard.data.stats.activity.length ? (
-                  <div
-                    className="activity-chart"
-                    aria-label="Event activity over time"
-                  >
-                    {dashboard.data.stats.activity.slice(-30).map((item) => (
-                      <div
-                        key={item.date}
-                        title={`${item.date}: ${item.count} events`}
-                      >
-                        <span className="activity-value">{item.count}</span>
-                        <span
-                          className="activity-bar"
-                          style={{
-                            height: `${Math.max(2, (item.count / Math.max(...dashboard.data.stats.activity.map((i) => i.count))) * 110)}px`,
-                          }}
-                        />
-                        <small>{item.date.slice(5)}</small>
-                      </div>
-                    ))}
-                  </div>
-                ) : (
-                  <Empty title="No event history yet" />
-                )}
-              </Panel>
             </div>
             <details className="secondary-column quiet-disclosure"><summary>Sector, investor & geographic breakdown</summary>
               <Panel
