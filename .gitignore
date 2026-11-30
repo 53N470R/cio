@@ -9,3 +9,7 @@ playwright-report/
 .superpowers/
 *.log
 .DS_Store
+
+.translation-env/
+.translation-model/
+scripts/__pycache__/

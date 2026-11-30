@@ -1,0 +1,60 @@
+name: Translate news without Cloudflare AI quota
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/offline-news-translat*'
+      - 'scripts/prepare-offline-translator.py'
+      - '.github/workflows/news-translations.yml'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Daily news refresh · 09:00 IST']
+    types: [completed]
+permissions:
+  contents: read
+concurrency:
+  group: cio-offline-translations
+  cancel-in-progress: false
+jobs:
+  translate:
+    if: >-
+      github.ref == 'refs/heads/main' && vars.CIO_INGESTION_ENABLED == 'true' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == 'main' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+      OMP_NUM_THREADS: '4'
+      OPENBLAS_NUM_THREADS: '1'
+      CIO_TRANSLATION_MODEL_DIR: .translation-model
+      CIO_TRANSLATION_PYTHON: .translation-env/bin/python
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        id: model-cache
+        with:
+          path: |
+            .translation-env
+            .translation-model
+          key: cio-m2m100-int8-v1-${{ runner.os }}-${{ hashFiles('scripts/prepare-offline-translator.py') }}
+      - name: Install the CPU translation engine
+        if: steps.model-cache.outputs.cache-hit != 'true'
+        run: |
+          python3 -m venv .translation-env
+          .translation-env/bin/pip install --disable-pip-version-check torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          .translation-env/bin/pip install --disable-pip-version-check transformers==5.24.1 sentencepiece==0.2.3 ctranslate2==4.9.1 langid==1.1.6
+          .translation-env/bin/python scripts/prepare-offline-translator.py
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Translate and checkpoint the existing news queue
+        run: node --import tsx scripts/offline-news-translations.ts
+        env:
+          TURSO_DATABASE_URL: libsql://cio-atlas-53n470r.aws-ap-south-1.turso.io
+          TURSO_AUTH_TOKEN: ${{ secrets.CIO_INGESTION_TOKEN }}
