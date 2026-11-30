@@ -14,15 +14,22 @@ export function languageCode(value:unknown):string|undefined{
  try{const code=new Intl.Locale(value.trim().replaceAll('_','-')).language;return /^[a-z]{2,3}$/.test(code)&&code!=='und'?code:undefined;}catch{return;}
 }
 export function languageName(code:string):string{return new Intl.DisplayNames(['en'],{type:'language'}).of(code) || code;}
-type TextItem={headline:string;summary?:string;originalLanguage?:string;translation?:NewsTranslation;sourceId?:string;sourceName?:string};
+type TextItem={url?:string;headline:string;summary?:string;originalLanguage?:string;translation?:NewsTranslation;sourceId?:string;sourceName?:string};
 const sourceByName=new Map(SOURCES.map(s=>[s.name,s]));
+// Only explicit, same-publisher official English paths fill missing metadata.
+export function originalLanguageFor(item:TextItem):string|undefined{
+ const explicit=languageCode(item.originalLanguage);if(explicit)return explicit;
+ const source=item.sourceId?SOURCE_BY_ID.get(item.sourceId):item.sourceName?sourceByName.get(item.sourceName):undefined;
+ if(source?.reliability!=='official'||!item.url)return;
+ try{const url=new URL(item.url),website=new URL(source.website);const host=(value:string)=>value.toLowerCase().replace(/^www\./,'');if(host(url.hostname)===host(website.hostname)&&/^\/en(?:\/|$)/i.test(url.pathname))return 'en';}catch{return;}
+}
 export function translationPermitted(item:TextItem){const source=item.sourceId?SOURCE_BY_ID.get(item.sourceId):item.sourceName?sourceByName.get(item.sourceName):undefined;return !/no[^.]{0,180}rewritten source content|no translated content|translation (?:is )?prohibited|may not be translated|do not translate/i.test(source?.contentPolicy??'');}
 export async function translationKey(item:TextItem){const bytes=new TextEncoder().encode(JSON.stringify(['english-v1',item.headline,item.summary??'']));return [...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('');}
 export async function queueTranslations(db:Database,items:TextItem[],at=new Date().toISOString()){
- const unique=new Map<string,TextItem>();for(const item of items){if(!translationPermitted(item)||!item.headline||item.headline.length>350||(item.summary?.length??0)>800)continue;if(languageCode(item.originalLanguage)==='en')continue;unique.set(await translationKey(item),item);}
+ const unique=new Map<string,TextItem>();for(const item of items){if(!translationPermitted(item)||!item.headline||item.headline.length>350||(item.summary?.length??0)>800)continue;if(originalLanguageFor(item)==='en')continue;unique.set(await translationKey(item),item);}
  if(!unique.size)return;
  const ids=[...unique.keys()];const known=await db.prepare(`SELECT id FROM news_translations WHERE id IN (${ids.map(()=>'?').join(',')})`).bind(...ids).all<{id:string}>();const exists=new Set(known.results.map(r=>r.id));
- const missing=[...unique].filter(([id])=>!exists.has(id));if(missing.length)await db.batch(missing.map(([id,item])=>db.prepare('INSERT OR IGNORE INTO news_translations(id,headline,summary,original_language,next_attempt,created_at) VALUES(?,?,?,?,?,?)').bind(id,item.headline,item.summary??'',languageCode(item.originalLanguage)??null,at,at)));
+ const missing=[...unique].filter(([id])=>!exists.has(id));if(missing.length)await db.batch(missing.map(([id,item])=>db.prepare('INSERT OR IGNORE INTO news_translations(id,headline,summary,original_language,next_attempt,created_at) VALUES(?,?,?,?,?,?)').bind(id,item.headline,item.summary??'',originalLanguageFor(item)??null,at,at)));
 }
 export async function withTranslations<T extends TextItem>(db:Database,items:T[],enabled:boolean):Promise<(T & {translation?:NewsTranslation})[]>{
  if(!enabled||!items.length)return items;

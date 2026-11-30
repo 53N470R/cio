@@ -111,3 +111,13 @@ test('a scheduled translation drain processes multiple batches and stops when id
  assert.equal((await drainTranslationQueue(db,{AI})).processed,45);
  assert.ok(calls>=2 && calls<=8);
 });
+
+test('official same-host English article paths skip AI while explicit language wins',async()=>{
+ const {SOURCES}=await import('../worker/providers');
+ const source=SOURCES.find(s=>s.reliability==='official'&&s.website);assert.ok(source);
+ const base={headline:'Official investment announcement',summary:'',sourceId:source.id,url:new URL('/en/news/investment',source.website).href};
+ const db=testDatabase();await queueTranslations(db,[base],at);
+ assert.equal(await db.prepare('SELECT count(*) FROM news_translations').first('count(*)'),0);
+ await queueTranslations(db,[{...base,originalLanguage:'fr'},{...base,headline:'External article',url:'https://unrelated.example/en/news'}],at);
+ assert.equal(await db.prepare('SELECT count(*) FROM news_translations').first('count(*)'),2);
+});
