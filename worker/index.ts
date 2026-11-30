@@ -1,3 +1,4 @@
+import {discoverNews} from "./related-news";
 import {triggerDailyNews} from "./news-trigger";
 import {ensureTranslationSchema, withTranslations, drainTranslationQueue} from "./translations";
 import { allowRequest, validResearchQuery } from "./request-guard";
@@ -192,7 +193,7 @@ app.use("*", async (c, next) => {
       return c.json({ items: [], total: 0, page: 1, limit: 30 });
     if (
       c.req.path.startsWith("/api/") &&
-      !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|source-summary|market|brief|translations)$/.test(
+      !/^\/api\/(?:dashboard|events(?:\/[^/]+(?:\/related)?)?|statistics|sources|source-summary|market|brief|translations)$/.test(
         c.req.path,
       )
     )
@@ -261,7 +262,7 @@ app.use("/api/*", async (c, next) => {
     !cache ||
     c.env.AUTH_MODE !== "public" ||
     c.req.method !== "GET" ||
-    !/^\/api\/(?:dashboard|events(?:\/[^/]+)?|statistics|sources|source-summary|market|brief|translations)$/.test(
+    !/^\/api\/(?:dashboard|events(?:\/[^/]+(?:\/related)?)?|statistics|sources|source-summary|market|brief|translations)$/.test(
       c.req.path,
     )
   )
@@ -352,6 +353,14 @@ app.get("/api/dashboard", async (c) => {
 app.get("/api/events", async (c) => {
   const page=await c.get("store").events(c.get("userId"),filters(c.req.query()));
   return c.json({...page,items:await translated(c,page.items)});
+});
+app.get("/api/events/:id/related", async c => {
+  const id=c.req.param('id');
+  if(id.length>200)return c.json({error:'Invalid event ID'},400);
+  const cache=typeof caches!=='undefined'?(caches as CacheStorage & {default:Cache}).default:undefined;
+  const key=new Request(new URL('/_cio/related-snapshot-v1',c.req.url));
+  const result=await discoverNews(c.get('store').db,id,cache,key);
+  return result?c.json(result):c.json({error:'Event not found'},404);
 });
 app.get("/api/events/:id", async (c) => {
   const detail = await c

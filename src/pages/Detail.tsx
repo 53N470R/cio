@@ -1,3 +1,4 @@
+import {RelatedNews} from "../components/RelatedNews";
 import {displayHeadline, displaySummary} from "../../shared/translations";
 import {TranslationNote} from "../components/TranslationNote";
 import { lazy, Suspense, useEffect, useRef } from "react";
@@ -157,6 +158,7 @@ export function DetailPage() {
               </p>
             )}
           </Panel>
+          <RelatedNews key={e.id} eventId={e.id} />
           <Panel title="Investment details" eyebrow="STRUCTURED EXTRACTION">
             <dl className="details-grid">
               {fields.map(([label, content]) => (

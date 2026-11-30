@@ -28,7 +28,7 @@ export function validResearchQuery(url: URL): boolean {
   else if (path === "/api/events" || path === "/api/statistics")
     allowed = filters;
   else if (
-    /^\/api\/events\/[^/]+$/.test(path) ||
+    /^\/api\/events\/[^/]+(?:\/related)?$/.test(path) ||
     path === "/api/source-summary"
   )
     allowed = [];

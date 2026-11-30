@@ -2566,3 +2566,12 @@ kbd {
 .shared-notes > details > summary { padding-right: 90px; }
 .shared-notes .notes-move-handle { position: absolute; top: 6px; right: 8px; cursor: grab; touch-action: none; user-select: none; }
 .shared-notes .notes-move-handle:active { cursor: grabbing; }
+
+/* Article-level, on-demand organization connections. */
+.related-news-results { padding-left: 1.3rem; }
+.related-news-results > li { padding: 1rem 0; border-bottom: 1px solid var(--border); }
+.related-news-results h3 { margin: .4rem 0; font-size: 1rem; line-height: 1.5; }
+.related-news-results p, .related-news-results details { font-size: .85rem; overflow-wrap: anywhere; }
+.related-news-results summary { cursor: pointer; }
+.related-news-results details ol { padding: .6rem 0 .3rem 1.3rem; }
+.related-news-results details li { padding-bottom: .4rem; }
