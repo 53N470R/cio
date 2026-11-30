@@ -144,7 +144,7 @@ export function NotificationsPage() {
                     </span>
                     {n.watched && <span className="watch-label">WATCHED</span>}
                   </div>
-                  <Link to={`/event/${n.eventId}`} className="event-headline">
+                  <Link to={`/event/${encodeURIComponent(n.eventId)}?related=1#related-news`} className="event-headline">
                     {displayHeadline(n)}
                   </Link>
                   <TranslationNote item={n} />
@@ -390,9 +390,7 @@ export function BriefPage() {
                     {section.events.map((e) => (
                       <li key={e.id}>
                         <Link
-                          to={e.directHeadlineLink ? e.url : `/event/${e.id}`}
-                          target={e.directHeadlineLink ? "_blank" : undefined}
-                          rel={e.directHeadlineLink ? "noreferrer" : undefined}
+                          to={`/event/${encodeURIComponent(e.id)}?related=1#related-news`}
                         >
                           {displayHeadline(e)}
                         </Link>

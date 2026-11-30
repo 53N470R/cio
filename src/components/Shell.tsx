@@ -333,9 +333,7 @@ export function Shell() {
                   <button
                     key={e.id}
                     onClick={() =>
-                      e.directHeadlineLink
-                        ? window.location.assign(e.url)
-                        : navigate(`/event/${e.id}`)
+                      navigate(`/event/${encodeURIComponent(e.id)}?related=1#related-news`)
                     }
                   >
                     <span>

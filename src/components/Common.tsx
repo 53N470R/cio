@@ -139,9 +139,7 @@ export function EventItem({
         </div>
         <Link
           className="event-headline"
-          to={event.directHeadlineLink ? event.url : `/event/${event.id}`}
-          target={event.directHeadlineLink ? "_blank" : undefined}
-          rel={event.directHeadlineLink ? "noreferrer" : undefined}
+          to={`/event/${encodeURIComponent(event.id)}?related=1#related-news`}
         >
           {displayHeadline(event)}
         </Link>
