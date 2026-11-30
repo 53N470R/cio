@@ -85,3 +85,29 @@ test('public translation polling reads only requested cached translations and ne
  assert.equal(await db.prepare('SELECT COUNT(*) count FROM news_translations').first('count'),1);
  assert.equal((await worker.fetch(new Request('https://cio.example/api/translations?ids=bad'),env,{} as any)).status,400);
 });
+
+
+test('a missing or duplicate model result does not discard valid translations',async()=>{
+ for (const duplicate of [false,true]) {
+  const db=testDatabase(); const other={...item,headline:'صندوق يستثمر 60 مليون دولار'};
+  await queueTranslations(db,[item,other],at);
+  const AI={async run(_model:string,input:Record<string,any>){
+   const data=JSON.parse(input.messages[1].content);
+   assert.deepEqual(data.map((r:any)=>r.id),['0','1']);
+   const records=data.map((r:any)=>({id:r.id,language:'ar',headline:r.headline.includes('50')?'Fund invests 50 million dollars':'Fund invests 60 million dollars',summary:''}));
+   return {response:JSON.stringify({items:duplicate?[...records,records[0]]:[records[0]]})};
+  }};
+  assert.equal((await processTranslations(db,{AI},at)).processed,1);
+  assert.equal(await db.prepare("SELECT COUNT(*) count FROM news_translations WHERE state='pending'").first('count'),1);
+ }
+});
+
+test('a scheduled translation drain processes multiple batches and stops when idle',async()=>{
+ const {drainTranslationQueue}=await import('../worker/translations');
+ const db=testDatabase();
+ const items=Array.from({length:45},(_,i)=>({...item,headline:'صندوق يستثمر '+(100+i)+' مليون دولار'}));
+ await queueTranslations(db,items,new Date(Date.now()-1000).toISOString()); let calls=0;
+ const AI={async run(_model:string,input:Record<string,any>){calls++;const rows=JSON.parse(input.messages[1].content);return {response:JSON.stringify({items:rows.map((r:any)=>({id:r.id,language:'ar',headline:'Fund invests '+r.headline.match(/\d+/)[0]+' million dollars',summary:''}))})};}};
+ assert.equal((await drainTranslationQueue(db,{AI})).processed,45);
+ assert.ok(calls>=2 && calls<=8);
+});

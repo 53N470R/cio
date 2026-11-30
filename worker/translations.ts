@@ -53,11 +53,11 @@ export async function processTranslations(db:Database,env:Pick<Env,'AI'>,at=new 
  const owner=crypto.randomUUID(),expiry=new Date(Date.parse(at)+180000).toISOString();
  const lock=await db.prepare("INSERT INTO leases(id,owner,expires_at) VALUES('news-translation',?,?) ON CONFLICT(id) DO UPDATE SET owner=excluded.owner,expires_at=excluded.expires_at WHERE leases.expires_at<=?").bind(owner,expiry,at).run();if(!lock.meta.changes)return {processed:0,busy:true};
  try{
- const rows=await db.prepare("SELECT id,headline,summary,original_language FROM news_translations WHERE state='pending' AND next_attempt<=? ORDER BY next_attempt,id LIMIT 20").bind(at).all<{id:string;headline:string;summary:string;original_language:string|null}>();
+ const rows=await db.prepare("SELECT id,headline,summary,original_language FROM news_translations WHERE state='pending' AND next_attempt<=? ORDER BY next_attempt,id LIMIT 40").bind(at).all<{id:string;headline:string;summary:string;original_language:string|null}>();
  const selected:typeof rows.results=[];let bytes=0;
- for(const row of rows.results){const size=new TextEncoder().encode(JSON.stringify(row)).length;if(selected.length&&bytes+size>6500)break;selected.push(row);bytes+=size;}
+ for(const row of rows.results){const size=new TextEncoder().encode(JSON.stringify({id:String(selected.length),headline:row.headline,summary:row.summary,languageHint:row.original_language})).length;if(selected.length&&bytes+size>6500)break;selected.push(row);bytes+=size;}
  if(!selected.length)return {processed:0};
- const input=selected.map(r=>({id:r.id,headline:r.headline,summary:r.summary,languageHint:r.original_language}));const text=JSON.stringify(input);
+ const input=selected.map((r,index)=>({id:String(index),headline:r.headline,summary:r.summary,languageHint:r.original_language}));const text=JSON.stringify(input);
  // Conservative token upper bound: one token per UTF-8 byte plus template overhead.
  // Official model prices: 31,910 input and 50,455 output neurons per million tokens.
  const reserved=Math.ceil(((new TextEncoder().encode(system+text).length+128)*31910+4096*50455)/1e6);
@@ -77,10 +77,22 @@ export async function processTranslations(db:Database,env:Pick<Env,'AI'>,at=new 
  }
  const raw=response.response??response.choices?.[0]?.message?.content;
  const parsed=typeof raw==='string'?JSON.parse(raw):raw;
- if(!Array.isArray(parsed?.items)||parsed.items.length!==selected.length)throw Error('Incomplete translation batch');
- const map=new Map(parsed.items.map((r:any)=>[r.id,r]));if(map.size!==selected.length)throw Error('Duplicate translation result');
+ if(!Array.isArray(parsed?.items))throw Error('Invalid translation batch');
+ const map = new Map<string, unknown>();
+ const duplicates = new Set<string>();
+ for (const result of parsed.items) {
+  if (typeof result?.id !== 'string' || !input.some(item => item.id === result.id)) continue;
+  if (map.has(result.id)) duplicates.add(result.id);
+  map.set(result.id, result);
+ }
  const translated: {id:string;record:NewsTranslation}[]=[], rejected:string[]=[];
- for(const row of selected){try{translated.push({id:row.id,record:validateTranslation(row,map.get(row.id))});}catch{rejected.push(row.id);}}
+ for (const [index, row] of selected.entries()) {
+  const resultId = String(index);
+  try {
+   if (duplicates.has(resultId)) throw Error('Duplicate translation result');
+   translated.push({id:row.id,record:validateTranslation(row,map.get(resultId))});
+  } catch { rejected.push(row.id); }
+ }
  const writes=translated.map(r=>db.prepare("UPDATE news_translations SET state='ready',record=?,original_language=? WHERE id=? AND state='pending'").bind(JSON.stringify(r.record),r.record.originalLanguage,r.id));
  writes.push(...rejected.map(id=>db.prepare("UPDATE news_translations SET next_attempt=? WHERE id=? AND state='pending'").bind(new Date(Date.parse(at)+3600000).toISOString(),id)));
  await db.batch(writes);
@@ -93,4 +105,18 @@ export async function processTranslations(db:Database,env:Pick<Env,'AI'>,at=new 
  return {processed:0,deferred:true};
  }
  }finally{await db.prepare("DELETE FROM leases WHERE id='news-translation' AND owner=?").bind(owner).run();}
+}
+
+// Drain several batches per scheduled invocation. The shared lease and daily
+// reservation still govern every batch, including overlapping invocations.
+export async function drainTranslationQueue(db: Database, env: Pick<Env, 'AI'>) {
+ let processed = 0;
+ const started = Date.now();
+ for (let batch = 0; batch < 8 && Date.now() - started < 50_000; batch++) {
+  const result = await processTranslations(db, env);
+  processed += result.processed;
+  if ('budgetReached' in result || 'disabled' in result || 'busy' in result) break;
+  if (result.processed === 0 && !('deferred' in result)) break;
+ }
+ return {processed};
 }
