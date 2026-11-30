@@ -165,10 +165,9 @@ export function EventItem({
               )}
             </span>
           )}
-          <details className="event-more"><summary>Details</summary><div>          <span className="event-status">{event.status}</span>
           {!!event.officialEvidence?.length && <Link to={`/event/${event.id}`}>
             {`${event.officialEvidence.length} official / issuer announcement${event.officialEvidence.length === 1 ? "" : "s"}`}
-          </Link>}</div></details>
+          </Link>}
         </div>
       </div>
       <BookmarkButton event={event} />
