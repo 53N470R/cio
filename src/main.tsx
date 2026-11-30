@@ -18,6 +18,7 @@ import {
   MarketsPage,
 } from "./pages/Research";
 import "./styles.css";
+import "./minimal.css";
 createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <QueryClientProvider client={queryClient}>

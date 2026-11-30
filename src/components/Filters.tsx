@@ -99,8 +99,7 @@ export function FiltersBar({
           />
         </div>
       )}
-      <div className="filter-controls">
-        <Filter size={13} />
+      <details className="advanced-filters" open={!!filters.status || !!filters.verification || !!filters.q}><summary><Filter size={13} /> Filters{filters.status || filters.verification || filters.q ? " · active" : ""}</summary><div className="filter-controls">
         <select
           aria-label="Event status"
           value={filters.status ?? ""}
@@ -127,7 +126,7 @@ export function FiltersBar({
           value={search}
           onChange={(e) => setSearch(e.target.value)}
         />
-      </div>
+      </div></details>
     </div>
   );
 }

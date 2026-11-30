@@ -127,10 +127,8 @@ export function Shell() {
         </div>
         <nav aria-label="Main navigation">
           {DOMAIN_GROUPS.map((group) => (
-            <div className="nav-group" key={group.label}>
-              {!collapsed && (
-                <div className="nav-group-label">{group.label}</div>
-              )}
+            <details className="nav-group" key={group.label} open={collapsed || group.label === DOMAIN_GROUPS[0].label || group.items.some(([id]) => location.pathname === `/${id}`)}>
+              <summary className="nav-group-label">{group.label}</summary>
               {group.items.map(([id, name]) => (
                 <NavLink
                   title={name}
@@ -165,7 +163,7 @@ export function Shell() {
                   )}
                 </NavLink>
               ))}
-            </div>
+            </details>
           ))}
         </nav>
         <div className="sidebar-footer">
@@ -202,24 +200,10 @@ export function Shell() {
             onClick={() => setSearchOpen(true)}
           >
             <Search size={14} />
-            <span>Search events, institutions, themes</span>
+            <span>Search intelligence</span>
             <kbd>⌘ K</kbd>
           </button>
           <div className="topbar-tools">
-            <div className="mode-toggle" aria-label="Layout mode">
-              <button
-                className={value.mode === "executive" ? "selected" : ""}
-                onClick={() => set({ mode: "executive" })}
-              >
-                Executive
-              </button>
-              <button
-                className={value.mode === "terminal" ? "selected" : ""}
-                onClick={() => set({ mode: "terminal" })}
-              >
-                Terminal
-              </button>
-            </div>
             <button
               className="icon-button"
               onClick={() =>

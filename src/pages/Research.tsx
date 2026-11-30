@@ -472,7 +472,7 @@ export function SourcesPage() {
         }
       />
       <Panel
-        title="Requested publishers"
+        collapsible title="Requested publishers"
         eyebrow="INDIVIDUAL CONNECTION STATUS"
       >
         <p>
@@ -504,7 +504,7 @@ export function SourcesPage() {
           );
         })}
       </Panel>
-      <Panel title="Requested investment institutions" eyebrow="OFFICIAL SOURCES & COVERAGE">
+      <Panel collapsible title="Requested investment institutions" eyebrow="OFFICIAL SOURCES & COVERAGE">
         <p>Direct official feeds are identified below. Reference pages are excluded from connected-source totals; coverage links search reporting already collected across the site.</p>
         {institutionPublishers.map((institution) => {
           const feeds = requestedSources.filter(source => (institution.sourceIds as string[]).includes(source.id));
@@ -517,7 +517,7 @@ export function SourcesPage() {
           </p>;
         })}
       </Panel>
-      <Panel title="Requested Middle East outlets" eyebrow={`${middleEastPublishers.length} REQUESTED ENTRIES`}>
+      <Panel collapsible title="Requested Middle East outlets" eyebrow={`${middleEastPublishers.length} REQUESTED ENTRIES`}>
         <p>Only configured feeds contribute to source totals. Reference links do not ingest news. News fetching starts daily at 9 am IST, subject to scheduler delays and the free run budget. Unprocessed feeds remain due; local verification does not guarantee production access.</p>
         <details onToggle={event=>setShowMiddleEast(event.currentTarget.open)}>
           <summary>View all {middleEastPublishers.length} outlets and connection status</summary>
@@ -556,6 +556,7 @@ export function SourcesPage() {
           <div className="source-cards">
             {filteredSources.map((s) => (
               <Panel
+                collapsible
                 key={s.id}
                 title={s.name}
                 eyebrow={
@@ -627,7 +628,7 @@ export function SourcesPage() {
             <span>Page {cursorHistory.length+1}</span>
             <button className="text-button" disabled={!query.data?.nextCursor || query.isFetching} onClick={()=>query.data?.nextCursor && setCursorHistory(pages=>[...pages,query.data!.nextCursor!])}>Next sources</button>
           </div>
-          <Panel title="Coverage & methodology">
+          <Panel collapsible title="Coverage & methodology">
             <div className="prose">
               <p>The active list focuses on business, investment and sector coverage. Publisher familiarity varies by market. Feed-directory metadata is available under ODbL-1.0, with separate attribution for InfoBubble, GDELT, Tranco and Majestic (CC BY 3.0). <a href="/source-directory/index.json" target="_blank" rel="noreferrer">Download the active directory</a>{" · "}<a href="/source-directory/ATTRIBUTION.txt" target="_blank" rel="noreferrer">Attribution and license scope</a>{" · "}<a href="/source-directory/archive-index.json" target="_blank" rel="noreferrer">Inactive discovery archive</a>. Publisher content retains its own rights. New publisher identities are deduplicated by registered domain, name and feed content; separate sites can share an owner.</p>
               <p>
@@ -801,7 +802,7 @@ export function SettingsPage() {
           </div>
         )}
       </Panel>
-      <Panel title="Security">
+      <Panel collapsible title="Security">
         <div className="prose">
           <p>
             <ShieldCheck size={15} /> Production access requires a Cloudflare
@@ -898,7 +899,7 @@ export function HealthPage() {
               )}
             </div>
           </Panel>
-          <Panel title="Provider fetch diagnostics">
+          <Panel collapsible title="Provider fetch diagnostics">
             <p>Initial checks, failures and recoveries are recorded here. Routine successful checks update source status without duplicating log rows.</p>
             <div className="table-scroll">
               <table>
@@ -948,7 +949,7 @@ export function MarketsPage() {
           <MarketChart />
         </Suspense>
       </Panel>
-      <Panel title="Dataset availability">
+      <Panel collapsible title="Dataset availability">
         <div className="prose">
           <p>
             EUR/USD and EUR/INR: sourced ECB daily observations, approximately

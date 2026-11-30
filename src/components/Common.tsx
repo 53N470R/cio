@@ -169,12 +169,12 @@ export function EventItem({
               )}
             </span>
           )}
-          <span className="event-status">{event.status}</span>
+          <details className="event-more"><summary>Details</summary><div>          <span className="event-status">{event.status}</span>
           <Link to={`/event/${event.id}`}>
             {event.officialEvidence?.length
               ? `${event.officialEvidence.length} official / issuer announcement${event.officialEvidence.length === 1 ? "" : "s"}`
               : "Awaiting official corroboration"}
-          </Link>
+          </Link></div></details>
         </div>
       </div>
       <BookmarkButton event={event} />
@@ -187,26 +187,20 @@ export function Panel({
   children,
   action,
   className = "",
+  collapsible = false,
 }: {
   title: string;
   eyebrow?: string;
   children: React.ReactNode;
   action?: React.ReactNode;
   className?: string;
+  collapsible?: boolean;
 }) {
-  return (
-    <section className={`panel ${className}`}>
-      <div className="panel-head">
-        <div>
-          {eyebrow && <span className="eyebrow">{eyebrow}</span>}
-          <h2>{title}</h2>
-        </div>
-        {action}
-      </div>
-      {children}
-    </section>
-  );
+  const heading = <><div>{eyebrow && <span className="eyebrow">{eyebrow}</span>}<h2>{title}</h2></div>{action}</>;
+  if(collapsible) return <details className={`panel disclosure-panel ${className}`}><summary className="panel-head">{heading}</summary>{children}</details>;
+  return <section className={`panel ${className}`}><div className="panel-head">{heading}</div>{children}</section>;
 }
+
 export function StatCards({ stats }: { stats: Statistics }) {
   return (
     <div className="stat-grid">

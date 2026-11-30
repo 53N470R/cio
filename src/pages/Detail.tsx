@@ -120,7 +120,7 @@ export function DetailPage() {
             </div>
           </Panel>
           <Panel
-            title="Official announcement cross-check"
+            collapsible title="Official announcement cross-check"
             eyebrow="AUTOMATIC EVIDENCE MATCHING"
           >
             {e.officialEvidence?.length ? (
@@ -170,7 +170,7 @@ export function DetailPage() {
             </dl>
           </Panel>
           <Panel
-            title="Historical market context"
+            collapsible title="Historical market context"
             eyebrow="SOURCE-BACKED OBSERVATIONS"
           >
             <Suspense fallback={<Loading />}>
@@ -189,7 +189,7 @@ export function DetailPage() {
               />
             </Suspense>
           </Panel>
-          <Panel title="Documented timeline" eyebrow="KEEPING DATES DISTINCT">
+          <Panel collapsible title="Documented timeline" eyebrow="KEEPING DATES DISTINCT">
             <div className="timeline">
               {query.data.timeline.map((item) => (
                 <div key={item.id}>
@@ -209,7 +209,7 @@ export function DetailPage() {
           </Panel>
         </div>
         <aside>
-          <Panel title="Evidence & verification" eyebrow="REVIEW DESK">
+          <Panel collapsible title="Evidence & verification" eyebrow="REVIEW DESK">
             <div className="evidence-intro">
               <Eye size={16} />
               <div>
@@ -253,7 +253,7 @@ export function DetailPage() {
             )}
           </Panel>
           <Panel
-            title="Traceable sources"
+            collapsible title="Traceable sources"
             eyebrow={`${query.data.sources.length} SOURCE RECORDS`}
           >
             <div className="source-list">
@@ -274,7 +274,7 @@ export function DetailPage() {
               ))}
             </div>
           </Panel>
-          <Panel title="Related domain activity">
+          <Panel collapsible title="Related domain activity">
             {query.data.related.length ? (
               query.data.related.map((x) => <EventItem key={x.id} event={x} />)
             ) : (

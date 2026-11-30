@@ -89,7 +89,7 @@ export function DashboardPage() {
           </small>
         </div>
       </div>
-      {isCommand && <MarketStrip />}
+      {isCommand && <details className="quiet-disclosure"><summary>Market context</summary><MarketStrip /></details>}
       <FiltersBar filters={filters} set={set} period={period} />
       {dashboard.isPending ? (
         <Loading />
@@ -97,6 +97,7 @@ export function DashboardPage() {
         <ErrorState error={dashboard.error} retry={() => dashboard.refetch()} />
       ) : (
         <>
+          <details className="quiet-disclosure coverage-overview"><summary>Coverage overview</summary>
           <StatCards stats={dashboard.data.stats} />
           <div className="coverage-caption">
             <Radio size={12} />
@@ -109,6 +110,7 @@ export function DashboardPage() {
               Coverage & methodology <ArrowUpRight size={12} />
             </Link>
           </div>
+          </details>
           <div className="dashboard-columns">
             <div className="primary-column">
               <Panel
@@ -184,12 +186,13 @@ export function DashboardPage() {
                 )}
               </Panel>
               <Panel
+                collapsible
                 title="Disclosed capital activity"
                 eyebrow="REPORTED VALUES"
               >
                 <CapitalTable stats={dashboard.data.stats} />
               </Panel>
-              <Panel title="Observed event activity" eyebrow="PUBLICATION DATE">
+              <Panel collapsible title="Observed event activity" eyebrow="PUBLICATION DATE">
                 <p className="panel-note">
                   Number of stored events by source publication date. Undated
                   records use detection date.
@@ -220,7 +223,7 @@ export function DashboardPage() {
                 )}
               </Panel>
             </div>
-            <aside className="secondary-column">
+            <details className="secondary-column quiet-disclosure"><summary>Sector, investor & geographic breakdown</summary>
               <Panel
                 title="Sector & domain activity"
                 eyebrow="WHERE ATTENTION IS MOVING"
@@ -261,7 +264,7 @@ export function DashboardPage() {
                   Read the daily brief <ArrowUpRight size={13} />
                 </Link>
               </div>
-            </aside>
+            </details>
           </div>
         </>
       )}
