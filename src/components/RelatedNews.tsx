@@ -5,7 +5,7 @@ import type {RelatedNewsResult} from '../../shared/related-news';
 import {api} from '../api';
 import {Panel} from './Common';
 import {formatTime,usePreferences} from '../preferences';
-export function RelatedNews({eventId}:{eventId:string}) {
+export function RelatedNews({eventId,source}:{eventId:string;source?:{sourceName:string;url:string}}) {
   const [params]=useSearchParams();
   const automatic=params.get('related')==='1';
   const [requested,setRequested]=useState(false);
@@ -18,6 +18,7 @@ export function RelatedNews({eventId}:{eventId:string}) {
   const {value}=usePreferences();
   const query=useQuery({queryKey:['related-news',eventId],queryFn:()=>api<RelatedNewsResult>(`/events/${encodeURIComponent(eventId)}/related`),enabled:requested||automatic,staleTime:300_000,refetchInterval:false});
   return <section id="related-news" aria-label="Related news" tabIndex={-1} ref={section} style={{scrollMarginTop:96}}><Panel title="Discover related news" eyebrow="COMPANIES & INVESTORS · BFS">
+    {source&&<p><strong>Traceable source: </strong><a href={source.url} target="_blank" rel="noreferrer">{source.sourceName} ↗</a></p>}
     <p>Follow shared companies and investors across sectors. Closest connections appear first.</p>
     {!requested&&!automatic&&<button onClick={()=>setRequested(true)}>Discover related news</button>}
     {query.isFetching&&<p role="status">Finding connected stories…</p>}

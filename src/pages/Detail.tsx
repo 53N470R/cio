@@ -166,7 +166,7 @@ export function DetailPage() {
               </>
             ) : null}
           </Panel>}
-          <RelatedNews key={e.id} eventId={e.id} />
+          <RelatedNews key={e.id} eventId={e.id} source={{sourceName:e.sourceName,url:e.url}} />
           <Panel title="Investment details" eyebrow="STRUCTURED EXTRACTION">
             <dl className="details-grid">
               {fields.map(([label, content]) => (
