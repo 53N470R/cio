@@ -53,7 +53,7 @@ test('public related-news route is read-only, validates query strings and handle
 
 test('company mentions connect articles even when structured investor extraction is missing',()=>{
  const root={...story('intel-root',null,null),headline:'Intel contributes new AI code'};
- const other={...story('intel-other',null,null),headline:'Intel CPU supply faces pressure'};
+ const other={...story('intel-other',null,null),headline:'Intel新CPU供应面临压力'};
  const unrelated={...story('other',null,null),headline:'Smartphones worth investing in'};
  assert.deepEqual(relatedNews(root,[other,unrelated]).items.map(x=>x.story.id),['intel-other']);
 });

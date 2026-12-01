@@ -26,7 +26,7 @@ export function relatedNews(start:RelatedStory, stories:RelatedStory[]):RelatedN
     const key=entityKey(name);if(key&&key.length>=3&&key.length<=100)names.set(key,key);
   }
   const mentions=(headline:string)=>{
-    const text=' '+headline.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ')+' ';
+    const text=' '+headline.normalize('NFKC').toLowerCase().replace(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]+/gu,' ').replace(/[^\p{L}\p{N}]+/gu,' ')+' ';
     return [...names.keys()].filter(key=>text.includes(' '+key.replace(/[^\p{L}\p{N}]+/gu,' ')+' '));
   };
   for(const story of byId.values()) {
