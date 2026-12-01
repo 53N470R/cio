@@ -57,3 +57,13 @@ test('company mentions connect articles even when structured investor extraction
  const unrelated={...story('other',null,null),headline:'Smartphones worth investing in'};
  assert.deepEqual(relatedNews(root,[other,unrelated]).items.map(x=>x.story.id),['intel-other']);
 });
+
+test('Kepler company alias connects real headline variants without generic satellite matches',()=>{
+ const root={...story('kepler-root',null,'Kepler Communications'),headline:'Kepler Communications Raises $430M Series D for 100 Gbps Laser Links; Fleet Is 40 Times Slower'};
+ const connected={...story('kepler-funding',null,'Satellite developer Kepler'),headline:'Satellite developer Kepler raises $430M in funding'};
+ const unrelated={...story('satellite-other',null,'Other Satellite Company'),headline:'Satellite developer raises funding for laser links'};
+ const result=relatedNews(root,[connected,unrelated]);
+ assert.deepEqual(result.items.map(x=>x.story.id),['kepler-funding']);
+ assert.equal(result.items[0].distance,2);
+ assert.equal(result.items[0].path[1].id,'kepler communications');
+});

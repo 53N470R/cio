@@ -10,6 +10,7 @@ export interface RelatedNewsResult {
 const aliases: Record<string,string> = {
   adia:'abu dhabi investment authority', pif:'public investment fund',
   qia:'qatar investment authority', kia:'kuwait investment authority',
+  kepler:'kepler communications',
 };
 function entityKey(name: string | null) {
   const cleaned=name?.split(/\s+(?:eyes|acquires|raises|invests|announces|secures|launches|backs|joins|opens)\b/i)[0];
@@ -23,11 +24,11 @@ export function relatedNews(start:RelatedStory, stories:RelatedStory[]):RelatedN
   const graph=new Map<string,Set<string>>(), nodes=new Map<string,RelatedPathNode>();
   const names=new Map<string,string>();
   for(const name of ['Intel','Microsoft','NVIDIA','BlackRock','Mubadala','Chiron Real Estate','Temasek','Aramco',...Object.keys(aliases),...Object.values(aliases),...[...byId.values()].flatMap(s=>[s.investor,s.recipient])]){
-    const key=entityKey(name);if(key&&key.length>=3&&key.length<=100)names.set(key,key);
+    const key=entityKey(name);if(key&&key.length>=3&&key.length<=100)names.set(name!.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' '),key);
   }
   const mentions=(headline:string)=>{
     const text=' '+headline.normalize('NFKC').toLowerCase().replace(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]+/gu,' ').replace(/[^\p{L}\p{N}]+/gu,' ')+' ';
-    return [...names.keys()].filter(key=>text.includes(' '+key.replace(/[^\p{L}\p{N}]+/gu,' ')+' '));
+    return [...names.entries()].filter(([surface])=>text.includes(' '+surface.replace(/[^\p{L}\p{N}]+/gu,' ')+' ')).map(([,key])=>key);
   };
   for(const story of byId.values()) {
     const id='article:'+story.id;
