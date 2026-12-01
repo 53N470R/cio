@@ -31,7 +31,7 @@ export function RelatedNewsDemo() {
     <div className="page related-demo">
       <header className="page-heading">
         <div>
-          <div className="eyebrow">ALGORITHM LAB · FICTIONAL EXAMPLES</div>
+          <div className="eyebrow">ALGORITHM LAB · CHIRON CASE STUDY</div>
           <h1>How BFS discovers related news</h1>
           <p>Breadth-first search follows shared companies and investors, showing the closest stories first.</p>
         </div>
@@ -44,8 +44,9 @@ export function RelatedNewsDemo() {
           <li>Finish each distance level before moving farther away. Remember visited nodes to avoid loops and duplicates.</li>
           <li>The first path to a story is its shortest connection in this unweighted graph.</li>
         </ol>
-        <p>“Depth” means links from the starting article. BFS explores all nearby nodes before deeper ones. This demo uses fictional stories; the live feature uses recorded company and investor connections from collected news.</p>
+        <p>“Depth” means links from the starting article. BFS explores all nearby nodes before deeper ones. The starting Chiron headline is real. Every other headline and connection here is hypothetical teaching data, not reported Chiron activity. The live feature uses recorded connections from collected news.</p>
       </section>
+      <p><a href="https://www.citybiz.co/article/938917/chiron-real-estate-eyes-1-2-billion-medical-portfolio-sale-acquires-365-million-senior-housing-portfolio/" target="_blank" rel="noreferrer">Starting headline source: citybiz ↗</a></p>
       <section className="panel related-demo-controls" aria-label="Search controls">
         <label htmlFor="related-start">Starting article</label>
         <select id="related-start" value={start} onChange={event => { setStart(event.target.value); reset(); }}>
@@ -56,7 +57,7 @@ export function RelatedNewsDemo() {
           <button type="button" disabled={finished} onClick={() => { setPlaying(false); setStep(value => value + 1); }}>Next step</button>
           <button type="button" onClick={reset}>Reset</button>
         </div>
-        <p>Fictional demo data · 6 sample articles · Search limited to 4 links</p>
+        <p>One real headline + five hypothetical articles · Search limited to 4 links</p>
       </section>
       <div className="related-demo-grid">
         <section className="panel related-demo-section">

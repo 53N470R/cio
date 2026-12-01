@@ -1,10 +1,10 @@
 export const demoArticles = [
-  { id: "funding", title: "Harbor Grid raises funding from Cedar Capital", entities: ["Harbor Grid", "Cedar Capital"] },
-  { id: "grid", title: "Harbor Grid expands its battery storage network", entities: ["Harbor Grid"] },
-  { id: "logistics", title: "Cedar Capital backs Meridian Logistics", entities: ["Cedar Capital", "Meridian Logistics"] },
-  { id: "terminal", title: "Meridian Logistics opens a new freight terminal", entities: ["Meridian Logistics"] },
-  { id: "round", title: "Cedar Capital joins Harbor Grid’s follow-on round", entities: ["Cedar Capital", "Harbor Grid"] },
-  { id: "unrelated", title: "Summit Foods opens a new processing plant", entities: ["Summit Foods"] },
+  { id: "funding", title: "Chiron Real Estate Eyes $1.2 Billion Medical Portfolio Sale, Acquires $365 Million Senior Housing Portfolio", entities: ["Chiron Real Estate"] },
+  { id: "grid", title: "Hypothetical: another article mentions Chiron Real Estate", entities: ["Chiron Real Estate"] },
+  { id: "logistics", title: "Hypothetical: an article mentions Chiron Real Estate and Demo Investor", entities: ["Chiron Real Estate", "Demo Investor"] },
+  { id: "terminal", title: "Hypothetical: another article mentions Demo Investor", entities: ["Demo Investor"] },
+  { id: "round", title: "Hypothetical: a second article mentions both organizations", entities: ["Demo Investor", "Chiron Real Estate"] },
+  { id: "unrelated", title: "Hypothetical: an unrelated company announcement", entities: ["Unrelated Demo Company"] },
 ];
 
 export type NewsConnection = {
