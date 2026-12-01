@@ -10,9 +10,7 @@ import type { EventDetail } from "../../shared/types";
 import { DOMAIN_NAMES } from "../../shared/domains";
 import {
   BookmarkButton,
-  Empty,
   ErrorState,
-  EventItem,
   Loading,
   Money,
   Panel,
@@ -241,13 +239,6 @@ export function DetailPage() {
                 </a>
               ))}
             </div>
-          </Panel>
-          <Panel collapsible title="Related domain activity">
-            {query.data.related.length ? (
-              query.data.related.map((x) => <EventItem key={x.id} event={x} />)
-            ) : (
-              <Empty title="No related observations yet" />
-            )}
           </Panel>
         </aside>
       </div>

@@ -178,7 +178,7 @@ export class Store {
       .bind(user, id)
       .first<any>();
     if (!row) return null;
-    const [sources, timeline, related] = await Promise.all([
+    const [sources, timeline] = await Promise.all([
       this.rows(
         "SELECT a.record FROM articles a JOIN event_sources s ON s.article_id=a.id WHERE s.event_id=? ORDER BY a.fetched_at",
         id,
@@ -187,18 +187,12 @@ export class Store {
         "SELECT id,label,at,kind,source_url sourceUrl FROM event_timelines WHERE event_id=? ORDER BY at",
         id,
       ),
-      this.events(user, {
-        domain: JSON.parse(row.record).domains.find(
-          (d: string) => d !== "global",
-        ),
-        limit: 6,
-      }),
     ]);
     return {
       event: records([row])[0],
       sources: sources.map(articleRecord),
       timeline,
-      related: related.items.filter((x) => x.id !== id).slice(0, 4),
+      related: [], // Related discovery is served only by the organization-based BFS endpoint.
     };
   }
   async markRead(user: string, event?: string) {
