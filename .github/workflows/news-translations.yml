@@ -19,7 +19,7 @@ concurrency:
 jobs:
   translate:
     if: >-
-      github.ref == 'refs/heads/main' && vars.CIO_INGESTION_ENABLED == 'true' &&
+      false && github.ref == 'refs/heads/main' && vars.CIO_INGESTION_ENABLED == 'true' &&
       (github.event_name != 'workflow_run' ||
        (github.event.workflow_run.conclusion == 'success' &&
         github.event.workflow_run.head_branch == 'main' &&

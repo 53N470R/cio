@@ -1,0 +1,29 @@
+name: Remove non-English news from active storage
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/english-news-cleanup.ts', '.github/workflows/english-news-cleanup.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cio-news-refresh
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Back up affected records and remove non-English news
+        run: node --import tsx scripts/english-news-cleanup.ts
+        env:
+          TURSO_DATABASE_URL: libsql://cio-atlas-53n470r.aws-ap-south-1.turso.io
+          TURSO_AUTH_TOKEN: ${{ secrets.CIO_INGESTION_TOKEN }}

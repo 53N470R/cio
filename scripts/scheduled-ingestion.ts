@@ -68,7 +68,7 @@ export async function refreshWithinBudget(env: Env, maxMs = 40 * 60_000, sourceI
 }
 if (process.argv[1]?.endsWith('scheduled-ingestion.ts')) {
   const env = {
-    DATABASE_PROVIDER: 'turso', ENVIRONMENT: 'production', AUTH_MODE: 'public', TRANSLATION_ENABLED: 'true',
+    DATABASE_PROVIDER: 'turso', ENVIRONMENT: 'production', AUTH_MODE: 'public', TRANSLATION_ENABLED: 'false',
     TURSO_DATABASE_URL: process.env.TURSO_DATABASE_URL,
     TURSO_AUTH_TOKEN: process.env.TURSO_AUTH_TOKEN,
     FEED_CONTACT: 'https://cio.strr.tech',

@@ -35,7 +35,7 @@
   "vars": {
     "DATABASE_PROVIDER": "turso",
     "INGESTION_RUNNER": "github",
-    "TRANSLATION_ENABLED": "true",
+    "TRANSLATION_ENABLED": "false",
     "TURSO_DATABASE_URL": "libsql://cio-atlas-53n470r.aws-ap-south-1.turso.io",
     "ENVIRONMENT": "production",
     "AUTH_MODE": "public",

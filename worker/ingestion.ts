@@ -1,3 +1,4 @@
+import {englishNews} from "../shared/english-news";
 import {queueTranslations} from "./translations";
 import { newsRefreshDue } from "./news-schedule";
 import { databaseFor } from "./database";
@@ -203,7 +204,7 @@ export async function ingest(
       const observed = wave.flatMap((s) => s.articles);
       const extracted = new Map(observed.map(article => [article, extractEvent(article)]));
       const policies = new Map(wave.map(fetched => [fetched.source.id, fetched.source.investmentOnly]));
-      const articles = observed.filter(article => !policies.get(article.sourceId) || extracted.get(article));
+      const articles = observed.filter(article => englishNews(article) && (!policies.get(article.sourceId) || extracted.get(article)));
       // Serialize bounded chunks across sources and waves. Existing matching sees
       // earlier chunks, so faster fetching cannot create duplicate deal alerts.
       for (
