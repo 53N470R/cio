@@ -112,6 +112,28 @@ export function DetailPage() {
               independently confirmed.
             </div>
           </Panel>
+          <Panel
+            title="Traceable sources"
+            eyebrow={`${query.data.sources.length} SOURCE RECORDS`}
+          >
+            <div className="source-list">
+              {query.data.sources.map((s) => (
+                <a href={s.url} target="_blank" rel="noreferrer" key={s.id}>
+                  <strong>
+                    {s.sourceName}
+                    <ArrowUpRight size={12} />
+                  </strong>
+                  <p>{displayHeadline(s)}</p>
+                  <TranslationNote item={s} />
+                  <small>
+                    Published {formatTime(s.publishedAt, value.timezone)}
+                    <br />
+                    Retrieved {formatTime(s.fetchedAt, value.timezone)}
+                  </small>
+                </a>
+              ))}
+            </div>
+          </Panel>
           {!!e.officialEvidence?.length && <Panel
             collapsible title="Official announcement cross-check"
             eyebrow="AUTOMATIC EVIDENCE MATCHING"
@@ -215,28 +237,6 @@ export function DetailPage() {
                   <blockquote>“{field.quote}”</blockquote>
                   <p>{field.reason}</p>
                 </div>
-              ))}
-            </div>
-          </Panel>
-          <Panel
-            collapsible title="Traceable sources"
-            eyebrow={`${query.data.sources.length} SOURCE RECORDS`}
-          >
-            <div className="source-list">
-              {query.data.sources.map((s) => (
-                <a href={s.url} target="_blank" rel="noreferrer" key={s.id}>
-                  <strong>
-                    {s.sourceName}
-                    <ArrowUpRight size={12} />
-                  </strong>
-                  <p>{displayHeadline(s)}</p>
-                  <TranslationNote item={s} />
-                  <small>
-                    Published {formatTime(s.publishedAt, value.timezone)}
-                    <br />
-                    Retrieved {formatTime(s.fetchedAt, value.timezone)}
-                  </small>
-                </a>
               ))}
             </div>
           </Panel>
