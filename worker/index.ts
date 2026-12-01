@@ -269,7 +269,7 @@ app.use("/api/*", async (c, next) => {
   if(c.req.path.endsWith("/related"))url.searchParams.set("_related_revision","3");
   url.searchParams.set(
     "_cio_edge_cache",
-    `public-research-v6-english-only-${c.env.DATABASE_PROVIDER ?? "d1"}-${catalogueManifest.revision}`,
+    `public-research-v7-english-only-${c.env.DATABASE_PROVIDER ?? "d1"}-${catalogueManifest.revision}`,
   );
   const key = new Request(url.toString());
   const staleUrl = new URL(url);
@@ -646,7 +646,6 @@ app.onError((err, c) => {
 export default {
   fetch: app.fetch,
   scheduled(controller: ScheduledController, env: Env, ctx: ExecutionContext) {
-    if(env.TRANSLATION_ENABLED==="true"&&env.AI)ctx.waitUntil((async()=>{const db=databaseFor(env);await ensureTranslationSchema(db);await drainTranslationQueue(db,env);})().catch(()=>{console.error("Translation queue deferred");}));
     if (env.INGESTION_RUNNER === "github") {
       if (controller.cron === "* * * * *") ctx.waitUntil(triggerDailyNews(env, controller.scheduledTime));
       return;

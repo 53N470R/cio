@@ -5,4 +5,6 @@ test('only English original news is admitted',()=>{
  assert.equal(englishNews({headline:'Investimento e noticias sobre o mercado financeiro',originalLanguage:'pt'}),false);
  assert.equal(englishNews({headline:'English translation of an article',originalLanguage:'ar'}),false);
  assert.equal(newsLanguage({headline:'ABC'}),'unknown');
+ assert.equal(englishNews({headline:'Mubadala commits USD 2 billion to AI infrastructure'}),true);
+ assert.equal(englishNews({headline:'Cyber Monday: 5 celulares intermediários que valem investimento'}),false);
 });

@@ -6,11 +6,11 @@ import { SOURCES } from '../worker/providers';
 import { Store } from '../worker/store';
 import { testDatabase } from './helpers/sqlite';
 import type { Env } from '../shared/types';
-test('external mode disables Worker cron and signed batch routes without touching saved news', async()=>{
+test('external mode dispatches the GitHub scheduler and disables signed batch routes without database access', async()=>{
  let dbCalls=0,waits=0;
  const env={INGESTION_RUNNER:'github',DB:{prepare(){dbCalls++;throw Error('not expected')}}} as unknown as Env;
  worker.scheduled({cron:'* * * * *'} as ScheduledController,env,{waitUntil(){waits++}} as unknown as ExecutionContext);
- assert.equal(waits,0);assert.equal(dbCalls,0);
+ assert.equal(waits,1);assert.equal(dbCalls,0);
  const response=await worker.fetch(new Request('https://cio.internal/internal/ingest',{method:'POST'}),env,{} as ExecutionContext);
  assert.equal(response.status,404);assert.equal(dbCalls,0);
 });
