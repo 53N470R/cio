@@ -12,7 +12,8 @@ const aliases: Record<string,string> = {
   qia:'qatar investment authority', kia:'kuwait investment authority',
 };
 function entityKey(name: string | null) {
-  const normalized=name?.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
+  const cleaned=name?.split(/\s+(?:eyes|acquires|raises|invests|announces|secures|launches|backs|joins|opens)\b/i)[0];
+  const normalized=cleaned?.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
   if(!normalized || /^(unknown|not identified|not confirmed|undisclosed|n\/a|none|null)$/.test(normalized))return;
   return aliases[normalized] ?? normalized;
 }
@@ -20,11 +21,19 @@ function entityKey(name: string | null) {
 export function relatedNews(start:RelatedStory, stories:RelatedStory[]):RelatedNewsResult {
   const byId=new Map(stories.map(s=>[s.id,s]));byId.set(start.id,start);
   const graph=new Map<string,Set<string>>(), nodes=new Map<string,RelatedPathNode>();
+  const names=new Map<string,string>();
+  for(const name of ['Intel','Microsoft','NVIDIA','BlackRock','Mubadala','Chiron Real Estate','Temasek','Aramco',...Object.keys(aliases),...Object.values(aliases),...[...byId.values()].flatMap(s=>[s.investor,s.recipient])]){
+    const key=entityKey(name);if(key&&key.length>=3&&key.length<=100)names.set(key,key);
+  }
+  const mentions=(headline:string)=>{
+    const text=' '+headline.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ')+' ';
+    return [...names.keys()].filter(key=>text.includes(' '+key.replace(/[^\p{L}\p{N}]+/gu,' ')+' '));
+  };
   for(const story of byId.values()) {
     const id='article:'+story.id;
     nodes.set(id,{kind:'article',id:story.id,label:story.headline});
     graph.set(id,new Set());
-    for(const name of [story.investor,story.recipient]) {
+    for(const name of [story.investor,story.recipient,...mentions(story.headline)]) {
       const key=entityKey(name);if(!key)continue;
       const entity='entity:'+key;
       if(!nodes.has(entity))nodes.set(entity,{kind:'entity',id:key,label:name!.trim()});

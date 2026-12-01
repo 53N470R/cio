@@ -266,6 +266,7 @@ app.use("/api/*", async (c, next) => {
     return next();
   const url = new URL(c.req.url);
   url.searchParams.sort();
+  if(c.req.path.endsWith("/related"))url.searchParams.set("_related_revision","2");
   url.searchParams.set(
     "_cio_edge_cache",
     `public-research-v5-private-markets-${c.env.DATABASE_PROVIDER ?? "d1"}-${catalogueManifest.revision}`,
@@ -355,7 +356,7 @@ app.get("/api/events/:id/related", async c => {
   const id=c.req.param('id');
   if(id.length>200)return c.json({error:'Invalid event ID'},400);
   const cache=typeof caches!=='undefined'?(caches as CacheStorage & {default:Cache}).default:undefined;
-  const key=new Request(new URL('/_cio/related-snapshot-v1',c.req.url));
+  const key=new Request(new URL('/_cio/related-snapshot-v2',c.req.url));
   const result=await discoverNews(c.get('store').db,id,cache,key);
   return result?c.json(result):c.json({error:'Event not found'},404);
 });

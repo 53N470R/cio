@@ -35,6 +35,6 @@ export function RelatedNews({eventId}:{eventId:string}) {
       </ol>
       {query.data.truncated&&<p>Showing the first 20 connected stories. Open a result to explore from there.</p>}
     </>}
-    <div className="panel-bottom">Connections use recorded organization names and selected known aliases. Missing names can hide connections; shared names do not confirm a deal or the accuracy of a report. This searches collected coverage, not the entire web.</div>
+    <div className="panel-bottom">Connections use recorded organization names, explicit headline mentions and selected known aliases. Missing names can hide connections; shared names do not confirm a deal or the accuracy of a report. This searches collected coverage, not the entire web.</div>
   </Panel></section>;
 }

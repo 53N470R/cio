@@ -50,3 +50,10 @@ test('public related-news route is read-only, validates query strings and handle
  assert.equal((await get('')).status,404);assert.equal((await get('?limit=100000')).status,400);
  assert.equal((await worker.fetch(new Request('https://cio.example/api/events/missing/related',{method:'POST'}),env,{} as any)).status,403);
 });
+
+test('company mentions connect articles even when structured investor extraction is missing',()=>{
+ const root={...story('intel-root',null,null),headline:'Intel contributes new AI code'};
+ const other={...story('intel-other',null,null),headline:'Intel CPU supply faces pressure'};
+ const unrelated={...story('other',null,null),headline:'Smartphones worth investing in'};
+ assert.deepEqual(relatedNews(root,[other,unrelated]).items.map(x=>x.story.id),['intel-other']);
+});
