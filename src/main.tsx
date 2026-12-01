@@ -7,6 +7,7 @@ import { queryClient } from "./api";
 import { PreferencesProvider } from "./preferences";
 import { Shell } from "./components/Shell";
 import { DashboardPage } from "./pages/Dashboard";
+import { RelatedNewsDemo } from "./pages/RelatedNewsDemo";
 import { DetailPage } from "./pages/Detail";
 import {
   NotificationsPage,
@@ -28,6 +29,7 @@ createRoot(document.getElementById("root")!).render(
             <Routes>
               <Route element={<Shell />}>
                 <Route index element={<DashboardPage />} />
+                <Route path="bfs" element={<RelatedNewsDemo />} />
                 <Route path="event/:id" element={<DetailPage />} />
                 <Route path="notifications" element={<NotificationsPage />} />
                 <Route path="watchlists" element={<WatchlistsPage />} />

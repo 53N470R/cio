@@ -165,6 +165,7 @@ export function Shell() {
               ))}
             </details>
           ))}
+          <NavLink to="/bfs" title="How BFS works" className={({isActive})=>isActive?"nav-item active":"nav-item"}>{collapsed?"BFS":"How BFS works"}</NavLink>
         </nav>
         <div className="sidebar-footer">
           {!collapsed && (

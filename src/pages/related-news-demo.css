@@ -1,0 +1,15 @@
+.related-demo-controls, .related-demo-section { padding: 20px; }
+.related-demo-controls { display: grid; gap: 12px; }
+.related-demo-controls select { width: min(100%, 620px); padding: 10px; }
+.related-demo-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.related-demo-buttons button { padding: 8px 14px; }
+.related-demo-buttons button:first-child { border-color: var(--gold); color: var(--gold); }
+.related-demo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.related-demo-section h2 { margin-top: 0; }
+.related-demo-section ul, .related-demo-section ol { padding-left: 20px; }
+.related-demo-section li { padding: 9px 8px; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+.related-demo-section li:last-child { border-bottom: 0; }
+.related-demo-section li strong, .related-demo-section li span, .related-demo-section li small { display: block; margin: 3px 0; }
+.related-demo-section li small { color: var(--gold); }
+.related-demo p, .related-demo-section li span { color: var(--muted); }
+@media (max-width: 800px) { .related-demo-grid { grid-template-columns: 1fr; } }
