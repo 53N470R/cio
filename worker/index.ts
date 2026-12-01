@@ -266,7 +266,7 @@ app.use("/api/*", async (c, next) => {
     return next();
   const url = new URL(c.req.url);
   url.searchParams.sort();
-  if(c.req.path.endsWith("/related"))url.searchParams.set("_related_revision","2");
+  if(c.req.path.endsWith("/related"))url.searchParams.set("_related_revision","3");
   url.searchParams.set(
     "_cio_edge_cache",
     `public-research-v5-private-markets-${c.env.DATABASE_PROVIDER ?? "d1"}-${catalogueManifest.revision}`,
