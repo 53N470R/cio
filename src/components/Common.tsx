@@ -139,7 +139,7 @@ export function EventItem({
         </div>
         <Link
           className="event-headline"
-          to={`/event/${encodeURIComponent(event.id)}?related=1#related-news`}
+          to={`/event/${encodeURIComponent(event.id)}`}
         >
           {displayHeadline(event)}
         </Link>
@@ -148,6 +148,10 @@ export function EventItem({
           {displaySummary(event) ||
             "Open the original source for the full announcement."}
         </p>
+        <div className="event-actions">
+          <Link className="news-action" to={`/event/${encodeURIComponent(event.id)}`}>Read story</Link>
+          <Link className="news-action news-action-related" to={`/event/${encodeURIComponent(event.id)}?related=1#related-news`}>Related news</Link>
+        </div>
         <div className="event-foot">
           <a href={event.url} target="_blank" rel="noreferrer">
             {event.sourceName}

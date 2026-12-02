@@ -82,6 +82,11 @@ export function DetailPage() {
           <Verification value={e.verification} />
           <BookmarkButton event={e} />
         </div>
+        <nav className="event-actions" aria-label="Article sections">
+          <a className="news-action" href="#story-summary">Story summary</a>
+          <Link className="news-action news-action-related" to={`/event/${encodeURIComponent(e.id)}?related=1#related-news`}>Related news</Link>
+          <a className="news-action" href={e.url} target="_blank" rel="noreferrer">Original source</a>
+        </nav>
         <div className="domain-tags">
           {e.domains
             .filter((d) => d !== "global")
@@ -95,7 +100,7 @@ export function DetailPage() {
       <div className="detail-columns">
         <div>
           <Panel title="Source summary" eyebrow="FACTUAL REPORTING">
-            <p className="source-summary">
+            <p id="story-summary" className="source-summary" style={{scrollMarginTop:96}}>
               {displaySummary(e) ||
                 "The source feed provided a headline only. Consult the original release for transaction details."}
             </p>
