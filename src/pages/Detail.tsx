@@ -2,7 +2,7 @@ import {RelatedNews} from "../components/RelatedNews";
 import {displayHeadline, displaySummary} from "../../shared/translations";
 import {TranslationNote} from "../components/TranslationNote";
 import { lazy, Suspense, useEffect, useRef } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { ArrowLeft, ArrowUpRight, Eye } from "lucide-react";
 import { api, invalidate, write } from "../api";
@@ -20,6 +20,8 @@ import { formatTime, usePreferences } from "../preferences";
 const MarketChart = lazy(() => import("../components/MarketChart"));
 export function DetailPage() {
   const { id } = useParams();
+  const [params] = useSearchParams();
+  const showRelated = params.get("related") === "1";
   const { value } = usePreferences();
   const seen = useRef("");
   const query = useQuery({
@@ -83,8 +85,8 @@ export function DetailPage() {
           <BookmarkButton event={e} />
         </div>
         <nav className="event-actions" aria-label="Article sections">
-          <a className="news-action" href="#story-summary">Story summary</a>
-          <Link className="news-action news-action-related" to={`/event/${encodeURIComponent(e.id)}?related=1#related-news`}>Related news</Link>
+          <Link className="news-action" aria-current={!showRelated ? "page" : undefined} to={`/event/${encodeURIComponent(e.id)}`}>Story summary</Link>
+          <Link className="news-action news-action-related" aria-current={showRelated ? "page" : undefined} to={`/event/${encodeURIComponent(e.id)}?related=1`}>Related news</Link>
           <a className="news-action" href={e.url} target="_blank" rel="noreferrer">Original source</a>
         </nav>
         <div className="domain-tags">
@@ -97,7 +99,7 @@ export function DetailPage() {
             ))}
         </div>
       </div>
-      <div className="detail-columns">
+      {showRelated ? <RelatedNews key={e.id} eventId={e.id} source={{sourceName:e.sourceName,url:e.url}} /> : <div className="detail-columns">
         <div>
           <Panel title="Source summary" eyebrow="FACTUAL REPORTING">
             <p id="story-summary" className="source-summary" style={{scrollMarginTop:96}}>
@@ -171,7 +173,6 @@ export function DetailPage() {
               </>
             ) : null}
           </Panel>}
-          <RelatedNews key={e.id} eventId={e.id} source={{sourceName:e.sourceName,url:e.url}} />
           <Panel title="Investment details" eyebrow="STRUCTURED EXTRACTION">
             <dl className="details-grid">
               {fields.map(([label, content]) => (
@@ -246,7 +247,7 @@ export function DetailPage() {
             </div>
           </Panel>
         </aside>
-      </div>
+      </div>}
     </div>
   );
 }

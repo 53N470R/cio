@@ -150,7 +150,7 @@ export function EventItem({
         </p>
         <div className="event-actions">
           <Link className="news-action" to={`/event/${encodeURIComponent(event.id)}`}>Read story</Link>
-          <Link className="news-action news-action-related" to={`/event/${encodeURIComponent(event.id)}?related=1#related-news`}>Related news</Link>
+          <Link className="news-action news-action-related" to={`/event/${encodeURIComponent(event.id)}?related=1`}>Related news</Link>
         </div>
         <div className="event-foot">
           <a href={event.url} target="_blank" rel="noreferrer">
