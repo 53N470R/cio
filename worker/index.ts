@@ -321,7 +321,7 @@ app.get("/api/dashboard", async (c) => {
     f = filters(c.req.query());
   const [stats, list, counts, sources, times, capital] = await Promise.all([
     store.statistics(f, user),
-    store.events(user, { ...f, limit: 12 }),
+    store.events(user, { ...f, limit: 12 }, { count: false }),
     store.unreadCounts(user),
     c.req.query("compactSources") === "1" || SOURCES.length > 12000
       ? Promise.resolve([])
@@ -332,7 +332,7 @@ app.get("/api/dashboard", async (c) => {
       )
       .first<any>(),
     !f.domain && !f.bookmarked
-      ? store.events(user, { ...f, domain: "capital-flows", limit: 8 })
+      ? store.events(user, { ...f, domain: "capital-flows", limit: 8 }, { count: false })
       : Promise.resolve({ items: [] }),
   ]);
   return c.json({

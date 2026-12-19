@@ -17,6 +17,31 @@ import {
 import { FiltersBar, useFilters } from "../components/Filters";
 import { MarketStrip } from "../components/Shell";
 import { formatTime, usePreferences } from "../preferences";
+function TemporaryPublicNews() {
+  const snapshot = useQuery({
+    queryKey: ["temporary-public-news"],
+    queryFn: async () => {
+      const response = await fetch("/temporary-news.json");
+      if (!response.ok) throw new Error("Temporary feed unavailable");
+      return await response.json() as {
+        collectedAt: string;
+        items: { title: string; url: string; source: string; publishedAt: string }[];
+      };
+    },
+    staleTime: 3600000,
+    refetchInterval: false,
+  });
+  if (snapshot.isPending) return <Loading />;
+  if (!snapshot.data) return <Empty title="Temporary feed unavailable" detail="Please try again later." />;
+  return <Panel title="Temporary public news">
+    <p>Saved coverage is temporarily unavailable. This public snapshot was collected {new Date(snapshot.data.collectedAt).toLocaleString("en-IN", {timeZone: "Asia/Kolkata"})} IST.</p>
+    <ul>{snapshot.data.items.map(item => <li key={item.url}>
+      <a href={item.url} target="_blank" rel="noreferrer">{item.title} ↗</a>
+      <p><small>{item.source} · {new Date(item.publishedAt).toLocaleDateString("en-IN", {timeZone: "Asia/Kolkata"})}</small></p>
+    </li>)}</ul>
+  </Panel>;
+}
+
 export function DashboardPage() {
   const { domain } = useParams();
   const [filters, set, period] = useFilters(
@@ -93,6 +118,8 @@ export function DashboardPage() {
       <FiltersBar filters={filters} set={set} period={period} />
       {dashboard.isPending ? (
         <Loading />
+      ) : dashboard.isError && (isCommand || domain === "global") ? (
+        <TemporaryPublicNews />
       ) : dashboard.isError ? (
         <ErrorState error={dashboard.error} retry={() => dashboard.refetch()} />
       ) : (

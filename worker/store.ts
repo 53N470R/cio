@@ -139,7 +139,7 @@ export class Store {
     );
     return { article: !!result.articles, event: !!result.events };
   }
-  async events(user: string, f: Filters): Promise<EventList> {
+  async events(user: string, f: Filters, { count = true } = {}): Promise<EventList> {
     const { sql, args } = filterSql(f, user);
     const page = f.page ?? 1,
       limit = f.limit ?? 30;
@@ -153,10 +153,10 @@ export class Store {
         limit,
         (page - 1) * limit,
       ),
-      Promise.resolve().then(() => this.db
+      count ? Promise.resolve().then(() => this.db
         .prepare(`SELECT COUNT(*) total FROM events e WHERE ${sql}`)
         .bind(...args)
-        .first<number>("total")),
+        .first<number>("total")) : Promise.resolve(null),
     ]);
     return { items: records(items), total: total ?? 0, page, limit };
   }
