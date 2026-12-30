@@ -1,6 +1,6 @@
 # CIO Atlas
 
-A private institutional investment research workspace. React + TypeScript + Vite, one Cloudflare Worker, Turso in production with D1 retained for local development/rollback, and deterministic extraction. No Python, Docker, paid LLM or invented live records.
+A private institutional investment research workspace. React + TypeScript + Vite, one Cloudflare Worker, Cloudflare D1 in production, and deterministic extraction. No Python, Docker, paid LLM or invented live records.
 
 ## Current public access
 

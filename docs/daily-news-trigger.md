@@ -1,7 +1,5 @@
-# Daily news trigger
+# Production news ingestion
 
-Cloudflare uses its existing minute cron to dispatch the bounded GitHub ingestion workflow at 09:00 IST (03:30 UTC). It retries at 09:10 and 09:20 only when no active run or successful run since 09:00 exists. GitHub scheduled triggering remains a fallback. Fetching and parsing stay on GitHub; provider backoff, free run budgets and stored data remain unchanged.
+The production Worker runs bounded feed ingestion directly against its bound D1 database on the existing minute cron. Feed checks and source sweeps use signed internal Worker requests; they do not depend on GitHub Actions or a Turso database credential. The independent daily currency refresh remains scheduled at 00:30 UTC.
 
-Configure the encrypted Worker secret GITHUB_NEWS_TRIGGER_TOKEN with a fine-grained GitHub token restricted to 53N470R/cio and Actions read/write only (plus mandatory metadata read). Never commit the token. Rotate it before its expiration. Without the secret, dispatch is disabled and logs report the missing configuration. No HTTP endpoint exposes dispatch.
-
-This targets a 09:00 start, not completion: runner queues and the bounded ingestion duration still apply. Article publication dates remain those supplied by publishers. Verify GitHub run status and ingestion timestamps separately.
+Each ingestion batch respects feed-specific intervals, retries and the configured per-run budget. Unprocessed feeds remain due for later cron ticks. Article publication dates remain those supplied by publishers. Verify ingestion-run and source-fetch timestamps in `/api/health?compact=1` when authenticated or through the D1 database.
