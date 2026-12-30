@@ -1,8 +1,5 @@
-name: Daily news refresh · 09:00 IST
+name: Legacy Turso refresh · manual only
 on:
-  schedule:
-    # 03:30 UTC = 09:00 IST daily. GitHub may delay scheduled starts.
-    - cron: '30 3 * * *'
   workflow_dispatch:
     inputs:
       source_ids:
@@ -16,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main' && vars.CIO_INGESTION_ENABLED == 'true'
+    if: github.ref == 'refs/heads/main' && vars.CIO_LEGACY_TURSO_INGESTION_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 43
     steps:
